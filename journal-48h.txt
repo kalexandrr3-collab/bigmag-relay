@@ -1,22 +1,3 @@
-2026-12-11T22:48:13+00:00 localhost python3[491625]: 2026-12-11 22:48:13,430 INFO item 820468631085: no in 0.4s; reject=['маржа $59 < $110']; warn=['доставка по США не врахована']
-2026-12-11T22:48:13+00:00 localhost python3[491625]: 2026-12-11 22:48:13,717 INFO relayed message 191 via sendMessage
-2026-12-11T22:49:23+00:00 localhost python3[491625]: 2026-12-11 22:49:23,152 INFO item 257894694632: AI unclear in 9.5s (5 img): {"verdict":"defect","defects":["Білі дрібні сколи вздовж правої рамки на фото екрана","Фото різних м
-2026-12-11T22:49:23+00:00 localhost python3[491625]: 2026-12-11 22:49:23,153 INFO item 257894694632: no in 9.8s; reject=['маржа $92 < $110']; warn=['батарея невідома — заміну враховано', 'AI: {"verdict":"defect","defects":["Білі дрібні сколи вздовж правої рамки на фото екрана","Фото різних моделей: на одному']
-2026-12-11T22:49:23+00:00 localhost python3[491625]: 2026-12-11 22:49:23,436 INFO relayed message 192 via sendMessage
-2026-12-11T22:54:13+00:00 localhost python3[491625]: 2026-12-11 22:54:13,810 INFO item 287793983341: no in 0.5s; reject=['маржа $32 < $100']; warn=['є сліди використання (стан 4)', 'доставка по США не врахована']
-2026-12-11T22:54:14+00:00 localhost python3[491625]: 2026-12-11 22:54:14,107 INFO relayed message 193 via sendMessage
-2026-12-11T22:54:20+00:00 localhost python3[491625]: 2026-12-11 22:54:20,862 INFO item 336938912278: AI defect in 6.0s (3 img): Скло задніх камер явно пошкоджене, попри заяву продавця про «нуль подряпин»; потрібна заміна скла ка
-2026-12-11T22:54:20+00:00 localhost python3[491625]: 2026-12-11 22:54:20,863 INFO item 336938912278: no in 6.4s; reject=['маржа $73 < $100', 'AI: Скло камер на задній панелі подряпане/пошкоджене, видно тріщини й потертості; Потертості та сліди зносу на золотистих кільцях навколо камер']; warn=['батарея невідома — заміну враховано', 'доставка по США не врахована']
-2026-12-11T22:54:21+00:00 localhost python3[491625]: 2026-12-11 22:54:21,153 INFO relayed message 194 via sendMessage
-2026-12-11T22:55:16+00:00 localhost python3[491625]: 2026-12-11 22:55:16,860 INFO item 377725172555: AI ok in 3.1s (10 img): Екран і корпус без тріщин, вм'ятин чи сколів фарби; батарея 94%, 198 циклів, специфікація M2 16/256
-2026-12-11T22:55:16+00:00 localhost python3[491625]: 2026-12-11 22:55:16,860 INFO item 377725172555: buy in 3.6s; reject=[]; warn=[]
-2026-12-11T22:55:17+00:00 localhost python3[491625]: 2026-12-11 22:55:17,171 INFO relayed message 195 via sendPhoto
-2026-12-11T22:55:23+00:00 localhost python3[491625]: 2026-12-11 22:55:23,843 INFO item 237242978747: AI ok in 5.9s (4 img): Екран і корпус без тріщин та видимих сколів, модель MQ913LL/A 512GB збігається зі специфікацією; бат
-2026-12-11T22:55:23+00:00 localhost python3[491625]: 2026-12-11 22:55:23,844 INFO item 237242978747: buy in 6.4s; reject=[]; warn=['є сліди використання (стан 4)', 'батарея невідома — заміну враховано']
-2026-12-11T22:55:24+00:00 localhost python3[491625]: 2026-12-11 22:55:24,157 INFO relayed message 196 via sendPhoto
-2026-12-11T22:57:16+00:00 localhost python3[491625]: 2026-12-11 22:57:16,730 INFO item 138001586523: AI ok in 2.9s (7 img): Екран, клавіатура, корпус і кришка без видимих сколів чи вм'ятин; macOS скинуто, Activation Lock вим
-2026-12-11T22:57:16+00:00 localhost python3[491625]: 2026-12-11 22:57:16,731 INFO item 138001586523: buy in 3.3s; reject=[]; warn=['є сліди використання (стан 4)', 'без зарядки']
-2026-12-11T22:57:17+00:00 localhost python3[491625]: 2026-12-11 22:57:17,018 INFO relayed message 197 via sendPhoto
 2026-12-11T23:02:19+00:00 localhost python3[491625]: 2026-12-11 23:02:19,397 INFO item 960300846663: AI defect in 5.7s (8 img): Продавець прямо визнає проблему із заряджанням, а на нижній кришці видно сколи фарби; специфікація з
 2026-12-11T23:02:19+00:00 localhost python3[491625]: 2026-12-11 23:02:19,398 INFO item 960300846663: no in 6.3s; reject=['AI: Проблема із заряджанням: ноутбук не бачить адаптер живлення, продається на ремонт; Дрібні сколи фарби на правому краї нижньої кришки; Не можна перевірити батарею й роботу macOS через відсутність заряд']; warn=['продається AS-IS', 'батарея не вказана', 'RAM не вказано в характеристиках — взято з пошуку']
 2026-12-11T23:02:19+00:00 localhost python3[491625]: 2026-12-11 23:02:19,683 INFO relayed message 198 via sendMessage
@@ -3308,3 +3289,6 @@
 2026-12-13T22:40:53+00:00 localhost python3[563473]: 2026-12-13 22:40:53,201 INFO message 697: margin reject(s) hidden
 2026-12-13T22:41:44+00:00 localhost python3[563473]: 2026-12-13 22:41:44,888 INFO item 820477356729: no in 0.5s; reject=['тріщина / розбито: «tery Health: 80%. Chipped and cracked back glass at one corner. Hea»', 'дефект екрана: «tery Health: 80%. Chipped and cracked back glass at one corner. Heavy screen s»', "вм'ятина / погнутий корпус: «me: Scuffs, nicks, scratches, dents and discoloration.  Battery 7»", 'сколи / відсутня фарба на корпусі — потрібна заміна корпусу: «r. Heavy screen scratches and chips along its edge. Heavy wear and chipped finis»', 'блокування / MDM / iCloud: «ing out turns off Find My and Activation Lock.  We cross-reference the IMEI»', 'неоригінальна / замінена деталь: «y wear and chipped finish on the frame. Non-genuine camera; battery shows Service. Include»']; warn=[]
 2026-12-13T22:41:45+00:00 localhost python3[563473]: 2026-12-13 22:41:45,162 INFO relayed message 698 via sendMessage
+2026-12-13T22:53:51+00:00 localhost python3[563473]: 2026-12-13 22:53:51,470 INFO item 407431508710: AI ok in 6.8s (10 img): Видно лише дрібні подряпини на кришці біля правого кута; чітких сколів фарби, вм'ятин чи пошкоджень
+2026-12-13T22:53:51+00:00 localhost python3[563473]: 2026-12-13 22:53:51,470 INFO item 407431508710: buy in 7.3s; reject=[]; warn=['є сліди використання (стан 4)']
+2026-12-13T22:53:51+00:00 localhost python3[563473]: 2026-12-13 22:53:51,772 INFO relayed message 699 via sendPhoto
