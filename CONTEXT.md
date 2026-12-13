@@ -35,7 +35,8 @@ ANTHROPIC_API_KEY. Never put secrets in the repo, logs or chat. The owner enters
   sees a clean grade-5 device on the photos and the margin passes only in grade 5.
 - If the configuration is not in `prices.json` but the same model with less RAM is, that price is used as a
   floor ("ціна за 8GB RAM — мінімум"). If the floor fails → ⚠️ "НЕМАЄ В ПРАЙСІ".
-- Lots that fail on margin are **not posted at all** (owner, 13.12).
+- Lots that fail on margin (13.12) or are for parts / not working (14.12) are **not posted at all**;
+  they are still counted in the daily stats.
 - Seller return policy does NOT affect the decision.
 
 ### Hard rejects (❌)

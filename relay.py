@@ -1191,9 +1191,15 @@ class Rate:
 KYIV = ZoneInfo("Europe/Kyiv")
 
 
+# rejects that are not posted to the channel at all (owner: margin 13.12, for parts 14.12)
+HIDDEN_REJECTS = ("маржа", "стан: for parts", "не працює / на запчастини")
+
+
 def reject_kind(r):
     if r.startswith("маржа"):
         return "маржа"
+    if r.startswith(("стан: for parts", "не працює / на запчастини")):
+        return "на запчастини / не працює"
     if r.startswith("вже недоступний"):
         return "вже продано / недоступний"
     if r.startswith("AI"):
@@ -1301,7 +1307,7 @@ class Stats:
                 lines.append(f"  {w}: {n}")
         hidden = sum(1 for r in recs if r.get("hidden"))
         lines.append("")
-        lines.append(f"Не показано в каналі (маржа): {hidden} · перевірок AI: {sum(1 for r in recs if r.get('ai'))}")
+        lines.append(f"Не показано в каналі (маржа, на запчастини): {hidden} · перевірок AI: {sum(1 for r in recs if r.get('ai'))}")
         return "\n".join(lines)
 
 # ---------------------------------------------------------------------------
@@ -1488,13 +1494,13 @@ class Relay:
         if results and verdicts == {"no"}:
             if self.reject_mode == "hide":
                 return []
-            # owner, 13.12: lots that fail the margin are not shown at all (nothing to negotiate)
-            shown = [ev for ev in results if not any(r.startswith("маржа") for r in ev["reject"])]
+            # owner, 13.12: lots that fail the margin or are for parts are not shown at all
+            shown = [ev for ev in results if not any(r.startswith(HIDDEN_REJECTS) for r in ev["reject"])]
             for ev in results:
                 ev["_hidden"] = ev not in shown
             results = shown
             if not results:
-                log.info("message %s: margin reject(s) hidden", msg.get("message_id"))
+                log.info("message %s: margin / for-parts reject(s) hidden", msg.get("message_id"))
                 return []
             if self.reject_mode == "short":
                 lines = []
