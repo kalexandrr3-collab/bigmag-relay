@@ -2811,3 +2811,40 @@
 2026-12-13T07:38:01+00:00 localhost systemd[1]: Stopped ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot).
 2026-12-13T07:38:01+00:00 localhost systemd[1]: Started ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot).
 2026-12-13T07:38:01+00:00 localhost python3[536929]: 2026-12-13 07:38:01,446 INFO started v2 as @EbayCleanRelayBot; source=-1005637041920 target=-1005618256584; ebay api=on; ai=on; prices=218; reject_mode=short
+2026-12-13T07:59:11+00:00 localhost python3[536929]: 2026-12-13 07:59:11,708 INFO USD rate 45.45 (minfin)
+2026-12-13T07:59:12+00:00 localhost python3[536929]: 2026-12-13 07:59:12,542 INFO item 147727195049: no in 0.8s; reject=['неоригінальна / замінена деталь: «of 8 pro lenses in your pocket.\n ***An Unknown Part message will appear if the display/bat»', 'батарея невідома, а заміна для цієї моделі не робиться']; warn=[]
+2026-12-13T07:59:12+00:00 localhost python3[536929]: 2026-12-13 07:59:12,841 INFO relayed message 526 via sendMessage
+2026-12-13T07:59:13+00:00 localhost systemd[1]: Stopping ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot)...
+2026-12-13T07:59:13+00:00 localhost systemd[1]: ebay-relay.service: Deactivated successfully.
+2026-12-13T07:59:13+00:00 localhost systemd[1]: Stopped ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot).
+2026-12-13T07:59:13+00:00 localhost systemd[1]: Started ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot).
+2026-12-13T07:59:13+00:00 localhost python3[538634]: 2026-12-13 07:59:13,718 INFO started v2 as @EbayCleanRelayBot; source=-1005637041920 target=-1005618256584; ebay api=on; ai=on; prices=218; reject_mode=short
+2026-12-13T08:04:13+00:00 localhost systemd[1]: Stopping ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot)...
+2026-12-13T08:04:13+00:00 localhost systemd[1]: ebay-relay.service: Deactivated successfully.
+2026-12-13T08:04:13+00:00 localhost systemd[1]: Stopped ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot).
+2026-12-13T08:04:13+00:00 localhost systemd[1]: Started ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot).
+2026-12-13T08:04:13+00:00 localhost python3[538939]: 2026-12-13 08:04:13,983 INFO started v2 as @EbayCleanRelayBot; source=-1005637041920 target=-1005618256584; ebay api=on; ai=on; prices=218; reject_mode=short
+2026-12-13T08:08:11+00:00 localhost python3[538939]: 2026-12-13 08:08:11,807 INFO USD rate 45.46 (minfin)
+2026-12-13T08:08:12+00:00 localhost python3[538939]: 2026-12-13 08:08:12,564 INFO AI model: claude-sonnet-5-5
+2026-12-13T08:08:15+00:00 localhost python3[538939]: 2026-12-13 08:08:15,251 INFO item 407430268144: AI defect in 2.9s (7 img): На рамці по всіх кутах чітко видно сколи фарби з оголеним металом, потрібна заміна корпусу.
+2026-12-13T08:08:15+00:00 localhost python3[538939]: 2026-12-13 08:08:15,252 INFO item 407430268144: no in 3.4s; reject=['маржа $17 < $130 (із заміною батареї, бо батарея невідома; без заміни $86)']; warn=['батарея невідома — заміну враховано']
+2026-12-13T08:08:15+00:00 localhost python3[538939]: 2026-12-13 08:08:15,252 INFO message 527: margin reject(s) hidden
+2026-12-13T08:09:17+00:00 localhost python3[538939]: 2026-12-13 08:09:17,606 INFO item 407430269905: AI defect in 6.0s (7 img): На рамці й кутах чітко видно сколи темного покриття з оголеним металом, екран без тріщин, потрібна з
+2026-12-13T08:09:17+00:00 localhost python3[538939]: 2026-12-13 08:09:17,606 INFO item 407430269905: no in 6.4s; reject=['AI: Численні білі сколи покриття на боковій рамці та кнопках; Видимі сколи на кутах рамки біля екрана; Оголений метал на нижній і верхній рамці']; warn=['батарея невідома — заміну враховано']
+2026-12-13T08:09:17+00:00 localhost python3[538939]: 2026-12-13 08:09:17,884 INFO relayed message 528 via sendMessage
+2026-12-13T08:09:24+00:00 localhost python3[538939]: 2026-12-13 08:09:24,761 INFO item 377728684495: AI defect in 6.1s (7 img): На рамці й кутах чітко видно численні білі сколи покриття, тож потрібна заміна корпусу.
+2026-12-13T08:09:24+00:00 localhost python3[538939]: 2026-12-13 08:09:24,761 INFO item 377728684495: no in 6.6s; reject=['маржа $-7 < $130 (із заміною батареї, бо батарея невідома; без заміни $78)']; warn=['батарея невідома — заміну враховано']
+2026-12-13T08:09:24+00:00 localhost python3[538939]: 2026-12-13 08:09:24,761 INFO message 529: margin reject(s) hidden
+2026-12-13T08:09:29+00:00 localhost python3[538939]: 2026-12-13 08:09:29,987 INFO item 377728684439: AI ok in 4.8s (7 img): Екран і скло без тріщин; на рамці потертості та світлі цятки (схоже на пил), чітких відколів фарби н
+2026-12-13T08:09:29+00:00 localhost python3[538939]: 2026-12-13 08:09:29,988 INFO item 377728684439: buy in 5.2s; reject=[]; warn=['батарея невідома — заміну враховано']
+2026-12-13T08:09:30+00:00 localhost python3[538939]: 2026-12-13 08:09:30,304 INFO relayed message 530 via sendPhoto
+2026-12-13T08:09:37+00:00 localhost python3[538939]: 2026-12-13 08:09:37,955 INFO item 407430269249: AI defect in 7.2s (7 img): На кутах рамки видно світлі точки сколів покриття, оголюється метал; також помітні сліди використанн
+2026-12-13T08:09:37+00:00 localhost python3[538939]: 2026-12-13 08:09:37,955 INFO item 407430269249: no in 7.7s; reject=['маржа $67 < $110 (із заміною батареї, бо батарея невідома; без заміни $102)']; warn=['батарея невідома — заміну враховано']
+2026-12-13T08:09:37+00:00 localhost python3[538939]: 2026-12-13 08:09:37,956 INFO message 531: margin reject(s) hidden
+2026-12-13T08:10:10+00:00 localhost python3[538939]: 2026-12-13 08:10:10,996 INFO item 407430270399: no in 0.4s; reject=["вм'ятина / погнутий корпус: «[шкала станів продавця]     dents.  IMPORTANT   All items are f»", 'маржа $86 < $110 (із заміною батареї, бо батарея невідома; без заміни $121)']; warn=['батарея невідома — заміну враховано']
+2026-12-13T08:10:10+00:00 localhost python3[538939]: 2026-12-13 08:10:10,997 INFO message 532: margin reject(s) hidden
+2026-12-13T08:11:15+00:00 localhost python3[538939]: 2026-12-13 08:11:15,892 INFO item 377728686892: AI ok in 4.9s (7 img): Екран без тріщин, на рамці й кутах помітні потертості та дрібні подряпини, але чітких сколів покритт
+2026-12-13T08:11:15+00:00 localhost python3[538939]: 2026-12-13 08:11:15,892 INFO item 377728686892: no in 5.3s; reject=['маржа $100 < $110 (із заміною батареї, бо батарея невідома; без заміни $135)']; warn=['батарея невідома — заміну враховано']
+2026-12-13T08:11:15+00:00 localhost python3[538939]: 2026-12-13 08:11:15,892 INFO message 533: margin reject(s) hidden
+2026-12-13T08:12:11+00:00 localhost python3[538939]: 2026-12-13 08:12:11,111 INFO item 407430271238: no in 0.4s; reject=["вм'ятина / погнутий корпус: «[шкала станів продавця]     dents.  IMPORTANT   All items are f»"]; warn=['батарея невідома — заміну враховано']
+2026-12-13T08:12:11+00:00 localhost python3[538939]: 2026-12-13 08:12:11,479 INFO relayed message 534 via sendMessage
