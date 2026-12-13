@@ -2516,3 +2516,5 @@
 2026-12-13T13:38:20+00:00 localhost python3[538939]: 2026-12-13 13:38:20,678 INFO item 407430781808: AI defect in 9.1s (4 img): Кільця камер мають помітні сколи покриття, екран без тріщин, батарея 90%, у назві вказано Unlocked.
 2026-12-13T13:38:20+00:00 localhost python3[538939]: 2026-12-13 13:38:20,679 INFO item 407430781808: no in 9.6s; reject=['маржа $94 < $130']; warn=['доставка по США не врахована']
 2026-12-13T13:38:20+00:00 localhost python3[538939]: 2026-12-13 13:38:20,679 INFO message 540: margin reject(s) hidden
+2026-12-13T13:51:12+00:00 localhost python3[538939]: 2026-12-13 13:51:12,534 INFO item 128249004165: no in 0.8s; reject=['тріщина / розбито: «s on the back of the phone is broken as shown in the pictures. Thi»']; warn=['батарея невідома — заміну враховано', 'доставка по США не врахована']
+2026-12-13T13:51:12+00:00 localhost python3[538939]: 2026-12-13 13:51:12,894 INFO relayed message 541 via sendMessage
