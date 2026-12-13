@@ -1,4 +1,3 @@
-2026-12-11T12:11:11+00:00 localhost python3[475142]: 2026-12-11 12:11:11,615 INFO relayed message 5 via sendPhoto
 2026-12-11T12:22:24+00:00 localhost systemd[1]: Stopping ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot)...
 2026-12-11T12:22:24+00:00 localhost systemd[1]: ebay-relay.service: Deactivated successfully.
 2026-12-11T12:22:24+00:00 localhost systemd[1]: Stopped ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot).
