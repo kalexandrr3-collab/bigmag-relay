@@ -2848,3 +2848,5 @@
 2026-12-13T08:11:15+00:00 localhost python3[538939]: 2026-12-13 08:11:15,892 INFO message 533: margin reject(s) hidden
 2026-12-13T08:12:11+00:00 localhost python3[538939]: 2026-12-13 08:12:11,111 INFO item 407430271238: no in 0.4s; reject=["вм'ятина / погнутий корпус: «[шкала станів продавця]     dents.  IMPORTANT   All items are f»"]; warn=['батарея невідома — заміну враховано']
 2026-12-13T08:12:11+00:00 localhost python3[538939]: 2026-12-13 08:12:11,479 INFO relayed message 534 via sendMessage
+2026-12-13T08:16:11+00:00 localhost python3[538939]: 2026-12-13 08:16:11,217 INFO item 900167025347: no in 0.4s; reject=["вм'ятина / погнутий корпус: «Scratches, scuffs, nicks and dents.    WebPage   Apple iPhone 16»", 'маржа $17 < $130 (із заміною батареї, бо батарея невідома; без заміни $86)']; warn=['є сліди використання (стан 4)', 'батарея невідома — заміну враховано']
+2026-12-13T08:16:11+00:00 localhost python3[538939]: 2026-12-13 08:16:11,217 INFO message 535: margin reject(s) hidden
