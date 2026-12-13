@@ -1,29 +1,3 @@
-2026-12-11T18:46:12+00:00 localhost python3[490022]: 2026-12-11 18:46:12,502 INFO item 336938683416: no in 0.5s; reject=['маржа $33 < $70']; warn=[]
-2026-12-11T18:46:12+00:00 localhost python3[490022]: 2026-12-11 18:46:12,916 INFO relayed message 103 via sendMessage
-2026-12-11T18:48:15+00:00 localhost python3[490022]: 2026-12-11 18:48:15,561 INFO item 237242642556: no in 0.6s; reject=['маржа $81 < $130']; warn=['є сліди використання (стан 4)', 'батарея не вказана — перевірити (заміна потрібна, якщо < 87%)']
-2026-12-11T18:48:15+00:00 localhost python3[490022]: 2026-12-11 18:48:15,961 INFO relayed message 104 via sendMessage
-2026-12-11T18:49:29+00:00 localhost systemd[1]: Stopping ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot)...
-2026-12-11T18:49:29+00:00 localhost systemd[1]: ebay-relay.service: Deactivated successfully.
-2026-12-11T18:49:29+00:00 localhost systemd[1]: Stopped ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot).
-2026-12-11T18:49:29+00:00 localhost systemd[1]: Started ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot).
-2026-12-11T18:49:29+00:00 localhost python3[490631]: 2026-12-11 18:49:29,788 INFO started v2 as @EbayCleanRelayBot; source=-1005637041920 target=-1005618256584; ebay api=on; ai=on; prices=218; reject_mode=short
-2026-12-11T18:51:13+00:00 localhost python3[490631]: 2026-12-11 18:51:13,730 INFO USD rate 45.45 (minfin)
-2026-12-11T18:51:14+00:00 localhost python3[490631]: 2026-12-11 18:51:14,602 INFO AI model: claude-sonnet-5-5
-2026-12-11T18:51:16+00:00 localhost python3[490631]: 2026-12-11 18:51:16,800 WARNING item 940161860771: AI failed: Unterminated string starting at: line 1 column 209 (char 208)
-2026-12-11T18:51:16+00:00 localhost python3[490631]: 2026-12-11 18:51:16,801 INFO item 940161860771: check in 3.1s; reject=[]; warn=['продається AS-IS', 'є сліди використання (стан 4)', 'доставка по США не врахована', 'AI недоступний — фото не перевірено']
-2026-12-11T18:51:17+00:00 localhost python3[490631]: 2026-12-11 18:51:17,235 INFO relayed message 105 via sendPhoto
-2026-12-11T18:52:12+00:00 localhost python3[490631]: 2026-12-11 18:52:12,672 INFO item 147724699488: no in 0.5s; reject=['маржа $12 < $70']; warn=[]
-2026-12-11T18:52:13+00:00 localhost python3[490631]: 2026-12-11 18:52:13,103 INFO relayed message 106 via sendMessage
-2026-12-11T18:55:59+00:00 localhost systemd[1]: Stopping ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot)...
-2026-12-11T18:55:59+00:00 localhost systemd[1]: ebay-relay.service: Deactivated successfully.
-2026-12-11T18:55:59+00:00 localhost systemd[1]: Stopped ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot).
-2026-12-11T18:55:59+00:00 localhost systemd[1]: Started ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot).
-2026-12-11T18:56:01+00:00 localhost python3[490859]: 2026-12-11 18:56:01,677 INFO started v2 as @EbayCleanRelayBot; source=-1005637041920 target=-1005618256584; ebay api=on; ai=on; prices=218; reject_mode=short
-2026-12-11T18:57:13+00:00 localhost python3[490859]: 2026-12-11 18:57:13,391 INFO USD rate 45.45 (minfin)
-2026-12-11T18:57:14+00:00 localhost python3[490859]: 2026-12-11 18:57:14,317 INFO AI model: claude-sonnet-5-5
-2026-12-11T18:57:21+00:00 localhost python3[490859]: 2026-12-11 18:57:21,928 INFO item 801032051586: AI defect in 7.8s (10 img): Рамка в плямах зі зношеною фарбою, а колір (Sierra Blue) не збігається із заявленим Graphite; батаре
-2026-12-11T18:57:21+00:00 localhost python3[490859]: 2026-12-11 18:57:21,928 INFO item 801032051586: no in 8.5s; reject=['AI: Сколи та потертості фарби на рамці, плями оголеного металу, особливо збоку й знизу; Подряпини на склі й кільцях камер, видно дрібні сліди; Батарея 78%, з повідомленням Important Battery Message']; warn=['батарея 78%']
-2026-12-11T18:57:22+00:00 localhost python3[490859]: 2026-12-11 18:57:22,350 INFO relayed message 107 via sendMessage
 2026-12-11T19:01:13+00:00 localhost python3[490859]: 2026-12-11 19:01:13,231 INFO item 960300131676: no in 0.5s; reject=['дефект екрана: «e works perfectly besides the screen issue comes with og box, new cable,»', 'маржа $63 < $100']; warn=['продається AS-IS', 'доставка по США не врахована']
 2026-12-11T19:01:13+00:00 localhost python3[490859]: 2026-12-11 19:01:13,677 INFO relayed message 108 via sendMessage
 2026-12-11T19:01:14+00:00 localhost python3[490859]: 2026-12-11 19:01:14,484 INFO item 920244722948: no in 0.4s; reject=["вм'ятина / погнутий корпус: «n fair condition with scuffs, dents, scratches, and general wear,»"]; warn=['є сліди використання (стан 4)', 'батарея не вказана', 'RAM не вказано в характеристиках — взято з пошуку']
@@ -2448,3 +2422,12 @@
 2026-12-13T18:44:18+00:00 localhost python3[557339]: 2026-12-13 18:44:18,729 INFO item 327506750337: AI defect in 4.9s (8 img): На рамці в кутах чітко видно оголений метал після сколів фарби, також є тріщина біля верхнього кута
 2026-12-13T18:44:18+00:00 localhost python3[557339]: 2026-12-13 18:44:18,729 INFO item 327506750337: no in 5.4s; reject=['маржа $40 < $100 (із заміною батареї, бо батарея невідома; без заміни $68)']; warn=['є сліди використання (стан 4)', 'батарея невідома — заміну враховано']
 2026-12-13T18:44:18+00:00 localhost python3[557339]: 2026-12-13 18:44:18,729 INFO message 602: margin reject(s) hidden
+2026-12-13T18:50:16+00:00 localhost python3[557339]: 2026-12-13 18:50:16,366 INFO item 900168154598: AI ok in 1.9s (5 img): Екран і скло цілі, рамка без явних сколів фарби; лише легкі сліди використання, батарея 89%.
+2026-12-13T18:50:16+00:00 localhost python3[557339]: 2026-12-13 18:50:16,368 INFO item 900168154598: no in 2.4s; reject=['маржа $78 < $110']; warn=['доставка по США не врахована']
+2026-12-13T18:50:16+00:00 localhost python3[557339]: 2026-12-13 18:50:16,368 INFO message 603: margin reject(s) hidden
+2026-12-13T18:52:14+00:00 localhost python3[557339]: 2026-12-13 18:52:14,067 INFO item 377729931323: no in 0.4s; reject=["вм'ятина / погнутий корпус: «the corners, and a very small dent on the bottom. The screen is»", 'маржа $52 < $100']; warn=['є сліди використання (стан 4)', 'доставка по США не врахована']
+2026-12-13T18:52:14+00:00 localhost python3[557339]: 2026-12-13 18:52:14,068 INFO message 604: margin reject(s) hidden
+2026-12-13T18:53:13+00:00 localhost python3[557339]: 2026-12-13 18:53:13,929 INFO item 880203344748: no in 0.4s; reject=['не працює / на запчастини: «of the body are worn . Camera does not work , likely due to the broken sc»', 'тріщина / розбито: «ne 15 128GB black . Screen is cracked as pictured and several parts»', 'функціональна несправність: «parts of the body are worn . Camera does not work , likely due to the broken sc»']; warn=['батарея невідома — заміну враховано', 'доставка по США не врахована']
+2026-12-13T18:53:14+00:00 localhost python3[557339]: 2026-12-13 18:53:14,344 INFO relayed message 605 via sendMessage
+2026-12-13T18:54:13+00:00 localhost python3[557339]: 2026-12-13 18:54:13,690 INFO item 900168157200: no in 0.4s; reject=['маржа $43 < $110']; warn=['доставка по США не врахована']
+2026-12-13T18:54:13+00:00 localhost python3[557339]: 2026-12-13 18:54:13,691 INFO message 606: margin reject(s) hidden
