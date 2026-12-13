@@ -1,11 +1,3 @@
-2026-12-11T16:16:11+00:00 localhost python3[480898]: 2026-12-11 16:16:11,978 INFO item 960299469423: no in 0.5s; reject=['маржа $85 < $130']; warn=['доставка по США не врахована']
-2026-12-11T16:16:12+00:00 localhost python3[480898]: 2026-12-11 16:16:12,271 INFO relayed message 46 via sendMessage
-2026-12-11T16:17:12+00:00 localhost python3[480898]: 2026-12-11 16:17:12,032 WARNING check failed: eBay getItem 960299471677: HTTP 400
-2026-12-11T16:17:12+00:00 localhost python3[480898]: 2026-12-11 16:17:12,339 INFO relayed message 47 via sendPhoto
-2026-12-11T16:25:11+00:00 localhost python3[480898]: 2026-12-11 16:25:11,675 WARNING check failed: eBay getItem 801031602578: HTTP 400
-2026-12-11T16:25:12+00:00 localhost python3[480898]: 2026-12-11 16:25:12,024 INFO relayed message 48 via sendPhoto
-2026-12-11T16:25:15+00:00 localhost python3[480898]: 2026-12-11 16:25:15,592 INFO item 198861903259: no in 0.5s; reject=['маржа $-10 < $100']; warn=['є сліди використання (стан 4)']
-2026-12-11T16:25:15+00:00 localhost python3[480898]: 2026-12-11 16:25:15,939 INFO relayed message 49 via sendMessage
 2026-12-11T16:33:15+00:00 localhost python3[480898]: 2026-12-11 16:33:15,476 INFO item 860224929258: check in 0.5s; reject=[]; warn=['продавець просить читати опис', 'є сліди використання (стан 4)', 'батарея не вказана — потрібно ≥85%']
 2026-12-11T16:33:15+00:00 localhost python3[480898]: 2026-12-11 16:33:15,896 INFO relayed message 50 via sendPhoto
 2026-12-11T16:33:17+00:00 localhost python3[480898]: 2026-12-11 16:33:17,971 INFO item 960299556567: no in 0.4s; reject=['не працює / на запчастини: «Screen / Bad Face ID Face ID does not work. Non OEM screen, screen has b»', 'неоригінальна / замінена деталь: «Face ID\nFace ID does not work. Non OEM screen, screen has been replaced with a non apple p»', 'Face ID не працює']; warn=['батарея не вказана — потрібно ≥85%']
