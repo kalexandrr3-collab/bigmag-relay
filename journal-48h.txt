@@ -1,14 +1,3 @@
-2026-12-11T20:46:16+00:00 localhost python3[491625]: 2026-12-11 20:46:16,080 INFO item 147724853046: AI ok in 2.8s (7 img): Mint зі слів продавця — косметику на фото не оцінено. Фото схожі на стокові рендери, скріншотів бата
-2026-12-11T20:46:16+00:00 localhost python3[491625]: 2026-12-11 20:46:16,080 INFO item 147724853046: no in 3.4s; reject=['маржа $75 < $110']; warn=['батарея невідома — заміну враховано']
-2026-12-11T20:46:16+00:00 localhost python3[491625]: 2026-12-11 20:46:16,496 INFO relayed message 151 via sendMessage
-2026-12-11T20:50:15+00:00 localhost python3[491625]: 2026-12-11 20:50:15,382 INFO item 307330672738: no in 0.4s; reject=['проблема батареї: «function with no issues. The battery needs to be serviced, meaning it ne»']; warn=['є сліди використання (стан 4)', 'батарея невідома — заміну враховано']
-2026-12-11T20:50:15+00:00 localhost python3[491625]: 2026-12-11 20:50:15,794 INFO relayed message 152 via sendMessage
-2026-12-11T20:51:13+00:00 localhost python3[491625]: 2026-12-11 20:51:13,034 INFO item 227657920569: no in 0.4s; reject=['блокування / оператор: «omer support\n Important: Payment plans are subject to approval»', 'батарея невідома, а заміна для цієї моделі не робиться']; warn=['продавець просить читати опис', 'опис шаблонний — стан не описано']
-2026-12-11T20:51:13+00:00 localhost python3[491625]: 2026-12-11 20:51:13,450 INFO relayed message 153 via sendMessage
-2026-12-11T20:52:12+00:00 localhost python3[491625]: 2026-12-11 20:52:12,991 INFO item 198862273826: no in 0.4s; reject=['маржа $5 < $100']; warn=['батарея не вказана', 'опис шаблонний — стан не описано']
-2026-12-11T20:52:13+00:00 localhost python3[491625]: 2026-12-11 20:52:13,411 INFO relayed message 154 via sendMessage
-2026-12-11T20:57:13+00:00 localhost python3[491625]: 2026-12-11 20:57:13,550 INFO item 307330679987: no in 0.6s; reject=['маржа $57 < $100']; warn=['є сліди використання (стан 4)']
-2026-12-11T20:57:13+00:00 localhost python3[491625]: 2026-12-11 20:57:13,954 INFO relayed message 155 via sendMessage
 2026-12-11T21:01:13+00:00 localhost python3[491625]: 2026-12-11 21:01:13,111 INFO item 377725004598: no in 0.5s; reject=['тріщина / розбито: «iginal, and far better than a cracked one.  Do Face ID and the came»', 'неоригінальна / замінена деталь: «Max\n 256GB · Unlocked · Black Titanium\n Display replaced \n Tested thoroughly, multiple tim»', 'маржа $89 < $110']; warn=['продається AS-IS', 'доставка по США не врахована']
 2026-12-11T21:01:13+00:00 localhost python3[491625]: 2026-12-11 21:01:13,525 INFO relayed message 156 via sendMessage
 2026-12-11T21:06:13+00:00 localhost python3[491625]: 2026-12-11 21:06:13,125 INFO item 377725021463: no in 0.5s; reject=['тріщина / розбито: «iginal, and far better than a cracked one.  Do Face ID and the came»', 'неоригінальна / замінена деталь: «ro Max\n 256GB · Unlocked · Space Black\n Display replaced \n Tested thoroughly, multiple tim»', 'маржа $84 < $100']; warn=['продається AS-IS', 'доставка по США не врахована']
@@ -2962,3 +2951,14 @@
 2026-12-13T20:42:24+00:00 localhost python3[560114]: 2026-12-13 20:42:24,940 INFO item 227660665841: AI unclear in 10.8s (6 img):
 2026-12-13T20:42:24+00:00 localhost python3[560114]: 2026-12-13 20:42:24,941 INFO item 227660665841: check in 11.2s; reject=[]; warn=['опис шаблонний — стан не описано', 'батарея невідома — заміну враховано', 'доставка по США не врахована', 'AI: фото нечіткі']
 2026-12-13T20:42:25+00:00 localhost python3[560114]: 2026-12-13 20:42:25,312 INFO relayed message 631 via sendPhoto
+2026-12-13T20:46:14+00:00 localhost python3[560114]: 2026-12-13 20:46:14,150 INFO item 801039222797: no in 0.4s; reject=['тріщина / розбито: «Unlocked   ***   Device has a cracked rear camera with minor s igns»', 'маржа $99 < $100']; warn=['продавець просить читати опис']
+2026-12-13T20:46:14+00:00 localhost python3[560114]: 2026-12-13 20:46:14,150 INFO message 632: margin reject(s) hidden
+2026-12-13T20:50:14+00:00 localhost python3[560114]: 2026-12-13 20:50:14,197 INFO item 801039230087: no in 0.4s; reject=['тріщина / розбито: «Unlocked   ***   Device has a cracked rear camera with moderate s i»', 'маржа $75 < $100']; warn=['продавець просить читати опис']
+2026-12-13T20:50:14+00:00 localhost python3[560114]: 2026-12-13 20:50:14,199 INFO message 633: margin reject(s) hidden
+2026-12-13T20:53:16+00:00 localhost python3[560114]: 2026-12-13 20:53:16,925 INFO item 267871790056: AI ok in 2.2s (6 img): На фото корпус і екран без сколів, тріщин чи помітних подряпин; опис: батарея 100%, розблокований, д
+2026-12-13T20:53:16+00:00 localhost python3[560114]: 2026-12-13 20:53:16,925 INFO item 267871790056: buy in 2.7s; reject=[]; warn=[]
+2026-12-13T20:53:17+00:00 localhost python3[560114]: 2026-12-13 20:53:17,308 INFO relayed message 634 via sendPhoto
+2026-12-13T20:54:14+00:00 localhost python3[560114]: 2026-12-13 20:54:14,414 INFO item 860231118295: no in 0.5s; reject=['тріщина / розбито: «Unlocked   ***   Device has a cracked back with moderate s igns of»', 'маржа $75 < $100']; warn=['продавець просить читати опис']
+2026-12-13T20:54:14+00:00 localhost python3[560114]: 2026-12-13 20:54:14,415 INFO message 635: margin reject(s) hidden
+2026-12-13T20:54:15+00:00 localhost python3[560114]: 2026-12-13 20:54:15,740 INFO item 820477050354: no in 0.4s; reject=['тріщина / розбито: «well and secured with nothing broken upon arrival. Everything look»', 'маржа $12 < $70']; warn=['є сліди використання (стан 4)', 'без зарядки']
+2026-12-13T20:54:15+00:00 localhost python3[560114]: 2026-12-13 20:54:15,741 INFO message 636: margin reject(s) hidden
