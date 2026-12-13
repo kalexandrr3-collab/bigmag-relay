@@ -1,0 +1,5 @@
+[Unit]
+Description=BigMag relay: publish status to GitHub
+[Service]
+Type=oneshot
+ExecStart=/bin/bash /opt/bigmag-relay-repo/deploy/status.sh

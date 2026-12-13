@@ -1,0 +1,13 @@
+import relay
+P=relay.load_prices("prices.json")
+aliases="""MacBook Air 13.3 i5 1.6 2019 8GB 128GB|MacBook Air 13.3 i5 1.6 2019 8GB 256GB|MacBook Air 13.3 i5 1.6 2019 16GB 512GB|MacBook Air 13.3 i5 1.6 2018 8GB 128GB|MacBook Air 13.3 i5 1.6 2018 8GB 256GB|MacBook Air 13.3 i5 1.6 2018 16GB 512GB|MacBook Pro 13 i5 1.4 2020 8GB 256GB|MacBook Pro 13 i5 1.4 2020 8GB 512GB|MacBook Pro 13 i5 2.0 2020 16GB 512GB|MacBook Pro 13 i5 2.0 2020 16GB 1TB|MacBook Pro 13 i7 2.3 2020 32GB 2TB|MacBook Pro 13 i5 1.4 2019 8GB 128GB|MacBook Pro 13 i5 1.4 2019 8GB 256GB|MacBook Pro 13 i5 2.4 2019 8GB 256GB|MacBook Pro 13 i5 2.4 2019 8GB 512GB|MacBook Pro 13 i7 2.8 2019 16GB 1TB|MacBook Pro 15 i7 2.6 2019 16GB 256GB|MacBook Pro 15 i9 2.3 2019 16GB 512GB|MacBook Pro 16 i7 2.6 2019 16GB 512GB|MacBook Pro 16 i9 2.3 2019 16GB 1TB|MacBook Pro 13 i5 2.3 2018 8GB 256GB|MacBook Pro 13 i5 2.3 2018 8GB 512GB|MacBook Pro 13 i7 2.7 2018 16GB 1TB|MacBook Pro 15 i7 2.2 2018 16GB 256GB|MacBook Pro 15 i7 2.6 2018 16GB 512GB|MacBook Pro 15 i9 2.9 2018 32GB 1TB|MacBook Pro 13 i5 2.3 2017 8GB 128GB|MacBook Pro 13 i5 2.3 2017 8GB 256GB|MacBook Pro 13 i5 3.1 2017 8GB 256GB|MacBook Pro 13 i5 3.1 2017 8GB 512GB|MacBook Pro 15 i7 2.8 2017 16GB 256GB|MacBook Pro 15 i7 2.9 2017 16GB 512GB|MacBook Air 13.3 i3 1.1 2020 8GB 256GB|MacBook Air 13.3 i5 1.1 2020 8GB 512GB""".split("|")
+miss=[a for a in aliases if relay.spec_key(relay.spec_from_alias(a+" | C4 review")) not in P]
+print("Intel aliases", len(aliases), "missing", miss)
+item={"title":"Apple MacBook Pro 13\" 2020 Intel Core i5 1.4GHz 8GB 256GB Space Gray","price":{"value":"199"},
+ "description":"Tested, works great. Battery 89%, 312 cycles. Minor scratches on bottom. iCloud removed.","condition":"Used","conditionId":"3000",
+ "buyingOptions":["FIXED_PRICE"],"estimatedAvailabilities":[{"estimatedAvailabilityStatus":"IN_STOCK"}],
+ "seller":{"username":"x","feedbackScore":500,"feedbackPercentage":"99.5"},"returnTerms":{"returnsAccepted":True},
+ "localizedAspects":[{"name":"Processor","value":"Intel Core i5 8th Gen."},{"name":"Processor Speed","value":"1.40 GHz"},{"name":"RAM Size","value":"8 GB"},{"name":"SSD Capacity","value":"256 GB"},{"name":"Screen Size","value":"13.3 in"},{"name":"Release Year","value":"2020"}]}
+ev=relay.evaluate(item,"MacBook Pro 13 i5 1.4 2020 8GB 256GB | C4 review",P,45.44); print(relay.render(ev))
+item2=dict(item,localizedAspects=item["localizedAspects"][:1]+item["localizedAspects"][2:5]+[{"name":"Release Year","value":"2019"}],title="Apple MacBook Pro 13 i5 8GB 256GB")
+ev=relay.evaluate(item2,"MacBook Pro 13 i5 1.4 2020 8GB 256GB | C4 review",P,45.44); print(relay.render(ev))
