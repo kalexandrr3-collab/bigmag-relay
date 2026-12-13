@@ -80,6 +80,7 @@ functional faults (keyboard, trackpad, ports…).
 
 ## Files
 - `relay.py` — the service. `prices.json` — buyback (MacBook) / retail (iPhone) prices.
-- `test_relay.py`, `test_iphone.py`, `test_intel.py` — must print `FAILS 0`.
+- `test_relay.py`, `test_iphone.py` — must print `FAILS 0`. `test_intel.py` prints sample Intel cards
+  (no FAILS line): compare its output before / after a change.
 - `maxprice.py` — computes uBuyFirst priceMax per search from `prices.json`.
 - `deploy/` — deploy / status scripts and systemd units for the server.
