@@ -1,8 +1,3 @@
-2026-12-11T23:36:17+00:00 localhost python3[491625]: 2026-12-11 23:36:17,220 INFO item 198862484367: AI ok in 2.9s (10 img): Екран і корпус без тріщин та сколів фарби, видно лише легкі сліди використання; екран вмикається, за
-2026-12-11T23:36:17+00:00 localhost python3[491625]: 2026-12-11 23:36:17,221 INFO item 198862484367: buy in 3.4s; reject=[]; warn=['батарея невідома — заміну враховано', 'доставка по США не врахована']
-2026-12-11T23:36:17+00:00 localhost python3[491625]: 2026-12-11 23:36:17,493 INFO relayed message 213 via sendPhoto
-2026-12-11T23:42:13+00:00 localhost python3[491625]: 2026-12-11 23:42:13,783 INFO item 168921361270: no in 0.4s; reject=["вм'ятина / погнутий корпус: «corners have visible scuffs, dings, and scratches from previous»", 'неоригінальна / замінена деталь: «Model).\n- Repaired / Replaced Parts:\n* Screen: High-quality Soft OLED replacement display »']; warn=['продавець просить читати опис', 'є сліди використання (стан 4)']
-2026-12-11T23:42:14+00:00 localhost python3[491625]: 2026-12-11 23:42:14,064 INFO relayed message 214 via sendMessage
 2026-12-11T23:55:14+00:00 localhost python3[491625]: 2026-12-11 23:55:14,556 INFO item 147725113659: no in 0.5s; reject=['батарея 80% < 87%, заміна для цієї моделі не робиться', 'маржа $99 < $130']; warn=['продається AS-IS']
 2026-12-11T23:55:14+00:00 localhost python3[491625]: 2026-12-11 23:55:14,840 INFO relayed message 215 via sendMessage
 2026-12-11T23:58:20+00:00 localhost python3[491625]: 2026-12-11 23:58:20,737 INFO item 147725117893: AI defect in 7.2s (7 img): Продавець прямо вказує вигорання екрана, а більшість фото — стокові приклади; батарея від 70% з можл
@@ -3267,3 +3262,21 @@
 2026-12-13T23:29:56+00:00 localhost python3[563473]: 2026-12-13 23:29:56,008 INFO USD rate 45.46 (minfin)
 2026-12-13T23:29:56+00:00 localhost python3[563473]: 2026-12-13 23:29:56,594 INFO item 267871879637: no in 0.6s; reject=['тріщина / розбито: «n, 85% battery. Back glass is cracked (see photos). Apple iPhone 15»', 'сколи / відсутня фарба на корпусі — потрібна заміна корпусу: «crack across the lower back, chips at both bottom corners, and a crack at the top-right»']; warn=[]
 2026-12-13T23:29:56+00:00 localhost python3[563473]: 2026-12-13 23:29:56,875 INFO relayed message 703 via sendMessage
+2026-12-13T23:34:55+00:00 localhost python3[563473]: 2026-12-13 23:34:55,443 INFO item 117568187449: no in 0.6s; reject=['тріщина / розбито: «80% and 84%. There is a small crack/chip in the black glass bezel»', 'маржа $68 < $70']; warn=['є сліди використання (стан 4)', 'доставка по США не врахована']
+2026-12-13T23:34:55+00:00 localhost python3[563473]: 2026-12-13 23:34:55,444 INFO message 704: margin reject(s) hidden
+2026-12-13T23:35:02+00:00 localhost python3[563473]: 2026-12-13 23:35:02,976 INFO item 287797251169: AI ok in 3.8s (9 img): Корпус і екран без видимих сколів чи вм'ятин; пристрій скинуто до заводських налаштувань, комплект з
+2026-12-13T23:35:02+00:00 localhost python3[563473]: 2026-12-13 23:35:02,976 INFO item 287797251169: buy in 4.2s; reject=[]; warn=['батарея не вказана']
+2026-12-13T23:35:03+00:00 localhost python3[563473]: 2026-12-13 23:35:03,262 INFO relayed message 705 via sendPhoto
+2026-12-13T23:38:01+00:00 localhost python3[563473]: 2026-12-13 23:38:01,132 INFO item 940167242413: AI defect in 6.4s (10 img): Є повідомлення про нерозпізнану камеру, пошкоджене скло камери та подряпини на екрані; батарея зноше
+2026-12-13T23:38:01+00:00 localhost python3[563473]: 2026-12-13 23:38:01,134 INFO item 940167242413: no in 6.9s; reject=['маржа $94 < $100 (із заміною батареї, бо батарея невідома; без заміни $122)']; warn=['батарея невідома — заміну враховано']
+2026-12-13T23:38:01+00:00 localhost python3[563473]: 2026-12-13 23:38:01,134 INFO message 706: margin reject(s) hidden
+2026-12-13T23:39:00+00:00 localhost python3[563473]: 2026-12-13 23:39:00,554 INFO item 960309021265: AI ok in 5.5s (5 img): На фото 14 Pro Silver без явних сколів чи тріщин, але п'яте фото показує інший телефон з двома камер
+2026-12-13T23:39:00+00:00 localhost python3[563473]: 2026-12-13 23:39:00,555 INFO item 960309021265: buy in 5.9s; reject=[]; warn=['батарея невідома — заміну враховано', 'доставка по США не врахована']
+2026-12-13T23:39:00+00:00 localhost python3[563473]: 2026-12-13 23:39:00,834 INFO relayed message 707 via sendPhoto
+2026-12-13T23:39:58+00:00 localhost python3[563473]: 2026-12-13 23:39:58,889 INFO item 960309022328: AI ok in 4.3s (4 img): Екран і скло без тріщин; на рамці та кільцях камер є сліди використання, чітких сколів немає.
+2026-12-13T23:39:58+00:00 localhost python3[563473]: 2026-12-13 23:39:58,890 INFO item 960309022328: buy in 4.8s; reject=[]; warn=['батарея невідома — заміну враховано', 'доставка по США не врахована']
+2026-12-13T23:39:59+00:00 localhost python3[563473]: 2026-12-13 23:39:59,189 INFO relayed message 708 via sendPhoto
+2026-12-13T23:40:57+00:00 localhost python3[563473]: 2026-12-13 23:40:57,121 INFO item 227660809810: no in 0.4s; reject=['маржа $89 < $100']; warn=['доставка по США не врахована']
+2026-12-13T23:40:57+00:00 localhost python3[563473]: 2026-12-13 23:40:57,123 INFO message 709: margin reject(s) hidden
+2026-12-13T23:42:54+00:00 localhost python3[563473]: 2026-12-13 23:42:54,869 INFO item 960309025954: no in 0.4s; reject=['тріщина / розбито: «Unlocked   ***   Device has a cracked screen and a broken LCD with»', 'дефект екрана: «Unlocked   ***   Device has a cracked screen and a broken LCD with moderat»', 'маржа $96 < $110']; warn=['продавець просить читати опис']
+2026-12-13T23:42:54+00:00 localhost python3[563473]: 2026-12-13 23:42:54,869 INFO message 710: margin reject(s) hidden
