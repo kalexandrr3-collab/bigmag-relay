@@ -1,17 +1,3 @@
-2026-12-11T13:32:54+00:00 localhost systemd[1]: Stopping ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot)...
-2026-12-11T13:32:54+00:00 localhost systemd[1]: ebay-relay.service: Deactivated successfully.
-2026-12-11T13:32:54+00:00 localhost systemd[1]: Stopped ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot).
-2026-12-11T13:32:54+00:00 localhost systemd[1]: Started ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot).
-2026-12-11T13:32:54+00:00 localhost python3[478610]: 2026-12-11 13:32:54,848 INFO started v2 as @EbayCleanRelayBot; source=-1005637041920 target=-1005618256584; ebay api=on; prices=79; reject_mode=short
-2026-12-11T13:39:12+00:00 localhost python3[478610]: 2026-12-11 13:39:12,297 WARNING no listing link found; entity types=['bold', 'text_link']; link hosts=['ubf.link']
-2026-12-11T13:39:12+00:00 localhost python3[478610]: 2026-12-11 13:39:12,609 INFO relayed message 7 via sendPhoto
-2026-12-11T13:39:22+00:00 localhost python3[478610]: 2026-12-11 13:39:22,590 WARNING no listing link found; entity types=['bold']; link hosts=[]
-2026-12-11T13:39:22+00:00 localhost python3[478610]: 2026-12-11 13:39:22,876 INFO relayed message 8 via sendMessage
-2026-12-11T13:40:12+00:00 localhost systemd[1]: Stopping ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot)...
-2026-12-11T13:40:12+00:00 localhost systemd[1]: ebay-relay.service: Deactivated successfully.
-2026-12-11T13:40:12+00:00 localhost systemd[1]: Stopped ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot).
-2026-12-11T13:40:12+00:00 localhost systemd[1]: Started ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot).
-2026-12-11T13:40:12+00:00 localhost python3[478859]: 2026-12-11 13:40:12,922 INFO started v2 as @EbayCleanRelayBot; source=-1005637041920 target=-1005618256584; ebay api=on; prices=79; reject_mode=short
 2026-12-11T14:40:37+00:00 localhost python3[478859]: 2026-12-11 14:40:37,228 WARNING getUpdates: network error: [Errno 104] Connection reset by peer - retry in 5s
 2026-12-11T14:55:15+00:00 localhost systemd[1]: Stopping ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot)...
 2026-12-11T14:55:15+00:00 localhost systemd[1]: ebay-relay.service: Deactivated successfully.
@@ -2522,3 +2508,11 @@
 2026-12-13T13:14:13+00:00 localhost python3[538939]: 2026-12-13 13:14:13,205 INFO USD rate 45.47 (minfin)
 2026-12-13T13:14:13+00:00 localhost python3[538939]: 2026-12-13 13:14:13,881 INFO item 237246004079: no in 0.7s; reject=['не працює / на запчастини: «ion Lock are off. Sold as-is, for parts or not working, because the b»']; warn=['продається AS-IS', 'є сліди використання (стан 4)', 'батарея не вказана', 'доставка по США не врахована']
 2026-12-13T13:14:14+00:00 localhost python3[538939]: 2026-12-13 13:14:14,258 INFO relayed message 537 via sendMessage
+2026-12-13T13:31:18+00:00 localhost python3[538939]: 2026-12-13 13:31:18,113 INFO item 820475556956: AI defect in 6.8s (6 img): Попри опис «без тріщин», біля Dynamic Island видно тріщину, а на вимкненому екрані — вертикальні сму
+2026-12-13T13:31:18+00:00 localhost python3[538939]: 2026-12-13 13:31:18,113 INFO item 820475556956: no in 7.2s; reject=['батарея невідома, а заміна для цієї моделі не робиться']; warn=[]
+2026-12-13T13:31:18+00:00 localhost python3[538939]: 2026-12-13 13:31:18,476 INFO relayed message 538 via sendMessage
+2026-12-13T13:37:11+00:00 localhost python3[538939]: 2026-12-13 13:37:11,728 INFO item 377729197505: no in 0.4s; reject=['тріщина / розбито: «ked for any carrier   Back is cracked I had a cover on it so I neve»', 'маржа $72 < $100 (із заміною батареї, бо батарея невідома; без заміни $97)']; warn=['батарея невідома — заміну враховано', 'доставка по США не врахована']
+2026-12-13T13:37:11+00:00 localhost python3[538939]: 2026-12-13 13:37:11,729 INFO message 539: margin reject(s) hidden
+2026-12-13T13:38:20+00:00 localhost python3[538939]: 2026-12-13 13:38:20,678 INFO item 407430781808: AI defect in 9.1s (4 img): Кільця камер мають помітні сколи покриття, екран без тріщин, батарея 90%, у назві вказано Unlocked.
+2026-12-13T13:38:20+00:00 localhost python3[538939]: 2026-12-13 13:38:20,679 INFO item 407430781808: no in 9.6s; reject=['маржа $94 < $130']; warn=['доставка по США не врахована']
+2026-12-13T13:38:20+00:00 localhost python3[538939]: 2026-12-13 13:38:20,679 INFO message 540: margin reject(s) hidden
