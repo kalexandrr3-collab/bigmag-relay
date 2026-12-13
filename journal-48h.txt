@@ -2518,3 +2518,6 @@
 2026-12-13T13:38:20+00:00 localhost python3[538939]: 2026-12-13 13:38:20,679 INFO message 540: margin reject(s) hidden
 2026-12-13T13:51:12+00:00 localhost python3[538939]: 2026-12-13 13:51:12,534 INFO item 128249004165: no in 0.8s; reject=['тріщина / розбито: «s on the back of the phone is broken as shown in the pictures. Thi»']; warn=['батарея невідома — заміну враховано', 'доставка по США не врахована']
 2026-12-13T13:51:12+00:00 localhost python3[538939]: 2026-12-13 13:51:12,894 INFO relayed message 541 via sendMessage
+2026-12-13T14:10:19+00:00 localhost python3[538939]: 2026-12-13 14:10:19,267 INFO item 801038349099: AI ok in 7.3s (10 img): Екран без дефектів, на кришці й дні помітні подряпини та потертості, чітких сколів фарби немає.
+2026-12-13T14:10:19+00:00 localhost python3[538939]: 2026-12-13 14:10:19,268 INFO item 801038349099: buy in 7.7s; reject=[]; warn=['батарея не вказана', 'доставка по США не врахована']
+2026-12-13T14:10:19+00:00 localhost python3[538939]: 2026-12-13 14:10:19,581 INFO relayed message 542 via sendPhoto
