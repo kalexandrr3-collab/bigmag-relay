@@ -1,12 +1,3 @@
-2026-12-11T19:52:12+00:00 localhost python3[491625]: 2026-12-11 19:52:12,846 INFO item 267870095994: no in 0.4s; reject=['не працює / на запчастини: «listings that are listed as " FOR PARTS" can not be returned.   Conta»']; warn=['без зарядки']
-2026-12-11T19:52:13+00:00 localhost python3[491625]: 2026-12-11 19:52:13,268 INFO relayed message 124 via sendMessage
-2026-12-11T19:56:13+00:00 localhost python3[491625]: 2026-12-11 19:56:13,220 INFO item 860225313117: no in 0.4s; reject=['тріщина / розбито: «SCRATCHES. BUT BACK GLASS HAS CRACKS. PUT A CASE AND IT WILL LOOK»', 'маржа $69 < $100']; warn=[]
-2026-12-11T19:56:13+00:00 localhost python3[491625]: 2026-12-11 19:56:13,659 INFO relayed message 125 via sendMessage
-2026-12-11T19:56:15+00:00 localhost python3[491625]: 2026-12-11 19:56:15,164 INFO item 900163782121: no in 0.4s; reject=["вм'ятина / погнутий корпус: «can include: scratches, light dings, small chips, lightly bent co»", 'сколи / відсутня фарба на корпусі — потрібна заміна корпусу: «rd impressions on the screen, chipped corners, and scuffs. Fully tested and»', 'маржа $39 < $100']; warn=['є сліди використання (стан 4)', 'батарея не вказана']
-2026-12-11T19:56:15+00:00 localhost python3[491625]: 2026-12-11 19:56:15,568 INFO relayed message 126 via sendMessage
-2026-12-11T19:57:23+00:00 localhost python3[491625]: 2026-12-11 19:57:23,323 INFO item 801032205961: AI ok in 10.1s (6 img): Екран цілий, сколів немає, лише дрібні подряпини на логотипі; M2/8GB підтверджено, батарея 95%, колі
-2026-12-11T19:57:23+00:00 localhost python3[491625]: 2026-12-11 19:57:23,324 INFO item 801032205961: buy in 10.5s; reject=[]; warn=['без зарядки', 'доставка по США не врахована']
-2026-12-11T19:57:23+00:00 localhost python3[491625]: 2026-12-11 19:57:23,857 INFO relayed message 127 via sendPhoto
 2026-12-11T20:07:15+00:00 localhost python3[491625]: 2026-12-11 20:07:15,463 INFO item 237242764278: no in 0.4s; reject=['маржа $-27 < $110']; warn=["розбіжність з пошуком: пам'ять (128)", 'доставка по США не врахована']
 2026-12-11T20:07:15+00:00 localhost python3[491625]: 2026-12-11 20:07:15,974 INFO relayed message 128 via sendMessage
 2026-12-11T20:08:12+00:00 localhost python3[491625]: 2026-12-11 20:08:12,981 INFO item 307330617651: no in 0.4s; reject=['маржа $41 < $110']; warn=['є сліди використання (стан 4)']
@@ -2713,3 +2704,7 @@
 2026-12-13T19:36:20+00:00 localhost python3[558678]: 2026-12-13 19:36:20,132 INFO relayed message 615 via sendMessage
 2026-12-13T19:42:14+00:00 localhost python3[558678]: 2026-12-13 19:42:14,706 INFO item 860230994927: no in 0.5s; reject=['маржа $-38 < $100']; warn=['є сліди використання (стан 4)']
 2026-12-13T19:42:14+00:00 localhost python3[558678]: 2026-12-13 19:42:14,708 INFO message 616: margin reject(s) hidden
+2026-12-13T19:48:15+00:00 localhost python3[558678]: 2026-12-13 19:48:15,152 INFO item 206767604587: no in 0.4s; reject=['неоригінальна / замінена деталь: «ce they need to charge it more often. A battery replacement is inexpensive if you want it »', 'маржа $84 < $100']; warn=[]
+2026-12-13T19:48:15+00:00 localhost python3[558678]: 2026-12-13 19:48:15,154 INFO message 617: margin reject(s) hidden
+2026-12-13T19:57:14+00:00 localhost python3[558678]: 2026-12-13 19:57:14,008 INFO item 860231015622: no in 0.4s; reject=['тріщина / розбито: «Unlocked   ***   Device has a cracked screen with minor to moderate»', 'дефект екрана: «Unlocked   ***   Device has a cracked screen with minor to moderate signs»', 'маржа $88 < $100']; warn=['продавець просить читати опис']
+2026-12-13T19:57:14+00:00 localhost python3[558678]: 2026-12-13 19:57:14,009 INFO message 618: margin reject(s) hidden
