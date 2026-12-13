@@ -1,10 +1,3 @@
-2026-12-11T21:16:14+00:00 localhost python3[491625]: 2026-12-11 21:16:14,197 INFO item 206763821017: no in 0.4s; reject=['маржа $41 < $70']; warn=['розбіжність з пошуком: SSD', 'доставка по США не врахована']
-2026-12-11T21:16:14+00:00 localhost python3[491625]: 2026-12-11 21:16:14,717 INFO relayed message 160 via sendMessage
-2026-12-11T21:20:13+00:00 localhost python3[491625]: 2026-12-11 21:20:13,925 INFO item 377725041560: no in 0.8s; reject=['неоригінальна / замінена деталь: «Pro\n 256GB · Unlocked · Black Titanium\n Camera replaced \n Tested thoroughly, multiple time»']; warn=['продається AS-IS', 'є сліди використання (стан 4)', 'доставка по США не врахована']
-2026-12-11T21:20:14+00:00 localhost python3[491625]: 2026-12-11 21:20:14,338 INFO relayed message 161 via sendMessage
-2026-12-11T21:25:14+00:00 localhost python3[491625]: 2026-12-11 21:25:14,126 INFO USD rate 45.45 (minfin)
-2026-12-11T21:25:14+00:00 localhost python3[491625]: 2026-12-11 21:25:14,953 INFO item 801032391000: no in 0.8s; reject=["вм'ятина / погнутий корпус: «amount of scratches/markings/dents   Housing shows excessive amo»", 'маржа $90 < $100']; warn=['є сліди використання (стан 4)', 'батарея невідома — заміну враховано']
-2026-12-11T21:25:15+00:00 localhost python3[491625]: 2026-12-11 21:25:15,316 INFO relayed message 162 via sendMessage
 2026-12-11T21:38:14+00:00 localhost python3[491625]: 2026-12-11 21:38:14,334 INFO item 287793898755: no in 0.4s; reject=["вм'ятина / погнутий корпус: «ice, and may have a few minor dings, scratches, or discoloration.»", 'блокування / оператор: «, Sprint, T-Mobile, AT&T Locked to the listed network.\n Our Promise\n H»', 'батарея невідома, а заміна для цієї моделі не робиться', 'маржа $105 < $130']; warn=['є сліди використання (стан 4)']
 2026-12-11T21:38:14+00:00 localhost python3[491625]: 2026-12-11 21:38:14,742 INFO relayed message 163 via sendMessage
 2026-12-11T21:44:15+00:00 localhost python3[491625]: 2026-12-11 21:44:15,478 INFO item 138001450741: no in 0.5s; reject=['не працює / на запчастини: «your item arrives damaged or not working, please contact us within 7 d»', 'тріщина / розбито: «ts with tampered, removed, or broken warranty/security labels will»', "вм'ятина / погнутий корпус: «with wear, including multiple dents, discoloration, and light to»"]; warn=['продається AS-IS', 'продавець просить читати опис', 'є сліди використання (стан 4)']
@@ -3149,3 +3142,9 @@
 2026-12-13T21:12:15+00:00 localhost python3[561694]: 2026-12-13 21:12:15,884 INFO USD rate 45.46 (minfin)
 2026-12-13T21:12:16+00:00 localhost python3[561694]: 2026-12-13 21:12:16,656 INFO item 960308650849: no in 0.8s; reject=['тріщина / розбито: «Unlocked   ***   Device has a cracked rear camera with minor s igns»', 'маржа $99 < $100']; warn=['продавець просить читати опис']
 2026-12-13T21:12:16+00:00 localhost python3[561694]: 2026-12-13 21:12:16,656 INFO message 642: margin reject(s) hidden
+2026-12-13T21:22:14+00:00 localhost python3[561694]: 2026-12-13 21:22:14,743 INFO item 960308667391: no in 0.5s; reject=['тріщина / розбито: «Unlocked   ***   Device has a broken speaker with minor s igns of»', 'маржа $75 < $100']; warn=['продавець просить читати опис']
+2026-12-13T21:22:14+00:00 localhost python3[561694]: 2026-12-13 21:22:14,744 INFO message 643: margin reject(s) hidden
+2026-12-13T21:25:14+00:00 localhost python3[561694]: 2026-12-13 21:25:14,704 INFO item 840218341873: no in 0.7s; reject=['дефект екрана: «ghly and it functions great . Screen has the one small black spot on the side. It does not»']; warn=['батарея невідома — заміну враховано']
+2026-12-13T21:25:15+00:00 localhost python3[561694]: 2026-12-13 21:25:15,023 INFO relayed message 644 via sendMessage
+2026-12-13T21:27:14+00:00 localhost python3[561694]: 2026-12-13 21:27:14,933 INFO item 860231163713: no in 0.4s; reject=['тріщина / розбито: «Unlocked   ***   Device has a cracked rear camera with minor to mod»', 'маржа $99 < $100']; warn=['продавець просить читати опис']
+2026-12-13T21:27:14+00:00 localhost python3[561694]: 2026-12-13 21:27:14,934 INFO message 645: margin reject(s) hidden
