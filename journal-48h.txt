@@ -1,42 +1,3 @@
-2026-12-11T15:52:11+00:00 localhost python3[480898]: 2026-12-11 15:52:11,945 INFO item 880198008049: buy in 0.5s; reject=[]; warn=[]
-2026-12-11T15:52:12+00:00 localhost python3[480898]: 2026-12-11 15:52:12,248 INFO relayed message 19 via sendPhoto
-2026-12-11T15:53:12+00:00 localhost python3[480898]: 2026-12-11 15:53:12,074 INFO item 147724426468: no in 0.4s; reject=['маржа $73 < $100']; warn=['є сліди використання (стан 4)']
-2026-12-11T15:53:12+00:00 localhost python3[480898]: 2026-12-11 15:53:12,424 INFO relayed message 20 via sendMessage
-2026-12-11T15:53:13+00:00 localhost python3[480898]: 2026-12-11 15:53:13,349 INFO item 147724431906: no in 0.5s; reject=['блокування / MDM / iCloud: «obal Shipping program. If you bypass that and decide to use a 3rd»', 'маржа $45 < $100']; warn=['є сліди використання (стан 4)']
-2026-12-11T15:53:13+00:00 localhost python3[480898]: 2026-12-11 15:53:13,666 INFO relayed message 21 via sendMessage
-2026-12-11T15:53:15+00:00 localhost python3[480898]: 2026-12-11 15:53:15,106 INFO item 940161474977: no in 0.9s; reject=['не працює / на запчастини: «for the FaceID scanner, which does not work. The phone can still be secur»', "вм'ятина / погнутий корпус: «Scratches, scuffs, nicks and  dents.  Poor     dents.  IMPORTANT»", 'Face ID не працює']; warn=['продавець просить читати опис', 'є сліди використання (стан 4)', 'батарея не вказана — потрібно ≥85%']
-2026-12-11T15:53:15+00:00 localhost python3[480898]: 2026-12-11 15:53:15,533 INFO relayed message 22 via sendMessage
-2026-12-11T15:53:16+00:00 localhost python3[480898]: 2026-12-11 15:53:16,397 INFO item 940161475008: no in 0.6s; reject=['не працює / на запчастини: «for the FaceID scanner, which does not work. The phone can still be secur»', "вм'ятина / погнутий корпус: «Scratches, scuffs, nicks and dents   Poor     IMPORTANT  Please»", 'Face ID не працює']; warn=['продавець просить читати опис', 'є сліди використання (стан 4)', 'батарея не вказана — потрібно ≥85%']
-2026-12-11T15:53:16+00:00 localhost python3[480898]: 2026-12-11 15:53:16,740 INFO relayed message 23 via sendMessage
-2026-12-11T15:53:17+00:00 localhost python3[480898]: 2026-12-11 15:53:17,459 INFO item 900163329827: no in 0.4s; reject=["вм'ятина / погнутий корпус: «Scratches, scuffs, nicks and dents   Poor     IMPORTANT  All ite»"]; warn=['є сліди використання (стан 4)', 'батарея не вказана — потрібно ≥85%']
-2026-12-11T15:53:17+00:00 localhost python3[480898]: 2026-12-11 15:53:17,756 INFO relayed message 24 via sendMessage
-2026-12-11T15:53:18+00:00 localhost python3[480898]: 2026-12-11 15:53:18,502 INFO item 267869935825: no in 0.4s; reject=['не працює / на запчастини: «for the FaceID scanner, which does not work. The phone can still be secur»', "вм'ятина / погнутий корпус: «Scratches, scuffs, nicks and dents   Poor     IMPORTANT  Please»", 'Face ID не працює']; warn=['продавець просить читати опис', 'є сліди використання (стан 4)', 'батарея не вказана — потрібно ≥85%']
-2026-12-11T15:53:18+00:00 localhost python3[480898]: 2026-12-11 15:53:18,836 INFO relayed message 25 via sendMessage
-2026-12-11T15:54:42+00:00 localhost python3[480898]: 2026-12-11 15:54:42,292 INFO item 377724366019: no in 0.5s; reject=["вм'ятина / погнутий корпус: «Scratches, scuffs, nicks and dents   Poor     IMPORTANT  All ite»", 'маржа $104 < $130']; warn=['є сліди використання (стан 4)', 'батарея не вказана — потрібно ≥85%']
-2026-12-11T15:54:42+00:00 localhost python3[480898]: 2026-12-11 15:54:42,585 INFO relayed message 26 via sendMessage
-2026-12-11T15:54:43+00:00 localhost python3[480898]: 2026-12-11 15:54:43,466 INFO item 377724365951: no in 0.4s; reject=["вм'ятина / погнутий корпус: «Scratches, scuffs, nicks and dents   Poor     IMPORTANT:  All it»", 'маржа $86 < $110']; warn=['є сліди використання (стан 4)', 'батарея не вказана — потрібно ≥85%']
-2026-12-11T15:54:43+00:00 localhost python3[480898]: 2026-12-11 15:54:43,824 INFO relayed message 27 via sendMessage
-2026-12-11T15:54:44+00:00 localhost python3[480898]: 2026-12-11 15:54:44,699 INFO item 407427122690: no in 0.4s; reject=["вм'ятина / погнутий корпус: «Scratches, scuffs, nicks and dents   Poor     IMPORTANT  All ite»", 'маржа $104 < $130']; warn=['є сліди використання (стан 4)', 'батарея не вказана — потрібно ≥85%']
-2026-12-11T15:54:45+00:00 localhost python3[480898]: 2026-12-11 15:54:45,037 INFO relayed message 28 via sendMessage
-2026-12-11T15:55:11+00:00 localhost python3[480898]: 2026-12-11 15:55:11,705 INFO item 377724370066: no in 0.4s; reject=["вм'ятина / погнутий корпус: «Scratches, scuffs, nicks and dents   Poor     IMPORTANT:  All it»"]; warn=['є сліди використання (стан 4)', 'батарея не вказана — потрібно ≥85%']
-2026-12-11T15:55:12+00:00 localhost python3[480898]: 2026-12-11 15:55:12,018 INFO relayed message 29 via sendMessage
-2026-12-11T15:55:12+00:00 localhost python3[480898]: 2026-12-11 15:55:12,931 INFO item 407427123680: no in 0.4s; reject=["вм'ятина / погнутий корпус: «Scratches, scuffs, nicks and dents   Poor     IMPORTANT  All ite»"]; warn=['є сліди використання (стан 4)', 'батарея не вказана — потрібно ≥85%']
-2026-12-11T15:55:13+00:00 localhost python3[480898]: 2026-12-11 15:55:13,227 INFO relayed message 30 via sendMessage
-2026-12-11T15:55:14+00:00 localhost python3[480898]: 2026-12-11 15:55:14,436 INFO item 377724369237: no in 0.5s; reject=["вм'ятина / погнутий корпус: «Scratches, scuffs, nicks and dents   Poor     IMPORTANT:  All it»"]; warn=['є сліди використання (стан 4)', 'батарея не вказана — потрібно ≥85%']
-2026-12-11T15:55:14+00:00 localhost python3[480898]: 2026-12-11 15:55:14,831 INFO relayed message 31 via sendMessage
-2026-12-11T15:55:15+00:00 localhost python3[480898]: 2026-12-11 15:55:15,620 INFO item 377724369141: no in 0.5s; reject=["вм'ятина / погнутий корпус: «Scratches, scuffs, nicks and dents   Poor     IMPORTANT  All ite»", 'маржа $67 < $130']; warn=['є сліди використання (стан 4)', 'батарея не вказана — потрібно ≥85%']
-2026-12-11T15:55:15+00:00 localhost python3[480898]: 2026-12-11 15:55:15,917 INFO relayed message 32 via sendMessage
-2026-12-11T15:55:17+00:00 localhost python3[480898]: 2026-12-11 15:55:17,972 INFO item 377724368215: no in 0.4s; reject=["вм'ятина / погнутий корпус: «Scratches, scuffs, nicks and dents   Poor     IMPORTANT:  All it»", 'маржа $65 < $100']; warn=['є сліди використання (стан 4)', 'батарея не вказана — потрібно ≥85%']
-2026-12-11T15:55:18+00:00 localhost python3[480898]: 2026-12-11 15:55:18,275 INFO relayed message 33 via sendMessage
-2026-12-11T15:56:11+00:00 localhost python3[480898]: 2026-12-11 15:56:11,719 INFO item 900163330249: no in 0.4s; reject=["вм'ятина / погнутий корпус: «Scratches, scuffs, nicks and dents.    WebPage   Apple iPhone 16»", 'маржа $120 < $130']; warn=['є сліди використання (стан 4)', 'батарея не вказана — потрібно ≥85%']
-2026-12-11T15:56:12+00:00 localhost python3[480898]: 2026-12-11 15:56:12,017 INFO relayed message 34 via sendMessage
-2026-12-11T15:57:11+00:00 localhost python3[480898]: 2026-12-11 15:57:11,922 INFO item 377724368392: no in 0.7s; reject=["вм'ятина / погнутий корпус: «Scratches, scuffs, nicks and dents.    WebPage   Apple iPhone 15»", 'маржа $92 < $110']; warn=['є сліди використання (стан 4)', 'батарея не вказана — потрібно ≥85%']
-2026-12-11T15:57:12+00:00 localhost python3[480898]: 2026-12-11 15:57:12,221 INFO relayed message 35 via sendMessage
-2026-12-11T15:57:13+00:00 localhost python3[480898]: 2026-12-11 15:57:13,202 INFO item 377724368532: no in 0.6s; reject=["вм'ятина / погнутий корпус: «Scratches, scuffs, nicks and dents.    WebPage   Apple iPhone 15»", 'маржа $86 < $110']; warn=['є сліди використання (стан 4)', 'батарея не вказана — потрібно ≥85%']
-2026-12-11T15:57:13+00:00 localhost python3[480898]: 2026-12-11 15:57:13,539 INFO relayed message 36 via sendMessage
-2026-12-11T15:59:12+00:00 localhost python3[480898]: 2026-12-11 15:59:12,952 INFO USD rate 45.45 (minfin)
-2026-12-11T15:59:13+00:00 localhost python3[480898]: 2026-12-11 15:59:13,351 INFO item 307330333781: buy in 0.4s; reject=[]; warn=['батарея не вказана', 'доставка по США не врахована']
-2026-12-11T15:59:13+00:00 localhost python3[480898]: 2026-12-11 15:59:13,657 INFO relayed message 37 via sendPhoto
 2026-12-11T16:02:12+00:00 localhost python3[480898]: 2026-12-11 16:02:12,318 INFO item 860224854271: no in 0.4s; reject=['тріщина / розбито: «scratches, BUT BACK GLASS HAS CRACKS. PUT A CASE AND IT WILL LOOK»', 'батарея 73% < 85%']; warn=['батарея 73%']
 2026-12-11T16:02:12+00:00 localhost python3[480898]: 2026-12-11 16:02:12,638 INFO relayed message 38 via sendMessage
 2026-12-11T16:02:13+00:00 localhost python3[480898]: 2026-12-11 16:02:13,721 INFO item 860224854273: no in 0.4s; reject=['маржа $85 < $130']; warn=['є сліди використання (стан 4)', 'батарея не вказана — потрібно ≥85%']
@@ -2560,3 +2521,6 @@
 2026-12-13T15:43:12+00:00 localhost python3[538939]: 2026-12-13 15:43:12,551 INFO relayed message 568 via sendMessage
 2026-12-13T15:44:12+00:00 localhost python3[538939]: 2026-12-13 15:44:12,392 INFO item 227660342335: no in 0.5s; reject=['маржа $33 < $100']; warn=[]
 2026-12-13T15:44:12+00:00 localhost python3[538939]: 2026-12-13 15:44:12,392 INFO message 569: margin reject(s) hidden
+2026-12-13T15:56:15+00:00 localhost python3[538939]: 2026-12-13 15:56:15,391 INFO item 287796802619: AI ok in 3.0s (4 img): Екран і задня панель без видимих дефектів, батарея 90%, 623 цикли; є лише ознаки використання, сколі
+2026-12-13T15:56:15+00:00 localhost python3[538939]: 2026-12-13 15:56:15,391 INFO item 287796802619: no in 3.5s; reject=['маржа $29 < $130 (із заміною батареї, бо батарея невідома; без заміни $113)']; warn=['опис шаблонний — стан не описано', 'батарея невідома — заміну враховано', 'доставка по США не врахована']
+2026-12-13T15:56:15+00:00 localhost python3[538939]: 2026-12-13 15:56:15,391 INFO message 570: margin reject(s) hidden
