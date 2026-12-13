@@ -1,0 +1,84 @@
+# CONTEXT — BigMag eBay relay
+
+Owner: Alex (BigMag.ua, Ukraine). BigMag buys used Apple devices on eBay US for refurbishment and resale.
+The goal: decide quickly whether to buy. Only pre-checked lots should reach Telegram.
+Language with the owner: Ukrainian.
+
+## How it works
+1. **uBuyFirst** (app.ubuyfirst.com) runs ~178 saved searches (MacBook Apple Silicon + Intel, iPhone 13+).
+   Its Telegram bot posts new Buy It Now lots to a service group.
+2. **relay.py** (systemd `ebay-relay` on Linode `moneymaking-prod`) reads that group, checks each lot and
+   posts the result to the channel «eBay Clean Alerts»:
+   - ubf.link → eBay item ID → eBay Browse API `getItemByLegacyId` (full description, condition, seller,
+     price, shipping, returns); multi-variation listings via `getItemsByItemGroup`.
+   - rule checks + margin from `prices.json` → verdict ✅ КУПУВАТИ / ⚠️ ПЕРЕВІРИТИ / ❌ НІ / ⚪ НЕ ПЕРЕВІРЕНО.
+   - AI check (Anthropic Messages API, model picked automatically, sonnet first): up to 10 photos
+     (first 7 + last 3) + description.
+3. Daily stats: every lot is appended to `/var/lib/ebay-relay/stats.jsonl`. At 09:00 Kyiv a summary for the
+   previous day goes to the channel.
+4. Deploy: push to `main` → `bigmag-deploy.timer` (5 min) on the server pulls, compiles, runs
+   `test_relay.py` + `test_iphone.py`, backs up, installs to `/opt/ebay-relay`, restarts, and rolls back if
+   the service does not start. The log is in `status` → `status.txt`.
+   Branch `status` (every 15 min): `status.txt`, `journal-48h.txt`, `stats.jsonl`.
+
+Secrets live ONLY in `/etc/ebay-relay/relay.env` on the server: BOT_TOKEN, EBAY_CLIENT_ID/SECRET,
+ANTHROPIC_API_KEY. Never put secrets in the repo, logs or chat. The owner enters secrets himself.
+
+## Business rules (owner decisions)
+### Margin
+- Cost = BIN × 1.15 (15% shipping/fees) + US shipping. USD rate = Minfin "продаж", cached 1 h.
+- **MacBook**: margin = buyback price from `prices.json` (grade 5 / grade 4) ÷ rate − cost.
+  Threshold by cost: < $300 → $50; $300–500 → $70; $500–800 → $100; $800–1200 → $120; > $1200 → 35% of cost.
+- **iPhone**: margin = RETAIL price (tab «роздрібна ціна iPhone», grade 4 / grade 5, eSIM column for 14+) ÷ rate − cost.
+  Threshold: 13–14 → $100; 15 → $110; 16, 16e, Air, 17+ → $130.
+- Grade 5 only on explicit words (excellent, mint, like new…) or condition IDs 2010/1500/2000, or if the AI
+  sees a clean grade-5 device on the photos and the margin passes only in grade 5.
+- If the configuration is not in `prices.json` but the same model with less RAM is, that price is used as a
+  floor ("ціна за 8GB RAM — мінімум"). If the floor fails → ⚠️ "НЕМАЄ В ПРАЙСІ".
+- Lots that fail on margin are **not posted at all** (owner, 13.12).
+- Seller return policy does NOT affect the decision.
+
+### Hard rejects (❌)
+for parts / not working; cracks, display defects (lines, spots, delamination, coating); dents / bent;
+water damage; iCloud / MDM / activation / firmware lock; battery service / won't charge; won't boot;
+functional faults (keyboard, trackpad, ports…).
+- **Paint chips / missing paint / bare metal** on frame, corners, housing or camera area → ❌ (needs a housing
+  replacement). Light scratches and scuffs = grade 4, not a reject. "Probable" chips / glare / spots ≠ defect.
+- Seller rating: 200+ feedback and ≥ 95%; 20–199 and ≥ 98%; < 20 and 100%.
+
+### iPhone specifics
+- Unlocked only. If Unlocked is not confirmed anywhere (title, description, screenshot «No SIM restrictions») → ❌.
+- Any non-genuine / unknown / replaced part → ❌ (replacement by Apple → AI checks Parts & Service History).
+- Battery: replacement needed below 87% for 14–17 Pro / Pro Max, below 85% for the rest.
+  Below the threshold → the replacement cost (UAH, `IPHONE_BATTERY_UAH`) is deducted from the margin.
+  Unknown battery → assume a replacement is needed. Models without a replacement price
+  (16e, 17, Air, 18) → ❌ if below the threshold or unknown.
+- "Important Battery Message — significantly degraded" = worn genuine battery, not a defect.
+- eSIM vs physical SIM: no difference.
+
+### AI rules
+- Runs on ✅/⚠️ lots, and also on ❌ lots that fail only on margin / unknown battery (it may find the
+  battery % or see a grade-5 device).
+- verdict `defect`, Unknown Part or locked → ❌. `unclear` → ✅ becomes ⚠️. AI unavailable → ✅ becomes ⚠️.
+- Seller says "mint" / "like new" (not negated, and no fair / poor / chips / "see photos for housing") →
+  the AI does not judge cosmetics on the photos (only screenshots and screen cracks).
+- AI resolves open questions: unlocked / spec_ok / parts_genuine / AS-IS / "read description".
+
+### Not in scope now
+- iPad: not used (owner decision).
+- MoneyMaking service (other project on the same server): **stopped and disabled** on 12.12. It used the
+  whole eBay Browse quota (5000 calls/day) and posted nothing.
+  An eBay Application Growth Check (ticket 261212-000009) is open.
+- Forwarder-shipping restrictions are ignored.
+
+## Safety rules
+- Never buy, bid or pay on eBay. Purchases are made by the owner.
+- Do not call uBuyFirst `/api/v1/notify/platforms/{id}/test`: it forces a Telegram re-confirmation.
+- Ask the owner before changing uBuyFirst searches, filters or Telegram settings.
+- Do not read or print credentials; do not search the server for other services' keys.
+
+## Files
+- `relay.py` — the service. `prices.json` — buyback (MacBook) / retail (iPhone) prices.
+- `test_relay.py`, `test_iphone.py`, `test_intel.py` — must print `FAILS 0`.
+- `maxprice.py` — computes uBuyFirst priceMax per search from `prices.json`.
+- `deploy/` — deploy / status scripts and systemd units for the server.
