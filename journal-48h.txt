@@ -1,18 +1,3 @@
-2026-12-11T20:19:15+00:00 localhost python3[491625]: 2026-12-11 20:19:15,536 INFO item 138001256719: no in 0.6s; reject=['маржа $78 < $100']; warn=['є сліди використання (стан 4)']
-2026-12-11T20:19:16+00:00 localhost python3[491625]: 2026-12-11 20:19:16,000 INFO relayed message 133 via sendMessage
-2026-12-11T20:20:12+00:00 localhost python3[491625]: 2026-12-11 20:20:12,976 INFO item 880198566227: no in 0.4s; reject=['маржа $-7 < $130']; warn=['доставка по США не врахована']
-2026-12-11T20:20:13+00:00 localhost python3[491625]: 2026-12-11 20:20:13,370 INFO relayed message 134 via sendMessage
-2026-12-11T20:21:12+00:00 localhost python3[491625]: 2026-12-11 20:21:12,178 INFO item 880198567204: no in 0.5s; reject=['тріщина / розбито: «y our 30 day warranty.        Cracked Back - Listing is for one dev»', 'дефект екрана: «SN/IMEI.   Delam - Device has delamination on screen. Delamination is a mode failu»', 'дефект екрана: «re burned into the display.   Cracked Screen - The screen on the device wi»', "вм'ятина / погнутий корпус: «GB SSD 16GB DDR3 Gray C/SEE **DENTS ON BODY CAN VARIES IN SIZE**S»"]; warn=['є сліди використання (стан 4)', 'без зарядки', 'батарея не вказана', 'моделі немає в прайсі — маржу не пораховано']
-2026-12-11T20:21:12+00:00 localhost python3[491625]: 2026-12-11 20:21:12,583 INFO relayed message 135 via sendMessage
-2026-12-11T20:21:12+00:00 localhost python3[491625]: 2026-12-11 20:21:12,935 WARNING no listing link found; entity types=[]; links=[]
-2026-12-11T20:21:13+00:00 localhost python3[491625]: 2026-12-11 20:21:13,336 INFO relayed message 136 via sendPhoto
-2026-12-11T20:22:13+00:00 localhost python3[491625]: 2026-12-11 20:22:13,552 INFO USD rate 45.45 (minfin)
-2026-12-11T20:22:14+00:00 localhost python3[491625]: 2026-12-11 20:22:14,011 INFO item 880198568576: no in 0.5s; reject=['маржа $-273 < $120']; warn=['продавець просить читати опис', 'є сліди використання (стан 4)', 'батарея не вказана', 'розбіжність з пошуком: процесор']
-2026-12-11T20:22:14+00:00 localhost python3[491625]: 2026-12-11 20:22:14,670 INFO relayed message 137 via sendMessage
-2026-12-11T20:23:14+00:00 localhost python3[491625]: 2026-12-11 20:23:14,162 INFO item 168921067952: no in 0.6s; reject=['неоригінальна / замінена деталь: «Pro Max 256GB Cosmic Orange Unlocked - Aftermarket Display\nExcellent cosmetic condition. F»']; warn=['продається AS-IS', 'доставка по США не врахована']
-2026-12-11T20:23:14+00:00 localhost python3[491625]: 2026-12-11 20:23:14,562 INFO relayed message 138 via sendMessage
-2026-12-11T20:24:13+00:00 localhost python3[491625]: 2026-12-11 20:24:13,337 INFO item 801032261659: no in 0.7s; reject=["вм'ятина / погнутий корпус: «n fair condition with scuffs, dents, scratches, and wear, includi»"]; warn=['є сліди використання (стан 4)', 'батарея не вказана', 'RAM не вказано в характеристиках — взято з пошуку']
-2026-12-11T20:24:13+00:00 localhost python3[491625]: 2026-12-11 20:24:13,763 INFO relayed message 139 via sendMessage
 2026-12-11T20:31:17+00:00 localhost python3[491625]: 2026-12-11 20:31:17,532 INFO item 900163827558: AI defect in 4.0s (10 img): Продавець сам визнає дефект OLED (темні плями), на фото в куті екрана видно темну пляму; потрібна за
 2026-12-11T20:31:17+00:00 localhost python3[491625]: 2026-12-11 20:31:17,532 INFO item 900163827558: no in 4.4s; reject=['маржа $81 < $110', 'AI: Дисплей OLED несправний: темні плями, продавець прямо вказує на це; Темна пляма/мертвий піксель у лівому верхньому куті екрана; Видимі потертості та сліди на нижньому торці й кутах рамки']; warn=['є сліди використання (стан 4)']
 2026-12-11T20:31:17+00:00 localhost python3[491625]: 2026-12-11 20:31:17,968 INFO relayed message 140 via sendMessage
@@ -2975,3 +2960,15 @@
 2026-12-13T20:14:20+00:00 localhost python3[560114]: 2026-12-13 20:14:20,599 INFO item 128249412311: AI ok in 6.2s (7 img): Екран і корпус без тріщин та чітких сколів фарби, є дрібні сліди використання на рамці; батарея 76%.
 2026-12-13T20:14:20+00:00 localhost python3[560114]: 2026-12-13 20:14:20,599 INFO item 128249412311: no in 6.6s; reject=['маржа $58 < $100']; warn=[]
 2026-12-13T20:14:20+00:00 localhost python3[560114]: 2026-12-13 20:14:20,599 INFO message 621: margin reject(s) hidden
+2026-12-13T20:18:14+00:00 localhost python3[560114]: 2026-12-13 20:18:14,533 INFO item 801039166922: no in 0.4s; reject=['тріщина / розбито: «Unlocked   ***   Device has a broken rear camera with minor s igns»', 'маржа $99 < $100']; warn=['продавець просить читати опис']
+2026-12-13T20:18:14+00:00 localhost python3[560114]: 2026-12-13 20:18:14,533 INFO message 622: margin reject(s) hidden
+2026-12-13T20:22:19+00:00 localhost python3[560114]: 2026-12-13 20:22:19,257 INFO item 860231058423: AI ok in 5.2s (8 img): Багато дрібних подряпин на екрані та потертості на корпусі, але тріщин і чітких сколів фарби немає;
+2026-12-13T20:22:19+00:00 localhost python3[560114]: 2026-12-13 20:22:19,257 INFO item 860231058423: no in 5.6s; reject=['маржа $99 < $100']; warn=['продавець просить читати опис']
+2026-12-13T20:22:19+00:00 localhost python3[560114]: 2026-12-13 20:22:19,257 INFO message 623: margin reject(s) hidden
+2026-12-13T20:24:17+00:00 localhost python3[560114]: 2026-12-13 20:24:17,613 INFO item 147728038368: AI defect in 3.3s (7 img): Заднє скло сильно розбите по всій поверхні, потрібна заміна; екран і специфікація 13 Pro Max 128GB в
+2026-12-13T20:24:17+00:00 localhost python3[560114]: 2026-12-13 20:24:17,614 INFO item 147728038368: no in 3.8s; reject=['AI: Заднє скло сильно потріскане, особливо навколо блоку камер; Розбите скло біля верхньої камери']; warn=['опис шаблонний — стан не описано', 'батарея невідома — заміну враховано', 'доставка по США не врахована']
+2026-12-13T20:24:18+00:00 localhost python3[560114]: 2026-12-13 20:24:18,013 INFO relayed message 624 via sendMessage
+2026-12-13T20:25:14+00:00 localhost python3[560114]: 2026-12-13 20:25:14,776 INFO item 336941215278: no in 0.4s; reject=['вже недоступний']; warn=['доставка по США не врахована']
+2026-12-13T20:25:15+00:00 localhost python3[560114]: 2026-12-13 20:25:15,192 INFO relayed message 625 via sendMessage
+2026-12-13T20:26:15+00:00 localhost python3[560114]: 2026-12-13 20:26:15,002 INFO item 377730052331: no in 0.4s; reject=["вм'ятина / погнутий корпус: «scratches, scuffs, and small dings. Please review all photos for»", 'неоригінальна / замінена деталь: «el with replacement white back glass\n * Screen replaced with a high quality aftermarket OL»']; warn=['є сліди використання (стан 4)']
+2026-12-13T20:26:15+00:00 localhost python3[560114]: 2026-12-13 20:26:15,413 INFO relayed message 626 via sendMessage
