@@ -1000,6 +1000,8 @@ AI_SYSTEM = """Ти перевіряєш оголошення eBay з вжива
 - тріщини/сколи екрана чи заднього скла, смуги, плями, биті пікселі, сліди на покритті екрана;
 - вм'ятини, погнутий корпус;
 - ЧІТКО ВИДИМІ сколи фарби/покриття на рамці, корпусі, кутах, біля камер — місця, де фарби явно немає або видно оголений метал — ЦЕ ДЕФЕКТ (потрібна заміна корпусу), verdict=defect;
+- глибокі подряпини, задири, вибоїни чи потертості з вибитим металом на РАМЦІ (особливо на фото торців: низ із портом, верх, боки) — ЦЕ ДЕФЕКТ (заміна корпусу), verdict=defect; уважно розглянь КОЖНЕ фото торців;
+- інша модель на фото — НЕ дефект: не пиши її в defects і не став verdict=defect, лише заповни photo_model / model_match;
 - НЕ дефект: «ймовірні» сколи, світлі плями, відблиски, пил, розмиття, тіні — якщо скол не видно чітко, не вигадуй його; сумнів трактуй на користь лота;
 - лише дрібні подряпини і легкі потертості без сколів фарби — НЕ дефект (стан 4);
 - скріншоти з повідомленнями «Unknown Part», «Unable to verify … genuine Apple part», «Important Display/Camera Message», неоригінальні деталі;
@@ -1088,9 +1090,11 @@ class AI:
         for a in item.get("additionalImages") or []:
             if a.get("imageUrl"):
                 urls.append(a["imageUrl"])
-        urls = [re.sub(r"s-l\d+", "s-l1000", u) for u in urls]
-        if len(urls) > 10:  # sellers usually put settings screenshots last: keep them
-            urls = urls[:7] + urls[-3:]
+        # owner, 14.12: every photo matters (damage was on photo 9 of 13). Up to 16 photos at 800 px cost
+        # about the same as 10 photos at 1000 px.
+        urls = [re.sub(r"s-l\d+", "s-l800", u) for u in urls]
+        if len(urls) > 16:  # sellers usually put settings screenshots last: keep them
+            urls = urls[:12] + urls[-4:]
         desc = html_to_text(item.get("description") or "")
         # key lines first: store templates often bury the specs after long boilerplate
         key = [ln.strip() for ln in desc.splitlines()

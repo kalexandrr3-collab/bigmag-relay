@@ -12,8 +12,8 @@ Language with the owner: Ukrainian.
    - ubf.link → eBay item ID → eBay Browse API `getItemByLegacyId` (full description, condition, seller,
      price, shipping, returns); multi-variation listings via `getItemsByItemGroup`.
    - rule checks + margin from `prices.json` → verdict ✅ КУПУВАТИ / ⚠️ ПЕРЕВІРИТИ / ❌ НІ / ⚪ НЕ ПЕРЕВІРЕНО.
-   - AI check (Anthropic Messages API, model picked automatically, sonnet first): up to 10 photos
-     (first 7 + last 3) + description.
+   - AI check (Anthropic Messages API, model picked automatically, sonnet first): up to 16 photos at 800 px
+     (first 12 + last 4 if more) + description.
 3. Daily stats: every lot is appended to `/var/lib/ebay-relay/stats.jsonl`. At 09:00 Kyiv a summary for the
    previous day goes to the channel.
 4. Deploy: push to `main` → `bigmag-deploy.timer` (5 min) on the server pulls, compiles, runs
@@ -44,7 +44,8 @@ for parts / not working; cracks, display defects (lines, spots, delamination, co
 water damage; iCloud / MDM / activation / firmware lock; battery service / won't charge; won't boot;
 functional faults (keyboard, trackpad, ports…).
 - **Paint chips / missing paint / bare metal** on frame, corners, housing or camera area → ❌ (needs a housing
-  replacement). Light scratches and scuffs = grade 4, not a reject. "Probable" chips / glare / spots ≠ defect.
+  replacement). Deep scratches / gouges / dents in the metal of the frame → ❌ as well.
+  Light scratches and scuffs = grade 4, not a reject. "Probable" chips / glare / spots ≠ defect.
 - Seller rating: 200+ feedback and ≥ 95%; 20–199 and ≥ 98%; < 20 and 100%.
 
 ### iPhone specifics
