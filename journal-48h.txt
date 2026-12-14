@@ -3371,3 +3371,8 @@
 2026-12-14T05:44:01+00:00 localhost python3[567987]: 2026-12-14 05:44:01,560 INFO item 327507401754: no in 0.6s; reject=['маржа $41 < $100']; warn=['батарея не вказана', 'опис шаблонний — стан не описано', 'доставка по США не врахована']
 2026-12-14T05:44:01+00:00 localhost python3[567987]: 2026-12-14 05:44:01,561 INFO message 761: margin reject(s) hidden
 2026-12-14T06:05:50+00:00 localhost python3[567987]: 2026-12-14 06:05:50,308 WARNING getUpdates: network error: [Errno 104] Connection reset by peer - retry in 5s
+2026-12-14T06:42:03+00:00 localhost python3[567987]: 2026-12-14 06:42:03,149 INFO USD rate 45.48 (minfin)
+2026-12-14T06:42:03+00:00 localhost python3[567987]: 2026-12-14 06:42:03,705 INFO item 206768513908: no in 0.6s; reject=['тріщина / розбито: «ng order. The back case has a crack in it as pictured, and the on»']; warn=[]
+2026-12-14T06:42:03+00:00 localhost python3[567987]: 2026-12-14 06:42:03,991 INFO relayed message 762 via sendMessage
+2026-12-14T06:43:00+00:00 localhost python3[567987]: 2026-12-14 06:43:00,361 INFO item 206768514612: no in 0.4s; reject=['маржа $42 < $100']; warn=["розбіжність з пошуком: пам'ять (128)"]
+2026-12-14T06:43:00+00:00 localhost python3[567987]: 2026-12-14 06:43:00,362 INFO message 763: margin reject(s) hidden
