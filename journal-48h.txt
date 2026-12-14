@@ -3333,3 +3333,9 @@
 2026-12-14T09:08:05+00:00 localhost python3[581108]: 2026-12-14 09:08:05,436 INFO message 795: margin / for-parts reject(s) hidden
 2026-12-14T09:22:01+00:00 localhost python3[581108]: 2026-12-14 09:22:01,403 INFO item 267872193819: no in 0.4s; reject=['сколи / відсутня фарба на корпусі — потрібна заміна корпусу: «the metal.  Some of the black color has been rubbed off in certain spots.  Functional»']; warn=['батарея невідома — заміну враховано']
 2026-12-14T09:22:01+00:00 localhost python3[581108]: 2026-12-14 09:22:01,707 INFO relayed message 796 via sendMessage
+2026-12-14T09:44:02+00:00 localhost python3[581108]: 2026-12-14 09:44:02,272 INFO item 801041047102: no in 1.3s; reject=['вже недоступний', 'маржа $15 < $100 (із заміною батареї, бо батарея невідома; без заміни $40)']; warn=['продавець просить читати опис', 'батарея невідома — заміну враховано']
+2026-12-14T09:44:02+00:00 localhost python3[581108]: 2026-12-14 09:44:02,274 INFO message 797: margin / for-parts reject(s) hidden
+2026-12-14T09:47:01+00:00 localhost python3[581108]: 2026-12-14 09:47:01,827 INFO AI model: claude-sonnet-5-5
+2026-12-14T09:47:04+00:00 localhost python3[581108]: 2026-12-14 09:47:04,569 INFO item 801041049883: AI unclear in 2.9s (9 img): Лише одне реальне фото трьох телефонів ззаду, решта — стокові рендери; це мультиваріантний лот, стан
+2026-12-14T09:47:04+00:00 localhost python3[581108]: 2026-12-14 09:47:04,569 INFO item 801041049883: no in 4.4s; reject=['маржа $26 < $100 (із заміною батареї, бо батарея невідома; без заміни $50)']; warn=['продавець просить читати опис', 'батарея невідома — заміну враховано']
+2026-12-14T09:47:04+00:00 localhost python3[581108]: 2026-12-14 09:47:04,570 INFO message 798: margin / for-parts reject(s) hidden
