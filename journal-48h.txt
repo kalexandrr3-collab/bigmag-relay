@@ -1,7 +1,3 @@
-2026-12-12T07:58:04+00:00 localhost python3[513836]: 2026-12-12 07:58:04,363 WARNING check failed: eBay getItem 336939402535: HTTP 429
-2026-12-12T07:58:04+00:00 localhost python3[513836]: 2026-12-12 07:58:04,660 INFO relayed message 277 via sendPhoto
-2026-12-12T08:03:04+00:00 localhost python3[513836]: 2026-12-12 08:03:04,272 WARNING check failed: eBay getItem 257895171049: HTTP 429
-2026-12-12T08:03:04+00:00 localhost python3[513836]: 2026-12-12 08:03:04,552 INFO relayed message 278 via sendPhoto
 2026-12-12T08:03:05+00:00 localhost python3[513836]: 2026-12-12 08:03:05,432 WARNING check failed: eBay getItem 267870509498: HTTP 429
 2026-12-12T08:03:05+00:00 localhost python3[513836]: 2026-12-12 08:03:05,733 INFO relayed message 279 via sendPhoto
 2026-12-12T08:04:03+00:00 localhost python3[513836]: 2026-12-12 08:04:03,952 WARNING check failed: eBay getItem 257895171105: HTTP 429
