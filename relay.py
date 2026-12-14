@@ -497,6 +497,15 @@ IPHONE_BATTERY_UAH = {
     "16": 3100, "16 plus": 3800, "16 pro": 3800, "16 pro max": 3900,
 }
 
+# Front glass replacement, UAH (same table, column «Скло перед», 21.09.2026). 16e, 18 — no price.
+IPHONE_GLASS_UAH = {
+    "13 mini": 1300, "13": 1300, "13 pro": 1500, "13 pro max": 1500,
+    "14": 1800, "14 plus": 1800, "14 pro": 1600, "14 pro max": 1600,
+    "15": 1700, "15 plus": 1700, "15 pro": 2000, "15 pro max": 2000,
+    "16": 2000, "16 plus": 2000, "16 pro": 2500, "16 pro max": 2500,
+    "17": 5000, "17 pro": 5000, "17 pro max": 5000, "air": 6000,
+}
+
 
 def iphone_battery_min(model):
     """Below this health the battery needs replacement: 87% for 14–17 Pro/Pro Max, else 85%."""
@@ -797,6 +806,8 @@ def render(ev):
         lines.append(f["price_note"])
     if f.get("battery_note"):
         lines.append(f["battery_note"])
+    if f.get("glass_note"):
+        lines.append(f["glass_note"])
     if ev["reject"]:
         lines.append("Причина: " + "; ".join(ev["reject"]))
     batt = []
@@ -958,7 +969,8 @@ AI_SYSTEM = """Ти перевіряєш оголошення eBay з вжива
 Ігноруй шкали станів продавця, політики повернення, загальні фрази. Мовчання продавця — не дефект.
 Відповідай ЛИШЕ JSON без пояснень:
 {"verdict":"ok|defect|unclear","defects":["лише знайдені дефекти, до 3 пунктів, кожен до 12 слів"],"battery_pct":число або null,
-"unknown_part":true/false,"locked":true/false,"grade":4 або 5 або null,"note":"1 речення українською, до 20 слів",
+"unknown_part":true/false,"locked":true/false,"grade":4 або 5 або null,
+"screen_scratches":"none|light|heavy" — подряпини на склі ЕКРАНА: heavy = багато подряпин або хоча б одна глибока, помітна на фото; light = поодинокі дрібні; none = не видно (для Mint — null),"note":"1 речення українською, до 20 слів",
 "unlocked":true якщо з назви/опису/скріншота (напр. «Carrier Lock: No SIM restrictions») видно, що iPhone без прив'язки до оператора, false якщо видно прив'язку, null якщо не видно (для MacBook null),
 "spec_ok":true якщо пристрій відповідає очікуваній специфікації (модель, пам'ять, RAM/процесор — з опису чи скріншотів About), false якщо видно іншу, null якщо не видно,
 "parts_genuine":true якщо на скріншоті Parts and Service History усі деталі Genuine Apple Part, false якщо Unknown Part, null якщо такого скріншота немає}
@@ -1104,6 +1116,24 @@ def apply_ai(ev, res, item, alias, prices, rate):
     if res.get("_images") == 0:
         line += " (фото недоступні, лише опис)"
     ev["facts"]["ai"] = line
+    # owner, 14.12: many / deep scratches on an iPhone screen → front glass replacement is added to the cost
+    if not hard and res.get("screen_scratches") == "heavy" and (ev["facts"].get("spec") or "").startswith("iPhone"):
+        model = iphone_model(alias) or iphone_model((item or {}).get("title", ""))
+        g_uah = IPHONE_GLASS_UAH.get(model)
+        ev["facts"]["grade"] = 4
+        ev["warn"] = [w for w in ev["warn"] if w != "є сліди використання (стан 4)"] + ["є сліди використання (стан 4)"]
+        if not g_uah or not rate:
+            ev["reject"] = ev["reject"] + ["AI: глибокі / численні подряпини екрана, заміна скла для моделі не робиться"]
+            ev["verdict"] = "no"
+        elif ev["facts"].get("margin"):
+            g = g_uah / rate
+            m4, m5, need = ev["facts"]["margin"]
+            ev["facts"]["margin"] = (m4 - g, m5 - g, need)
+            ev["facts"]["glass_note"] = f"подряпини екрана → заміна скла {g_uah} грн (~${g:.0f}) врахована"
+            ev["reject"] = [r for r in ev["reject"] if not r.startswith("маржа")]
+            if need and m4 - g < need:
+                ev["reject"] = ev["reject"] + [f"маржа ${int(m4 - g)} < ${need} (з заміною скла екрана)"]
+                ev["verdict"] = "no"
     # grade from the photos: margin passes only in grade 5 and the AI sees a clean grade-5 device
     if not hard and res.get("verdict") == "ok" and res.get("grade") == 5 and ev["facts"].get("grade") == 4 \
             and ev["facts"].get("margin"):

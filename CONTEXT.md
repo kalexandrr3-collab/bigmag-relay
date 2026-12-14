@@ -55,6 +55,9 @@ functional faults (keyboard, trackpad, ports…).
   Unknown battery → assume a replacement is needed. Models without a replacement price
   (16e, 17, Air, 18) → ❌ if below the threshold or unknown.
 - "Important Battery Message — significantly degraded" = worn genuine battery, not a defect.
+- Many or deep scratches on the screen glass (AI `screen_scratches: heavy`) → grade 4 and the front-glass
+  replacement cost («Скло перед», `IPHONE_GLASS_UAH`) is deducted from the margin; no price for the model
+  (16e, 18) → ❌. MacBook has no glass price in the table — not applied.
 - eSIM vs physical SIM: no difference.
 
 ### AI rules
