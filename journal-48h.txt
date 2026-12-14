@@ -1,16 +1,3 @@
-2026-12-12T16:21:15+00:00 localhost python3[514310]: 2026-12-12 16:21:15,324 INFO item 940164157070: AI ok in 5.9s (6 img): Серйозних дефектів не видно; на вимкненому екрані є дрібні подряпини та потертості, без сколів фарби
-2026-12-12T16:21:15+00:00 localhost python3[514310]: 2026-12-12 16:21:15,325 INFO item 940164157070: no in 6.3s; reject=['маржа $58 < $100 (із заміною батареї, бо батарея невідома; без заміни $89)']; warn=['опис шаблонний — стан не описано', 'батарея невідома — заміну враховано', 'доставка по США не врахована']
-2026-12-12T16:21:15+00:00 localhost python3[514310]: 2026-12-12 16:21:15,652 INFO relayed message 329 via sendMessage
-2026-12-12T16:22:10+00:00 localhost python3[514310]: 2026-12-12 16:22:10,612 INFO item 940164157486: AI ok in 3.7s (10 img): Дефектів не видно: екран і корпус без сколів, лише легкі сліди використання; батарея 82%, Carrier Lo
-2026-12-12T16:22:10+00:00 localhost python3[514310]: 2026-12-12 16:22:10,612 INFO item 940164157486: no in 4.0s; reject=['маржа $88 < $110']; warn=['є сліди використання (стан 4)']
-2026-12-12T16:22:10+00:00 localhost python3[514310]: 2026-12-12 16:22:10,909 INFO relayed message 330 via sendMessage
-2026-12-12T16:22:11+00:00 localhost python3[514310]: 2026-12-12 16:22:11,587 INFO item 307331994620: no in 0.5s; reject=['маржа $-23 < $100']; warn=[]
-2026-12-12T16:22:11+00:00 localhost python3[514310]: 2026-12-12 16:22:11,907 INFO relayed message 331 via sendMessage
-2026-12-12T16:28:14+00:00 localhost python3[514310]: 2026-12-12 16:28:14,541 INFO item 820471866851: AI defect in 6.0s (9 img): На боковій рамці біля перемикача беззвучного режиму видно оголений метал, тож потрібна заміна корпус
-2026-12-12T16:28:14+00:00 localhost python3[514310]: 2026-12-12 16:28:14,542 INFO item 820471866851: no in 6.4s; reject=['маржа $68 < $100']; warn=['доставка по США не врахована']
-2026-12-12T16:28:14+00:00 localhost python3[514310]: 2026-12-12 16:28:14,881 INFO relayed message 332 via sendMessage
-2026-12-12T16:34:09+00:00 localhost python3[514310]: 2026-12-12 16:34:09,509 INFO item 147726278645: no in 0.4s; reject=['вже недоступний']; warn=['батарея не вказана']
-2026-12-12T16:34:09+00:00 localhost python3[514310]: 2026-12-12 16:34:09,820 INFO relayed message 333 via sendMessage
 2026-12-12T16:35:16+00:00 localhost python3[514310]: 2026-12-12 16:35:16,539 INFO item 206765441176: AI ok in 9.3s (5 img): Тріщин і чітких сколів фарби не видно; на екрані й кришці лише дрібні сліди використання, екран пока
 2026-12-12T16:35:16+00:00 localhost python3[514310]: 2026-12-12 16:35:16,539 INFO item 206765441176: no in 9.7s; reject=['маржа $61 < $70']; warn=['доставка по США не врахована']
 2026-12-12T16:35:16+00:00 localhost python3[514310]: 2026-12-12 16:35:16,951 INFO relayed message 334 via sendMessage
@@ -3399,3 +3386,19 @@
 2026-12-14T16:16:11+00:00 localhost python3[581108]: 2026-12-14 16:16:11,702 INFO item 920254674922: AI ok in 7.9s (4 img): Явних дефектів не видно: екран чистий, корпус без вм'ятин і сколів; є лише блиск клавіш і дрібні цят
 2026-12-14T16:16:11+00:00 localhost python3[581108]: 2026-12-14 16:16:11,709 INFO item 920254674922: buy in 8.5s; reject=[]; warn=['є сліди використання (стан 4)', 'батарея не вказана', 'доставка по США не врахована']
 2026-12-14T16:16:12+00:00 localhost python3[581108]: 2026-12-14 16:16:12,111 INFO relayed message 857 via sendPhoto
+2026-12-14T16:20:03+00:00 localhost python3[581108]: 2026-12-14 16:20:03,429 INFO item 227661817063: no in 0.7s; reject=['тріщина / розбито: «ective cover glass. The glass cracked and broke off, leaving the ca»']; warn=['продавець просить читати опис', 'є сліди використання (стан 4)', 'батарея невідома — заміну враховано']
+2026-12-14T16:20:03+00:00 localhost python3[581108]: 2026-12-14 16:20:03,778 INFO relayed message 858 via sendMessage
+2026-12-14T16:33:03+00:00 localhost python3[581108]: 2026-12-14 16:33:03,558 INFO item 257898270817: no in 0.5s; reject=['не працює / на запчастини: «for the FaceID scanner, which does not work. The phone can still be secur»', "неоригінальна / замінена деталь: «EASE READ: This phone's screen and rear camera has been replaced with high quality afterma»", 'Face ID не працює']; warn=['продавець просить читати опис', 'батарея невідома — заміну враховано']
+2026-12-14T16:33:03+00:00 localhost python3[581108]: 2026-12-14 16:33:03,558 INFO message 859: margin / for-parts reject(s) hidden
+2026-12-14T16:33:11+00:00 localhost python3[581108]: 2026-12-14 16:33:11,232 INFO item 377732365443: AI defect in 5.5s (7 img): На куті рамки біля USB-C видно скол фарби з металом, потрібна заміна корпусу; на плівці є дрібна под
+2026-12-14T16:33:11+00:00 localhost python3[581108]: 2026-12-14 16:33:11,232 INFO item 377732365443: no in 6.0s; reject=['маржа $67 < $130 (із заміною батареї, бо батарея невідома; без заміни $150)']; warn=['батарея невідома — заміну враховано']
+2026-12-14T16:33:11+00:00 localhost python3[581108]: 2026-12-14 16:33:11,232 INFO message 860: margin / for-parts reject(s) hidden
+2026-12-14T16:33:12+00:00 localhost python3[581108]: 2026-12-14 16:33:12,029 INFO item 257898270963: no in 0.5s; reject=["неоригінальна / замінена деталь: «n GSM 7652156\nPLEASE READ: This phone's battery and screen have been replaced with high-qu»", 'маржа $22 < $100 (із заміною батареї, бо батарея невідома; без заміни $53)']; warn=['продавець просить читати опис', 'батарея невідома — заміну враховано']
+2026-12-14T16:33:12+00:00 localhost python3[581108]: 2026-12-14 16:33:12,030 INFO message 861: margin / for-parts reject(s) hidden
+2026-12-14T16:34:07+00:00 localhost python3[581108]: 2026-12-14 16:34:07,636 INFO item 900170302146: AI ok in 4.0s (7 img): Сколів фарби й вм'ятин не видно; на верхній рамці є легкі сліди носіння, на екрані дрібні цятки.
+2026-12-14T16:34:07+00:00 localhost python3[581108]: 2026-12-14 16:34:07,636 INFO item 900170302146: no in 4.7s; reject=['маржа $30 < $100 (із заміною батареї, бо батарея невідома; без заміни $61)']; warn=['батарея невідома — заміну враховано']
+2026-12-14T16:34:07+00:00 localhost python3[581108]: 2026-12-14 16:34:07,637 INFO message 862: margin / for-parts reject(s) hidden
+2026-12-14T16:34:08+00:00 localhost python3[581108]: 2026-12-14 16:34:08,380 INFO item 900170290123: no in 0.5s; reject=["вм'ятина / погнутий корпус: «the form of scratches, minor dents and/or black markings on the»", 'маржа $82 < $130']; warn=['є сліди використання (стан 4)']
+2026-12-14T16:34:08+00:00 localhost python3[581108]: 2026-12-14 16:34:08,380 INFO message 863: margin / for-parts reject(s) hidden
+2026-12-14T16:34:09+00:00 localhost python3[581108]: 2026-12-14 16:34:09,108 INFO item 206769454040: no in 0.7s; reject=['неоригінальна / замінена деталь: «erything else in the listing is free!)\n After-market/generic box, USB cable - all that you»']; warn=[]
+2026-12-14T16:34:09+00:00 localhost python3[581108]: 2026-12-14 16:34:09,435 INFO relayed message 864 via sendMessage
