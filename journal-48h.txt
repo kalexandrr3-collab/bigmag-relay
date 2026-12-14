@@ -1,6 +1,3 @@
-2026-12-12T23:02:11+00:00 localhost python3[523200]: 2026-12-12 23:02:11,764 INFO item 860228641693: AI ok in 2.0s (3 img): Екран без видимих пошкоджень, корпус без чітких сколів чи вм'ятин; модель A2337 збігається, лише лег
-2026-12-12T23:02:11+00:00 localhost python3[523200]: 2026-12-12 23:02:11,766 INFO item 860228641693: buy in 2.6s; reject=[]; warn=['батарея не вказана']
-2026-12-12T23:02:13+00:00 localhost python3[523200]: 2026-12-12 23:02:13,147 INFO relayed message 429 via sendPhoto
 2026-12-12T23:09:12+00:00 localhost python3[523200]: 2026-12-12 23:09:12,639 INFO item 128248089103: AI ok in 2.2s (10 img): Видно лише легкі подряпини на екрані й рамці, сколів фарби чи тріщин немає; батарея 94%, пристрій ро
 2026-12-12T23:09:12+00:00 localhost python3[523200]: 2026-12-12 23:09:12,639 INFO item 128248089103: no in 2.7s; reject=['маржа $83 < $130']; warn=['є сліди використання (стан 4)', 'доставка по США не врахована']
 2026-12-12T23:09:12+00:00 localhost python3[523200]: 2026-12-12 23:09:12,955 INFO relayed message 430 via sendMessage
@@ -2901,3 +2898,14 @@
 2026-12-14T22:51:12+00:00 localhost python3[581108]: 2026-12-14 22:51:12,990 INFO item 336942578419: AI defect in 3.0s (7 img): Заднє скло тріснуте, нижня частина дисплея біла (збій матриці), екран густо подряпаний; модель і 256
 2026-12-14T22:51:12+00:00 localhost python3[581108]: 2026-12-14 22:51:12,991 INFO item 336942578419: no in 3.7s; reject=['AI: Тріщини на задньому склі в лівому нижньому куті; Дисплей: нижня третина екрана біла/засвічена на скріншотах; Багато подряпин на склі екрана']; warn=['доставка по США не врахована']
 2026-12-14T22:51:13+00:00 localhost python3[581108]: 2026-12-14 22:51:13,280 INFO relayed message 1038 via sendMessage
+2026-12-14T22:57:12+00:00 localhost python3[581108]: 2026-12-14 22:57:12,512 INFO item 336942582273: no in 0.5s; reject=['дефект екрана: «peration.    Devices can have screen issues of all types or other minor i»', 'дефект екрана: «re may be screen burns, white spots, other LCD marks, nonfunctional buttons»', 'блокування / MDM / iCloud: «show what carrier the device is locked to  If the device is unlocked»', 'маржа $43 < $100']; warn=['є сліди використання (стан 4)']
+2026-12-14T22:57:12+00:00 localhost python3[581108]: 2026-12-14 22:57:12,512 INFO message 1039: margin / for-parts reject(s) hidden
+2026-12-14T22:58:09+00:00 localhost python3[581108]: 2026-12-14 22:58:09,823 INFO item 336942582418: no in 0.4s; reject=['дефект екрана: «r Condition | Gray | UNLOCKED LCD Black Spot. The IMEI/ESN is GOOD. This i»', 'дефект екрана: «re may be screen burns, white spots, other LCD marks, nonfunctional buttons»', 'блокування / MDM / iCloud: «show what carrier the device is locked to  If the device is unlocked»']; warn=['є сліди використання (стан 4)']
+2026-12-14T22:58:10+00:00 localhost python3[581108]: 2026-12-14 22:58:10,108 INFO relayed message 1040 via sendMessage
+2026-12-14T23:02:09+00:00 localhost python3[581108]: 2026-12-14 23:02:09,708 INFO item 147729722933: no in 0.5s; reject=['маржа $32 < $100']; warn=['є сліди використання (стан 4)']
+2026-12-14T23:02:09+00:00 localhost python3[581108]: 2026-12-14 23:02:09,708 INFO message 1041: margin / for-parts reject(s) hidden
+2026-12-14T23:02:11+00:00 localhost python3[581108]: 2026-12-14 23:02:11,191 INFO item 336942588115: no in 0.5s; reject=['дефект екрана: «peration.    Devices can have screen issues of all types or other minor i»', 'дефект екрана: «re may be screen burns, white spots, other LCD marks, nonfunctional buttons»', 'блокування / MDM / iCloud: «show what carrier the device is locked to  If the device is unlocked»', 'маржа $55 < $100']; warn=['є сліди використання (стан 4)']
+2026-12-14T23:02:11+00:00 localhost python3[581108]: 2026-12-14 23:02:11,192 INFO message 1042: margin / for-parts reject(s) hidden
+2026-12-14T23:06:12+00:00 localhost python3[581108]: 2026-12-14 23:06:12,382 INFO item 820482131019: AI ok in 2.1s (3 img): Видимих сколів чи тріщин немає; корпус із легкими слідами використання, батарея 79%, камери захищені
+2026-12-14T23:06:12+00:00 localhost python3[581108]: 2026-12-14 23:06:12,383 INFO item 820482131019: no in 2.6s; reject=['маржа $84 < $100']; warn=[]
+2026-12-14T23:06:12+00:00 localhost python3[581108]: 2026-12-14 23:06:12,383 INFO message 1043: margin / for-parts reject(s) hidden
