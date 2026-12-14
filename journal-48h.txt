@@ -3365,3 +3365,11 @@
 2026-12-14T15:17:09+00:00 localhost python3[581108]: 2026-12-14 15:17:09,081 INFO message 836: margin / for-parts reject(s) hidden
 2026-12-14T15:27:02+00:00 localhost python3[581108]: 2026-12-14 15:27:02,587 INFO item 267872444925: no in 0.4s; reject=['тріщина / розбито: «Unlocked *READ WT073 Back is Cracked. Phone battery 80% and above.»', "вм'ятина / погнутий корпус: «may have minor discoloration, dents, scuffs, scratches, permanent»", 'не вмикається / не завантажується: «present)  -Wi-Fi  **NOTE THAT NO POWER CORD/ADAPTER IS INCLUDED UNLE»']; warn=['є сліди використання (стан 4)']
 2026-12-14T15:27:02+00:00 localhost python3[581108]: 2026-12-14 15:27:02,920 INFO relayed message 837 via sendMessage
+2026-12-14T15:41:04+00:00 localhost python3[581108]: 2026-12-14 15:41:04,824 INFO USD rate 45.55 (minfin)
+2026-12-14T15:41:05+00:00 localhost python3[581108]: 2026-12-14 15:41:05,308 INFO item 880205675128: no in 0.5s; reject=['неоригінальна / замінена деталь: «technician, and it works perfectly. The back glass has been replaced. Battery health is 80»', 'маржа $23 < $110']; warn=['продавець просить читати опис', 'є сліди використання (стан 4)', 'доставка по США не врахована']
+2026-12-14T15:41:05+00:00 localhost python3[581108]: 2026-12-14 15:41:05,308 INFO message 838: margin / for-parts reject(s) hidden
+2026-12-14T15:46:10+00:00 localhost python3[581108]: 2026-12-14 15:46:10,617 INFO item 237248013995: AI ok in 7.2s (9 img): Корпус і рамка без видимих сколів чи вм'ятин; на екрані лише відбитки та відблиски. Коробка збігаєть
+2026-12-14T15:46:10+00:00 localhost python3[581108]: 2026-12-14 15:46:10,617 INFO item 237248013995: no in 7.6s; reject=['батарея невідома, а заміна для цієї моделі не робиться']; warn=['опис шаблонний — стан не описано', 'доставка по США не врахована']
+2026-12-14T15:46:10+00:00 localhost python3[581108]: 2026-12-14 15:46:10,958 INFO relayed message 839 via sendMessage
+2026-12-14T15:49:03+00:00 localhost python3[581108]: 2026-12-14 15:49:03,361 INFO item 257898226893: no in 0.7s; reject=['неоригінальна / замінена деталь: «erything else in the listing is free!)\n After-market/generic box, USB cable - all that you»']; warn=['продавець просить читати опис']
+2026-12-14T15:49:03+00:00 localhost python3[581108]: 2026-12-14 15:49:03,685 INFO relayed message 840 via sendMessage
