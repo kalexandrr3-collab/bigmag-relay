@@ -3280,3 +3280,7 @@
 2026-12-14T00:07:55+00:00 localhost python3[563473]: 2026-12-14 00:07:55,145 INFO message 715: margin reject(s) hidden
 2026-12-14T00:08:55+00:00 localhost python3[563473]: 2026-12-14 00:08:55,123 INFO item 336941384513: no in 0.4s; reject=['неоригінальна / замінена деталь: «and the buyer should anticipate that a battery replacement may be desirable.\n **Included:*»', 'маржа $78 < $100']; warn=['є сліди використання (стан 4)']
 2026-12-14T00:08:55+00:00 localhost python3[563473]: 2026-12-14 00:08:55,125 INFO message 716: margin reject(s) hidden
+2026-12-14T00:30:59+00:00 localhost python3[563473]: 2026-12-14 00:30:59,524 INFO USD rate 45.46 (minfin)
+2026-12-14T00:31:06+00:00 localhost python3[563473]: 2026-12-14 00:31:06,539 INFO item 307333711967: AI ok in 6.3s (8 img): Корпус і кришка чисті без сколів чи вм'ятин, на клавіатурі лише забруднення; специфікація M2/16GB зб
+2026-12-14T00:31:06+00:00 localhost python3[563473]: 2026-12-14 00:31:06,539 INFO item 307333711967: buy in 7.0s; reject=[]; warn=['батарея не вказана']
+2026-12-14T00:31:06+00:00 localhost python3[563473]: 2026-12-14 00:31:06,847 INFO relayed message 717 via sendPhoto
