@@ -3405,3 +3405,19 @@
 2026-12-14T08:17:03+00:00 localhost python3[567987]: 2026-12-14 08:17:03,573 INFO message 793: margin reject(s) hidden
 2026-12-14T08:18:00+00:00 localhost python3[567987]: 2026-12-14 08:18:00,820 INFO item 900169343401: no in 0.5s; reject=["вм'ятина / погнутий корпус: «Scratches, scuffs, nicks and dents.    WebPage   Apple iPhone 14»", 'маржа $43 < $100 (із заміною батареї, бо батарея невідома; без заміни $73)']; warn=['є сліди використання (стан 4)', 'батарея невідома — заміну враховано']
 2026-12-14T08:18:00+00:00 localhost python3[567987]: 2026-12-14 08:18:00,821 INFO message 794: margin reject(s) hidden
+2026-12-14T08:33:47+00:00 localhost systemd[1]: Stopping ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot)...
+2026-12-14T08:33:47+00:00 localhost systemd[1]: ebay-relay.service: Deactivated successfully.
+2026-12-14T08:33:47+00:00 localhost systemd[1]: Stopped ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot).
+2026-12-14T08:33:47+00:00 localhost systemd[1]: ebay-relay.service: Consumed 8.026s CPU time.
+2026-12-14T08:33:47+00:00 localhost systemd[1]: Started ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot).
+2026-12-14T08:33:48+00:00 localhost python3[580302]: 2026-12-14 08:33:48,281 INFO started v2 as @EbayCleanRelayBot; source=-1005637041920 target=-1005618256584; ebay api=on; ai=on; prices=218; reject_mode=short
+2026-12-14T08:36:01+00:00 localhost systemd[1]: Stopping ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot)...
+2026-12-14T08:36:01+00:00 localhost systemd[1]: ebay-relay.service: Deactivated successfully.
+2026-12-14T08:36:01+00:00 localhost systemd[1]: Stopped ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot).
+2026-12-14T08:36:01+00:00 localhost systemd[1]: Started ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot).
+2026-12-14T08:36:01+00:00 localhost python3[580438]: 2026-12-14 08:36:01,810 INFO started v2 as @EbayCleanRelayBot; source=-1005637041920 target=-1005618256584; ebay api=on; ai=on; prices=218; reject_mode=short
+2026-12-14T08:48:11+00:00 localhost systemd[1]: Stopping ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot)...
+2026-12-14T08:48:11+00:00 localhost systemd[1]: ebay-relay.service: Deactivated successfully.
+2026-12-14T08:48:11+00:00 localhost systemd[1]: Stopped ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot).
+2026-12-14T08:48:12+00:00 localhost systemd[1]: Started ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot).
+2026-12-14T08:48:12+00:00 localhost python3[580795]: 2026-12-14 08:48:12,472 INFO started v2 as @EbayCleanRelayBot; source=-1005637041920 target=-1005618256584; ebay api=on; ai=on; prices=218; reject_mode=short
