@@ -1,14 +1,3 @@
-2026-12-12T14:21:06+00:00 localhost python3[514310]: 2026-12-12 14:21:06,452 INFO item 147726080275: no in 0.4s; reject=['вода / рідина: «sical damage, mishandling, or liquid/spill damage.  - If a return request is no»', "вм'ятина / погнутий корпус: «ed amount may be incurred for dents, scratches, chips, bent corne»", 'сколи / відсутня фарба на корпусі — потрібна заміна корпусу: «ncurred for dents, scratches, chips, bent corners etc.   - If the returned item»', 'маржа $73 < $100']; warn=['є сліди використання (стан 4)']
-2026-12-12T14:21:06+00:00 localhost python3[514310]: 2026-12-12 14:21:06,750 INFO relayed message 312 via sendMessage
-2026-12-12T14:23:14+00:00 localhost python3[514310]: 2026-12-12 14:23:14,601 INFO item 237244216701: AI defect in 8.1s (5 img): На екрані в одному й тому ж місці видна горизонтальна смуга на різних фото, схоже на пошкодження дис
-2026-12-12T14:23:14+00:00 localhost python3[514310]: 2026-12-12 14:23:14,602 INFO item 237244216701: no in 8.6s; reject=['маржа $115 < $130']; warn=['доставка по США не врахована']
-2026-12-12T14:23:14+00:00 localhost python3[514310]: 2026-12-12 14:23:14,899 INFO relayed message 313 via sendMessage
-2026-12-12T14:26:10+00:00 localhost python3[514310]: 2026-12-12 14:26:10,825 INFO item 407429123201: AI ok in 5.3s (10 img): Корпус і камери без видимих пошкоджень, виглядає як новий; але серійний номер та IMEI на коробці не
-2026-12-12T14:26:10+00:00 localhost python3[514310]: 2026-12-12 14:26:10,826 INFO item 407429123201: buy in 5.8s; reject=[]; warn=[]
-2026-12-12T14:26:11+00:00 localhost python3[514310]: 2026-12-12 14:26:11,134 INFO relayed message 314 via sendPhoto
-2026-12-12T14:27:08+00:00 localhost python3[514310]: 2026-12-12 14:27:08,944 INFO item 801035088240: AI ok in 2.9s (8 img): Дефектів на фото не видно; екран і рамка чисті, є лише легкі сліди використання, батарея 93%, Carrie
-2026-12-12T14:27:08+00:00 localhost python3[514310]: 2026-12-12 14:27:08,945 INFO item 801035088240: no in 3.3s; reject=['маржа $97 < $130']; warn=['є сліди використання (стан 4)']
-2026-12-12T14:27:09+00:00 localhost python3[514310]: 2026-12-12 14:27:09,238 INFO relayed message 315 via sendMessage
 2026-12-12T14:38:15+00:00 localhost python3[514310]: 2026-12-12 14:38:15,223 INFO item 860227683728: AI defect in 7.7s (6 img): Екран і скло на вигляд цілі, але на рамці збоку й біля порту зарядки помітні сколи покриття.
 2026-12-12T14:38:15+00:00 localhost python3[514310]: 2026-12-12 14:38:15,224 INFO item 860227683728: no in 8.1s; reject=['маржа $79 < $100 (із заміною батареї, бо батарея невідома; без заміни $110)']; warn=['є сліди використання (стан 4)', 'батарея невідома — заміну враховано', 'доставка по США не врахована']
 2026-12-12T14:38:15+00:00 localhost python3[514310]: 2026-12-12 14:38:15,511 INFO relayed message 316 via sendMessage
@@ -3362,3 +3351,9 @@
 2026-12-14T14:10:10+00:00 localhost python3[581108]: 2026-12-14 14:10:10,743 INFO message 822: margin / for-parts reject(s) hidden
 2026-12-14T14:13:02+00:00 localhost python3[581108]: 2026-12-14 14:13:02,401 INFO item 257898127575: no in 0.5s; reject=['неоригінальна / замінена деталь: «erything else in the listing is free!)\n After-market/generic box, USB cable - all that you»']; warn=['продавець просить читати опис', 'є сліди використання (стан 4)']
 2026-12-14T14:13:02+00:00 localhost python3[581108]: 2026-12-14 14:13:02,687 INFO relayed message 823 via sendMessage
+2026-12-14T14:30:10+00:00 localhost python3[581108]: 2026-12-14 14:30:10,631 INFO USD rate 45.55 (minfin)
+2026-12-14T14:30:11+00:00 localhost python3[581108]: 2026-12-14 14:30:11,074 INFO item 366881323720: no in 0.4s; reject=['тріщина / розбито: «well and secured with nothing broken upon arrival. Everything look»', 'маржа $77 < $130']; warn=['є сліди використання (стан 4)', 'заміна деталі (Apple?) — перевірити оригінальність']
+2026-12-14T14:30:11+00:00 localhost python3[581108]: 2026-12-14 14:30:11,075 INFO message 824: margin / for-parts reject(s) hidden
+2026-12-14T14:33:10+00:00 localhost python3[581108]: 2026-12-14 14:33:10,964 INFO item 880205559522: AI ok in 8.2s (16 img): На склі екрана зліва помітне скупчення подряпин; корпус зі слідами використання, чітких сколів фарби
+2026-12-14T14:33:10+00:00 localhost python3[581108]: 2026-12-14 14:33:10,964 INFO item 880205559522: no in 8.8s; reject=['маржа $84 < $130 (з заміною скла екрана)']; warn=['є сліди використання (стан 4)', 'доставка по США не врахована']
+2026-12-14T14:33:10+00:00 localhost python3[581108]: 2026-12-14 14:33:10,964 INFO message 825: margin / for-parts reject(s) hidden
