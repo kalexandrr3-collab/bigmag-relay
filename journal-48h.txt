@@ -1,13 +1,3 @@
-2026-12-12T14:38:15+00:00 localhost python3[514310]: 2026-12-12 14:38:15,223 INFO item 860227683728: AI defect in 7.7s (6 img): Екран і скло на вигляд цілі, але на рамці збоку й біля порту зарядки помітні сколи покриття.
-2026-12-12T14:38:15+00:00 localhost python3[514310]: 2026-12-12 14:38:15,224 INFO item 860227683728: no in 8.1s; reject=['маржа $79 < $100 (із заміною батареї, бо батарея невідома; без заміни $110)']; warn=['є сліди використання (стан 4)', 'батарея невідома — заміну враховано', 'доставка по США не врахована']
-2026-12-12T14:38:15+00:00 localhost python3[514310]: 2026-12-12 14:38:15,511 INFO relayed message 316 via sendMessage
-2026-12-12T14:39:13+00:00 localhost python3[514310]: 2026-12-12 14:39:13,752 INFO item 168922655335: AI ok in 6.8s (10 img): Тріщин немає; на рамці й блоці камер дрібні білі цятки (схоже на пил), чітких сколів фарби не видно.
-2026-12-12T14:39:13+00:00 localhost python3[514310]: 2026-12-12 14:39:13,753 INFO item 168922655335: no in 7.4s; reject=['маржа $99 < $130']; warn=['продавець просить читати опис', 'є сліди використання (стан 4)']
-2026-12-12T14:39:14+00:00 localhost python3[514310]: 2026-12-12 14:39:14,142 INFO relayed message 317 via sendMessage
-2026-12-12T14:45:08+00:00 localhost python3[514310]: 2026-12-12 14:45:08,576 INFO item 147726139007: no in 0.5s; reject=['маржа $39 < $100']; warn=['доставка по США не врахована']
-2026-12-12T14:45:08+00:00 localhost python3[514310]: 2026-12-12 14:45:08,899 INFO relayed message 318 via sendMessage
-2026-12-12T14:48:06+00:00 localhost python3[514310]: 2026-12-12 14:48:06,278 INFO item 237244248514: no in 0.4s; reject=['неоригінальна / замінена деталь: «in photos).\n• Cosmetic Condition: Clean back glass, camera one LENSE replaced, and stainle»', 'маржа $60 < $100']; warn=['є сліди використання (стан 4)']
-2026-12-12T14:48:06+00:00 localhost python3[514310]: 2026-12-12 14:48:06,563 INFO relayed message 319 via sendMessage
 2026-12-12T15:02:09+00:00 localhost python3[514310]: 2026-12-12 15:02:09,149 INFO USD rate 45.45 (minfin)
 2026-12-12T15:02:09+00:00 localhost python3[514310]: 2026-12-12 15:02:09,563 INFO item 820471630965: no in 0.4s; reject=['дефект екрана: «accidentally damaged it, the screen already had a defect. There were very fine horizon»', 'дефект екрана: «ere were very fine horizontal lines across the entire display. One more thing. I’ve disclo»', 'дефект екрана: «isplay. Before I accidentally damaged it, the screen already had a defect. There w»', 'вода / рідина: «c board works, whether it has liquid damage, or any other dumb questions»', "вм'ятина / погнутий корпус: «e cycles. There are two minor dings. Overall, it’s in nearly new»", 'блокування / MDM / iCloud: «on’t ask me whether it has an MDM lock or Activation Lock, whet»']; warn=['розбіжність з пошуком: SSD', 'моделі немає в прайсі — маржу не пораховано']
 2026-12-12T15:02:09+00:00 localhost python3[514310]: 2026-12-12 15:02:09,864 INFO relayed message 320 via sendMessage
@@ -3357,3 +3347,20 @@
 2026-12-14T14:33:10+00:00 localhost python3[581108]: 2026-12-14 14:33:10,964 INFO item 880205559522: AI ok in 8.2s (16 img): На склі екрана зліва помітне скупчення подряпин; корпус зі слідами використання, чітких сколів фарби
 2026-12-14T14:33:10+00:00 localhost python3[581108]: 2026-12-14 14:33:10,964 INFO item 880205559522: no in 8.8s; reject=['маржа $84 < $130 (з заміною скла екрана)']; warn=['є сліди використання (стан 4)', 'доставка по США не врахована']
 2026-12-14T14:33:10+00:00 localhost python3[581108]: 2026-12-14 14:33:10,964 INFO message 825: margin / for-parts reject(s) hidden
+2026-12-14T14:37:04+00:00 localhost python3[581108]: 2026-12-14 14:37:04,772 INFO item 267872405179: AI defect in 2.4s (8 img): Продавець і фото підтверджують тріщину в нижній рамці під екраном, що потребує заміни деталі; решта
+2026-12-14T14:37:04+00:00 localhost python3[581108]: 2026-12-14 14:37:04,772 INFO item 267872405179: no in 3.0s; reject=['маржа $46 < $70']; warn=['батарея не вказана', 'доставка по США не врахована']
+2026-12-14T14:37:04+00:00 localhost python3[581108]: 2026-12-14 14:37:04,773 INFO message 826: margin / for-parts reject(s) hidden
+2026-12-14T14:40:03+00:00 localhost python3[581108]: 2026-12-14 14:40:03,081 INFO item 267872408745: no in 0.7s; reject=['маржа $13 < $70']; warn=['є сліди використання (стан 4)', 'доставка по США не врахована']
+2026-12-14T14:40:03+00:00 localhost python3[581108]: 2026-12-14 14:40:03,081 INFO message 827: margin / for-parts reject(s) hidden
+2026-12-14T14:42:08+00:00 localhost python3[581108]: 2026-12-14 14:42:08,620 INFO item 267872409769: AI ok in 3.0s (11 img): MacBook Air M1 8/512 відповідає специфікації; корпус чистий, батарея 94%, Activation Lock вимкнено,
+2026-12-14T14:42:08+00:00 localhost python3[581108]: 2026-12-14 14:42:08,621 INFO item 267872409769: buy in 3.6s; reject=[]; warn=['доставка по США не врахована']
+2026-12-14T14:42:09+00:00 localhost python3[581108]: 2026-12-14 14:42:09,071 INFO relayed message 828 via sendPhoto
+2026-12-14T14:44:02+00:00 localhost python3[581108]: 2026-12-14 14:44:02,619 INFO item 327508029883: no in 0.5s; reject=["вм'ятина / погнутий корпус: «ching  The frame has wear and dings (SEE PHOTOS)  **IF YOU HAVE A»", 'маржа $84 < $110']; warn=['є сліди використання (стан 4)']
+2026-12-14T14:44:02+00:00 localhost python3[581108]: 2026-12-14 14:44:02,621 INFO message 829: margin / for-parts reject(s) hidden
+2026-12-14T14:48:02+00:00 localhost python3[581108]: 2026-12-14 14:48:02,702 INFO item 168926855999: no in 0.5s; reject=['сколи / відсутня фарба на корпусі — потрібна заміна корпусу: «es are clean. There are light paint chips and scuffs on the top frame e»', 'маржа $75 < $110']; warn=['є сліди використання (стан 4)', 'доставка по США не врахована']
+2026-12-14T14:48:02+00:00 localhost python3[581108]: 2026-12-14 14:48:02,702 INFO message 830: margin / for-parts reject(s) hidden
+2026-12-14T14:48:10+00:00 localhost python3[581108]: 2026-12-14 14:48:10,634 INFO item 900170093428: AI ok in 6.3s (11 img): Це iPhone 13 128GB без оператора. На торцях і кутах видно легкі потертості, але чітких сколів фарби
+2026-12-14T14:48:10+00:00 localhost python3[581108]: 2026-12-14 14:48:10,634 INFO item 900170093428: no in 7.0s; reject=['маржа $87 < $100 (із заміною батареї, бо батарея невідома; без заміни $111)']; warn=['батарея невідома — заміну враховано', 'доставка по США не врахована']
+2026-12-14T14:48:10+00:00 localhost python3[581108]: 2026-12-14 14:48:10,635 INFO message 831: margin / for-parts reject(s) hidden
+2026-12-14T14:49:02+00:00 localhost python3[581108]: 2026-12-14 14:49:02,581 INFO item 880205575388: no in 0.5s; reject=['маржа $95 < $100']; warn=['доставка по США не врахована']
+2026-12-14T14:49:02+00:00 localhost python3[581108]: 2026-12-14 14:49:02,582 INFO message 832: margin / for-parts reject(s) hidden
