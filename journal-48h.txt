@@ -1,6 +1,3 @@
-2026-12-12T15:02:09+00:00 localhost python3[514310]: 2026-12-12 15:02:09,149 INFO USD rate 45.45 (minfin)
-2026-12-12T15:02:09+00:00 localhost python3[514310]: 2026-12-12 15:02:09,563 INFO item 820471630965: no in 0.4s; reject=['дефект екрана: «accidentally damaged it, the screen already had a defect. There were very fine horizon»', 'дефект екрана: «ere were very fine horizontal lines across the entire display. One more thing. I’ve disclo»', 'дефект екрана: «isplay. Before I accidentally damaged it, the screen already had a defect. There w»', 'вода / рідина: «c board works, whether it has liquid damage, or any other dumb questions»', "вм'ятина / погнутий корпус: «e cycles. There are two minor dings. Overall, it’s in nearly new»", 'блокування / MDM / iCloud: «on’t ask me whether it has an MDM lock or Activation Lock, whet»']; warn=['розбіжність з пошуком: SSD', 'моделі немає в прайсі — маржу не пораховано']
-2026-12-12T15:02:09+00:00 localhost python3[514310]: 2026-12-12 15:02:09,864 INFO relayed message 320 via sendMessage
 2026-12-12T15:07:06+00:00 localhost python3[514310]: 2026-12-12 15:07:06,372 INFO item 237244277622: no in 0.4s; reject=['неоригінальна / замінена деталь: «Important Parts & Service Disclosures\n• Display Replacement: The screen has been replaced »']; warn=[]
 2026-12-12T15:07:06+00:00 localhost python3[514310]: 2026-12-12 15:07:06,693 INFO relayed message 321 via sendMessage
 2026-12-12T15:07:11+00:00 localhost python3[514310]: 2026-12-12 15:07:11,108 INFO item 237244277045: AI ok in 2.6s (7 img): Екран і корпус без помітних тріщин чи сколів фарби; батарея 80%, оператор не прив'язаний, специфікац
@@ -3364,3 +3361,6 @@
 2026-12-14T14:48:10+00:00 localhost python3[581108]: 2026-12-14 14:48:10,635 INFO message 831: margin / for-parts reject(s) hidden
 2026-12-14T14:49:02+00:00 localhost python3[581108]: 2026-12-14 14:49:02,581 INFO item 880205575388: no in 0.5s; reject=['маржа $95 < $100']; warn=['доставка по США не врахована']
 2026-12-14T14:49:02+00:00 localhost python3[581108]: 2026-12-14 14:49:02,582 INFO message 832: margin / for-parts reject(s) hidden
+2026-12-14T15:04:12+00:00 localhost python3[581108]: 2026-12-14 15:04:12,394 INFO item 168926887662: AI defect in 6.9s (10 img): На фото торців видно сколи покриття рамки, які продавець називає дрібними вадами; екран чистий, бата
+2026-12-14T15:04:12+00:00 localhost python3[581108]: 2026-12-14 15:04:12,395 INFO item 168926887662: no in 7.3s; reject=['AI: Сколи покриття з оголеним металом на рамці біля нижнього кута; Дрібні світлі сколи на боковій рамці біля кнопки']; warn=['є сліди використання (стан 4)']
+2026-12-14T15:04:12+00:00 localhost python3[581108]: 2026-12-14 15:04:12,727 INFO relayed message 833 via sendMessage
