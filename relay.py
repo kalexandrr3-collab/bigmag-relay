@@ -1109,7 +1109,7 @@ class AI:
             text = MINT_NOTE + "\n\n" + text
         content = [{"type": "image", "source": {"type": "url", "url": u}} for u in urls]
         content.append({"type": "text", "text": text})
-        body = {"model": self.pick_model(), "max_tokens": 1000, "system": AI_SYSTEM,
+        body = {"model": self.pick_model(), "max_tokens": 2000, "system": AI_SYSTEM,
                 "messages": [{"role": "user", "content": content}]}
         try:
             resp = self._req(self.URL, body)
