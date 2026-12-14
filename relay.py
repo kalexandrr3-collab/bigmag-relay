@@ -989,6 +989,8 @@ AI_SYSTEM = """Ти перевіряєш оголошення eBay з вжива
 "unknown_part":true/false,"locked":true/false,"grade":4 або 5 або null,
 "screen_scratches":"none|light|heavy" — подряпини на склі ЕКРАНА: heavy = багато подряпин або хоча б одна глибока, помітна на фото; light = поодинокі дрібні; none = не видно (для Mint — null),"note":"1 речення українською, до 20 слів",
 "unlocked":true якщо з назви/опису/скріншота (напр. «Carrier Lock: No SIM restrictions») видно, що iPhone без прив'язки до оператора, false якщо видно прив'язку, null якщо не видно (для MacBook null),
+"photo_model":"яку модель видно на ФОТО (напр. «iPhone 15» / «iPhone 15 Pro» / «MacBook Air M2»), за зовнішніми ознаками: кількість камер, форма блоку камер, Dynamic Island / виріз, кнопки, кольори, корпус; або зі скріншота About; null якщо не видно",
+"model_match":false ЛИШЕ якщо на фото явно ІНША модель, ніж в очікуваній специфікації (напр. очікується 15 Pro з 3 камерами, а на фото 2 камери = iPhone 15); true якщо збігається; null якщо не можна визначити,
 "spec_ok":true якщо пристрій відповідає очікуваній специфікації (модель, пам'ять, RAM/процесор — з опису чи скріншотів About), false якщо видно іншу, null якщо не видно,
 "parts_genuine":true якщо на скріншоті Parts and Service History усі деталі Genuine Apple Part, false якщо Unknown Part, null якщо такого скріншота немає}
 grade — ТІЛЬКИ за станом КОРПУСУ (рамка, задня кришка, кути, кришка ноутбука), екран НЕ враховуй: 5 — корпус як новий, без помітних подряпин і потертостей; 4 — на корпусі є помітні сліди використання; null — якщо косметику не оцінював (Mint) або фото не дозволяють.
@@ -1111,12 +1113,15 @@ def apply_ai(ev, res, item, alias, prices, rate):
         except (TypeError, ValueError):
             pass
     defects = [d for d in (res.get("defects") or []) if d]
+    if res.get("model_match") is False:  # owner, 14.12: the photos must show the model from the listing
+        defects.append(f"на фото інша модель: {res.get('photo_model') or '?'}")
     if res.get("unknown_part"):
         defects.append("неоригінальна деталь / Unknown Part на фото")
     if res.get("locked"):
         defects.append("блокування iCloud/MDM на фото")
     line = "AI: "
-    hard = res.get("verdict") == "defect" or res.get("unknown_part") or res.get("locked")
+    hard = res.get("verdict") == "defect" or res.get("unknown_part") or res.get("locked") \
+        or res.get("model_match") is False
     if hard:
         ev["reject"] = ev["reject"] + ["AI: " + "; ".join(defects or [res.get("note") or "дефект"])[:200]]
         ev["verdict"] = "no"

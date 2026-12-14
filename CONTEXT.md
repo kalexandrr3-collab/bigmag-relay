@@ -68,6 +68,8 @@ functional faults (keyboard, trackpad, ports…).
 - Seller says "mint" / "like new" (not negated, and no fair / poor / chips / "see photos for housing") →
   the AI does not judge cosmetics on the photos (only screenshots and screen cracks).
 - AI resolves open questions: unlocked / spec_ok / parts_genuine / AS-IS / "read description".
+- AI checks that the photos show the listed model (camera count, camera block, notch / Dynamic Island,
+  buttons, colours, About screenshot). Clearly another model (`model_match: false`) → ❌.
 
 ### Not in scope now
 - iPad: not used (owner decision).
