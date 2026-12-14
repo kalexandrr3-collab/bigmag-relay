@@ -547,6 +547,27 @@ def iphone_gen(model):
     return int(m.group(1)) if m else None
 
 
+IPHONE_VARIANT_RANK = {"e": 0, "mini": 1, "": 2, "plus": 3, "air": 3.5, "pro": 4, "pro max": 5}
+
+
+def iphone_compare(a, b):
+    """>0 if model a is better than b, <0 if worse, 0 if equal or unknown (e.g. '15' vs '15 pro' → -1)."""
+    def key(m):
+        if not m:
+            return None
+        if m.startswith("air"):
+            return (17, IPHONE_VARIANT_RANK["air"])
+        g = re.match(r"(\d+)(e)?\s*(.*)", m)
+        if not g:
+            return None
+        var = "e" if g.group(2) else g.group(3).strip()
+        return (int(g.group(1)), IPHONE_VARIANT_RANK.get(var, 2))
+    ka, kb = key(a), key(b)
+    if not ka or not kb or ka == kb:
+        return 0
+    return 1 if ka > kb else -1
+
+
 def iphone_threshold(model):
     g = iphone_gen(model)
     if g is None:
@@ -825,6 +846,8 @@ def render(ev):
         lines.append(f["battery_note"])
     if f.get("glass_note"):
         lines.append(f["glass_note"])
+    if f.get("model_note"):
+        lines.append(f["model_note"])
     if ev["reject"]:
         lines.append("Причина: " + "; ".join(ev["reject"]))
     batt = []
@@ -1113,15 +1136,12 @@ def apply_ai(ev, res, item, alias, prices, rate):
         except (TypeError, ValueError):
             pass
     defects = [d for d in (res.get("defects") or []) if d]
-    if res.get("model_match") is False:  # owner, 14.12: the photos must show the model from the listing
-        defects.append(f"на фото інша модель: {res.get('photo_model') or '?'}")
     if res.get("unknown_part"):
         defects.append("неоригінальна деталь / Unknown Part на фото")
     if res.get("locked"):
         defects.append("блокування iCloud/MDM на фото")
     line = "AI: "
-    hard = res.get("verdict") == "defect" or res.get("unknown_part") or res.get("locked") \
-        or res.get("model_match") is False
+    hard = res.get("verdict") == "defect" or res.get("unknown_part") or res.get("locked")
     if hard:
         ev["reject"] = ev["reject"] + ["AI: " + "; ".join(defects or [res.get("note") or "дефект"])[:200]]
         ev["verdict"] = "no"
@@ -1155,6 +1175,19 @@ def apply_ai(ev, res, item, alias, prices, rate):
             if need and use < need:
                 ev["reject"] = ev["reject"] + [f"маржа ${int(use)} < ${need} (з заміною скла екрана)"]
                 ev["verdict"] = "no"
+    # owner, 14.12: another model on the photos is not a reject. Better model → note only;
+    # worse / unclear model → ⚠️ ПЕРЕВІРИТИ (only matters if the lot passes the margin, else it stays ❌/hidden)
+    if not hard and res.get("model_match") is False:
+        seen = res.get("photo_model") or "?"
+        listed = iphone_model(alias) or iphone_model((item or {}).get("title", ""))
+        cmp = iphone_compare(iphone_model(seen), listed)
+        if cmp > 0:
+            ev["facts"]["model_note"] = f"на фото краща модель: {seen}"
+        else:
+            ev["facts"]["model_note"] = f"на фото {'гірша' if cmp < 0 else 'інша'} модель: {seen}"
+            ev["warn"] = ev["warn"] + [f"на фото {'гірша' if cmp < 0 else 'інша'} модель ({seen}) — перевірити"]
+            if ev["verdict"] == "buy":
+                ev["verdict"] = "check"
     # grade from the photos: margin passes only in grade 5 and the AI sees a clean grade-5 device
     if not hard and res.get("verdict") == "ok" and res.get("grade") == 5 and ev["facts"].get("grade") == 4 \
             and ev["facts"].get("margin"):
