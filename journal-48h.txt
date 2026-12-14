@@ -3332,3 +3332,13 @@
 2026-12-14T12:39:02+00:00 localhost python3[581108]: 2026-12-14 12:39:02,802 INFO item 138007563452: AI ok in 1.6s (1 img): На фото лише закрита кришка Space Gray без видимих сколів чи вм'ятин; екран і торці не показані.
 2026-12-14T12:39:02+00:00 localhost python3[581108]: 2026-12-14 12:39:02,802 INFO item 138007563452: buy in 2.0s; reject=[]; warn=['батарея не вказана']
 2026-12-14T12:39:03+00:00 localhost python3[581108]: 2026-12-14 12:39:03,101 INFO relayed message 806 via sendPhoto
+2026-12-14T13:04:03+00:00 localhost python3[581108]: 2026-12-14 13:04:03,785 INFO item 257898061852: no in 0.7s; reject=['неоригінальна / замінена деталь: «erything else in the listing is free!)\n After-market/generic box, USB cable - all that you»']; warn=[]
+2026-12-14T13:04:04+00:00 localhost python3[581108]: 2026-12-14 13:04:04,113 INFO relayed message 807 via sendMessage
+2026-12-14T13:08:01+00:00 localhost python3[581108]: 2026-12-14 13:08:01,615 INFO item 377731744917: no in 0.5s; reject=['тріщина / розбито: «ed   Phone only  Front screen cracked   Review the photos   I ship»', 'маржа $87 < $100 (із заміною батареї, бо батарея невідома; без заміни $117)']; warn=['продається AS-IS', 'батарея невідома — заміну враховано']
+2026-12-14T13:08:01+00:00 localhost python3[581108]: 2026-12-14 13:08:01,615 INFO message 808: margin / for-parts reject(s) hidden
+2026-12-14T13:14:11+00:00 localhost python3[581108]: 2026-12-14 13:14:11,242 INFO item 377731750811: AI ok in 9.5s (16 img): Екран має багато подряпин і потертостей у правій частині, а корпус і задня панель чисті. Тріщин чи с
+2026-12-14T13:14:11+00:00 localhost python3[581108]: 2026-12-14 13:14:11,244 INFO item 377731750811: no in 10.1s; reject=['маржа $101 < $110 (із заміною батареї, бо батарея невідома; без заміни $137)']; warn=['продається AS-IS', 'батарея невідома — заміну враховано']
+2026-12-14T13:14:11+00:00 localhost python3[581108]: 2026-12-14 13:14:11,244 INFO message 809: margin / for-parts reject(s) hidden
+2026-12-14T13:17:11+00:00 localhost python3[581108]: 2026-12-14 13:17:11,093 INFO item 377731778685: AI defect in 9.1s (16 img): На екрані видно численні подряпини та потертості, корпус із легкими слідами використання, АКБ 83%, i
+2026-12-14T13:17:11+00:00 localhost python3[581108]: 2026-12-14 13:17:11,094 INFO item 377731778685: no in 9.8s; reject=['маржа $67 < $110 (із заміною батареї, бо батарея невідома; без заміни $102)']; warn=['продається AS-IS', 'батарея невідома — заміну враховано']
+2026-12-14T13:17:11+00:00 localhost python3[581108]: 2026-12-14 13:17:11,094 INFO message 810: margin / for-parts reject(s) hidden
