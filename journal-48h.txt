@@ -1,13 +1,3 @@
-2026-12-12T23:45:09+00:00 localhost python3[523200]: 2026-12-12 23:45:09,518 INFO item 138003903292: no in 0.4s; reject=['тріщина / розбито: «tic damage. The back glass is cracked/damaged, see photos. The beze»', "вм'ятина / погнутий корпус: «e scuffs, scratches, wear and dings along the corner, see photos.»"]; warn=['є сліди використання (стан 4)']
-2026-12-12T23:45:09+00:00 localhost python3[523200]: 2026-12-12 23:45:09,803 INFO relayed message 436 via sendMessage
-2026-12-12T23:46:15+00:00 localhost python3[523200]: 2026-12-12 23:46:15,433 INFO item 138003903444: AI defect in 3.0s (8 img): Рамка по периметру має множинні сколи фарби з оголеним металом, потрібна заміна корпусу; також видно
-2026-12-12T23:46:15+00:00 localhost python3[523200]: 2026-12-12 23:46:15,434 INFO item 138003903444: no in 3.4s; reject=['маржа $34 < $100 (із заміною батареї, бо батарея невідома; без заміни $62)']; warn=['опис шаблонний — стан не описано', 'батарея невідома — заміну враховано', 'доставка по США не врахована']
-2026-12-12T23:46:15+00:00 localhost python3[523200]: 2026-12-12 23:46:15,750 INFO relayed message 437 via sendMessage
-2026-12-12T23:48:13+00:00 localhost python3[523200]: 2026-12-12 23:48:13,479 INFO item 307332418520: AI ok in 3.8s (5 img): Екран чистий, сколів фарби на рамці не видно; на блоку камер є дрібні сліди використання, батарея 92
-2026-12-12T23:48:13+00:00 localhost python3[523200]: 2026-12-12 23:48:13,479 INFO item 307332418520: no in 4.2s; reject=['маржа $82 < $130']; warn=['є сліди використання (стан 4)']
-2026-12-12T23:48:13+00:00 localhost python3[523200]: 2026-12-12 23:48:13,757 INFO relayed message 438 via sendMessage
-2026-12-12T23:48:14+00:00 localhost python3[523200]: 2026-12-12 23:48:14,384 INFO item 307332418588: no in 0.4s; reject=['неоригінальна / замінена деталь: «eryday use. Battery health 69% with iOS Important Battery Message (battery has degraded an»', 'маржа $46 < $100']; warn=['є сліди використання (стан 4)']
-2026-12-12T23:48:14+00:00 localhost python3[523200]: 2026-12-12 23:48:14,674 INFO relayed message 439 via sendMessage
 2026-12-13T00:09:16+00:00 localhost python3[523200]: 2026-12-13 00:09:16,079 INFO item 880201550379: AI defect in 6.2s (5 img): Скло камер пошкоджене, на рамці є сколи. Також колір Deep Purple, а в назві вказано Silver.
 2026-12-13T00:09:16+00:00 localhost python3[523200]: 2026-12-13 00:09:16,079 INFO item 880201550379: no in 6.8s; reject=['маржа $65 < $100 (із заміною батареї, бо батарея невідома; без заміни $96)']; warn=['є сліди використання (стан 4)', 'батарея невідома — заміну враховано']
 2026-12-13T00:09:16+00:00 localhost python3[523200]: 2026-12-13 00:09:16,360 INFO relayed message 440 via sendMessage
@@ -2906,3 +2896,5 @@
 2026-12-14T23:24:17+00:00 localhost python3[581108]: 2026-12-14 23:24:17,684 INFO relayed message 1048 via sendPhoto
 2026-12-14T23:25:12+00:00 localhost python3[581108]: 2026-12-14 23:25:12,643 INFO item 237248712256: no in 2.7s; reject=["вм'ятина / погнутий корпус: «n fair condition with scuffs, dents, scratches, and general wear,»", 'маржа $45 < $100']; warn=['є сліди використання (стан 4)']
 2026-12-14T23:25:12+00:00 localhost python3[581108]: 2026-12-14 23:25:12,643 INFO message 1049: margin / for-parts reject(s) hidden
+2026-12-14T23:41:10+00:00 localhost python3[581108]: 2026-12-14 23:41:10,744 INFO item 940169732018: no in 0.6s; reject=['неоригінальна / замінена деталь: «condition, just got a newer model. Has aftermarket privacy screen attached, which could be»', 'маржа $29 < $110 (із заміною батареї, бо батарея невідома; без заміни $64)']; warn=['є сліди використання (стан 4)', 'батарея невідома — заміну враховано']
+2026-12-14T23:41:10+00:00 localhost python3[581108]: 2026-12-14 23:41:10,744 INFO message 1050: margin / for-parts reject(s) hidden
