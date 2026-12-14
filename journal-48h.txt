@@ -1,21 +1,3 @@
-2026-12-12T17:07:15+00:00 localhost python3[514310]: 2026-12-12 17:07:15,059 INFO item 377727299567: AI ok in 7.0s (7 img): Екран, задня панель і рамка без помітних дефектів; iPhone 15 Pro 512GB, Carrier Lock: No SIM restric
-2026-12-12T17:07:15+00:00 localhost python3[514310]: 2026-12-12 17:07:15,059 INFO item 377727299567: buy in 7.4s; reject=[]; warn=['батарея невідома — заміну враховано', 'доставка по США не врахована']
-2026-12-12T17:07:15+00:00 localhost python3[514310]: 2026-12-12 17:07:15,430 INFO relayed message 343 via sendPhoto
-2026-12-12T17:08:07+00:00 localhost python3[514310]: 2026-12-12 17:08:07,720 INFO item 147726315154: no in 0.5s; reject=['маржа $25 < $70']; warn=['є сліди використання (стан 4)', 'батарея не вказана']
-2026-12-12T17:08:08+00:00 localhost python3[514310]: 2026-12-12 17:08:08,141 INFO relayed message 344 via sendMessage
-2026-12-12T17:13:09+00:00 localhost python3[514310]: 2026-12-12 17:13:09,660 INFO USD rate 45.45 (minfin)
-2026-12-12T17:13:10+00:00 localhost python3[514310]: 2026-12-12 17:13:10,210 INFO item 227659047777: no in 0.5s; reject=['неоригінальна / замінена деталь: «ASE READ AND SEE IMAGES FOR DAMAGE.\nThe screen has been replaced with an aftermarket. Ever»', 'маржа $71 < $110 (із заміною батареї, бо батарея невідома; без заміни $106)']; warn=['продавець просить читати опис', 'батарея невідома — заміну враховано']
-2026-12-12T17:13:10+00:00 localhost python3[514310]: 2026-12-12 17:13:10,569 INFO relayed message 345 via sendMessage
-2026-12-12T17:14:07+00:00 localhost python3[514310]: 2026-12-12 17:14:07,996 INFO item 198864032856: no in 0.6s; reject=['маржа $93 < $100']; warn=['доставка по США не врахована']
-2026-12-12T17:14:08+00:00 localhost python3[514310]: 2026-12-12 17:14:08,401 INFO relayed message 346 via sendMessage
-2026-12-12T17:15:16+00:00 localhost python3[514310]: 2026-12-12 17:15:16,148 INFO item 940164244083: AI ok in 7.8s (3 img): Дефектів не видно, але на скріншоті About модель iPhone 13 Pro (MLU03LL/A), а не заявлена Pro Max.
-2026-12-12T17:15:16+00:00 localhost python3[514310]: 2026-12-12 17:15:16,149 INFO item 940164244083: no in 8.2s; reject=['AI: специфікація не збігається з пошуком']; warn=['батарея невідома — заміну враховано']
-2026-12-12T17:15:16+00:00 localhost python3[514310]: 2026-12-12 17:15:16,567 INFO relayed message 347 via sendMessage
-2026-12-12T17:16:08+00:00 localhost python3[514310]: 2026-12-12 17:16:08,007 INFO item 860227989630: no in 0.4s; reject=['неоригінальна / замінена деталь: «capacity and displays Apple\'s standard "Important Battery Message" (Service) in Settings, »']; warn=['продавець просить читати опис', 'є сліди використання (стан 4)', 'доставка по США не врахована']
-2026-12-12T17:16:08+00:00 localhost python3[514310]: 2026-12-12 17:16:08,419 INFO relayed message 348 via sendMessage
-2026-12-12T17:19:12+00:00 localhost python3[514310]: 2026-12-12 17:19:12,206 INFO item 880200792260: AI ok in 4.2s (9 img): Екран і скло без тріщин; на титановій рамці зверху й знизу помітні потертості та подряпини, але скол
-2026-12-12T17:19:12+00:00 localhost python3[514310]: 2026-12-12 17:19:12,206 INFO item 880200792260: no in 4.7s; reject=['маржа $85 < $110']; warn=['є сліди використання (стан 4)']
-2026-12-12T17:19:12+00:00 localhost python3[514310]: 2026-12-12 17:19:12,652 INFO relayed message 349 via sendMessage
 2026-12-12T17:26:19+00:00 localhost python3[514310]: 2026-12-12 17:26:19,234 INFO item 327505132311: AI defect in 8.8s (9 img): На бічних гранях видно густі світлі сколи покриття рамки, а на задньому склі є подряпини.
 2026-12-12T17:26:19+00:00 localhost python3[514310]: 2026-12-12 17:26:19,235 INFO item 327505132311: no in 9.3s; reject=['маржа $49 < $100 (із заміною батареї, бо батарея невідома; без заміни $73)']; warn=['батарея невідома — заміну враховано']
 2026-12-12T17:26:21+00:00 localhost python3[514310]: 2026-12-12 17:26:21,189 WARNING sendMessage: network error: [Errno 104] Connection reset by peer - retry in 1s
@@ -3405,3 +3387,15 @@
 2026-12-14T17:02:09+00:00 localhost python3[581108]: 2026-12-14 17:02:09,523 INFO item 960312061690: AI ok in 5.6s (11 img): Чітких сколів чи тріщин немає; на рамці й навколо камер дрібний пил і легкі сліди використання, бата
 2026-12-14T17:02:09+00:00 localhost python3[581108]: 2026-12-14 17:02:09,525 INFO item 960312061690: no in 6.1s; reject=['маржа $84 < $100']; warn=['доставка по США не врахована']
 2026-12-14T17:02:09+00:00 localhost python3[581108]: 2026-12-14 17:02:09,525 INFO message 875: margin / for-parts reject(s) hidden
+2026-12-14T17:07:04+00:00 localhost python3[581108]: 2026-12-14 17:07:04,382 INFO item 940169045244: no in 0.5s; reject=['маржа $51 < $100']; warn=[]
+2026-12-14T17:07:04+00:00 localhost python3[581108]: 2026-12-14 17:07:04,384 INFO message 876: margin / for-parts reject(s) hidden
+2026-12-14T17:11:07+00:00 localhost python3[581108]: 2026-12-14 17:11:07,560 INFO item 336942289958: no in 0.5s; reject=['не працює / на запчастини: «IN ORDER FOR IT TO WORK SO IT DOES NOT WORK ON NORMAL OUTPUT AND THE SMAL»', 'тріщина / розбито: «IS ITEMS DOES HAVE BACK GLASS CRACKS, AND THE BATTERY DRAINS FASTE»']; warn=['батарея невідома — заміну враховано', 'доставка по США не врахована']
+2026-12-14T17:11:07+00:00 localhost python3[581108]: 2026-12-14 17:11:07,560 INFO message 877: margin / for-parts reject(s) hidden
+2026-12-14T17:13:12+00:00 localhost python3[581108]: 2026-12-14 17:13:12,473 INFO item 407433377548: AI defect in 7.6s (8 img): На фото торця знизу помітні задири та вибитий метал навколо решіток динаміків, потрібна заміна корпу
+2026-12-14T17:13:12+00:00 localhost python3[581108]: 2026-12-14 17:13:12,474 INFO item 407433377548: no in 8.2s; reject=['маржа $103 < $130']; warn=['є сліди використання (стан 4)']
+2026-12-14T17:13:12+00:00 localhost python3[581108]: 2026-12-14 17:13:12,474 INFO message 878: margin / for-parts reject(s) hidden
+2026-12-14T17:17:05+00:00 localhost python3[581108]: 2026-12-14 17:17:05,430 INFO item 257898309926: no in 0.7s; reject=["вм'ятина / погнутий корпус: «bezel shows one tiny cosmetic dent and some pitting No cracks! C»", 'неоригінальна / замінена деталь: «erything else in the listing is free!)\n After-market/generic box, USB cable - all that you»', 'батарея 86% < 87%, заміна для цієї моделі не робиться']; warn=['продавець просить читати опис', 'є сліди використання (стан 4)']
+2026-12-14T17:17:05+00:00 localhost python3[581108]: 2026-12-14 17:17:05,820 INFO relayed message 879 via sendMessage
+2026-12-14T17:18:07+00:00 localhost python3[581108]: 2026-12-14 17:18:07,314 INFO item 801042445644: AI ok in 2.7s (5 img): Корпус і екран без помітних дефектів на фото; About підтверджує MacBook Air 13 M3 8GB, обсяг SSD не
+2026-12-14T17:18:07+00:00 localhost python3[581108]: 2026-12-14 17:18:07,315 INFO item 801042445644: check in 3.1s; reject=[]; warn=['батарея не вказана', 'RAM не вказано в характеристиках — взято з пошуку', 'доставка по США не врахована']
+2026-12-14T17:18:07+00:00 localhost python3[581108]: 2026-12-14 17:18:07,736 INFO relayed message 880 via sendPhoto
