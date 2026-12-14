@@ -1,10 +1,3 @@
-2026-12-12T05:49:18+00:00 localhost python3[502227]: 2026-12-12 05:49:18,103 INFO USD rate 45.45 (minfin)
-2026-12-12T05:49:24+00:00 localhost python3[502227]: 2026-12-12 05:49:24,098 INFO item 366876488742: AI ok in 5.6s (8 img): Екран без тріщин, на рамці лише легкі потертості без явних сколів фарби; телефон скинутий, Activatio
-2026-12-12T05:49:24+00:00 localhost python3[502227]: 2026-12-12 05:49:24,098 INFO item 366876488742: no in 6.0s; reject=['маржа $74 < $110']; warn=['опис шаблонний — стан не описано', 'батарея невідома — заміну враховано', 'доставка по США не врахована']
-2026-12-12T05:49:24+00:00 localhost python3[502227]: 2026-12-12 05:49:24,420 INFO relayed message 272 via sendMessage
-2026-12-12T05:50:22+00:00 localhost python3[502227]: 2026-12-12 05:50:22,226 INFO item 407428325653: AI ok in 5.0s (3 img): Екран і корпус без тріщин та сколів, модель і пам'ять збігаються; батарея 85% за описом продавця.
-2026-12-12T05:50:22+00:00 localhost python3[502227]: 2026-12-12 05:50:22,226 INFO item 407428325653: buy in 5.5s; reject=[]; warn=['є сліди використання (стан 4)']
-2026-12-12T05:50:23+00:00 localhost python3[502227]: 2026-12-12 05:50:23,713 INFO relayed message 273 via sendPhoto
 2026-12-12T06:31:04+00:00 localhost python3[502227]: 2026-12-12 06:31:04,537 INFO item 287794638065: no in 0.5s; reject=['неоригінальна / замінена деталь: «% and everything works as intended. The display was replaced with an aftermarket OLED disp»', 'маржа $74 < $110']; warn=[]
 2026-12-12T06:31:04+00:00 localhost python3[502227]: 2026-12-12 06:31:04,818 INFO relayed message 274 via sendMessage
 2026-12-12T06:57:05+00:00 localhost python3[502227]: 2026-12-12 06:57:05,080 INFO USD rate 45.45 (minfin)
