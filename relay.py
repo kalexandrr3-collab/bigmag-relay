@@ -258,12 +258,29 @@ def find_hard(text):
     return found
 
 
+SCREEN_CTX_RE = re.compile(r"\b(screen|display|glass|lcd|front)\b", re.IGNORECASE)
+BODY_CTX_RE = re.compile(r"\b(body|frame|housing|case|casing|back|corners?|edges?|sides?|rails?|lid|bottom|chassis|"
+                         r"aluminum|aluminium|bezel|camera)\b", re.IGNORECASE)
+
+
+def screen_only(text, m):
+    """True if a wear word refers to the screen only (owner, 14.12: grade 4/5 depends on the housing only)."""
+    a = max(text.rfind(c, 0, m.start()) for c in ".;!?\n") + 1
+    ends = [i for i in (text.find(c, m.end()) for c in ".;!?\n") if i >= 0]
+    clause = text[a:min(ends) if ends else len(text)]
+    return bool(SCREEN_CTX_RE.search(clause)) and not BODY_CTX_RE.search(clause)
+
+
 def find_warn(text):
     out = []
     for rx, reason in WARN:
-        m = rx.search(text)
-        if m and not negated(text, m.start()):
+        for m in rx.finditer(text):
+            if negated(text, m.start()):
+                continue
+            if reason == "є сліди використання (стан 4)" and screen_only(text, m):
+                continue
             out.append(reason)
+            break
     return out
 
 
@@ -974,7 +991,7 @@ AI_SYSTEM = """Ти перевіряєш оголошення eBay з вжива
 "unlocked":true якщо з назви/опису/скріншота (напр. «Carrier Lock: No SIM restrictions») видно, що iPhone без прив'язки до оператора, false якщо видно прив'язку, null якщо не видно (для MacBook null),
 "spec_ok":true якщо пристрій відповідає очікуваній специфікації (модель, пам'ять, RAM/процесор — з опису чи скріншотів About), false якщо видно іншу, null якщо не видно,
 "parts_genuine":true якщо на скріншоті Parts and Service History усі деталі Genuine Apple Part, false якщо Unknown Part, null якщо такого скріншота немає}
-grade: 5 — виглядає як новий, на фото немає помітних подряпин і потертостей; 4 — є помітні сліди використання; null — якщо косметику не оцінював (Mint) або фото не дозволяють.
+grade — ТІЛЬКИ за станом КОРПУСУ (рамка, задня кришка, кути, кришка ноутбука), екран НЕ враховуй: 5 — корпус як новий, без помітних подряпин і потертостей; 4 — на корпусі є помітні сліди використання; null — якщо косметику не оцінював (Mint) або фото не дозволяють.
 verdict обирай чітко: ok або defect; unclear — лише якщо фото та опис справді не дають оцінити стан."""
 
 
@@ -1119,9 +1136,7 @@ def apply_ai(ev, res, item, alias, prices, rate):
     # owner, 14.12: many / deep scratches on an iPhone screen → front glass replacement is added to the cost
     if not hard and res.get("screen_scratches") == "heavy" and (ev["facts"].get("spec") or "").startswith("iPhone"):
         model = iphone_model(alias) or iphone_model((item or {}).get("title", ""))
-        g_uah = IPHONE_GLASS_UAH.get(model)
-        ev["facts"]["grade"] = 4
-        ev["warn"] = [w for w in ev["warn"] if w != "є сліди використання (стан 4)"] + ["є сліди використання (стан 4)"]
+        g_uah = IPHONE_GLASS_UAH.get(model)  # the grade (4/5) still depends on the housing only
         if not g_uah or not rate:
             ev["reject"] = ev["reject"] + ["AI: глибокі / численні подряпини екрана, заміна скла для моделі не робиться"]
             ev["verdict"] = "no"
@@ -1131,8 +1146,9 @@ def apply_ai(ev, res, item, alias, prices, rate):
             ev["facts"]["margin"] = (m4 - g, m5 - g, need)
             ev["facts"]["glass_note"] = f"подряпини екрана → заміна скла {g_uah} грн (~${g:.0f}) врахована"
             ev["reject"] = [r for r in ev["reject"] if not r.startswith("маржа")]
-            if need and m4 - g < need:
-                ev["reject"] = ev["reject"] + [f"маржа ${int(m4 - g)} < ${need} (з заміною скла екрана)"]
+            use = (m5 if ev["facts"].get("grade") == 5 else m4) - g
+            if need and use < need:
+                ev["reject"] = ev["reject"] + [f"маржа ${int(use)} < ${need} (з заміною скла екрана)"]
                 ev["verdict"] = "no"
     # grade from the photos: margin passes only in grade 5 and the AI sees a clean grade-5 device
     if not hard and res.get("verdict") == "ok" and res.get("grade") == 5 and ev["facts"].get("grade") == 4 \
