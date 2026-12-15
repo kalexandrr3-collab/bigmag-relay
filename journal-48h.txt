@@ -2914,3 +2914,9 @@
 2026-12-15T11:47:32+00:00 localhost python3[615185]: 2026-12-15 11:47:32,207 INFO item 801045371471: AI unclear in 2.1s (9 img): Фото рекламні (стокові), реального пристрою не видно; продавець заявляє Fair, на 128/256GB та кілька
 2026-12-15T11:47:32+00:00 localhost python3[615185]: 2026-12-15 11:47:32,208 INFO item 801045371471: no in 3.4s; reject=['маржа $36 < $100 (із заміною батареї, бо батарея невідома; без заміни $64)']; warn=['є сліди використання (стан 4)', "розбіжність з пошуком: пам'ять (128)", 'батарея невідома — заміну враховано']
 2026-12-15T11:47:32+00:00 localhost python3[615185]: 2026-12-15 11:47:32,208 INFO message 1156: margin / for-parts reject(s) hidden
+2026-12-15T12:52:30+00:00 localhost python3[615185]: 2026-12-15 12:52:30,136 INFO USD rate 45.50 (minfin)
+2026-12-15T12:52:33+00:00 localhost python3[615185]: 2026-12-15 12:52:33,782 INFO item 138009821585: AI ok in 3.0s (10 img): Корпус і екран без помітних дефектів; батарея 79% зі скріншота, SIM-lock відсутній, модель збігаєтьс
+2026-12-15T12:52:33+00:00 localhost python3[615185]: 2026-12-15 12:52:33,782 INFO item 138009821585: buy in 3.6s; reject=[]; warn=[]
+2026-12-15T12:52:34+00:00 localhost python3[615185]: 2026-12-15 12:52:34,130 INFO relayed message 1157 via sendPhoto
+2026-12-15T12:55:29+00:00 localhost python3[615185]: 2026-12-15 12:55:29,224 INFO item 257899256052: no in 0.4s; reject=['неоригінальна / замінена деталь: «erything else in the listing is free!)\n After-market/generic box, USB cable - all that you»']; warn=['продавець просить читати опис']
+2026-12-15T12:55:29+00:00 localhost python3[615185]: 2026-12-15 12:55:29,538 INFO relayed message 1158 via sendMessage
