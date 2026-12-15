@@ -1,96 +1,3 @@
-2026-12-13T22:09:47+00:00 localhost python3[561694]: 2026-12-13 22:09:47,788 INFO item 206767807163: AI defect in 3.2s (4 img): На боковій рамці й біля верхнього кута чітко видно сколи покриття з оголеним металом, потрібна замін
-2026-12-13T22:09:47+00:00 localhost python3[561694]: 2026-12-13 22:09:47,789 INFO item 206767807163: no in 3.6s; reject=['AI: Чіткі сколи фарби на рамці біля кнопок і по краях корпусу; Видно оголений метал на боковій рамці та кутах; Подряпини на екрані спереду']; warn=['є сліди використання (стан 4)', 'батарея невідома — заміну враховано']
-2026-12-13T22:09:48+00:00 localhost python3[561694]: 2026-12-13 22:09:48,068 INFO relayed message 690 via sendMessage
-2026-12-13T22:19:01+00:00 localhost python3[561694]: Traceback (most recent call last):
-2026-12-13T22:19:01+00:00 localhost python3[561694]:   File "/opt/ebay-relay/relay.py", line 1656, in <module>
-2026-12-13T22:19:01+00:00 localhost python3[561694]:     main()
-2026-12-13T22:19:01+00:00 localhost python3[561694]:   File "/opt/ebay-relay/relay.py", line 1652, in main
-2026-12-13T22:19:01+00:00 localhost python3[561694]:     relay.run()
-2026-12-13T22:19:01+00:00 localhost python3[561694]:   File "/opt/ebay-relay/relay.py", line 1593, in run
-2026-12-13T22:19:01+00:00 localhost python3[561694]:     updates = self.call("getUpdates", params)
-2026-12-13T22:19:01+00:00 localhost python3[561694]:               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-2026-12-13T22:19:01+00:00 localhost python3[561694]:   File "/opt/ebay-relay/relay.py", line 1330, in call
-2026-12-13T22:19:01+00:00 localhost python3[561694]:     with urllib.request.urlopen(req, timeout=timeout) as r:
-2026-12-13T22:19:01+00:00 localhost python3[561694]:          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-2026-12-13T22:19:01+00:00 localhost python3[561694]:   File "/usr/lib/python3.12/urllib/request.py", line 215, in urlopen
-2026-12-13T22:19:01+00:00 localhost python3[561694]:     return opener.open(url, data, timeout)
-2026-12-13T22:19:01+00:00 localhost python3[561694]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-2026-12-13T22:19:01+00:00 localhost python3[561694]:   File "/usr/lib/python3.12/urllib/request.py", line 515, in open
-2026-12-13T22:19:01+00:00 localhost python3[561694]:     response = self._open(req, data)
-2026-12-13T22:19:01+00:00 localhost python3[561694]:                ^^^^^^^^^^^^^^^^^^^^^
-2026-12-13T22:19:01+00:00 localhost python3[561694]:   File "/usr/lib/python3.12/urllib/request.py", line 532, in _open
-2026-12-13T22:19:01+00:00 localhost python3[561694]:     result = self._call_chain(self.handle_open, protocol, protocol +
-2026-12-13T22:19:01+00:00 localhost python3[561694]:              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-2026-12-13T22:19:01+00:00 localhost python3[561694]:   File "/usr/lib/python3.12/urllib/request.py", line 492, in _call_chain
-2026-12-13T22:19:01+00:00 localhost python3[561694]:     result = func(*args)
-2026-12-13T22:19:01+00:00 localhost python3[561694]:              ^^^^^^^^^^^
-2026-12-13T22:19:01+00:00 localhost python3[561694]:   File "/usr/lib/python3.12/urllib/request.py", line 1392, in https_open
-2026-12-13T22:19:01+00:00 localhost python3[561694]:     return self.do_open(http.client.HTTPSConnection, req,
-2026-12-13T22:19:01+00:00 localhost python3[561694]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-2026-12-13T22:19:01+00:00 localhost python3[561694]:   File "/usr/lib/python3.12/urllib/request.py", line 1348, in do_open
-2026-12-13T22:19:01+00:00 localhost python3[561694]:     r = h.getresponse()
-2026-12-13T22:19:01+00:00 localhost python3[561694]:         ^^^^^^^^^^^^^^^
-2026-12-13T22:19:01+00:00 localhost python3[561694]:   File "/usr/lib/python3.12/http/client.py", line 1457, in getresponse
-2026-12-13T22:19:01+00:00 localhost python3[561694]:     response.begin()
-2026-12-13T22:19:01+00:00 localhost python3[561694]:   File "/usr/lib/python3.12/http/client.py", line 336, in begin
-2026-12-13T22:19:01+00:00 localhost python3[561694]:     version, status, reason = self._read_status()
-2026-12-13T22:19:01+00:00 localhost python3[561694]:                               ^^^^^^^^^^^^^^^^^^^
-2026-12-13T22:19:01+00:00 localhost python3[561694]:   File "/usr/lib/python3.12/http/client.py", line 305, in _read_status
-2026-12-13T22:19:01+00:00 localhost python3[561694]:     raise RemoteDisconnected("Remote end closed connection without"
-2026-12-13T22:19:01+00:00 localhost python3[561694]: http.client.RemoteDisconnected: Remote end closed connection without response
-2026-12-13T22:19:01+00:00 localhost python3[561694]: Error in sys.excepthook:
-2026-12-13T22:19:01+00:00 localhost python3[561694]: Traceback (most recent call last):
-2026-12-13T22:19:01+00:00 localhost python3[561694]:   File "/usr/lib/python3/dist-packages/apport_python_hook.py", line 228, in partial_apport_excepthook
-2026-12-13T22:19:01+00:00 localhost python3[561694]:     return apport_excepthook(binary, exc_type, exc_obj, exc_tb)
-2026-12-13T22:19:01+00:00 localhost python3[561694]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-2026-12-13T22:19:01+00:00 localhost python3[561694]:   File "/usr/lib/python3/dist-packages/apport_python_hook.py", line 144, in apport_excepthook
-2026-12-13T22:19:01+00:00 localhost python3[561694]:     os.open(pr_filename, os.O_WRONLY | os.O_CREAT | os.O_EXCL, 0o640), "wb"
-2026-12-13T22:19:01+00:00 localhost python3[561694]:     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-2026-12-13T22:19:01+00:00 localhost python3[561694]: OSError: [Errno 30] Read-only file system: '/var/crash/_opt_ebay-relay_relay.py.63165.crash'
-2026-12-13T22:19:01+00:00 localhost python3[561694]: Original exception was:
-2026-12-13T22:19:01+00:00 localhost python3[561694]: Traceback (most recent call last):
-2026-12-13T22:19:01+00:00 localhost python3[561694]:   File "/opt/ebay-relay/relay.py", line 1656, in <module>
-2026-12-13T22:19:01+00:00 localhost python3[561694]:     main()
-2026-12-13T22:19:01+00:00 localhost python3[561694]:   File "/opt/ebay-relay/relay.py", line 1652, in main
-2026-12-13T22:19:01+00:00 localhost python3[561694]:     relay.run()
-2026-12-13T22:19:01+00:00 localhost python3[561694]:   File "/opt/ebay-relay/relay.py", line 1593, in run
-2026-12-13T22:19:01+00:00 localhost python3[561694]:     updates = self.call("getUpdates", params)
-2026-12-13T22:19:01+00:00 localhost python3[561694]:               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-2026-12-13T22:19:01+00:00 localhost python3[561694]:   File "/opt/ebay-relay/relay.py", line 1330, in call
-2026-12-13T22:19:01+00:00 localhost python3[561694]:     with urllib.request.urlopen(req, timeout=timeout) as r:
-2026-12-13T22:19:01+00:00 localhost python3[561694]:          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-2026-12-13T22:19:01+00:00 localhost python3[561694]:   File "/usr/lib/python3.12/urllib/request.py", line 215, in urlopen
-2026-12-13T22:19:01+00:00 localhost python3[561694]:     return opener.open(url, data, timeout)
-2026-12-13T22:19:01+00:00 localhost python3[561694]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-2026-12-13T22:19:01+00:00 localhost python3[561694]:   File "/usr/lib/python3.12/urllib/request.py", line 515, in open
-2026-12-13T22:19:01+00:00 localhost python3[561694]:     response = self._open(req, data)
-2026-12-13T22:19:01+00:00 localhost python3[561694]:                ^^^^^^^^^^^^^^^^^^^^^
-2026-12-13T22:19:01+00:00 localhost python3[561694]:   File "/usr/lib/python3.12/urllib/request.py", line 532, in _open
-2026-12-13T22:19:01+00:00 localhost python3[561694]:     result = self._call_chain(self.handle_open, protocol, protocol +
-2026-12-13T22:19:01+00:00 localhost python3[561694]:              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-2026-12-13T22:19:01+00:00 localhost python3[561694]:   File "/usr/lib/python3.12/urllib/request.py", line 492, in _call_chain
-2026-12-13T22:19:01+00:00 localhost python3[561694]:     result = func(*args)
-2026-12-13T22:19:01+00:00 localhost python3[561694]:              ^^^^^^^^^^^
-2026-12-13T22:19:01+00:00 localhost python3[561694]:   File "/usr/lib/python3.12/urllib/request.py", line 1392, in https_open
-2026-12-13T22:19:01+00:00 localhost python3[561694]:     return self.do_open(http.client.HTTPSConnection, req,
-2026-12-13T22:19:01+00:00 localhost python3[561694]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-2026-12-13T22:19:01+00:00 localhost python3[561694]:   File "/usr/lib/python3.12/urllib/request.py", line 1348, in do_open
-2026-12-13T22:19:01+00:00 localhost python3[561694]:     r = h.getresponse()
-2026-12-13T22:19:01+00:00 localhost python3[561694]:         ^^^^^^^^^^^^^^^
-2026-12-13T22:19:01+00:00 localhost python3[561694]:   File "/usr/lib/python3.12/http/client.py", line 1457, in getresponse
-2026-12-13T22:19:01+00:00 localhost python3[561694]:     response.begin()
-2026-12-13T22:19:01+00:00 localhost python3[561694]:   File "/usr/lib/python3.12/http/client.py", line 336, in begin
-2026-12-13T22:19:01+00:00 localhost python3[561694]:     version, status, reason = self._read_status()
-2026-12-13T22:19:01+00:00 localhost python3[561694]:                               ^^^^^^^^^^^^^^^^^^^
-2026-12-13T22:19:01+00:00 localhost python3[561694]:   File "/usr/lib/python3.12/http/client.py", line 305, in _read_status
-2026-12-13T22:19:01+00:00 localhost python3[561694]:     raise RemoteDisconnected("Remote end closed connection without"
-2026-12-13T22:19:01+00:00 localhost python3[561694]: http.client.RemoteDisconnected: Remote end closed connection without response
-2026-12-13T22:19:01+00:00 localhost systemd[1]: ebay-relay.service: Main process exited, code=exited, status=1/FAILURE
-2026-12-13T22:19:01+00:00 localhost systemd[1]: ebay-relay.service: Failed with result 'exit-code'.
-2026-12-13T22:19:01+00:00 localhost systemd[1]: ebay-relay.service: Consumed 2.406s CPU time.
-2026-12-13T22:19:07+00:00 localhost systemd[1]: ebay-relay.service: Scheduled restart job, restart counter is at 11.
-2026-12-13T22:19:07+00:00 localhost systemd[1]: Started ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot).
-2026-12-13T22:19:07+00:00 localhost python3[563473]: 2026-12-13 22:19:07,800 INFO started v2 as @EbayCleanRelayBot; source=-1005637041920 target=-1005618256584; ebay api=on; ai=on; prices=218; reject_mode=short
 2026-12-13T22:26:45+00:00 localhost python3[563473]: 2026-12-13 22:26:45,270 INFO USD rate 45.46 (minfin)
 2026-12-13T22:26:46+00:00 localhost python3[563473]: 2026-12-13 22:26:46,100 INFO item 168925417964: no in 0.8s; reject=["вм'ятина / погнутий корпус: «C+ — Frame has some marks and dings (see pics) • Screen: A — Bran»", 'неоригінальна / замінена деталь: «e has some marks and dings (see pics)\n• Screen: A — Brand-new OLED replacement\nActual phot»', 'маржа $126 < $130']; warn=[]
 2026-12-13T22:26:46+00:00 localhost python3[563473]: 2026-12-13 22:26:46,101 INFO message 691: margin reject(s) hidden
@@ -2429,3 +2336,30 @@
 2026-12-15T22:03:55+00:00 localhost python3[624792]: 2026-12-15 22:03:55,121 INFO item 227663740604: AI ok in 5.0s (11 img): На рамці та кутах видно білі цяточки, схожі на пил, а не на чіткі сколи; екран чистий, батарея 93%.
 2026-12-15T22:03:55+00:00 localhost python3[624792]: 2026-12-15 22:03:55,121 INFO item 227663740604: buy in 5.4s; reject=[]; warn=['доставка по США не врахована']
 2026-12-15T22:03:55+00:00 localhost python3[624792]: 2026-12-15 22:03:55,451 INFO relayed message 1413 via sendPhoto
+2026-12-15T22:09:38+00:00 localhost python3[624792]: 2026-12-15 22:09:38,037 INFO item 287800534324: AI ok in 3.3s (7 img): iPhone 13 128GB відповідає специфікації; на екрані одна дрібна подряпина біля іконки ліхтарика, скол
+2026-12-15T22:09:38+00:00 localhost python3[624792]: 2026-12-15 22:09:38,039 INFO item 287800534324: no in 3.9s; reject=['маржа $92 < $100']; warn=['є сліди використання (стан 4)']
+2026-12-15T22:09:38+00:00 localhost python3[624792]: 2026-12-15 22:09:38,039 INFO message 1414: margin / for-parts reject(s) hidden
+2026-12-15T22:11:34+00:00 localhost python3[624792]: 2026-12-15 22:11:34,507 INFO item 900173076007: no in 0.5s; reject=['вже недоступний', 'маржа $-38 < $100']; warn=['є сліди використання (стан 4)', 'батарея не вказана']
+2026-12-15T22:11:34+00:00 localhost python3[624792]: 2026-12-15 22:11:34,508 INFO message 1415: margin / for-parts reject(s) hidden
+2026-12-15T22:12:40+00:00 localhost python3[624792]: 2026-12-15 22:12:40,550 INFO item 307337256790: AI ok in 4.9s (8 img): На верхньому торці є легкі потертості без явних сколів, екран без тріщин; модель і 128GB збігаються
+2026-12-15T22:12:40+00:00 localhost python3[624792]: 2026-12-15 22:12:40,550 INFO item 307337256790: no in 5.7s; reject=['маржа $82 < $130']; warn=['є сліди використання (стан 4)']
+2026-12-15T22:12:40+00:00 localhost python3[624792]: 2026-12-15 22:12:40,551 INFO message 1416: margin / for-parts reject(s) hidden
+2026-12-15T22:14:44+00:00 localhost python3[624792]: 2026-12-15 22:14:44,002 INFO item 801047021337: AI ok in 9.3s (9 img): iPhone 16 Pro 128GB відповідає специфікації, корпус чистий, але на екрані помітні подряпини, зокрема
+2026-12-15T22:14:44+00:00 localhost python3[624792]: 2026-12-15 22:14:44,002 INFO item 801047021337: no in 10.0s; reject=['маржа $117 < $130']; warn=['є сліди використання (стан 4)']
+2026-12-15T22:14:44+00:00 localhost python3[624792]: 2026-12-15 22:14:44,002 INFO message 1417: margin / for-parts reject(s) hidden
+2026-12-15T22:14:47+00:00 localhost python3[624792]: 2026-12-15 22:14:47,178 INFO item 287800537413: AI ok in 2.2s (7 img): iPhone 13 128GB Midnight, розблокований, батарея 97%, видимих дефектів корпусу й екрана немає.
+2026-12-15T22:14:47+00:00 localhost python3[624792]: 2026-12-15 22:14:47,179 INFO item 287800537413: buy in 2.9s; reject=[]; warn=[]
+2026-12-15T22:14:47+00:00 localhost python3[624792]: 2026-12-15 22:14:47,488 INFO relayed message 1418 via sendPhoto
+2026-12-15T22:15:42+00:00 localhost python3[624792]: 2026-12-15 22:15:42,680 INFO item 257899731655: AI defect in 7.8s (16 img): На торцях рамки чітко видно сколи й потертості покриття, потрібна заміна корпусу; батарея 76%, телеф
+2026-12-15T22:15:42+00:00 localhost python3[624792]: 2026-12-15 22:15:42,680 INFO item 257899731655: no in 8.3s; reject=['маржа $33 < $100 (із заміною батареї, бо батарея невідома; без заміни $62)']; warn=['батарея невідома — заміну враховано']
+2026-12-15T22:15:42+00:00 localhost python3[624792]: 2026-12-15 22:15:42,680 INFO message 1419: margin / for-parts reject(s) hidden
+2026-12-15T22:18:37+00:00 localhost python3[624792]: 2026-12-15 22:18:37,279 INFO item 287800539554: AI ok in 2.3s (7 img): iPhone 13 128GB Midnight збігається зі специфікацією, без прив'язки до оператора, батарея 93%, чітки
+2026-12-15T22:18:37+00:00 localhost python3[624792]: 2026-12-15 22:18:37,279 INFO item 287800539554: no in 2.7s; reject=['маржа $85 < $100']; warn=[]
+2026-12-15T22:18:37+00:00 localhost python3[624792]: 2026-12-15 22:18:37,279 INFO message 1420: margin / for-parts reject(s) hidden
+2026-12-15T22:18:38+00:00 localhost python3[624792]: 2026-12-15 22:18:38,052 INFO item 206772000910: no in 0.6s; reject=['маржа $28 < $100']; warn=[]
+2026-12-15T22:18:38+00:00 localhost python3[624792]: 2026-12-15 22:18:38,052 INFO message 1421: margin / for-parts reject(s) hidden
+2026-12-15T22:19:34+00:00 localhost python3[624792]: 2026-12-15 22:19:34,583 INFO item 257899733724: no in 0.5s; reject=['маржа $73 < $100']; warn=[]
+2026-12-15T22:19:34+00:00 localhost python3[624792]: 2026-12-15 22:19:34,583 INFO message 1422: margin / for-parts reject(s) hidden
+2026-12-15T22:20:40+00:00 localhost python3[624792]: 2026-12-15 22:20:40,755 INFO item 900173089063: AI defect in 6.3s (7 img): Екран у численних глибоких подряпинах, а на рамці чітко видно сколи фарби, тож потрібна заміна корпу
+2026-12-15T22:20:40+00:00 localhost python3[624792]: 2026-12-15 22:20:40,756 INFO item 900173089063: no in 6.9s; reject=['AI: Сколи фарби з оголеним металом на рамці та кутах; Багато глибоких подряпин на склі екрана; Потертості на торці біля порту USB-C']; warn=['є сліди використання (стан 4)', 'доставка по США не врахована']
+2026-12-15T22:20:41+00:00 localhost python3[624792]: 2026-12-15 22:20:41,138 INFO relayed message 1423 via sendMessage
