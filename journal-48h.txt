@@ -1,39 +1,3 @@
-2026-12-13T15:07:12+00:00 localhost python3[538939]: 2026-12-13 15:07:12,102 INFO item 327506516098: no in 0.4s; reject=['тріщина / розбито: «Flaws: • Front Screen: Small crack in the bottom-right corner; t»', 'дефект екрана: «regular use. • Rear Cameras: Cracked lens glass. The camera produces blurry p»', 'функціональна несправність: «roperly), aside from the rear camera issues noted below. Cosmetic & Funct»']; warn=['продається AS-IS', 'є сліди використання (стан 4)', 'доставка по США не врахована']
-2026-12-13T15:07:12+00:00 localhost python3[538939]: 2026-12-13 15:07:12,453 INFO relayed message 551 via sendMessage
-2026-12-13T15:11:25+00:00 localhost python3[538939]: 2026-12-13 15:11:25,499 INFO item 840217662705: AI defect in 10.4s (10 img): Рамка має численні світлі сколи фарби, а екран густо подряпаний; корпус, імовірно, потребує заміни.
-2026-12-13T15:11:25+00:00 localhost python3[538939]: 2026-12-13 15:11:25,499 INFO item 840217662705: no in 10.9s; reject=['маржа $25 < $100 (із заміною батареї, бо батарея невідома; без заміни $53)']; warn=['є сліди використання (стан 4)', 'батарея невідома — заміну враховано']
-2026-12-13T15:11:25+00:00 localhost python3[538939]: 2026-12-13 15:11:25,499 INFO message 552: margin reject(s) hidden
-2026-12-13T15:11:26+00:00 localhost python3[538939]: 2026-12-13 15:11:26,282 INFO item 840217662722: no in 0.4s; reject=['маржа $42 < $100']; warn=['продавець просить читати опис', 'є сліди використання (стан 4)']
-2026-12-13T15:11:26+00:00 localhost python3[538939]: 2026-12-13 15:11:26,282 INFO message 553: margin reject(s) hidden
-2026-12-13T15:11:32+00:00 localhost python3[538939]: 2026-12-13 15:11:32,065 INFO item 840217662703: AI defect in 5.4s (10 img): Дисплей неоригінальний (Unknown), камера не розпізнається і не працює повністю, на рамці видно сколи
-2026-12-13T15:11:32+00:00 localhost python3[538939]: 2026-12-13 15:11:32,066 INFO item 840217662703: no in 5.8s; reject=["AI: Display Unknown у Parts & Service, Camera Service; «Camera Not Recognized» у налаштуваннях; Несправні камери: ультраширока не клацає, телеоб'єктив 3x не працює; Численні сколи фарби на рамці та кутах,"]; warn=['продавець просить читати опис']
-2026-12-13T15:11:32+00:00 localhost python3[538939]: 2026-12-13 15:11:32,528 INFO relayed message 554 via sendMessage
-2026-12-13T15:11:36+00:00 localhost python3[538939]: 2026-12-13 15:11:36,466 INFO item 840217662700: AI defect in 3.5s (10 img): Модель iPhone Air 256GB, але очікувався iPhone 17; заднє скло з тріщинами, на рамці видні сколи покр
-2026-12-13T15:11:36+00:00 localhost python3[538939]: 2026-12-13 15:11:36,466 INFO item 840217662700: no in 3.9s; reject=['батарея невідома, а заміна для цієї моделі не робиться']; warn=[]
-2026-12-13T15:11:36+00:00 localhost python3[538939]: 2026-12-13 15:11:36,944 INFO relayed message 555 via sendMessage
-2026-12-13T15:11:41+00:00 localhost python3[538939]: 2026-12-13 15:11:41,364 INFO item 840217662704: AI defect in 4.0s (10 img): Заднє скло тріснуте (продавець це визнає), на нижній рамці видно сколи фарби з оголеним металом.
-2026-12-13T15:11:41+00:00 localhost python3[538939]: 2026-12-13 15:11:41,364 INFO item 840217662704: no in 4.4s; reject=['батарея невідома, а заміна для цієї моделі не робиться']; warn=[]
-2026-12-13T15:11:41+00:00 localhost python3[538939]: 2026-12-13 15:11:41,750 INFO relayed message 556 via sendMessage
-2026-12-13T15:11:45+00:00 localhost python3[538939]: 2026-12-13 15:11:45,586 INFO item 860230504166: AI defect in 3.4s (10 img): Камера неоригінальна (Unknown Part), ультраширокий і телеоб'єктив не працюють, на рамці численні ско
-2026-12-13T15:11:45+00:00 localhost python3[538939]: 2026-12-13 15:11:45,586 INFO item 860230504166: no in 3.8s; reject=['AI: Camera: Unknown Part у Parts & Service — неоригінальна камера; Працює лише основна камера 1x, 0.5x і 3x не працюють; Явні сколи фарби на бічній рамці та біля кнопок; неоригінальна деталь / Unknown Par']; warn=['продавець просить читати опис', 'є сліди використання (стан 4)']
-2026-12-13T15:11:46+00:00 localhost python3[538939]: 2026-12-13 15:11:46,012 INFO relayed message 557 via sendMessage
-2026-12-13T15:11:46+00:00 localhost python3[538939]: 2026-12-13 15:11:46,411 INFO item 860230504152: no in 0.4s; reject=['тріщина / розбито: «GOOD SCRATCHES. BACK GLASS IS CRACKED BUT YOU CAN USE A CASE FOR TH»', "вм'ятина / погнутий корпус: «YOU CAN USE A CASE FOR THAT. DINGS ON FRAME. YOU CAN USE IT PERF»"]; warn=['є сліди використання (стан 4)', 'батарея невідома — заміну враховано']
-2026-12-13T15:11:46+00:00 localhost python3[538939]: 2026-12-13 15:11:46,832 INFO relayed message 558 via sendMessage
-2026-12-13T15:11:52+00:00 localhost python3[538939]: 2026-12-13 15:11:52,003 INFO item 860230504161: AI defect in 4.7s (10 img): Задня камера неоригінальна (Unknown), заднє скло тріснуте, ультраширока камера не працює; на екрані
-2026-12-13T15:11:52+00:00 localhost python3[538939]: 2026-12-13 15:11:52,003 INFO item 860230504161: no in 5.2s; reject=['AI: Тріщини на задньому склі (за описом продавця); Parts & Service: Camera — Unknown, неоригінальна камера; Не працює ультраширока камера 0.5x, плями на 3x; неоригінальна деталь / Unknown Part на фото']; warn=['є сліди використання (стан 4)']
-2026-12-13T15:11:52+00:00 localhost python3[538939]: 2026-12-13 15:11:52,428 INFO relayed message 559 via sendMessage
-2026-12-13T15:11:58+00:00 localhost python3[538939]: 2026-12-13 15:11:58,283 INFO item 860230504139: AI defect in 5.0s (10 img): На рамці й кутах явні сколи фарби з оголеним металом, плюс чорна пляма на екрані; потрібна заміна ко
-2026-12-13T15:11:58+00:00 localhost python3[538939]: 2026-12-13 15:11:58,284 INFO item 860230504139: no in 5.5s; reject=['батарея невідома, а заміна для цієї моделі не робиться']; warn=[]
-2026-12-13T15:11:58+00:00 localhost python3[538939]: 2026-12-13 15:11:58,632 INFO relayed message 560 via sendMessage
-2026-12-13T15:11:59+00:00 localhost python3[538939]: 2026-12-13 15:11:59,056 INFO item 860230504145: no in 0.4s; reject=["вм'ятина / погнутий корпус: «LASS HAS CRACKS AND FRAME HAS DENTS AND DINGS. PUT A CASE AND IT»", 'маржа $54 < $100 (із заміною батареї, бо батарея невідома; без заміни $82)']; warn=['є сліди використання (стан 4)', 'батарея невідома — заміну враховано']
-2026-12-13T15:11:59+00:00 localhost python3[538939]: 2026-12-13 15:11:59,057 INFO message 561: margin reject(s) hidden
-2026-12-13T15:11:59+00:00 localhost python3[538939]: 2026-12-13 15:11:59,559 INFO item 860230504128: no in 0.5s; reject=['маржа $58 < $100']; warn=['є сліди використання (стан 4)']
-2026-12-13T15:11:59+00:00 localhost python3[538939]: 2026-12-13 15:11:59,560 INFO message 562: margin reject(s) hidden
-2026-12-13T15:12:00+00:00 localhost python3[538939]: 2026-12-13 15:12:00,050 INFO item 860230504137: no in 0.5s; reject=['тріщина / розбито: «UT BACK GLASS HAS heavy heavy CRACKS. PUT A CASE AND IT WILL LOOK»', 'дефект екрана: «nd the small miscolored pixel spot, then the screen works fine. See photos   • Ph»', 'маржа $63 < $100 (із заміною батареї, бо батарея невідома; без заміни $94)']; warn=['є сліди використання (стан 4)', 'батарея невідома — заміну враховано']
-2026-12-13T15:12:00+00:00 localhost python3[538939]: 2026-12-13 15:12:00,050 INFO message 563: margin reject(s) hidden
-2026-12-13T15:17:16+00:00 localhost python3[538939]: 2026-12-13 15:17:16,719 INFO item 820475928244: AI ok in 4.0s (10 img): Видимі лише дрібні подряпини на екрані (продавець це вказав), сколів і тріщин немає, батарея 85%, ро
-2026-12-13T15:17:16+00:00 localhost python3[538939]: 2026-12-13 15:17:16,719 INFO item 820475928244: buy in 4.6s; reject=[]; warn=['є сліди використання (стан 4)', 'доставка по США не врахована']
-2026-12-13T15:17:17+00:00 localhost python3[538939]: 2026-12-13 15:17:17,113 INFO relayed message 564 via sendPhoto
 2026-12-13T15:31:16+00:00 localhost python3[538939]: 2026-12-13 15:31:16,703 INFO USD rate 45.47 (minfin)
 2026-12-13T15:31:17+00:00 localhost python3[538939]: 2026-12-13 15:31:17,120 INFO item 206767208734: no in 0.4s; reject=['неоригінальна / замінена деталь: «atch on front screen as shown in photo. Back glass was replaced prior to listing. Everythi»']; warn=['є сліди використання (стан 4)', 'батарея невідома — заміну враховано', 'доставка по США не врахована']
 2026-12-13T15:31:17+00:00 localhost python3[538939]: 2026-12-13 15:31:17,431 INFO relayed message 565 via sendMessage
@@ -2947,3 +2911,11 @@
 2026-12-15T14:57:40+00:00 localhost python3[615185]: 2026-12-15 14:57:40,360 INFO item 237250213906: AI defect in 11.5s (2 img): Оголошення виглядає як шахрайське: оплата поза eBay зі знижкою 15%; на фото лише задня панель без ви
 2026-12-15T14:57:40+00:00 localhost python3[615185]: 2026-12-15 14:57:40,360 INFO item 237250213906: no in 11.9s; reject=['батарея невідома, а заміна для цієї моделі не робиться']; warn=['продавець просить читати опис', 'опис шаблонний — стан не описано']
 2026-12-15T14:57:40+00:00 localhost python3[615185]: 2026-12-15 14:57:40,687 INFO relayed message 1182 via sendMessage
+2026-12-15T15:03:31+00:00 localhost python3[615185]: 2026-12-15 15:03:31,535 INFO USD rate 45.45 (minfin)
+2026-12-15T15:03:35+00:00 localhost python3[615185]: 2026-12-15 15:03:35,784 INFO item 407435419034: AI ok in 3.8s (10 img): Фото та скріншоти відповідають iPhone 17 Pro 512GB, без видимих дефектів; корпус чистий, батарея 100
+2026-12-15T15:03:35+00:00 localhost python3[615185]: 2026-12-15 15:03:35,784 INFO item 407435419034: buy in 4.2s; reject=[]; warn=[]
+2026-12-15T15:03:36+00:00 localhost python3[615185]: 2026-12-15 15:03:36,166 INFO relayed message 1183 via sendPhoto
+2026-12-15T15:07:29+00:00 localhost python3[615185]: 2026-12-15 15:07:29,849 INFO item 327509707406: no in 0.6s; reject=['не Buy It Now']; warn=[]
+2026-12-15T15:07:30+00:00 localhost python3[615185]: 2026-12-15 15:07:30,155 INFO relayed message 1184 via sendMessage
+2026-12-15T15:11:30+00:00 localhost python3[615185]: 2026-12-15 15:11:30,164 INFO item 168929136234: no in 0.8s; reject=['маржа $58 < $110']; warn=['продавець просить читати опис', 'є сліди використання (стан 4)']
+2026-12-15T15:11:30+00:00 localhost python3[615185]: 2026-12-15 15:11:30,166 INFO message 1185: margin / for-parts reject(s) hidden
