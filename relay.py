@@ -789,7 +789,11 @@ def evaluate(item, alias, prices, rate):
         m4 = p4 / rate - cost
         need = margin_threshold(bin_price * 1.15)
         facts["margin"] = (m4, m5, need)
-        facts["sale"] = (p4 / rate, p5 / rate)
+        # owner, 15.12: the decision stays on the BUYBACK price (need $ below it), but the card shows the real
+        # margin = RETAIL price − cost and its % of the retail price
+        r5, r4 = prices.get("retail|" + key, (p5, p4))
+        facts["sale"] = (r4 / rate, r5 / rate)
+        facts["show_margin"] = (r4 / rate - cost, r5 / rate - cost)
         use = m5 if grade5 else m4
         if need is None:
             warn.append("ціна понад $1200 — поріг не погоджено")
@@ -842,6 +846,8 @@ def render(ev):
         sale = f.get("sale")
         if sale:  # owner, 15.12: show the landed cost, the sale price and the margin in % of the sale price
             s4, s5 = sale
+            if f.get("show_margin"):
+                m4, m5 = f["show_margin"]
             lines.append(f"Маржа: {m4:.0f}$ ({m4 / s4 * 100:.0f}%) - 4/5 / {m5:.0f}$ ({m5 / s5 * 100:.0f}%) - 5/5, "
                          f"поріг {(str(need) + '$') if need else 'н/д'}")
         else:

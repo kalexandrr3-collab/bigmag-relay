@@ -28,6 +28,8 @@ ANTHROPIC_API_KEY. Never put secrets in the repo, logs or chat. The owner enters
 ### Margin
 - Cost = BIN × 1.15 (15% shipping/fees) + US shipping. USD rate = Minfin "продаж", cached 1 h.
 - **MacBook**: margin = buyback price from `prices.json` (grade 5 / grade 4) ÷ rate − cost.
+  The buy/no-buy decision and the threshold stay on the buyback price. The card shows the real margin =
+  RETAIL price (sheet columns «Ціна на продаж», keys `retail|<key>` in `prices.json`) ÷ rate − cost, and its % of retail.
   Threshold by cost: < $300 → $50; $300–500 → $70; $500–800 → $100; $800–1200 → $120; > $1200 → 35% of cost.
 - **iPhone**: margin = RETAIL price (tab «роздрібна ціна iPhone», grade 4 / grade 5, eSIM column for 14+) ÷ rate − cost.
   Threshold: 13–14 → $100; 15 → $110; 16, 16e, Air, 17+ → $130.
