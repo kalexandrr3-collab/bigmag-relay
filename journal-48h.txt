@@ -2897,3 +2897,7 @@
 2026-12-15T09:43:20+00:00 localhost python3[614959]: 2026-12-15 09:43:20,592 INFO USD rate 45.59 (minfin)
 2026-12-15T09:43:21+00:00 localhost python3[614959]: 2026-12-15 09:43:21,285 INFO item 880208154994: no in 0.7s; reject=['тріщина / розбито: «6.1in 128GB BH 74% eSIM   ** Cracked back glass (See Photos) ** **»', 'дефект екрана: «6.1in 128GB BH 74% eSIM   ** Cracked back glass (See Photos) ** ** Crack on b»', "вм'ятина / погнутий корпус: «ont screen (See Photos) ** ** Dings / damage on the frame / side»", 'маржа $46 < $110']; warn=['продається AS-IS', 'доставка по США не врахована']
 2026-12-15T09:43:21+00:00 localhost python3[614959]: 2026-12-15 09:43:21,285 INFO message 1152: margin / for-parts reject(s) hidden
+2026-12-15T09:50:30+00:00 localhost python3[614959]: 2026-12-15 09:50:30,249 INFO AI model: claude-sonnet-5-5
+2026-12-15T09:50:36+00:00 localhost python3[614959]: 2026-12-15 09:50:36,563 INFO item 128252360507: AI ok in 6.5s (8 img): Модель збігається з очікуваною; на вимкненому екрані видно багато дрібних подряпин, на задній кришці
+2026-12-15T09:50:36+00:00 localhost python3[614959]: 2026-12-15 09:50:36,563 INFO item 128252360507: no in 7.1s; reject=['маржа $77 < $100 (із заміною батареї, бо батарея невідома; без заміни $102)']; warn=['батарея невідома — заміну враховано']
+2026-12-15T09:50:36+00:00 localhost python3[614959]: 2026-12-15 09:50:36,564 INFO message 1153: margin / for-parts reject(s) hidden
