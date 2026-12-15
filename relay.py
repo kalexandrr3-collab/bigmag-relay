@@ -657,6 +657,7 @@ def evaluate_iphone(item, alias, full, prices, rate, rej, warn, facts, bin_price
         cost = bin_price * 1.15 + (ship or 0) + batt_cost
         m4, m5 = p4 / rate - cost, p5 / rate - cost
         facts["margin"] = (m4, m5, need)
+        facts["sale"] = (p4 / rate, p5 / rate)
         use = m5 if facts.get("grade") == 5 else m4
         if use < need:
             rej.append(f"маржа ${int(use)} < ${need}" + (f" (із заміною батареї, бо батарея невідома; без заміни ${int(use + batt_cost)})"
@@ -788,6 +789,7 @@ def evaluate(item, alias, prices, rate):
         m4 = p4 / rate - cost
         need = margin_threshold(bin_price * 1.15)
         facts["margin"] = (m4, m5, need)
+        facts["sale"] = (p4 / rate, p5 / rate)
         use = m5 if grade5 else m4
         if need is None:
             warn.append("ціна понад $1200 — поріг не погоджено")
@@ -837,7 +839,14 @@ def render(ev):
     lines = [f"{label} · {f.get('spec', '?')} · {money(f.get('bin'))}"]
     if f.get("margin"):
         m4, m5, need = f["margin"]
-        lines.append(f"Маржа: ${m4:.0f} (ст.4) / ${m5:.0f} (ст.5), поріг {('$' + str(need)) if need else 'н/д'}")
+        sale = f.get("sale")
+        if sale:  # owner, 15.12: show the landed cost, the sale price and the margin in % of the sale price
+            s4, s5 = sale
+            lines.append(f"Собівартість в Україні: ${s4 - m4:.0f} · продаж: ${s4:.0f} (ст.4) / ${s5:.0f} (ст.5)")
+            lines.append(f"Маржа: ${m4:.0f} ({m4 / s4 * 100:.0f}%) ст.4 / ${m5:.0f} ({m5 / s5 * 100:.0f}%) ст.5, "
+                         f"поріг {('$' + str(need)) if need else 'н/д'}")
+        else:
+            lines.append(f"Маржа: ${m4:.0f} (ст.4) / ${m5:.0f} (ст.5), поріг {('$' + str(need)) if need else 'н/д'}")
     if f.get("ai"):
         lines.append(f["ai"])
     if f.get("price_note"):
