@@ -1,11 +1,3 @@
-2026-12-13T03:42:14+00:00 localhost python3[527262]: 2026-12-13 03:42:14,260 INFO item 920249295590: AI ok in 3.2s (7 img): iPhone 14 128GB розблокований, батарея 88%; лише легкі подряпини на склі спереду, серйозних дефектів
-2026-12-13T03:42:14+00:00 localhost python3[527262]: 2026-12-13 03:42:14,261 INFO item 920249295590: no in 3.8s; reject=['маржа $63 < $100']; warn=['є сліди використання (стан 4)', 'доставка по США не врахована']
-2026-12-13T03:42:14+00:00 localhost python3[527262]: 2026-12-13 03:42:14,539 INFO relayed message 494 via sendMessage
-2026-12-13T03:46:10+00:00 localhost python3[527262]: 2026-12-13 03:46:10,724 INFO item 366878387393: no in 0.6s; reject=['тріщина / розбито: «Model MTXR3LL/A  Yes, it has cracks. Old phone, everything works»', 'маржа $97 < $110 (із заміною батареї, бо батарея невідома; без заміни $132)']; warn=['батарея невідома — заміну враховано', 'доставка по США не врахована']
-2026-12-13T03:46:11+00:00 localhost python3[527262]: 2026-12-13 03:46:11,008 INFO relayed message 495 via sendMessage
-2026-12-13T03:55:13+00:00 localhost python3[527262]: 2026-12-13 03:55:13,390 INFO item 206766302327: AI defect in 3.0s (9 img): Продавець прямо вказує на мерехтіння екрана, а на фото macOS показує «Activate Mac», що може означат
-2026-12-13T03:55:13+00:00 localhost python3[527262]: 2026-12-13 03:55:13,392 INFO item 206766302327: no in 3.4s; reject=["AI: Екран із дефектом: мерехтіння у вигляді сітки/смуг сканування, що повторюється; Екран «Activate Mac» (Recovery Assistant) — потрібна активація, ймовірно прив'язка/блокування; блокування iCloud/MDM на "]; warn=['батарея не вказана', 'розбіжність з пошуком: SSD', 'моделі немає в прайсі — маржу не пораховано']
-2026-12-13T03:55:13+00:00 localhost python3[527262]: 2026-12-13 03:55:13,683 INFO relayed message 496 via sendMessage
 2026-12-13T03:56:10+00:00 localhost python3[527262]: 2026-12-13 03:56:10,310 INFO item 377728328564: no in 0.5s; reject=['неоригінальна / замінена деталь: «Pro\n 256GB · Unlocked · Black Titanium\n Camera replaced \n Tested thoroughly, multiple time»']; warn=['продається AS-IS', 'є сліди використання (стан 4)', 'доставка по США не врахована']
 2026-12-13T03:56:10+00:00 localhost python3[527262]: 2026-12-13 03:56:10,604 INFO relayed message 497 via sendMessage
 2026-12-13T03:56:11+00:00 localhost python3[527262]: 2026-12-13 03:56:11,609 INFO item 377728328440: no in 0.4s; reject=['маржа $100 < $110']; warn=['доставка по США не врахована']
@@ -2888,3 +2880,9 @@
 2026-12-15T03:31:16+00:00 localhost python3[606606]: 2026-12-15 03:31:16,118 INFO message 1100: margin / for-parts reject(s) hidden
 2026-12-15T03:39:14+00:00 localhost python3[606606]: 2026-12-15 03:39:14,380 INFO item 206770310458: no in 0.4s; reject=['маржа $29 < $100']; warn=[]
 2026-12-15T03:39:14+00:00 localhost python3[606606]: 2026-12-15 03:39:14,380 INFO message 1101: margin / for-parts reject(s) hidden
+2026-12-15T03:41:14+00:00 localhost python3[606606]: 2026-12-15 03:41:14,107 INFO item 801043954050: no in 0.4s; reject=["проблема батареї: «y Health is 72%, so there's a service battery message. The cycle count is 7»", 'маржа $105 < $110']; warn=[]
+2026-12-15T03:41:14+00:00 localhost python3[606606]: 2026-12-15 03:41:14,107 INFO message 1102: margin / for-parts reject(s) hidden
+2026-12-15T03:47:15+00:00 localhost python3[606606]: 2026-12-15 03:47:15,029 INFO item 407434276750: no in 0.7s; reject=['дефект екрана: «OS and drivers preinstalled. Screen has lines on it, otherwise fully functi»']; warn=['батарея не вказана']
+2026-12-15T03:47:15+00:00 localhost python3[606606]: 2026-12-15 03:47:15,319 INFO relayed message 1103 via sendMessage
+2026-12-15T03:53:14+00:00 localhost python3[606606]: 2026-12-15 03:53:14,510 INFO item 940170142699: no in 0.4s; reject=['тріщина / розбито: «ng. Back glass is chipped and cracked at the bottom-left corner (sm»', 'сколи / відсутня фарба на корпусі — потрібна заміна корпусу: «Fully working. Back glass is chipped and cracked at the bottom-left corner (small chips al»', 'неоригінальна / замінена деталь: «iOS shows "Service" message - plan on a battery replacement. Screen clean with protector i»']; warn=['продавець просить читати опис', 'є сліди використання (стан 4)']
+2026-12-15T03:53:14+00:00 localhost python3[606606]: 2026-12-15 03:53:14,790 INFO relayed message 1104 via sendMessage
