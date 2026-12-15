@@ -2879,3 +2879,21 @@
 2026-12-15T09:10:22+00:00 localhost python3[606606]: 2026-12-15 09:10:22,222 INFO item 198869799393: AI defect in 2.7s (5 img): Заднє скло сильно розбите, потрібна заміна; екран без видимих дефектів, модель iPhone 15 128GB збіга
 2026-12-15T09:10:22+00:00 localhost python3[606606]: 2026-12-15 09:10:22,222 INFO item 198869799393: no in 3.1s; reject=['AI: Заднє скло сильно потріскане по всій поверхні, тріщини біля блоку камер; Скол і пошкодження скла навколо блоку камер; Потертості та сколи покриття на рамці, видно на торцях']; warn=['батарея невідома — заміну враховано', 'доставка по США не врахована']
 2026-12-15T09:10:22+00:00 localhost python3[606606]: 2026-12-15 09:10:22,535 INFO relayed message 1149 via sendMessage
+2026-12-15T09:39:19+00:00 localhost python3[606606]: 2026-12-15 09:39:19,123 INFO item 287799569917: no in 0.5s; reject=['дефект екрана: «scratches on the bottom case. Screen has faint keyboard marks and a couple of light surfac»', 'маржа $10 < $70']; warn=['є сліди використання (стан 4)']
+2026-12-15T09:39:19+00:00 localhost python3[606606]: 2026-12-15 09:39:19,124 INFO message 1150: margin / for-parts reject(s) hidden
+2026-12-15T09:39:20+00:00 localhost python3[606606]: 2026-12-15 09:39:20,034 WARNING no listing link found; entity types=[]; links=[]
+2026-12-15T09:39:20+00:00 localhost python3[606606]: 2026-12-15 09:39:20,348 INFO relayed message 1151 via sendPhoto
+2026-12-15T09:39:40+00:00 localhost systemd[1]: Stopping ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot)...
+2026-12-15T09:39:40+00:00 localhost systemd[1]: ebay-relay.service: Deactivated successfully.
+2026-12-15T09:39:40+00:00 localhost systemd[1]: Stopped ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot).
+2026-12-15T09:39:40+00:00 localhost systemd[1]: ebay-relay.service: Consumed 7.857s CPU time.
+2026-12-15T09:39:40+00:00 localhost systemd[1]: Started ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot).
+2026-12-15T09:39:41+00:00 localhost python3[614882]: 2026-12-15 09:39:41,378 INFO started v2 as @EbayCleanRelayBot; source=-1005637041920 target=-1005618256584; ebay api=on; ai=on; prices=218; reject_mode=short
+2026-12-15T09:42:04+00:00 localhost systemd[1]: Stopping ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot)...
+2026-12-15T09:42:04+00:00 localhost systemd[1]: ebay-relay.service: Deactivated successfully.
+2026-12-15T09:42:04+00:00 localhost systemd[1]: Stopped ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot).
+2026-12-15T09:42:04+00:00 localhost systemd[1]: Started ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot).
+2026-12-15T09:42:05+00:00 localhost python3[614959]: 2026-12-15 09:42:05,107 INFO started v2 as @EbayCleanRelayBot; source=-1005637041920 target=-1005618256584; ebay api=on; ai=on; prices=218; reject_mode=short
+2026-12-15T09:43:20+00:00 localhost python3[614959]: 2026-12-15 09:43:20,592 INFO USD rate 45.59 (minfin)
+2026-12-15T09:43:21+00:00 localhost python3[614959]: 2026-12-15 09:43:21,285 INFO item 880208154994: no in 0.7s; reject=['тріщина / розбито: «6.1in 128GB BH 74% eSIM   ** Cracked back glass (See Photos) ** **»', 'дефект екрана: «6.1in 128GB BH 74% eSIM   ** Cracked back glass (See Photos) ** ** Crack on b»', "вм'ятина / погнутий корпус: «ont screen (See Photos) ** ** Dings / damage on the frame / side»", 'маржа $46 < $110']; warn=['продається AS-IS', 'доставка по США не врахована']
+2026-12-15T09:43:21+00:00 localhost python3[614959]: 2026-12-15 09:43:21,285 INFO message 1152: margin / for-parts reject(s) hidden
