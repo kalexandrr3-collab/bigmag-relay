@@ -2863,3 +2863,5 @@
 2026-12-15T04:56:25+00:00 localhost python3[606606]: 2026-12-15 04:56:25,941 INFO relayed message 1113 via sendMessage
 2026-12-15T05:13:15+00:00 localhost python3[606606]: 2026-12-15 05:13:15,683 INFO item 267872926367: no in 0.4s; reject=['неоригінальна / замінена деталь: «as significantly degraded, so plan on a battery replacement sooner than later; priced acco»', 'маржа $26 < $100']; warn=['доставка по США не врахована']
 2026-12-15T05:13:15+00:00 localhost python3[606606]: 2026-12-15 05:13:15,683 INFO message 1114: margin / for-parts reject(s) hidden
+2026-12-15T05:29:16+00:00 localhost python3[606606]: 2026-12-15 05:29:16,105 INFO item 801044195644: no in 0.6s; reject=['тріщина / розбито: «iphone 14 128GB!  Has a back crack and signs of usage on the sid»', 'маржа $33 < $100 (із заміною батареї, бо батарея невідома; без заміни $62)']; warn=['продається AS-IS', 'батарея невідома — заміну враховано', 'доставка по США не врахована']
+2026-12-15T05:29:16+00:00 localhost python3[606606]: 2026-12-15 05:29:16,105 INFO message 1115: margin / for-parts reject(s) hidden
