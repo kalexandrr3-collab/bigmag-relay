@@ -2863,3 +2863,6 @@
 2026-12-15T07:32:20+00:00 localhost python3[606606]: 2026-12-15 07:32:20,731 INFO relayed message 1127 via sendPhoto
 2026-12-15T07:33:18+00:00 localhost python3[606606]: 2026-12-15 07:33:18,067 INFO item 198869634799: no in 0.4s; reject=['блокування / MDM / iCloud: «wn in pics idk if this can be bypassed but besides that it’s a perfe»']; warn=['є сліди використання (стан 4)']
 2026-12-15T07:33:18+00:00 localhost python3[606606]: 2026-12-15 07:33:18,360 INFO relayed message 1128 via sendMessage
+2026-12-15T07:51:18+00:00 localhost python3[606606]: 2026-12-15 07:51:18,920 INFO USD rate 45.55 (minfin)
+2026-12-15T07:51:19+00:00 localhost python3[606606]: 2026-12-15 07:51:19,491 INFO item 900171619763: no in 0.6s; reject=['неоригінальна / замінена деталь: «ne 13 Pro Max 128 GB Unlocked White 79% Battery - Camera Replaced \n\nHas scratches on the s»', 'маржа $79 < $100']; warn=['є сліди використання (стан 4)', 'доставка по США не врахована']
+2026-12-15T07:51:19+00:00 localhost python3[606606]: 2026-12-15 07:51:19,492 INFO message 1129: margin / for-parts reject(s) hidden
