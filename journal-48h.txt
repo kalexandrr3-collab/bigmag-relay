@@ -1,12 +1,3 @@
-2026-12-13T15:39:19+00:00 localhost python3[538939]: 2026-12-13 15:39:19,934 INFO item 407430925175: AI ok in 7.6s (5 img): Зі всіх ракурсів видимих тріщин, сколів чи подряпин немає; екран працює, пристрій не заблокований, б
-2026-12-13T15:39:19+00:00 localhost python3[538939]: 2026-12-13 15:39:19,935 INFO item 407430925175: buy in 8.1s; reject=[]; warn=['доставка по США не врахована']
-2026-12-13T15:39:20+00:00 localhost python3[538939]: 2026-12-13 15:39:20,352 INFO relayed message 566 via sendPhoto
-2026-12-13T15:41:12+00:00 localhost python3[538939]: 2026-12-13 15:41:12,268 INFO item 407430926334: no in 0.5s; reject=['тріщина / розбито: «tle wear as shown   Screen is broken and needs replaced   Still fu»', 'неоригінальна / замінена деталь: «l \n Casing has a little wear as shown \n Screen is broken and needs replaced \n Still fully »']; warn=['є сліди використання (стан 4)', 'батарея невідома — заміну враховано', 'доставка по США не врахована']
-2026-12-13T15:41:12+00:00 localhost python3[538939]: 2026-12-13 15:41:12,685 INFO relayed message 567 via sendMessage
-2026-12-13T15:43:12+00:00 localhost python3[538939]: 2026-12-13 15:43:12,140 INFO item 227660342062: no in 0.5s; reject=['неоригінальна / замінена деталь: «erything else in the listing is free!)\n After-market/generic box, USB cable - all that you»']; warn=['є сліди використання (стан 4)']
-2026-12-13T15:43:12+00:00 localhost python3[538939]: 2026-12-13 15:43:12,551 INFO relayed message 568 via sendMessage
-2026-12-13T15:44:12+00:00 localhost python3[538939]: 2026-12-13 15:44:12,392 INFO item 227660342335: no in 0.5s; reject=['маржа $33 < $100']; warn=[]
-2026-12-13T15:44:12+00:00 localhost python3[538939]: 2026-12-13 15:44:12,392 INFO message 569: margin reject(s) hidden
 2026-12-13T15:56:15+00:00 localhost python3[538939]: 2026-12-13 15:56:15,391 INFO item 287796802619: AI ok in 3.0s (4 img): Екран і задня панель без видимих дефектів, батарея 90%, 623 цикли; є лише ознаки використання, сколі
 2026-12-13T15:56:15+00:00 localhost python3[538939]: 2026-12-13 15:56:15,391 INFO item 287796802619: no in 3.5s; reject=['маржа $29 < $130 (із заміною батареї, бо батарея невідома; без заміни $113)']; warn=['опис шаблонний — стан не описано', 'батарея невідома — заміну враховано', 'доставка по США не врахована']
 2026-12-13T15:56:15+00:00 localhost python3[538939]: 2026-12-13 15:56:15,391 INFO message 570: margin reject(s) hidden
@@ -2929,3 +2920,5 @@
 2026-12-15T15:32:32+00:00 localhost python3[615185]: 2026-12-15 15:32:32,147 INFO message 1189: margin / for-parts reject(s) hidden
 2026-12-15T15:33:29+00:00 localhost python3[615185]: 2026-12-15 15:33:29,770 INFO item 237250253906: no in 0.5s; reject=['вже недоступний', 'блокування / оператор: «owever it’s BLK listed. “Bad imei”»']; warn=['продавець просить читати опис', 'батарея невідома — заміну враховано', 'доставка по США не врахована']
 2026-12-15T15:33:30+00:00 localhost python3[615185]: 2026-12-15 15:33:30,093 INFO relayed message 1190 via sendMessage
+2026-12-15T15:47:30+00:00 localhost python3[615185]: 2026-12-15 15:47:30,779 INFO item 257899391289: no in 0.8s; reject=['неоригінальна / замінена деталь: «erything else in the listing is free!)\n After-market/generic box, USB cable - all that you»']; warn=['продавець просить читати опис', 'є сліди використання (стан 4)']
+2026-12-15T15:47:31+00:00 localhost python3[615185]: 2026-12-15 15:47:31,140 INFO relayed message 1191 via sendMessage
