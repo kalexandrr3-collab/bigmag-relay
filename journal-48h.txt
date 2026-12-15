@@ -2870,3 +2870,9 @@
 2026-12-15T08:13:18+00:00 localhost python3[606606]: 2026-12-15 08:13:18,406 INFO message 1145: margin / for-parts reject(s) hidden
 2026-12-15T08:17:18+00:00 localhost python3[606606]: 2026-12-15 08:17:18,319 INFO item 128252214064: no in 0.4s; reject=['неоригінальна / замінена деталь: «2GB White Titanium Unlocked Very Good - Aftermarket Screen\nVery good condition, fully test»', 'маржа $79 < $110']; warn=[]
 2026-12-15T08:17:18+00:00 localhost python3[606606]: 2026-12-15 08:17:18,319 INFO message 1146: margin / for-parts reject(s) hidden
+2026-12-15T08:53:20+00:00 localhost python3[606606]: 2026-12-15 08:53:20,705 INFO USD rate 45.57 (minfin)
+2026-12-15T08:53:21+00:00 localhost python3[606606]: 2026-12-15 08:53:21,464 INFO item 307336059082: no in 0.8s; reject=['маржа $37 < $110']; warn=['є сліди використання (стан 4)']
+2026-12-15T08:53:21+00:00 localhost python3[606606]: 2026-12-15 08:53:21,464 INFO message 1147: margin / for-parts reject(s) hidden
+2026-12-15T08:56:21+00:00 localhost python3[606606]: 2026-12-15 08:56:21,818 INFO item 840222499695: AI ok in 2.5s (7 img): iPhone 14 Pro із Dynamic Island і трьома камерами, батарея 93%, на екрані лише дрібні подряпини, сер
+2026-12-15T08:56:21+00:00 localhost python3[606606]: 2026-12-15 08:56:21,819 INFO item 840222499695: buy in 3.0s; reject=[]; warn=['доставка по США не врахована']
+2026-12-15T08:56:22+00:00 localhost python3[606606]: 2026-12-15 08:56:22,202 INFO relayed message 1148 via sendPhoto
