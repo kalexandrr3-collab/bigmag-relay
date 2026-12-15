@@ -1,10 +1,3 @@
-2026-12-13T15:56:15+00:00 localhost python3[538939]: 2026-12-13 15:56:15,391 INFO item 287796802619: AI ok in 3.0s (4 img): Екран і задня панель без видимих дефектів, батарея 90%, 623 цикли; є лише ознаки використання, сколі
-2026-12-13T15:56:15+00:00 localhost python3[538939]: 2026-12-13 15:56:15,391 INFO item 287796802619: no in 3.5s; reject=['маржа $29 < $130 (із заміною батареї, бо батарея невідома; без заміни $113)']; warn=['опис шаблонний — стан не описано', 'батарея невідома — заміну враховано', 'доставка по США не врахована']
-2026-12-13T15:56:15+00:00 localhost python3[538939]: 2026-12-13 15:56:15,391 INFO message 570: margin reject(s) hidden
-2026-12-13T16:02:12+00:00 localhost python3[538939]: 2026-12-13 16:02:12,619 INFO item 237246206731: no in 0.6s; reject=['вже недоступний']; warn=['батарея невідома — заміну враховано', 'доставка по США не врахована']
-2026-12-13T16:02:13+00:00 localhost python3[538939]: 2026-12-13 16:02:13,005 INFO relayed message 571 via sendMessage
-2026-12-13T16:03:12+00:00 localhost python3[538939]: 2026-12-13 16:03:12,255 INFO item 128249145364: no in 0.4s; reject=['тріщина / розбито: «. One camera lens is slightly cracked (see the close-up photo); the»', 'маржа $64 < $110']; warn=['доставка по США не врахована']
-2026-12-13T16:03:12+00:00 localhost python3[538939]: 2026-12-13 16:03:12,256 INFO message 572: margin reject(s) hidden
 2026-12-13T16:04:17+00:00 localhost python3[538939]: 2026-12-13 16:04:17,833 INFO item 880203062716: AI ok in 5.9s (3 img): На фото корпус і екран без видимих тріщин, сколів чи подряпин; є коробка, у назві вказано Unlocked.
 2026-12-13T16:04:17+00:00 localhost python3[538939]: 2026-12-13 16:04:17,833 INFO item 880203062716: no in 6.2s; reject=['маржа $46 < $130 (із заміною батареї, бо батарея невідома; без заміни $131)']; warn=['опис шаблонний — стан не описано', 'батарея невідома — заміну враховано', 'доставка по США не врахована']
 2026-12-13T16:04:17+00:00 localhost python3[538939]: 2026-12-13 16:04:17,834 INFO message 573: margin reject(s) hidden
@@ -2922,3 +2915,8 @@
 2026-12-15T15:33:30+00:00 localhost python3[615185]: 2026-12-15 15:33:30,093 INFO relayed message 1190 via sendMessage
 2026-12-15T15:47:30+00:00 localhost python3[615185]: 2026-12-15 15:47:30,779 INFO item 257899391289: no in 0.8s; reject=['неоригінальна / замінена деталь: «erything else in the listing is free!)\n After-market/generic box, USB cable - all that you»']; warn=['продавець просить читати опис', 'є сліди використання (стан 4)']
 2026-12-15T15:47:31+00:00 localhost python3[615185]: 2026-12-15 15:47:31,140 INFO relayed message 1191 via sendMessage
+2026-12-15T16:01:29+00:00 localhost python3[615185]: 2026-12-15 16:01:29,395 INFO item 407435508309: no in 0.5s; reject=['тріщина / розбито: «s 100% functional despite the Cracked Backdoor, does not impact fun»', 'проблема батареї: «ealth: Under 80% (may display service battery message) Apple iPhone 13 Pro»', 'маржа $59 < $100']; warn=['є сліди використання (стан 4)']
+2026-12-15T16:01:29+00:00 localhost python3[615185]: 2026-12-15 16:01:29,395 INFO message 1192: margin / for-parts reject(s) hidden
+2026-12-15T16:02:32+00:00 localhost python3[615185]: 2026-12-15 16:02:32,974 INFO item 237250300444: AI defect in 3.2s (2 img): Схоже на скам: продавець просить платити поза eBay зі знижкою, на фото лише одна підозріла задня пан
+2026-12-15T16:02:32+00:00 localhost python3[615185]: 2026-12-15 16:02:32,974 INFO item 237250300444: no in 3.7s; reject=['батарея невідома, а заміна для цієї моделі не робиться']; warn=['продавець просить читати опис', 'опис шаблонний — стан не описано']
+2026-12-15T16:02:33+00:00 localhost python3[615185]: 2026-12-15 16:02:33,386 INFO relayed message 1193 via sendMessage
