@@ -2901,3 +2901,13 @@
 2026-12-15T09:50:36+00:00 localhost python3[614959]: 2026-12-15 09:50:36,563 INFO item 128252360507: AI ok in 6.5s (8 img): Модель збігається з очікуваною; на вимкненому екрані видно багато дрібних подряпин, на задній кришці
 2026-12-15T09:50:36+00:00 localhost python3[614959]: 2026-12-15 09:50:36,563 INFO item 128252360507: no in 7.1s; reject=['маржа $77 < $100 (із заміною батареї, бо батарея невідома; без заміни $102)']; warn=['батарея невідома — заміну враховано']
 2026-12-15T09:50:36+00:00 localhost python3[614959]: 2026-12-15 09:50:36,564 INFO message 1153: margin / for-parts reject(s) hidden
+2026-12-15T10:00:24+00:00 localhost systemd[1]: Stopping ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot)...
+2026-12-15T10:00:24+00:00 localhost systemd[1]: ebay-relay.service: Deactivated successfully.
+2026-12-15T10:00:24+00:00 localhost systemd[1]: Stopped ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot).
+2026-12-15T10:00:24+00:00 localhost systemd[1]: Started ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot).
+2026-12-15T10:00:25+00:00 localhost python3[615185]: 2026-12-15 10:00:25,353 INFO started v2 as @EbayCleanRelayBot; source=-1005637041920 target=-1005618256584; ebay api=on; ai=on; prices=218; reject_mode=short
+2026-12-15T10:00:29+00:00 localhost python3[615185]: 2026-12-15 10:00:29,772 INFO USD rate 45.59 (minfin)
+2026-12-15T10:00:30+00:00 localhost python3[615185]: 2026-12-15 10:00:30,826 INFO AI model: claude-sonnet-5-5
+2026-12-15T10:00:35+00:00 localhost python3[615185]: 2026-12-15 10:00:35,894 INFO item 138009065377: AI ok in 5.4s (13 img): iPhone 13 Pro Max 128GB, батарея 90%, без прив'язки до оператора; на рамці дрібні подряпини без явни
+2026-12-15T10:00:35+00:00 localhost python3[615185]: 2026-12-15 10:00:35,894 INFO item 138009065377: no in 6.1s; reject=['маржа $77 < $100']; warn=['є сліди використання (стан 4)', 'доставка по США не врахована']
+2026-12-15T10:00:35+00:00 localhost python3[615185]: 2026-12-15 10:00:35,894 INFO message 1154: margin / for-parts reject(s) hidden
