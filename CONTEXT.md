@@ -57,6 +57,7 @@ functional faults (keyboard, trackpad, ports…).
   (16e, 17, Air, 18) → ❌ if below the threshold or unknown.
 - "Important Battery Message — significantly degraded" = worn genuine battery, not a defect.
 - Grade 4 / 5 depends ONLY on the housing (frame, back, corners, lid), never on the screen.
+- A scratched screen protector (AI `screen_protector: true` with any scratches) counts the same way.
 - Many or deep scratches on the screen glass (AI `screen_scratches: heavy`) → the front-glass
   replacement cost («Скло перед», `IPHONE_GLASS_UAH`) is deducted from the margin; no price for the model
   (16e, 18) → ❌. MacBook has no glass price in the table — not applied.

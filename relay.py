@@ -1012,7 +1012,8 @@ AI_SYSTEM = """Ти перевіряєш оголошення eBay з вжива
 Відповідай ЛИШЕ JSON без пояснень:
 {"verdict":"ok|defect|unclear","defects":["лише знайдені дефекти, до 3 пунктів, кожен до 12 слів"],"battery_pct":число або null,
 "unknown_part":true/false,"locked":true/false,"grade":4 або 5 або null,
-"screen_scratches":"none|light|heavy" — подряпини на склі ЕКРАНА: heavy = багато подряпин або хоча б одна глибока, помітна на фото; light = поодинокі дрібні; none = не видно (для Mint — null),"note":"1 речення українською, до 20 слів",
+"screen_scratches":"none|light|heavy" — подряпини на склі ЕКРАНА: heavy = багато подряпин або хоча б одна глибока, помітна на фото; light = поодинокі дрібні; none = не видно (для Mint — null),
+"screen_protector":true якщо на екрані наклеєне захисне скло / плівка (видно край, бульбашки, відклеєний кут, виріз), false якщо ні, null якщо не видно; подряпини на захисному склі теж записуй у screen_scratches,"note":"1 речення українською, до 20 слів",
 "unlocked":true якщо з назви/опису/скріншота (напр. «Carrier Lock: No SIM restrictions») видно, що iPhone без прив'язки до оператора, false якщо видно прив'язку, null якщо не видно (для MacBook null),
 "photo_model":"яку модель видно на ФОТО (напр. «iPhone 15» / «iPhone 15 Pro» / «MacBook Air M2»), за зовнішніми ознаками: кількість камер, форма блоку камер, Dynamic Island / виріз, кнопки, кольори, корпус; або зі скріншота About; null якщо не видно",
 "model_match":false ЛИШЕ якщо на фото явно ІНША модель, ніж в очікуваній специфікації (напр. очікується 15 Pro з 3 камерами, а на фото 2 камери = iPhone 15); true якщо збігається; null якщо не можна визначити,
@@ -1163,7 +1164,10 @@ def apply_ai(ev, res, item, alias, prices, rate):
         line += " (фото недоступні, лише опис)"
     ev["facts"]["ai"] = line
     # owner, 14.12: many / deep scratches on an iPhone screen → front glass replacement is added to the cost
-    if not hard and res.get("screen_scratches") == "heavy" and (ev["facts"].get("spec") or "").startswith("iPhone"):
+    # owner, 15.12: a scratched screen protector → count the front glass too (the screen under it is not visible)
+    protector = bool(res.get("screen_protector")) and res.get("screen_scratches") in ("light", "heavy")
+    if not hard and (res.get("screen_scratches") == "heavy" or protector) \
+            and (ev["facts"].get("spec") or "").startswith("iPhone"):
         model = iphone_model(alias) or iphone_model((item or {}).get("title", ""))
         g_uah = IPHONE_GLASS_UAH.get(model)  # the grade (4/5) still depends on the housing only
         if not g_uah or not rate:
@@ -1173,7 +1177,9 @@ def apply_ai(ev, res, item, alias, prices, rate):
             g = g_uah / rate
             m4, m5, need = ev["facts"]["margin"]
             ev["facts"]["margin"] = (m4 - g, m5 - g, need)
-            ev["facts"]["glass_note"] = f"подряпини екрана → заміна скла {g_uah} грн (~${g:.0f}) врахована"
+            what = "подряпане захисне скло (екран під ним не видно)" if protector and res.get("screen_scratches") != "heavy" \
+                else "подряпини екрана"
+            ev["facts"]["glass_note"] = f"{what} → заміна скла {g_uah} грн (~${g:.0f}) врахована"
             ev["reject"] = [r for r in ev["reject"] if not r.startswith("маржа")]
             use = (m5 if ev["facts"].get("grade") == 5 else m4) - g
             if need and use < need:
