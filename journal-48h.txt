@@ -1,9 +1,3 @@
-2026-12-13T04:14:11+00:00 localhost python3[527262]: 2026-12-13 04:14:11,754 INFO item 820473963353: no in 0.4s; reject=['тріщина / розбито: «My. Please see photos, minor crack bottom right of screen, crack»', 'дефект екрана: «crack bottom right of screen, cracked back glass.  Everything else is in worki»']; warn=[]
-2026-12-13T04:14:12+00:00 localhost python3[527262]: 2026-12-13 04:14:12,039 INFO relayed message 508 via sendMessage
-2026-12-13T04:14:12+00:00 localhost python3[527262]: 2026-12-13 04:14:12,824 INFO item 377728357113: no in 0.4s; reject=['неоригінальна / замінена деталь: «Pro\n 256GB · Unlocked · Black Titanium\n Camera replaced \n Tested thoroughly, multiple time»', 'маржа $116 < $130']; warn=['продається AS-IS', 'є сліди використання (стан 4)']
-2026-12-13T04:14:13+00:00 localhost python3[527262]: 2026-12-13 04:14:13,102 INFO relayed message 509 via sendMessage
-2026-12-13T04:14:13+00:00 localhost python3[527262]: 2026-12-13 04:14:13,813 INFO item 377728356993: no in 0.4s; reject=['маржа $83 < $110']; warn=[]
-2026-12-13T04:14:14+00:00 localhost python3[527262]: 2026-12-13 04:14:14,103 INFO relayed message 510 via sendMessage
 2026-12-13T04:37:11+00:00 localhost python3[527262]: 2026-12-13 04:37:11,514 INFO USD rate 45.45 (minfin)
 2026-12-13T04:37:12+00:00 localhost python3[527262]: 2026-12-13 04:37:12,037 INFO item 267871221404: no in 0.5s; reject=['маржа $30 < $100']; warn=[]
 2026-12-13T04:37:12+00:00 localhost python3[527262]: 2026-12-13 04:37:12,324 INFO relayed message 511 via sendMessage
@@ -2864,3 +2858,9 @@
 2026-12-15T03:53:14+00:00 localhost python3[606606]: 2026-12-15 03:53:14,790 INFO relayed message 1104 via sendMessage
 2026-12-15T04:08:15+00:00 localhost python3[606606]: 2026-12-15 04:08:15,022 INFO item 138009180834: no in 0.6s; reject=['маржа $23 < $70']; warn=['є сліди використання (стан 4)', 'доставка по США не врахована']
 2026-12-15T04:08:15+00:00 localhost python3[606606]: 2026-12-15 04:08:15,023 INFO message 1105: margin / for-parts reject(s) hidden
+2026-12-15T04:17:14+00:00 localhost python3[606606]: 2026-12-15 04:17:14,512 INFO item 257898845736: no in 0.4s; reject=['тріщина / розбито: «r glass on one rear camera is cracked, but the camera works great!»', 'маржа $95 < $100']; warn=['продається AS-IS', 'є сліди використання (стан 4)', 'доставка по США не врахована']
+2026-12-15T04:17:14+00:00 localhost python3[606606]: 2026-12-15 04:17:14,512 INFO message 1106: margin / for-parts reject(s) hidden
+2026-12-15T04:19:15+00:00 localhost python3[606606]: 2026-12-15 04:19:15,202 INFO item 327508838103: no in 0.4s; reject=['маржа $62 < $100']; warn=[]
+2026-12-15T04:19:15+00:00 localhost python3[606606]: 2026-12-15 04:19:15,203 INFO message 1107: margin / for-parts reject(s) hidden
+2026-12-15T04:23:15+00:00 localhost python3[606606]: 2026-12-15 04:23:15,040 INFO item 287799170389: no in 0.7s; reject=["вм'ятина / погнутий корпус: «00% Battery Health Very minor dent on top case near apple logo.»", 'маржа $46 < $70']; warn=[]
+2026-12-15T04:23:15+00:00 localhost python3[606606]: 2026-12-15 04:23:15,040 INFO message 1108: margin / for-parts reject(s) hidden
