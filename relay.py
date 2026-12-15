@@ -842,9 +842,9 @@ def render(ev):
         sale = f.get("sale")
         if sale:  # owner, 15.12: show the landed cost, the sale price and the margin in % of the sale price
             s4, s5 = sale
-            lines.append(f"Собівартість в Україні: ${s4 - m4:.0f} · продаж: ${s4:.0f} (ст.4) / ${s5:.0f} (ст.5)")
-            lines.append(f"Маржа: ${m4:.0f} ({m4 / s4 * 100:.0f}%) ст.4 / ${m5:.0f} ({m5 / s5 * 100:.0f}%) ст.5, "
-                         f"поріг {('$' + str(need)) if need else 'н/д'}")
+            lines.append(f"Продаж: {s4:.0f}$ ({m4 / s4 * 100:.0f}% - 4) / {s5:.0f}$ ({m5 / s5 * 100:.0f}% - 5)"
+                         f" · собівартість {s4 - m4:.0f}$")
+            lines.append(f"Маржа: {m4:.0f}$ / {m5:.0f}$, поріг {(str(need) + '$') if need else 'н/д'}")
         else:
             lines.append(f"Маржа: ${m4:.0f} (ст.4) / ${m5:.0f} (ст.5), поріг {('$' + str(need)) if need else 'н/д'}")
     if f.get("ai"):
