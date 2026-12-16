@@ -1149,3 +1149,11 @@
 {"ts": 1797440846.7228007, "id": "900175114322", "cat": "iphone", "v": "no", "price": 560.0, "ai": true, "margin": 69.43612334801765, "why": ["маржа"], "hidden": true, "sfb": null}
 {"ts": 1797440960.2505019, "id": "900175114981", "cat": "iphone", "v": "no", "price": 590.0, "ai": false, "margin": 140.66299559471372, "why": ["дефект за описом"], "hidden": false, "sfb": null}
 {"ts": 1797440961.763097, "id": "377738844867", "cat": "iphone", "v": "no", "price": 560.0, "ai": false, "margin": 69.43612334801765, "why": ["дефект за описом", "маржа"], "hidden": true, "sfb": null}
+{"ts": 1797441029.0455937, "id": "377738853950", "cat": "iphone", "v": "buy", "price": 749.99, "ai": true, "margin": 256.2339669603525, "why": [], "hidden": false, "sfb": "ok"}
+{"ts": 1797441260.765054, "id": "168931411353", "cat": "macbook", "v": "no", "price": 684.99, "ai": false, "margin": null, "why": ["дефект за описом"], "hidden": false, "sfb": null}
+{"ts": 1797441380.4751163, "id": "840226320476", "cat": "macbook", "v": "no", "price": 349.99, "ai": false, "margin": 104.11942951541852, "why": ["дефект за описом"], "hidden": false, "sfb": null}
+{"ts": 1797441748.6670432, "id": "336945060335", "cat": "macbook", "v": "no", "price": 329.0, "ai": true, "margin": 128.25792951541854, "why": ["дефект на фото / в описі (AI)"], "hidden": false, "sfb": "ok"}
+{"ts": 1797441868.3451188, "id": "860239264387", "cat": "iphone", "v": "no", "price": 328.0, "ai": true, "margin": 47.68986784140969, "why": ["маржа"], "hidden": true, "sfb": null}
+{"ts": 1797441869.2689724, "id": "198872982040", "cat": "iphone", "v": "no", "price": 1074.69, "ai": false, "margin": 118.51178634361258, "why": ["дефект за описом", "маржа"], "hidden": true, "sfb": null}
+{"ts": 1797441869.867678, "id": "198872982041", "cat": "iphone", "v": "no", "price": 1072.69, "ai": false, "margin": 120.81178634361254, "why": ["дефект за описом", "маржа"], "hidden": true, "sfb": null}
+{"ts": 1797441870.2860787, "id": "128255005931", "cat": "macbook", "v": "no", "price": 599.99, "ai": false, "margin": null, "why": ["вже продано / недоступний", "на запчастини / не працює"], "hidden": true, "sfb": null}
