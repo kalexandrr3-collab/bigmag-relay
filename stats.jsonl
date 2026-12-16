@@ -1180,3 +1180,11 @@
 {"ts": 1797444985.301902, "id": "366886645825", "cat": "iphone", "v": "no", "price": 324.99, "ai": false, "margin": 51.151367841409694, "why": ["маржа"], "hidden": true, "sfb": null}
 {"ts": 1797445160.2771006, "id": "840226437220", "cat": "macbook", "v": "no", "price": 399.99, "ai": false, "margin": 112.69872466960356, "why": ["дефект за описом"], "hidden": false, "sfb": null}
 {"ts": 1797445343.8426573, "id": "327511623034", "cat": "iphone", "v": "buy", "price": 220.0, "ai": true, "margin": 112.41850220264323, "why": [], "hidden": false, "sfb": "ok"}
+{"ts": 1797445588.1648479, "id": "128255085222", "cat": "iphone", "v": "no", "price": 550.0, "ai": true, "margin": 25.870044052863477, "why": ["маржа"], "hidden": true, "sfb": null}
+{"ts": 1797445641.1811512, "id": "820489747555", "cat": "iphone", "v": "no", "price": 380.0, "ai": false, "margin": 278.63876651982383, "why": ["вже продано / недоступний"], "hidden": false, "sfb": null}
+{"ts": 1797445707.301784, "id": "366886664919", "cat": "iphone", "v": "no", "price": 199.99, "ai": true, "margin": 80.36392290748898, "why": ["маржа"], "hidden": true, "sfb": null}
+{"ts": 1797445833.6137109, "id": "227665030920", "cat": "iphone", "v": "no", "price": 185.0, "ai": true, "margin": 71.5892070484582, "why": ["маржа"], "hidden": true, "sfb": null}
+{"ts": 1797445948.1798286, "id": "940174016947", "cat": "iphone", "v": "no", "price": 585.0, "ai": true, "margin": 36.280837004405385, "why": ["маржа"], "hidden": true, "sfb": null}
+{"ts": 1797446007.5389328, "id": "377739065572", "cat": "iphone", "v": "buy", "price": 549.99, "ai": true, "margin": 226.32207268722482, "why": [], "hidden": false, "sfb": "hide"}
+{"ts": 1797446121.1258137, "id": "117571364485", "cat": "iphone", "v": "no", "price": 280.0, "ai": false, "margin": 34.60792951541856, "why": ["маржа"], "hidden": true, "sfb": null}
+{"ts": 1797446122.8141985, "id": "267874343889", "cat": "macbook", "v": "no", "price": 389.0, "ai": false, "margin": 26.218281938326015, "why": ["дефект за описом", "маржа"], "hidden": true, "sfb": null}
