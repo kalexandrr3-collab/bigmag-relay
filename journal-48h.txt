@@ -1,18 +1,3 @@
-2026-12-14T08:48:11+00:00 localhost systemd[1]: Stopping ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot)...
-2026-12-14T08:48:11+00:00 localhost systemd[1]: ebay-relay.service: Deactivated successfully.
-2026-12-14T08:48:11+00:00 localhost systemd[1]: Stopped ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot).
-2026-12-14T08:48:12+00:00 localhost systemd[1]: Started ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot).
-2026-12-14T08:48:12+00:00 localhost python3[580795]: 2026-12-14 08:48:12,472 INFO started v2 as @EbayCleanRelayBot; source=-1005637041920 target=-1005618256584; ebay api=on; ai=on; prices=218; reject_mode=short
-2026-12-14T08:50:33+00:00 localhost systemd[1]: Stopping ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot)...
-2026-12-14T08:50:33+00:00 localhost systemd[1]: ebay-relay.service: Deactivated successfully.
-2026-12-14T08:50:33+00:00 localhost systemd[1]: Stopped ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot).
-2026-12-14T08:50:33+00:00 localhost systemd[1]: Started ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot).
-2026-12-14T08:50:33+00:00 localhost python3[580968]: 2026-12-14 08:50:33,826 INFO started v2 as @EbayCleanRelayBot; source=-1005637041920 target=-1005618256584; ebay api=on; ai=on; prices=218; reject_mode=short
-2026-12-14T08:52:55+00:00 localhost systemd[1]: Stopping ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot)...
-2026-12-14T08:52:55+00:00 localhost systemd[1]: ebay-relay.service: Deactivated successfully.
-2026-12-14T08:52:55+00:00 localhost systemd[1]: Stopped ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot).
-2026-12-14T08:52:55+00:00 localhost systemd[1]: Started ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot).
-2026-12-14T08:52:55+00:00 localhost python3[581108]: 2026-12-14 08:52:55,652 INFO started v2 as @EbayCleanRelayBot; source=-1005637041920 target=-1005618256584; ebay api=on; ai=on; prices=218; reject_mode=short
 2026-12-14T09:08:04+00:00 localhost python3[581108]: 2026-12-14 09:08:04,511 INFO USD rate 45.50 (minfin)
 2026-12-14T09:08:05+00:00 localhost python3[581108]: 2026-12-14 09:08:05,436 INFO item 820479314316: no in 0.9s; reject=['маржа $17 < $130']; warn=['є сліди використання (стан 4)']
 2026-12-14T09:08:05+00:00 localhost python3[581108]: 2026-12-14 09:08:05,436 INFO message 795: margin / for-parts reject(s) hidden
@@ -2652,3 +2637,14 @@
 2026-12-16T08:13:04+00:00 localhost python3[629956]: 2026-12-16 08:13:04,379 INFO message 1571: margin / for-parts reject(s) hidden
 2026-12-16T08:13:39+00:00 localhost python3[629956]: 2026-12-16 08:13:39,732 INFO item 840225221342: no in 0.3s; reject=['тріщина / розбито: «iption   Works great  Back is cracked  Fully unlocked 256GB  Ships»', 'маржа $51 < $130 (із заміною батареї, бо батарея невідома; без заміни $137)']; warn=['продавець просить читати опис', 'батарея невідома — заміну враховано', 'доставка по США не врахована']
 2026-12-16T08:13:39+00:00 localhost python3[629956]: 2026-12-16 08:13:39,732 INFO message 1572: margin / for-parts reject(s) hidden
+2026-12-16T08:39:42+00:00 localhost python3[629956]: 2026-12-16 08:39:42,515 INFO USD rate 45.40 (minfin)
+2026-12-16T08:39:45+00:00 localhost python3[629956]: 2026-12-16 08:39:45,151 INFO item 138011443486: AI ok in 2.2s (6 img): iPhone 15 Pro Max 256GB, без прив'язки до оператора, батарея 85%, на екрані одна дрібна подряпина, к
+2026-12-16T08:39:45+00:00 localhost python3[629956]: 2026-12-16 08:39:45,151 INFO item 138011443486: buy in 2.6s; reject=[]; warn=['доставка по США не врахована']
+2026-12-16T08:39:45+00:00 localhost python3[629956]: 2026-12-16 08:39:45,504 INFO relayed message 1573 via sendPhoto
+2026-12-16T08:39:46+00:00 localhost python3[629956]: 2026-12-16 08:39:46,530 WARNING getUpdates: network error: [Errno 104] Connection reset by peer - retry in 5s
+2026-12-16T08:45:47+00:00 localhost python3[629956]: 2026-12-16 08:45:47,403 INFO item 267873910653: AI ok in 6.8s (2 img): Mint зі слів продавця — косметику на фото не оцінено. Тріщин екрана не видно, екран блокування звича
+2026-12-16T08:45:47+00:00 localhost python3[629956]: 2026-12-16 08:45:47,404 INFO item 267873910653: no in 7.3s; reject=['батарея невідома, а заміна для цієї моделі не робиться']; warn=[]
+2026-12-16T08:45:47+00:00 localhost python3[629956]: 2026-12-16 08:45:47,743 INFO relayed message 1574 via sendMessage
+2026-12-16T08:51:48+00:00 localhost python3[629956]: 2026-12-16 08:51:48,269 INFO item 920261268258: AI defect in 7.7s (11 img): На екрані видно темну цятку, яку продавець теж згадує; корпус чистий, батарея 91%, телефон розблоков
+2026-12-16T08:51:48+00:00 localhost python3[629956]: 2026-12-16 08:51:48,270 INFO item 920261268258: no in 8.2s; reject=['AI: Темна цятка (LCD dot / битий піксель) на дисплеї, видна на фото']; warn=['доставка по США не врахована']
+2026-12-16T08:51:48+00:00 localhost python3[629956]: 2026-12-16 08:51:48,720 INFO relayed message 1575 via sendMessage
