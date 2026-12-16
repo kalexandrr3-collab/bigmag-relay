@@ -714,6 +714,7 @@ def evaluate(item, alias, prices, rate):
         fpct = float(sel.get("feedbackPercentage")) if sel.get("feedbackPercentage") is not None else None
     except ValueError:
         fpct = None
+    facts["seller_name"], facts["seller_score"], facts["seller_pct"] = sel.get("username", "?"), score, fpct
     facts["seller"] = f"{sel.get('username', '?')} {score if score is not None else '?'} / {fpct if fpct is not None else '?'}%"
     ok = seller_ok(score, fpct)
     if ok is False:
@@ -872,13 +873,32 @@ def render(ev):
     if ev["verdict"] != "no":
         lines.append(f"Стан: {f.get('condition')}, оцінка {f.get('grade')}/5" + (" (за фото, AI)" if f.get("grade_ai") else "")
                      + (", " + ", ".join(batt) if batt else ""))
-        lines.append(f"Продавець: {f.get('seller')} · Повернення: {f.get('returns')}"
-                     + (f" · Доставка США: {money(f['ship'])}" if f.get("ship") is not None else ""))
         sfb = f.get("seller_fb")
-        if sfb and not (sfb[0] in ("hide", "warn") and SELLER_MODE_ON[0]):
-            would = {"ok": "✅", "warn": "було б ⚠️", "hide": "було б приховано", "err": "—"}[sfb[0]]
-            lines.append(f"Відгуки як продавець{' (тест)' if not SELLER_MODE_ON[0] else ''}: {sfb[1]}"
-                         + (f" → {would}" if not SELLER_MODE_ON[0] and sfb[0] != "err" else ""))
+        if "seller_name" in f:  # owner, 16.12: rating % + feedback as buyer / as seller
+            pct = f.get("seller_pct")
+            pct_s = "?" if pct is None else (f"{pct:.0f}%" if pct == int(pct) else f"{pct:.1f}%")
+            lines.append(f"Продавець: {f['seller_name']} · {pct_s} · Повернення: {f.get('returns')}"
+                         + (f" · Доставка США: {money(f['ship'])}" if f.get("ship") is not None else ""))
+            score = f.get("seller_score")
+            if sfb and len(sfb) > 2:
+                n = sfb[2]
+                if n >= 25:  # the public page shows one page of feedback: exact split unknown
+                    fb = f"всього {score if score is not None else '?'} · як продавець {n}+"
+                else:
+                    buyer = max((score or 0) - n, 0) if score is not None else "?"
+                    fb = f"як покупець {buyer} · як продавець {n}"
+            elif sfb:
+                fb = f"всього {score if score is not None else '?'} · як продавець не перевірено"
+            else:
+                fb = f"всього {score if score is not None else '?'}"
+            if sfb and sfb[0] != "err" and not SELLER_MODE_ON[0]:
+                would = {"ok": "✅", "warn": "було б ⚠️", "hide": "було б приховано"}[sfb[0]]
+                reason = sfb[3] if len(sfb) > 3 else ""
+                fb += f" (тест: {would}{' — ' + reason if reason and sfb[0] != 'ok' else ''})"
+            lines.append("Відгуки: " + fb)
+        else:
+            lines.append(f"Продавець: {f.get('seller')} · Повернення: {f.get('returns')}"
+                         + (f" · Доставка США: {money(f['ship'])}" if f.get("ship") is not None else ""))
         if ev["warn"]:
             lines.append(("Примітки: " if ev["verdict"] == "buy" else "Ризики: ") + "; ".join(ev["warn"]))
     return "\n".join(lines)
@@ -1221,7 +1241,7 @@ class SellerCheck:
             return ev
         sale = (f.get("sale") or (None,))[0]
         action, note = seller_tier(info, f.get("bin"), sel.get("feedbackScore"), sale=sale)
-        f["seller_fb"] = (action, note)
+        f["seller_fb"] = (action, note, info["n"], note.split("; ", 1)[1] if "; " in note else "")
         if self.mode == "on":
             if action == "hide":
                 ev["reject"] = ev["reject"] + [f"{SELLER_CHECK_PREFIX}: {note}"]

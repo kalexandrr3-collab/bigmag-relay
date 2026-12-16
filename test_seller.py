@@ -90,7 +90,10 @@ sc.apply(ev(), item)
 check("cache: 2 calls for 2 lots", sc.calls, 2)
 R.SELLER_MODE_ON[0] = False
 txt = R.render(dict(e, facts=dict(e["facts"], condition="Used", grade=4, seller="kaynetty 199 / 100%", returns="так")))
-check("shadow line in card", "Відгуки як продавець (тест): 0 відгук(ів) як продавець" in txt and "було б приховано" in txt, True)
+txt = R.render(dict(e, facts=dict(e["facts"], condition="Used", grade=4, returns="так", seller_name="kaynetty",
+                                  seller_score=199, seller_pct=100.0)))
+check("card: rating line", "Продавець: kaynetty · 100% · Повернення: так" in txt, True)
+check("card: buyer/seller line", "Відгуки: як покупець 199 · як продавець 0 (тест: було б приховано — немає відгуків як продавець)" in txt, True)
 sc = Fake("on", fb_xml([]), 23)
 e = sc.apply(ev(), item)
 check("on: hidden reject", (e["verdict"], any(r.startswith(R.HIDDEN_REJECTS) for r in e["reject"])), ("no", True))
