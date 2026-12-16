@@ -1,5 +1,3 @@
-2026-12-14T15:27:02+00:00 localhost python3[581108]: 2026-12-14 15:27:02,587 INFO item 267872444925: no in 0.4s; reject=['тріщина / розбито: «Unlocked *READ WT073 Back is Cracked. Phone battery 80% and above.»', "вм'ятина / погнутий корпус: «may have minor discoloration, dents, scuffs, scratches, permanent»", 'не вмикається / не завантажується: «present)  -Wi-Fi  **NOTE THAT NO POWER CORD/ADAPTER IS INCLUDED UNLE»']; warn=['є сліди використання (стан 4)']
-2026-12-14T15:27:02+00:00 localhost python3[581108]: 2026-12-14 15:27:02,920 INFO relayed message 837 via sendMessage
 2026-12-14T15:41:04+00:00 localhost python3[581108]: 2026-12-14 15:41:04,824 INFO USD rate 45.55 (minfin)
 2026-12-14T15:41:05+00:00 localhost python3[581108]: 2026-12-14 15:41:05,308 INFO item 880205675128: no in 0.5s; reject=['неоригінальна / замінена деталь: «technician, and it works perfectly. The back glass has been replaced. Battery health is 80»', 'маржа $23 < $110']; warn=['продавець просить читати опис', 'є сліди використання (стан 4)', 'доставка по США не врахована']
 2026-12-14T15:41:05+00:00 localhost python3[581108]: 2026-12-14 15:41:05,308 INFO message 838: margin / for-parts reject(s) hidden
@@ -2792,3 +2790,16 @@
 2026-12-16T15:19:46+00:00 localhost python3[660338]: 2026-12-16 15:19:46,769 INFO item 900174893565: AI ok in 5.2s (9 img): iPhone 15 Pro 256GB, екран і скло чисті, на торцях лише дрібні потертості без явних сколів; батарея
 2026-12-16T15:19:46+00:00 localhost python3[660338]: 2026-12-16 15:19:46,769 INFO item 900174893565: no in 5.7s; reject=['маржа $64 < $110']; warn=['є сліди використання (стан 4)', 'доставка по США не врахована']
 2026-12-16T15:19:46+00:00 localhost python3[660338]: 2026-12-16 15:19:46,769 INFO message 1628: margin / for-parts reject(s) hidden
+2026-12-16T15:26:41+00:00 localhost python3[660338]: 2026-12-16 15:26:41,961 INFO item 840226112815: AI ok in 1.9s (6 img): Фото — стокові рендери, видимих дефектів немає; модель iPhone 16 Pro 1TB Black Titanium збігається з
+2026-12-16T15:26:41+00:00 localhost python3[660338]: 2026-12-16 15:26:41,962 INFO item 840226112815: no in 2.4s; reject=['маржа $73 < $130 (із заміною батареї, бо батарея невідома; без заміни $157)']; warn=['є сліди використання (стан 4)', 'батарея невідома — заміну враховано']
+2026-12-16T15:26:41+00:00 localhost python3[660338]: 2026-12-16 15:26:41,962 INFO message 1629: margin / for-parts reject(s) hidden
+2026-12-16T15:27:45+00:00 localhost python3[660338]: 2026-12-16 15:27:45,377 INFO item 840226113870: AI ok in 1.9s (6 img): Фото — стокові рендери, не реального пристрою; видимих дефектів немає, модель 16 Pro збігається зі с
+2026-12-16T15:27:45+00:00 localhost python3[660338]: 2026-12-16 15:27:45,377 INFO item 840226113870: buy in 3.2s; reject=[]; warn=['є сліди використання (стан 4)', 'батарея невідома — заміну враховано']
+2026-12-16T15:27:45+00:00 localhost python3[660338]: 2026-12-16 15:27:45,696 INFO relayed message 1630 via sendPhoto
+2026-12-16T15:27:46+00:00 localhost python3[660338]: 2026-12-16 15:27:46,440 INFO item 147732165754: no in 0.4s; reject=['маржа $13 < $100']; warn=[]
+2026-12-16T15:27:46+00:00 localhost python3[660338]: 2026-12-16 15:27:46,440 INFO message 1631: margin / for-parts reject(s) hidden
+2026-12-16T15:29:50+00:00 localhost python3[660338]: 2026-12-16 15:29:50,250 INFO item 168931269418: AI ok in 10.0s (8 img): Дефектів не видно, але серійник, IMEI і цикли на скрінах (84%, 937) не збігаються з описом (80%, 115
+2026-12-16T15:29:50+00:00 localhost python3[660338]: 2026-12-16 15:29:50,251 INFO item 168931269418: no in 10.5s; reject=['маржа $85 < $110']; warn=['є сліди використання (стан 4)']
+2026-12-16T15:29:50+00:00 localhost python3[660338]: 2026-12-16 15:29:50,251 INFO message 1632: margin / for-parts reject(s) hidden
+2026-12-16T15:32:40+00:00 localhost python3[660338]: 2026-12-16 15:32:40,288 INFO item 138012086819: no in 0.6s; reject=['маржа $82 < $100']; warn=['доставка по США не врахована']
+2026-12-16T15:32:40+00:00 localhost python3[660338]: 2026-12-16 15:32:40,288 INFO message 1633: margin / for-parts reject(s) hidden
