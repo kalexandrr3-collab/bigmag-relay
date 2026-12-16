@@ -882,8 +882,8 @@ def render(ev):
             score = f.get("seller_score")
             if sfb and len(sfb) > 2:
                 n = sfb[2]
-                if n >= 25:  # the public page shows one page of feedback: exact split unknown
-                    fb = f"всього {score if score is not None else '?'} · як продавець {n}+"
+                if n >= 200:  # the public page lists up to 200: exact split unknown
+                    fb = f"всього {score if score is not None else '?'} · як продавець 200+"
                 else:
                     buyer = max((score or 0) - n, 0) if score is not None else "?"
                     fb = f"як покупець {buyer} · як продавець {n}"
@@ -1040,15 +1040,16 @@ def parse_feedback_xml(xml, now=None):
             ts = now
         if ct == "Positive":
             pos += 1
-        elif ct in ("Negative", "Neutral"):
+        elif ct == "Negative":  # neutral is ignored, as in eBay's own %
             if now - ts < 365 * 86400:
                 neg_recent += 1
             else:
                 neg_old += 1
-    seen = pos + neg_recent + neg_old
+    seen = len(root.findall(".//e:FeedbackDetail", ns))
     n = int(total) if total.isdigit() else seen
+    rated = pos + neg_recent + neg_old
     return {"n": max(n, seen), "seen": seen, "neg12": neg_recent, "neg_old": neg_old,
-            "pct": (pos / seen * 100) if seen else None}
+            "pct": (pos / rated * 100) if rated else None}
 
 
 def parse_user_xml(xml):
@@ -1070,7 +1071,7 @@ def seller_tier(info, price, total_score, sale=None, now=None):
     age_y = (now - reg) / (365 * 86400) if reg else None
     n, neg12, neg_old, pct = info["n"], info["neg12"], info["neg_old"], info.get("pct")
     total_score = total_score or 0
-    note = f"{n} відгук(ів) як продавець" + (f", негатив/нейтр. за 12 міс.: {neg12}" if neg12 else "") \
+    note = f"{n} відгук(ів) як продавець" + (f", негатив за 12 міс.: {neg12}" if neg12 else "") \
         + (f", акаунт {age_y:.1f} р." if age_y is not None else "")
     if sale and price and price < 0.5 * sale:
         return "hide", note + "; ціна підозріло низька (менше 50% роздрібу)"
@@ -1094,6 +1095,7 @@ def seller_tier(info, price, total_score, sale=None, now=None):
 FB_ROW_RE = re.compile(r"<tr data-feedback-id=.*?</tr>", re.S)
 FB_TYPE_RE = re.compile(r"data-test-type=\"?(positive|neutral|negative)")
 FB_WHEN_RE = re.compile(r"(More than a year ago|Past year|Past 6 months|Past month)")
+FB_VIEW_RE = re.compile(r"\(viewing \d+-(\d+)\)")
 FB_SINCE_RE = re.compile(r"Member since:\s*([A-Z][a-z]{2}-\d{2}-\d{2})")
 
 
@@ -1101,19 +1103,24 @@ def parse_feedback_html(page):
     """Public feedback profile page (filter RECEIVED_AS_SELLER) -> dict or None if the page is not recognised."""
     if "Feedback profile" not in page or "Received as seller" not in page:
         return None
-    pos = neg_recent = neg_old = 0
+    pos = neg_recent = neg_old = seen = 0
     for row in FB_ROW_RE.findall(page):
         t = FB_TYPE_RE.search(row)
         w = FB_WHEN_RE.search(row)
         if not t:
             continue
+        seen += 1
         if t.group(1) == "positive":
             pos += 1
+        elif t.group(1) == "neutral":  # ignored, as in eBay's own %
+            continue
         elif w and w.group(1) == "More than a year ago":
             neg_old += 1
         else:
             neg_recent += 1
-    seen = pos + neg_recent + neg_old
+    v = FB_VIEW_RE.search(page)
+    n = max(int(v.group(1)), seen) if v else seen
+    rated = pos + neg_recent + neg_old
     m = FB_SINCE_RE.search(page)
     reg = None
     if m:
@@ -1121,14 +1128,14 @@ def parse_feedback_html(page):
             reg = datetime.strptime(m.group(1), "%b-%d-%y").timestamp()
         except ValueError:
             reg = None
-    return {"n": seen, "seen": seen, "neg12": neg_recent, "neg_old": neg_old,
-            "pct": (pos / seen * 100) if seen else None, "reg": reg}
+    return {"n": n, "seen": seen, "neg12": neg_recent, "neg_old": neg_old,
+            "pct": (pos / rated * 100) if rated else None, "reg": reg}
 
 
 class SellerCheck:
     """With EBAY_USER_TOKEN: Trading API. Without it: the public feedback page (no key needed)."""
     URL = "https://api.ebay.com/ws/api.dll"
-    PAGE = "https://www.ebay.com/fdbk/feedback_profile/{}?filter=feedback_page%3ARECEIVED_AS_SELLER"
+    PAGE = "https://www.ebay.com/fdbk/feedback_profile/{}?filter=feedback_page%3ARECEIVED_AS_SELLER&limit=200"
 
     def __init__(self, token, mode="shadow", cache_path=None):
         self.token = token

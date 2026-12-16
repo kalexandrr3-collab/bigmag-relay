@@ -38,8 +38,8 @@ p = R.parse_feedback_xml(fb_xml([("Positive", 100)] * 11), now=NOW)
 check("parse 11 positive", (p["n"], p["neg12"], p["neg_old"], round(p["pct"])), (11, 0, 0, 100))
 p = R.parse_feedback_xml(fb_xml([("Positive", 100)] * 5 + [("Negative", 30 * 86400)]), now=NOW)
 check("parse recent negative", (p["n"], p["neg12"]), (6, 1))
-p = R.parse_feedback_xml(fb_xml([("Positive", 100)] * 5 + [("Neutral", 2 * Y)]), now=NOW)
-check("parse old neutral", (p["neg12"], p["neg_old"]), (0, 1))
+p = R.parse_feedback_xml(fb_xml([("Positive", 100)] * 5 + [("Neutral", 100), ("Negative", 2 * Y)]), now=NOW)
+check("parse: neutral ignored, old negative", (p["n"], p["neg12"], p["neg_old"]), (7, 0, 1))
 check("parse empty", R.parse_feedback_xml(fb_xml([]), now=NOW)["n"], 0)
 check("parse failure", R.parse_feedback_xml(fb_xml([], ack="Failure"), now=NOW), None)
 check("parse user age", round((NOW - R.parse_user_xml(user_xml(12))) / Y), 12)
@@ -123,7 +123,10 @@ h = R.parse_feedback_html(page([]))
 check("html: kaynetty-like 0", h["n"], 0)
 h = R.parse_feedback_html(page([row("positive", "Past month")] * 4 + [row("negative", "Past 6 months"),
                                                                        row("neutral", "More than a year ago")]))
-check("html: negatives", (h["n"], h["neg12"], h["neg_old"]), (6, 1, 1))
+check("html: negatives, neutral ignored", (h["n"], h["neg12"], h["neg_old"]), (6, 1, 0))
+h = R.parse_feedback_html(page([row("positive", "Past month")] * 3 + [row("neutral", "Past month")]).replace(
+    "<table>", "<div>109 Feedback received (viewing 1-111)</div><table>"))
+check("html: count from 'viewing 1-111', neutral not negative", (h["n"], h["neg12"], round(h["pct"])), (111, 0, 100))
 check("html: unknown page", R.parse_feedback_html("<html>Pardon Our Interruption</html>"), None)
 
 

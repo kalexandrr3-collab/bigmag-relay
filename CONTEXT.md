@@ -87,7 +87,7 @@ functional faults (keyboard, trackpad, ports…).
 - The general rating rule above stays. On top: feedback received **as seller** (Trading API GetFeedback,
   FeedbackReceivedAsSeller; account age from GetUser) when `EBAY_USER_TOKEN` is set; otherwise (default) the
   public feedback page ebay.com/fdbk/feedback_profile/<user>?filter=feedback_page:RECEIVED_AS_SELLER
-  (rows + «Member since»). Cached 7 days per seller.
+  (up to 200 rows via &limit=200, neutral ignored like eBay %, + «Member since»). Cached 7 days per seller.
 - 3+ as seller, no negative/neutral in 12 months → ok. Old negative ok only with 20+ and 98%+.
 - 1–2 as seller → ⚠️ only if price ≤ $500, account ≥ 2 years, total rating ≥ 20; else hide.
 - 0 as seller → ⚠️ only if price ≤ $400, account ≥ 5 years, total rating ≥ 50; else hide.
