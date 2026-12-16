@@ -1074,7 +1074,7 @@ def seller_tier(info, price, total_score, sale=None, now=None):
     note = f"{n} відгук(ів) як продавець" + (f", негатив за 12 міс.: {neg12}" if neg12 else "") \
         + (f", акаунт {age_y:.1f} р." if age_y is not None else "")
     if sale and price and price < 0.5 * sale:
-        return "hide", note + "; ціна підозріло низька (менше 50% роздрібу)"
+        return "hide", note + "; ціна підозріло низька (менше половини ціни, від якої рахується маржа)"
     if age_y is not None and age_y < 0.5:
         return "hide", note + "; акаунт молодший 6 міс."
     if neg12:
@@ -1246,8 +1246,10 @@ class SellerCheck:
                 if ev["verdict"] == "buy":
                     ev["verdict"] = "check"
             return ev
-        sale = (f.get("sale") or (None,))[0]
-        action, note = seller_tier(info, f.get("bin"), sel.get("feedbackScore"), sale=sale)
+        # "suspiciously cheap" is measured against the price the margin uses (MacBook: buyback, iPhone: retail)
+        mg, b = f.get("margin"), f.get("bin")
+        ref = (mg[0] + b * 1.15) if (mg and b) else None
+        action, note = seller_tier(info, b, sel.get("feedbackScore"), sale=ref)
         f["seller_fb"] = (action, note, info["n"], note.split("; ", 1)[1] if "; " in note else "")
         if self.mode == "on":
             if action == "hide":

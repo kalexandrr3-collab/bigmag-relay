@@ -91,7 +91,7 @@ functional faults (keyboard, trackpad, ports…).
 - 3+ as seller, no negative/neutral in 12 months → ok. Old negative ok only with 20+ and 98%+.
 - 1–2 as seller → ⚠️ only if price ≤ $500, account ≥ 2 years, total rating ≥ 20; else hide.
 - 0 as seller → ⚠️ only if price ≤ $400, account ≥ 5 years, total rating ≥ 50; else hide.
-- Always hide: account < 6 months; price < 50% of the retail sale price.
+- Always hide: account < 6 months; price < 50% of the price the margin is based on (MacBook buyback, iPhone retail).
 - API error → ⚠️ «відгуки продавця не перевірено», never a reject.
 - `SELLER_MODE=shadow` (default, first week): nothing hidden, card shows «Відгуки як продавець (тест) … → було б …»,
   daily stats count what would be hidden. `SELLER_MODE=on` to enforce, `off` to disable.
