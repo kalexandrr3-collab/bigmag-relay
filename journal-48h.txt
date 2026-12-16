@@ -1,8 +1,3 @@
-2026-12-14T14:10:10+00:00 localhost python3[581108]: 2026-12-14 14:10:10,741 INFO item 168926789502: AI ok in 8.1s (9 img): Це iPhone 14 Pro; на склі дрібні подряпини, по краю рамки темні цятки, схоже на пил. Колір на фото з
-2026-12-14T14:10:10+00:00 localhost python3[581108]: 2026-12-14 14:10:10,742 INFO item 168926789502: no in 8.5s; reject=['маржа $94 < $100 (із заміною батареї, бо батарея невідома; без заміни $125)']; warn=['є сліди використання (стан 4)', 'батарея невідома — заміну враховано']
-2026-12-14T14:10:10+00:00 localhost python3[581108]: 2026-12-14 14:10:10,743 INFO message 822: margin / for-parts reject(s) hidden
-2026-12-14T14:13:02+00:00 localhost python3[581108]: 2026-12-14 14:13:02,401 INFO item 257898127575: no in 0.5s; reject=['неоригінальна / замінена деталь: «erything else in the listing is free!)\n After-market/generic box, USB cable - all that you»']; warn=['продавець просить читати опис', 'є сліди використання (стан 4)']
-2026-12-14T14:13:02+00:00 localhost python3[581108]: 2026-12-14 14:13:02,687 INFO relayed message 823 via sendMessage
 2026-12-14T14:30:10+00:00 localhost python3[581108]: 2026-12-14 14:30:10,631 INFO USD rate 45.55 (minfin)
 2026-12-14T14:30:11+00:00 localhost python3[581108]: 2026-12-14 14:30:11,074 INFO item 366881323720: no in 0.4s; reject=['тріщина / розбито: «well and secured with nothing broken upon arrival. Everything look»', 'маржа $77 < $130']; warn=['є сліди використання (стан 4)', 'заміна деталі (Apple?) — перевірити оригінальність']
 2026-12-14T14:30:11+00:00 localhost python3[581108]: 2026-12-14 14:30:11,075 INFO message 824: margin / for-parts reject(s) hidden
@@ -2773,3 +2768,23 @@
 2026-12-16T14:06:42+00:00 localhost python3[658898]: 2026-12-16 14:06:42,273 INFO message 1613: margin / for-parts reject(s) hidden
 2026-12-16T14:07:42+00:00 localhost python3[658898]: 2026-12-16 14:07:42,689 INFO item 198872670118: no in 0.7s; reject=['неоригінальна / замінена деталь: «erything else in the listing is free!)\n After-market/generic box, USB cable - all that you»', 'маржа $108 < $110']; warn=['продавець просить читати опис']
 2026-12-16T14:07:42+00:00 localhost python3[658898]: 2026-12-16 14:07:42,690 INFO message 1614: margin / for-parts reject(s) hidden
+2026-12-16T14:10:43+00:00 localhost python3[658898]: 2026-12-16 14:10:43,462 INFO item 860238922561: no in 0.4s; reject=['тріщина / розбито: «rn keys, and worn trackpad. | Crack by bezel, scratch on screen,»', "вм'ятина / погнутий корпус: «use: scuffs, long scratches, dents, chipped paint, faulty lid la»", 'сколи / відсутня фарба на корпусі — потрібна заміна корпусу: «cuffs, long scratches, dents, chipped paint, faulty lid latch, worn keys, and worn tr»', 'маржа $99 < $100']; warn=['продавець просить читати опис', 'є сліди використання (стан 4)', 'доставка по США не врахована']
+2026-12-16T14:10:43+00:00 localhost python3[658898]: 2026-12-16 14:10:43,463 INFO message 1615: margin / for-parts reject(s) hidden
+2026-12-16T14:13:19+00:00 localhost systemd[1]: Stopping ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot)...
+2026-12-16T14:13:19+00:00 localhost systemd[1]: ebay-relay.service: Deactivated successfully.
+2026-12-16T14:13:19+00:00 localhost systemd[1]: Stopped ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot).
+2026-12-16T14:13:19+00:00 localhost systemd[1]: Started ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot).
+2026-12-16T14:13:20+00:00 localhost python3[659516]: 2026-12-16 14:13:20,004 INFO seller feedback check: mode=shadow
+2026-12-16T14:13:20+00:00 localhost python3[659516]: 2026-12-16 14:13:20,310 INFO started v2 as @EbayCleanRelayBot; source=-1005637041920 target=-1005618256584; ebay api=on; ai=on; prices=297; reject_mode=short
+2026-12-16T14:16:08+00:00 localhost systemd[1]: Stopping ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot)...
+2026-12-16T14:16:08+00:00 localhost systemd[1]: ebay-relay.service: Deactivated successfully.
+2026-12-16T14:16:08+00:00 localhost systemd[1]: Stopped ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot).
+2026-12-16T14:16:08+00:00 localhost systemd[1]: Started ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot).
+2026-12-16T14:16:09+00:00 localhost python3[659731]: 2026-12-16 14:16:09,106 INFO seller feedback check: OFF (no EBAY_USER_TOKEN)
+2026-12-16T14:16:09+00:00 localhost python3[659731]: 2026-12-16 14:16:09,360 INFO started v2 as @EbayCleanRelayBot; source=-1005637041920 target=-1005618256584; ebay api=on; ai=on; prices=297; reject_mode=short
+2026-12-16T14:23:55+00:00 localhost systemd[1]: Stopping ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot)...
+2026-12-16T14:23:55+00:00 localhost systemd[1]: ebay-relay.service: Deactivated successfully.
+2026-12-16T14:23:55+00:00 localhost systemd[1]: Stopped ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot).
+2026-12-16T14:23:55+00:00 localhost systemd[1]: Started ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot).
+2026-12-16T14:23:55+00:00 localhost python3[660338]: 2026-12-16 14:23:55,899 INFO seller feedback check: mode=shadow, source=public page
+2026-12-16T14:23:56+00:00 localhost python3[660338]: 2026-12-16 14:23:56,260 INFO started v2 as @EbayCleanRelayBot; source=-1005637041920 target=-1005618256584; ebay api=on; ai=on; prices=297; reject_mode=short
