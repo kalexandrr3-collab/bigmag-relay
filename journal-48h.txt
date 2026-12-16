@@ -1,12 +1,3 @@
-2026-12-14T14:30:10+00:00 localhost python3[581108]: 2026-12-14 14:30:10,631 INFO USD rate 45.55 (minfin)
-2026-12-14T14:30:11+00:00 localhost python3[581108]: 2026-12-14 14:30:11,074 INFO item 366881323720: no in 0.4s; reject=['тріщина / розбито: «well and secured with nothing broken upon arrival. Everything look»', 'маржа $77 < $130']; warn=['є сліди використання (стан 4)', 'заміна деталі (Apple?) — перевірити оригінальність']
-2026-12-14T14:30:11+00:00 localhost python3[581108]: 2026-12-14 14:30:11,075 INFO message 824: margin / for-parts reject(s) hidden
-2026-12-14T14:33:10+00:00 localhost python3[581108]: 2026-12-14 14:33:10,964 INFO item 880205559522: AI ok in 8.2s (16 img): На склі екрана зліва помітне скупчення подряпин; корпус зі слідами використання, чітких сколів фарби
-2026-12-14T14:33:10+00:00 localhost python3[581108]: 2026-12-14 14:33:10,964 INFO item 880205559522: no in 8.8s; reject=['маржа $84 < $130 (з заміною скла екрана)']; warn=['є сліди використання (стан 4)', 'доставка по США не врахована']
-2026-12-14T14:33:10+00:00 localhost python3[581108]: 2026-12-14 14:33:10,964 INFO message 825: margin / for-parts reject(s) hidden
-2026-12-14T14:37:04+00:00 localhost python3[581108]: 2026-12-14 14:37:04,772 INFO item 267872405179: AI defect in 2.4s (8 img): Продавець і фото підтверджують тріщину в нижній рамці під екраном, що потребує заміни деталі; решта
-2026-12-14T14:37:04+00:00 localhost python3[581108]: 2026-12-14 14:37:04,772 INFO item 267872405179: no in 3.0s; reject=['маржа $46 < $70']; warn=['батарея не вказана', 'доставка по США не врахована']
-2026-12-14T14:37:04+00:00 localhost python3[581108]: 2026-12-14 14:37:04,773 INFO message 826: margin / for-parts reject(s) hidden
 2026-12-14T14:40:03+00:00 localhost python3[581108]: 2026-12-14 14:40:03,081 INFO item 267872408745: no in 0.7s; reject=['маржа $13 < $70']; warn=['є сліди використання (стан 4)', 'доставка по США не врахована']
 2026-12-14T14:40:03+00:00 localhost python3[581108]: 2026-12-14 14:40:03,081 INFO message 827: margin / for-parts reject(s) hidden
 2026-12-14T14:42:08+00:00 localhost python3[581108]: 2026-12-14 14:42:08,620 INFO item 267872409769: AI ok in 3.0s (11 img): MacBook Air M1 8/512 відповідає специфікації; корпус чистий, батарея 94%, Activation Lock вимкнено,
@@ -2788,3 +2779,9 @@
 2026-12-16T14:23:55+00:00 localhost systemd[1]: Started ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot).
 2026-12-16T14:23:55+00:00 localhost python3[660338]: 2026-12-16 14:23:55,899 INFO seller feedback check: mode=shadow, source=public page
 2026-12-16T14:23:56+00:00 localhost python3[660338]: 2026-12-16 14:23:56,260 INFO started v2 as @EbayCleanRelayBot; source=-1005637041920 target=-1005618256584; ebay api=on; ai=on; prices=297; reject_mode=short
+2026-12-16T14:38:43+00:00 localhost python3[660338]: 2026-12-16 14:38:43,150 INFO USD rate 45.40 (minfin)
+2026-12-16T14:38:44+00:00 localhost python3[660338]: 2026-12-16 14:38:44,146 WARNING seller mrmem_54: feedback check failed: eBay feedback page: not recognised
+2026-12-16T14:38:44+00:00 localhost python3[660338]: 2026-12-16 14:38:44,312 INFO AI model: claude-sonnet-5-5
+2026-12-16T14:38:46+00:00 localhost python3[660338]: 2026-12-16 14:38:46,789 INFO item 960319397284: AI ok in 2.6s (16 img): MacBook Air M1 8/256, батарея 100%, корпус без сколів і вм'ятин; на екрані лише поодинокі дрібні под
+2026-12-16T14:38:46+00:00 localhost python3[660338]: 2026-12-16 14:38:46,789 INFO item 960319397284: buy in 3.6s; reject=[]; warn=['без зарядки', 'доставка по США не врахована']
+2026-12-16T14:38:47+00:00 localhost python3[660338]: 2026-12-16 14:38:47,104 INFO relayed message 1616 via sendPhoto
