@@ -1,17 +1,3 @@
-2026-12-14T21:58:08+00:00 localhost python3[581108]: 2026-12-14 21:58:08,809 INFO item 267872694674: no in 0.5s; reject=['дефект екрана: «LCD Issues Apple MacBook Pro 17,1 13.3"»', "вм'ятина / погнутий корпус: «ches on the body and possibly dents. Please review the pictures f»", 'проблема батареї: «.3" A2338 M1 1.2GHz 8GB 256GB No Battery This item is Used and has a 3»']; warn=['продається AS-IS', 'продавець просить читати опис', 'є сліди використання (стан 4)', 'батарея не вказана', 'RAM не вказано в характеристиках — взято з пошуку', 'доставка по США не врахована']
-2026-12-14T21:58:09+00:00 localhost python3[581108]: 2026-12-14 21:58:09,096 INFO relayed message 1021 via sendMessage
-2026-12-14T21:58:12+00:00 localhost python3[581108]: 2026-12-14 21:58:12,724 INFO item 138008619729: AI ok in 2.0s (11 img): Це iPhone 16 Pro 256GB, unlocked, батарея 89%; на рамці й екрані лише легкі сліди використання, скол
-2026-12-14T21:58:12+00:00 localhost python3[581108]: 2026-12-14 21:58:12,724 INFO item 138008619729: no in 2.5s; reject=['маржа $101 < $130']; warn=['є сліди використання (стан 4)']
-2026-12-14T21:58:12+00:00 localhost python3[581108]: 2026-12-14 21:58:12,724 INFO message 1022: margin / for-parts reject(s) hidden
-2026-12-14T22:01:09+00:00 localhost python3[581108]: 2026-12-14 22:01:09,097 INFO item 307335348219: no in 0.6s; reject=["вм'ятина / погнутий корпус: «e scuffs, scratches, wear and dings along the corner, see photos.»", 'маржа $27 < $100']; warn=['є сліди використання (стан 4)']
-2026-12-14T22:01:09+00:00 localhost python3[581108]: 2026-12-14 22:01:09,098 INFO message 1023: margin / for-parts reject(s) hidden
-2026-12-14T22:05:08+00:00 localhost python3[581108]: 2026-12-14 22:05:08,706 INFO item 820481924532: no in 0.4s; reject=["вм'ятина / погнутий корпус: «ion due to scuffs, scratches, dings and wear. The back is in good»", 'маржа $66 < $100']; warn=['є сліди використання (стан 4)']
-2026-12-14T22:05:08+00:00 localhost python3[581108]: 2026-12-14 22:05:08,706 INFO message 1024: margin / for-parts reject(s) hidden
-2026-12-14T22:10:17+00:00 localhost python3[581108]: 2026-12-14 22:10:17,436 INFO item 206769876586: AI defect in 7.9s (6 img): Екран у численних подряпинах; на фото корпус зелений (Alpine Green), а в назві Midnight, але це не д
-2026-12-14T22:10:17+00:00 localhost python3[581108]: 2026-12-14 22:10:17,436 INFO item 206769876586: no in 8.3s; reject=['маржа $89 < $100 (із заміною батареї, бо батарея невідома; без заміни $113)']; warn=['батарея невідома — заміну враховано', 'доставка по США не врахована']
-2026-12-14T22:10:17+00:00 localhost python3[581108]: 2026-12-14 22:10:17,436 INFO message 1025: margin / for-parts reject(s) hidden
-2026-12-14T22:12:09+00:00 localhost python3[581108]: 2026-12-14 22:12:09,487 INFO item 128251400106: no in 0.5s; reject=['маржа $26 < $100']; warn=['є сліди використання (стан 4)']
-2026-12-14T22:12:09+00:00 localhost python3[581108]: 2026-12-14 22:12:09,488 INFO message 1026: margin / for-parts reject(s) hidden
 2026-12-14T22:22:09+00:00 localhost python3[581108]: 2026-12-14 22:22:09,613 INFO item 860234148320: no in 0.5s; reject=["вм'ятина / погнутий корпус: «ass corner. Frame has alot of dents/dings. . But, may have wear»", 'батарея невідома, а заміна для цієї моделі не робиться', 'маржа $120 < $130']; warn=['продавець просить читати опис', 'є сліди використання (стан 4)']
 2026-12-14T22:22:09+00:00 localhost python3[581108]: 2026-12-14 22:22:09,614 INFO message 1027: margin / for-parts reject(s) hidden
 2026-12-14T22:35:16+00:00 localhost python3[581108]: 2026-12-14 22:35:16,403 INFO item 117569343449: AI ok in 5.8s (8 img): Корпус і торці без видимих сколів чи подряпин, екран із захисною плівкою чистий; батарея 100%, розбл
@@ -2937,3 +2923,20 @@
 2026-12-16T21:55:25+00:00 localhost python3[668270]: 2026-12-16 21:55:25,197 INFO message 1826: margin / for-parts reject(s) hidden
 2026-12-16T21:55:26+00:00 localhost python3[668270]: 2026-12-16 21:55:26,918 INFO item 336945320306: no in 0.7s; reject=['дефект екрана: «peration.    Devices can have screen issues of all types or other minor i»', 'дефект екрана: «re may be screen burns, white spots, other LCD marks, nonfunctional buttons»', 'дефект екрана: «ay | UNLOCKED Unknown Camera. Scratched LCD. The IMEI/ESN is GOOD. This i»', 'блокування / MDM / iCloud: «show what carrier the device is locked to  If the device is unlocked»', 'маржа $67 < $100']; warn=['є сліди використання (стан 4)']
 2026-12-16T21:55:26+00:00 localhost python3[668270]: 2026-12-16 21:55:26,918 INFO message 1827: margin / for-parts reject(s) hidden
+2026-12-16T22:03:26+00:00 localhost python3[668270]: 2026-12-16 22:03:26,292 INFO USD rate 45.40 (minfin)
+2026-12-16T22:03:26+00:00 localhost python3[668270]: 2026-12-16 22:03:26,709 INFO item 880212724304: no in 0.4s; reject=['вже недоступний', "вм'ятина / погнутий корпус: «se including scratches and/or dents The device will have an origi»", 'маржа $-15 < $130']; warn=['є сліди використання (стан 4)']
+2026-12-16T22:03:26+00:00 localhost python3[668270]: 2026-12-16 22:03:26,709 INFO message 1828: margin / for-parts reject(s) hidden
+2026-12-16T22:05:29+00:00 localhost python3[668270]: 2026-12-16 22:05:29,099 INFO item 880212726251: AI defect in 3.8s (7 img): На кришці чітко видно велику ділянку без фарби з оголеним металом — потрібна заміна корпусу.
+2026-12-16T22:05:29+00:00 localhost python3[668270]: 2026-12-16 22:05:29,100 INFO item 880212726251: no in 4.3s; reject=['маржа $87 < $100']; warn=['батарея не вказана']
+2026-12-16T22:05:29+00:00 localhost python3[668270]: 2026-12-16 22:05:29,100 INFO message 1829: margin / for-parts reject(s) hidden
+2026-12-16T22:06:25+00:00 localhost python3[668270]: 2026-12-16 22:06:25,931 INFO item 267874547383: no in 0.6s; reject=['тріщина / розбито: «th Fair Condition. Back glass cracked. Light Scuffs, top of screen.»', 'маржа $60 < $110']; warn=['є сліди використання (стан 4)']
+2026-12-16T22:06:25+00:00 localhost python3[668270]: 2026-12-16 22:06:25,932 INFO message 1830: margin / for-parts reject(s) hidden
+2026-12-16T22:07:27+00:00 localhost python3[668270]: 2026-12-16 22:07:27,617 INFO item 147732620309: AI ok in 2.3s (13 img): MacBook Air M1 8/256 Gold у гарному стані: корпус і торці без сколів, батарея 99%, 67 циклів, компле
+2026-12-16T22:07:27+00:00 localhost python3[668270]: 2026-12-16 22:07:27,617 INFO item 147732620309: buy in 2.7s; reject=[]; warn=[]
+2026-12-16T22:07:27+00:00 localhost python3[668270]: 2026-12-16 22:07:27,922 INFO relayed message 1831 via sendPhoto
+2026-12-16T22:11:33+00:00 localhost python3[668270]: 2026-12-16 22:11:33,570 INFO item 860239764409: AI defect in 8.5s (10 img): На рамці біля кнопки явний скол покриття із задиром, потрібна заміна корпусу; батарея 76%, телефон р
+2026-12-16T22:11:33+00:00 localhost python3[668270]: 2026-12-16 22:11:33,570 INFO item 860239764409: no in 8.9s; reject=['маржа $100 < $110']; warn=[]
+2026-12-16T22:11:33+00:00 localhost python3[668270]: 2026-12-16 22:11:33,570 INFO message 1832: margin / for-parts reject(s) hidden
+2026-12-16T22:12:31+00:00 localhost python3[668270]: 2026-12-16 22:12:31,821 INFO item 257901094034: AI ok in 6.7s (6 img): Фото відповідають iPhone 17 Pro Orange: чітких сколів чи вм'ятин немає, лише дрібні сліди використан
+2026-12-16T22:12:31+00:00 localhost python3[668270]: 2026-12-16 22:12:31,823 INFO item 257901094034: check in 7.0s; reject=[]; warn=['заміна деталі (Apple?) — перевірити оригінальність']
+2026-12-16T22:12:32+00:00 localhost python3[668270]: 2026-12-16 22:12:32,128 INFO relayed message 1833 via sendPhoto
