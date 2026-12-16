@@ -2649,3 +2649,11 @@
 2026-12-16T05:47:53+00:00 localhost python3[629956]: 2026-12-16 05:47:53,077 INFO relayed message 1534 via sendMessage
 2026-12-16T06:04:42+00:00 localhost python3[629956]: 2026-12-16 06:04:42,682 INFO item 920260806182: no in 0.7s; reject=['неоригінальна / замінена деталь: «t: Completed\n Please note: The original screen was professionally replaced with a third-pa»']; warn=['батарея невідома — заміну враховано', 'доставка по США не врахована']
 2026-12-16T06:04:42+00:00 localhost python3[629956]: 2026-12-16 06:04:42,985 INFO relayed message 1535 via sendMessage
+2026-12-16T06:20:40+00:00 localhost python3[629956]: 2026-12-16 06:20:40,450 INFO item 327510709601: no in 0.4s; reject=['тріщина / розбито: «Unlocked READ  the screen is cracked . please see photos. it works»']; warn=['батарея невідома — заміну враховано', 'доставка по США не врахована']
+2026-12-16T06:20:40+00:00 localhost python3[629956]: 2026-12-16 06:20:40,743 INFO relayed message 1536 via sendMessage
+2026-12-16T06:20:44+00:00 localhost python3[629956]: 2026-12-16 06:20:44,264 INFO item 117570710176: AI ok in 2.6s (7 img): Видимих дефектів немає, MacBook Air 15 M2, батарея 89%, корпус охайний без помітних подряпин і сколі
+2026-12-16T06:20:44+00:00 localhost python3[629956]: 2026-12-16 06:20:44,265 INFO item 117570710176: buy in 3.0s; reject=[]; warn=['доставка по США не врахована']
+2026-12-16T06:20:44+00:00 localhost python3[629956]: 2026-12-16 06:20:44,557 INFO relayed message 1537 via sendPhoto
+2026-12-16T06:21:53+00:00 localhost python3[629956]: 2026-12-16 06:21:53,522 INFO item 860237861876: AI defect in 14.0s (3 img): На рамці видно кілька білих плям від сколів фарби, фото темне, тож є невелика невизначеність.
+2026-12-16T06:21:53+00:00 localhost python3[629956]: 2026-12-16 06:21:53,522 INFO item 860237861876: no in 14.4s; reject=['маржа $55 < $100 (із заміною батареї, бо батарея невідома; без заміни $80)']; warn=['опис шаблонний — стан не описано', 'батарея невідома — заміну враховано', 'доставка по США не врахована']
+2026-12-16T06:21:53+00:00 localhost python3[629956]: 2026-12-16 06:21:53,522 INFO message 1538: margin / for-parts reject(s) hidden
