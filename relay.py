@@ -874,6 +874,11 @@ def render(ev):
                      + (", " + ", ".join(batt) if batt else ""))
         lines.append(f"Продавець: {f.get('seller')} · Повернення: {f.get('returns')}"
                      + (f" · Доставка США: {money(f['ship'])}" if f.get("ship") is not None else ""))
+        sfb = f.get("seller_fb")
+        if sfb and not (sfb[0] in ("hide", "warn") and SELLER_MODE_ON[0]):
+            would = {"ok": "✅", "warn": "було б ⚠️", "hide": "було б приховано", "err": "—"}[sfb[0]]
+            lines.append(f"Відгуки як продавець{' (тест)' if not SELLER_MODE_ON[0] else ''}: {sfb[1]}"
+                         + (f" → {would}" if not SELLER_MODE_ON[0] and sfb[0] != "err" else ""))
         if ev["warn"]:
             lines.append(("Примітки: " if ev["verdict"] == "buy" else "Ризики: ") + "; ".join(ev["warn"]))
     return "\n".join(lines)
@@ -982,6 +987,190 @@ class Ebay:
                 it["description"] = shared
         return {"_variations": items}
 
+
+
+# ---------------------------------------------------------------------------
+# Seller feedback received AS SELLER (owner, 16.12). eBay Browse API gives only the total
+# (buyer + seller) feedback; the split comes from the Trading API (GetFeedback / GetUser),
+# which needs a user token of the owner's eBay account (EBAY_USER_TOKEN, Auth'n'Auth, ~18 months).
+# SELLER_MODE: shadow (default: compute and show, never change the verdict) | on | off.
+# ---------------------------------------------------------------------------
+SELLER_CHECK_PREFIX = "продавець (відгуки як продавця)"
+SELLER_MODE_ON = [False]  # set in main(): True when SELLER_MODE=on
+SELLER_CACHE_DAYS = 7
+
+
+def parse_feedback_xml(xml, now=None):
+    """GetFeedback (FeedbackReceivedAsSeller) response -> dict or None on an API error."""
+    import xml.etree.ElementTree as ET
+    now = now or time.time()
+    root = ET.fromstring(xml)
+    ns = {"e": "urn:ebay:apis:eBLBaseComponents"}
+    ack = root.findtext("e:Ack", default="", namespaces=ns)
+    if ack not in ("Success", "Warning"):
+        return None
+    total = root.findtext("e:PaginationResult/e:TotalNumberOfEntries", default="", namespaces=ns)
+    pos = neg_recent = neg_old = 0
+    for d in root.findall(".//e:FeedbackDetail", ns):
+        ct = d.findtext("e:CommentType", default="", namespaces=ns)
+        tm = d.findtext("e:CommentTime", default="", namespaces=ns)
+        try:
+            ts = datetime.fromisoformat(tm.replace("Z", "+00:00")).timestamp()
+        except ValueError:
+            ts = now
+        if ct == "Positive":
+            pos += 1
+        elif ct in ("Negative", "Neutral"):
+            if now - ts < 365 * 86400:
+                neg_recent += 1
+            else:
+                neg_old += 1
+    seen = pos + neg_recent + neg_old
+    n = int(total) if total.isdigit() else seen
+    return {"n": max(n, seen), "seen": seen, "neg12": neg_recent, "neg_old": neg_old,
+            "pct": (pos / seen * 100) if seen else None}
+
+
+def parse_user_xml(xml):
+    """GetUser response -> registration timestamp or None."""
+    import xml.etree.ElementTree as ET
+    root = ET.fromstring(xml)
+    ns = {"e": "urn:ebay:apis:eBLBaseComponents"}
+    reg = root.findtext(".//e:User/e:RegistrationDate", default="", namespaces=ns)
+    try:
+        return datetime.fromisoformat(reg.replace("Z", "+00:00")).timestamp()
+    except ValueError:
+        return None
+
+
+def seller_tier(info, price, total_score, sale=None, now=None):
+    """Owner's model, 16.12. Returns (action, note): action ok | warn | hide."""
+    now = now or time.time()
+    reg = info.get("reg")
+    age_y = (now - reg) / (365 * 86400) if reg else None
+    n, neg12, neg_old, pct = info["n"], info["neg12"], info["neg_old"], info.get("pct")
+    total_score = total_score or 0
+    note = f"{n} відгук(ів) як продавець" + (f", негатив/нейтр. за 12 міс.: {neg12}" if neg12 else "") \
+        + (f", акаунт {age_y:.1f} р." if age_y is not None else "")
+    if sale and price and price < 0.5 * sale:
+        return "hide", note + "; ціна підозріло низька (менше 50% роздрібу)"
+    if age_y is not None and age_y < 0.5:
+        return "hide", note + "; акаунт молодший 6 міс."
+    if neg12:
+        return "hide", note + "; є негатив як продавець за 12 міс."
+    if n >= 3:
+        if neg_old and not (n >= 20 and (pct or 0) >= 98):
+            return "hide", note + "; старий негатив при малій кількості відгуків"
+        return "ok", note
+    if n >= 1:
+        if price is not None and price <= 500 and age_y is not None and age_y >= 2 and total_score >= 20:
+            return "warn", note + "; мало відгуків як продавець"
+        return "hide", note + "; мало відгуків як продавець (умови для ⚠️ не виконані)"
+    if price is not None and price <= 400 and age_y is not None and age_y >= 5 and total_score >= 50:
+        return "warn", note + "; немає відгуків як продавець"
+    return "hide", note + "; немає відгуків як продавець"
+
+
+class SellerCheck:
+    URL = "https://api.ebay.com/ws/api.dll"
+
+    def __init__(self, token, mode="shadow", cache_path=None):
+        self.token = token
+        self.mode = mode if mode in ("shadow", "on", "off") else "shadow"
+        self.cache_path = cache_path
+        self.cache = {}
+        self.lock = threading.Lock()
+        if cache_path:
+            try:
+                with open(cache_path, encoding="utf-8") as f:
+                    self.cache = json.load(f)
+            except (OSError, ValueError):
+                self.cache = {}
+
+    @property
+    def active(self):
+        return bool(self.token) and self.mode != "off"
+
+    def _call(self, name, body):
+        xml = (f'<?xml version="1.0" encoding="utf-8"?><{name}Request xmlns="urn:ebay:apis:eBLBaseComponents">'
+               f"<RequesterCredentials><eBayAuthToken>{html.escape(self.token)}</eBayAuthToken></RequesterCredentials>"
+               f"{body}</{name}Request>").encode()
+        req = urllib.request.Request(self.URL, data=xml, headers={
+            "X-EBAY-API-SITEID": "0", "X-EBAY-API-COMPATIBILITY-LEVEL": "1331",
+            "X-EBAY-API-CALL-NAME": name, "Content-Type": "text/xml"})
+        try:
+            with urllib.request.urlopen(req, timeout=15) as r:
+                return r.read()
+        except urllib.error.HTTPError as e:
+            raise ApiError(f"eBay {name}: HTTP {e.code}") from None
+        except urllib.error.URLError as e:
+            raise ApiError(f"eBay {name}: network error: {e.reason}") from None
+
+    def info(self, username):
+        key = username.lower()
+        with self.lock:
+            c = self.cache.get(key)
+            if c and time.time() - c.get("t", 0) < SELLER_CACHE_DAYS * 86400:
+                return c
+        u = html.escape(username)
+        fb = parse_feedback_xml(self._call(
+            "GetFeedback", f"<UserID>{u}</UserID><FeedbackType>FeedbackReceivedAsSeller</FeedbackType>"
+                           "<DetailLevel>ReturnAll</DetailLevel>"
+                           "<Pagination><EntriesPerPage>200</EntriesPerPage><PageNumber>1</PageNumber></Pagination>"))
+        if fb is None:
+            raise ApiError("eBay GetFeedback: not Success")
+        try:
+            fb["reg"] = parse_user_xml(self._call("GetUser", f"<UserID>{u}</UserID>"))
+        except Exception:  # noqa: BLE001 - age is optional
+            fb["reg"] = None
+        fb["t"] = time.time()
+        with self.lock:
+            self.cache[key] = fb
+            if len(self.cache) > 5000:
+                old = sorted(self.cache, key=lambda k: self.cache[k].get("t", 0))[:1000]
+                for k in old:
+                    self.cache.pop(k, None)
+            if self.cache_path:
+                try:
+                    tmp = self.cache_path + ".tmp"
+                    with open(tmp, "w", encoding="utf-8") as f:
+                        json.dump(self.cache, f)
+                    os.replace(tmp, self.cache_path)
+                except OSError as e:
+                    log.warning("seller cache not written: %s", e)
+        return fb
+
+    def apply(self, ev, item):
+        """Add the seller-feedback result to ev. shadow: note + stats only; on: hide / ⚠️."""
+        if not self.active or ev.get("verdict") not in ("buy", "check"):
+            return ev
+        sel = item.get("seller") or {}
+        name = sel.get("username")
+        if not name:
+            return ev
+        f = ev["facts"]
+        try:
+            info = self.info(name)
+        except Exception as e:  # noqa: BLE001
+            log.warning("seller %s: feedback check failed: %s", name, str(e)[:120])
+            f["seller_fb"] = ("err", "відгуки як продавця не перевірено")
+            if self.mode == "on":
+                ev["warn"] = ev["warn"] + ["відгуки продавця не перевірено"]
+                if ev["verdict"] == "buy":
+                    ev["verdict"] = "check"
+            return ev
+        sale = (f.get("sale") or (None,))[0]
+        action, note = seller_tier(info, f.get("bin"), sel.get("feedbackScore"), sale=sale)
+        f["seller_fb"] = (action, note)
+        if self.mode == "on":
+            if action == "hide":
+                ev["reject"] = ev["reject"] + [f"{SELLER_CHECK_PREFIX}: {note}"]
+                ev["verdict"] = "no"
+            elif action == "warn":
+                ev["warn"] = ev["warn"] + [f"{SELLER_CHECK_PREFIX}: {note}"]
+                if ev["verdict"] == "buy":
+                    ev["verdict"] = "check"
+        return ev
 
 
 def pick_variation(items, alias):
@@ -1300,7 +1489,7 @@ KYIV = ZoneInfo("Europe/Kyiv")
 
 
 # rejects that are not posted to the channel at all (owner: margin 13.12, for parts 14.12)
-HIDDEN_REJECTS = ("маржа", "стан: for parts", "не працює / на запчастини")
+HIDDEN_REJECTS = ("маржа", "стан: for parts", "не працює / на запчастини", "продавець (відгуки як продавця)")
 
 
 def reject_kind(r):
@@ -1316,6 +1505,8 @@ def reject_kind(r):
         return "батарея"
     if "блокування" in r or "Unlocked" in r or "оператор" in r or "MDM" in r:
         return "блокування / оператор"
+    if r.startswith("продавець (відгуки"):
+        return "продавець: відгуки як продавця"
     if "продавець" in r:
         return "продавець"
     return "дефект за описом"
@@ -1343,7 +1534,8 @@ class Stats:
         rec = {"ts": time.time(), "id": ev.get("item_id") or f"na-{time.time()}", "cat": cat, "v": ev.get("verdict"),
                "price": f.get("bin"), "ai": bool(f.get("ai")),
                "margin": (m[1] if f.get("grade") == 5 else m[0]) if m else None,
-               "why": sorted({reject_kind(r) for r in ev.get("reject") or []}), "hidden": hidden}
+               "why": sorted({reject_kind(r) for r in ev.get("reject") or []}), "hidden": hidden,
+               "sfb": (f.get("seller_fb") or [None])[0]}
         try:
             with open(self.path, "a", encoding="utf-8") as fh:
                 fh.write(json.dumps(rec, ensure_ascii=False) + "\n")
@@ -1413,6 +1605,13 @@ class Stats:
             lines.append("Причини ❌ (лот може мати кілька):")
             for w, n in sorted(why.items(), key=lambda x: -x[1]):
                 lines.append(f"  {w}: {n}")
+        sf = [r.get("sfb") for r in recs if r.get("sfb")]
+        if sf:
+            lines.append("")
+            lines.append(f"Відгуки як продавець{'' if SELLER_MODE_ON[0] else ' (тест, нічого не приховано)'}: "
+                         f"перевірено {len(sf)} · ✅ {sf.count('ok')} · ⚠️ {sf.count('warn')} · "
+                         f"{'приховано' if SELLER_MODE_ON[0] else 'приховало б'} {sf.count('hide')}"
+                         + (f" · не перевірено {sf.count('err')}" if sf.count("err") else ""))
         hidden = sum(1 for r in recs if r.get("hidden"))
         lines.append("")
         lines.append(f"Не показано в каналі (маржа, на запчастини): {hidden} · перевірок AI: {sum(1 for r in recs if r.get('ai'))}")
@@ -1435,6 +1634,7 @@ class Relay:
         self.ai = ai
         self.seen = {}
         self.stats = None
+        self.seller = None  # SellerCheck (feedback received as seller)
 
     def call(self, method, params=None, timeout=70):
         url = API.format(token=self.token, method=method)
@@ -1529,6 +1729,8 @@ class Relay:
                     item = pick_variation(item["_variations"], alias)
                 ev = evaluate(item, alias, self.prices, rate)
                 ev["item_id"] = iid
+                if self.seller:
+                    ev = self.seller.apply(ev, item)
                 # iPhone with unknown battery rejected only because of the assumed replacement / margin:
                 # the AI may find the battery % on a screenshot and rescue it
                 rescuable = (ev["verdict"] == "no" and ev["facts"].get("battery") is None
@@ -1759,6 +1961,11 @@ def main():
           ebay=ebay, prices=prices, rate=Rate(fallback), reject_mode=mode,
           ai=AI(os.environ.get("ANTHROPIC_API_KEY", "").strip(), os.environ.get("AI_MODEL", "").strip()))
     sdir = os.environ.get("STATE_DIRECTORY", "").split(":")[0]
+    smode = os.environ.get("SELLER_MODE", "shadow").strip().lower()
+    SELLER_MODE_ON[0] = smode == "on"
+    relay.seller = SellerCheck(os.environ.get("EBAY_USER_TOKEN", "").strip(), smode,
+                               os.path.join(sdir, "sellers.json") if sdir else None)
+    log.info("seller feedback check: %s", ("mode=" + relay.seller.mode) if relay.seller.active else "OFF (no EBAY_USER_TOKEN)")
     if sdir:
         relay.stats = Stats(os.path.join(sdir, "stats.jsonl"), int(os.environ.get("STATS_HOUR", "9")))
     else:

@@ -83,6 +83,18 @@ functional faults (keyboard, trackpad, ports…).
   An eBay Application Growth Check (ticket 261212-000009) is open.
 - Forwarder-shipping restrictions are ignored.
 
+### Seller feedback received AS SELLER (owner, 16.12)
+- The general rating rule above stays. On top: feedback received **as seller** (Trading API GetFeedback,
+  FeedbackReceivedAsSeller; account age from GetUser), cached 7 days per seller. Needs `EBAY_USER_TOKEN`
+  (Auth'n'Auth token of the owner's eBay account) in relay.env; without it the check is off.
+- 3+ as seller, no negative/neutral in 12 months → ok. Old negative ok only with 20+ and 98%+.
+- 1–2 as seller → ⚠️ only if price ≤ $500, account ≥ 2 years, total rating ≥ 20; else hide.
+- 0 as seller → ⚠️ only if price ≤ $400, account ≥ 5 years, total rating ≥ 50; else hide.
+- Always hide: account < 6 months; price < 50% of the retail sale price.
+- API error → ⚠️ «відгуки продавця не перевірено», never a reject.
+- `SELLER_MODE=shadow` (default, first week): nothing hidden, card shows «Відгуки як продавець (тест) … → було б …»,
+  daily stats count what would be hidden. `SELLER_MODE=on` to enforce, `off` to disable.
+
 ## Safety rules
 - Never buy, bid or pay on eBay. Purchases are made by the owner.
 - Do not call uBuyFirst `/api/v1/notify/platforms/{id}/test`: it forces a Telegram re-confirmation.

@@ -1,0 +1,104 @@
+"""Tests for the seller-feedback (received as seller) model, owner 16.12. Prints FAILS 0 when all pass."""
+import time
+from datetime import timezone
+import relay as R
+
+FAILS = 0
+
+
+def check(name, got, want):
+    global FAILS
+    ok = got == want
+    FAILS += not ok
+    print(("ok   " if ok else "FAIL ") + name + ("" if ok else f": got {got!r}, want {want!r}"))
+
+
+NOW = time.time()
+Y = 365 * 86400
+
+
+def fb_xml(details, total=None, ack="Success"):
+    rows = "".join(f"<FeedbackDetail><CommentType>{t}</CommentType><CommentTime>"
+                   f"{R.datetime.fromtimestamp(NOW - age, timezone.utc).strftime('%Y-%m-%dT%H:%M:%S.000Z')}</CommentTime></FeedbackDetail>"
+                   for t, age in details)
+    tot = len(details) if total is None else total
+    return (f'<?xml version="1.0"?><GetFeedbackResponse xmlns="urn:ebay:apis:eBLBaseComponents"><Ack>{ack}</Ack>'
+            f"<FeedbackDetailArray>{rows}</FeedbackDetailArray><PaginationResult><TotalNumberOfEntries>{tot}"
+            "</TotalNumberOfEntries></PaginationResult></GetFeedbackResponse>").encode()
+
+
+def user_xml(years):
+    d = R.datetime.fromtimestamp(NOW - years * Y, timezone.utc).strftime('%Y-%m-%dT%H:%M:%S.000Z')
+    return (f'<?xml version="1.0"?><GetUserResponse xmlns="urn:ebay:apis:eBLBaseComponents"><Ack>Success</Ack>'
+            f"<User><RegistrationDate>{d}</RegistrationDate></User></GetUserResponse>").encode()
+
+
+# parsing
+p = R.parse_feedback_xml(fb_xml([("Positive", 100)] * 11), now=NOW)
+check("parse 11 positive", (p["n"], p["neg12"], p["neg_old"], round(p["pct"])), (11, 0, 0, 100))
+p = R.parse_feedback_xml(fb_xml([("Positive", 100)] * 5 + [("Negative", 30 * 86400)]), now=NOW)
+check("parse recent negative", (p["n"], p["neg12"]), (6, 1))
+p = R.parse_feedback_xml(fb_xml([("Positive", 100)] * 5 + [("Neutral", 2 * Y)]), now=NOW)
+check("parse old neutral", (p["neg12"], p["neg_old"]), (0, 1))
+check("parse empty", R.parse_feedback_xml(fb_xml([]), now=NOW)["n"], 0)
+check("parse failure", R.parse_feedback_xml(fb_xml([], ack="Failure"), now=NOW), None)
+check("parse user age", round((NOW - R.parse_user_xml(user_xml(12))) / Y), 12)
+
+
+def info(n, neg12=0, neg_old=0, age=10, pct=100):
+    return {"n": n, "neg12": neg12, "neg_old": neg_old, "pct": pct, "reg": NOW - age * Y}
+
+
+T = lambda *a, **k: R.seller_tier(*a, now=NOW, **k)[0]
+check("racant: 11 as seller", T(info(11), 600, 138), "ok")
+check("kaynetty: 0 as seller, $600", T(info(0, age=23), 600, 199), "hide")
+check("0 as seller, $350, old account, 199 total", T(info(0, age=23), 350, 199), "warn")
+check("0 as seller, $350, 30 total", T(info(0, age=23), 350, 30), "hide")
+check("0 as seller, $350, 3 y account", T(info(0, age=3), 350, 199), "hide")
+check("2 as seller, $450, 3 y, 40 total", T(info(2, age=3), 450, 40), "warn")
+check("2 as seller, $650", T(info(2, age=3), 650, 40), "hide")
+check("2 as seller, unknown age", T({"n": 2, "neg12": 0, "neg_old": 0, "pct": 100, "reg": None}, 450, 40), "hide")
+check("3 as seller", T(info(3), 1500, 3), "ok")
+check("negative in 12 months", T(info(50, neg12=1, pct=98), 500, 300), "hide")
+check("old negative, 30 fb 98%+", T(info(30, neg_old=0 + 1, pct=98.5), 500, 300), "ok")
+check("old negative, 5 fb", T(info(5, neg_old=1, pct=80), 500, 300), "hide")
+check("young account", T(info(5, age=0.3), 300, 5), "hide")
+check("price < 50% of retail", T(info(50), 300, 500, sale=700), "hide")
+check("price normal vs retail", T(info(50), 500, 500, sale=700), "ok")
+
+
+# SellerCheck with a fake Trading API
+class Fake(R.SellerCheck):
+    def __init__(self, mode, fb, years):
+        super().__init__("tok", mode)
+        self.fb, self.years, self.calls = fb, years, 0
+
+    def _call(self, name, body):
+        self.calls += 1
+        return self.fb if name == "GetFeedback" else user_xml(self.years)
+
+
+def ev(verdict="buy"):
+    return {"verdict": verdict, "reject": [], "warn": [], "facts": {"bin": 600, "spec": "iPhone 15 Pro"}, "title": "t"}
+
+
+item = {"seller": {"username": "kaynetty", "feedbackScore": 199}}
+sc = Fake("shadow", fb_xml([]), 23)
+e = sc.apply(ev(), item)
+check("shadow keeps verdict", (e["verdict"], e["facts"]["seller_fb"][0]), ("buy", "hide"))
+sc.apply(ev(), item)
+check("cache: 2 calls for 2 lots", sc.calls, 2)
+R.SELLER_MODE_ON[0] = False
+txt = R.render(dict(e, facts=dict(e["facts"], condition="Used", grade=4, seller="kaynetty 199 / 100%", returns="так")))
+check("shadow line in card", "Відгуки як продавець (тест): 0 відгук(ів) як продавець" in txt and "було б приховано" in txt, True)
+sc = Fake("on", fb_xml([]), 23)
+e = sc.apply(ev(), item)
+check("on: hidden reject", (e["verdict"], any(r.startswith(R.HIDDEN_REJECTS) for r in e["reject"])), ("no", True))
+check("on: reject kind", R.reject_kind(e["reject"][0]), "продавець: відгуки як продавця")
+sc = Fake("on", fb_xml([], ack="Failure"), 23)
+e = sc.apply(ev(), item)
+check("api error -> check", (e["verdict"], e["warn"]), ("check", ["відгуки продавця не перевірено"]))
+check("no token -> inactive", R.SellerCheck("", "on").active, False)
+check("rejected lot not checked", Fake("on", fb_xml([]), 23).apply(ev("no"), item)["verdict"], "no")
+
+print(f"FAILS {FAILS}")

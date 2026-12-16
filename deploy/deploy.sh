@@ -17,7 +17,7 @@ log() { echo "$(date -u +%FT%TZ) $*" >> "$STATE/deploy.log"; }
 git reset -q --hard origin/main
 log "new commit $NEW"
 if ! python3 -m py_compile relay.py; then log "FAIL compile $NEW"; echo "$NEW" > "$STATE/deployed"; exit 0; fi
-for t in test_relay.py test_iphone.py; do
+for t in test_relay.py test_iphone.py test_seller.py; do
   if ! (timeout 120 python3 "$t" 2>&1 | tail -1 | grep -q 'FAILS 0'); then log "FAIL $t $NEW"; echo "$NEW" > "$STATE/deployed"; exit 0; fi
 done
 TS=$(date -u +%Y%m%dT%H%M%S)
