@@ -98,7 +98,39 @@ check("on: reject kind", R.reject_kind(e["reject"][0]), "продавець: в�
 sc = Fake("on", fb_xml([], ack="Failure"), 23)
 e = sc.apply(ev(), item)
 check("api error -> check", (e["verdict"], e["warn"]), ("check", ["відгуки продавця не перевірено"]))
-check("no token -> inactive", R.SellerCheck("", "on").active, False)
+check("no token -> public page", (R.SellerCheck("", "on").active, R.SellerCheck("", "on").source), (True, "public page"))
+check("off -> inactive", R.SellerCheck("tok", "off").active, False)
+
+
+def row(t, when):
+    return (f'<tr data-feedback-id=1><td><svg class="icon" data-test-type={t} aria-label="x"></svg></td>'
+            f'<td>y***h</td><td><span aria-label="{when}">{when}</span></td></tr>')
+
+
+def page(rows, since="Jan-05-13"):
+    return ("<h1>Feedback profile</h1><div>Member since: " + since + " in United States</div>"
+            '<svg data-test-type=positive></svg><svg data-test-type=negative></svg>'  # summary table icons
+            "<button>Received as seller</button><table><tbody>" + "".join(rows) + "</tbody></table>")
+
+
+h = R.parse_feedback_html(page([row("positive", "More than a year ago")] * 9 + [row("positive", "Past year")] * 2))
+check("html: racant-like 11 positive", (h["n"], h["neg12"], h["neg_old"], round(h["pct"])), (11, 0, 0, 100))
+check("html: member since", R.datetime.fromtimestamp(h["reg"]).year, 2013)
+h = R.parse_feedback_html(page([]))
+check("html: kaynetty-like 0", h["n"], 0)
+h = R.parse_feedback_html(page([row("positive", "Past month")] * 4 + [row("negative", "Past 6 months"),
+                                                                       row("neutral", "More than a year ago")]))
+check("html: negatives", (h["n"], h["neg12"], h["neg_old"]), (6, 1, 1))
+check("html: unknown page", R.parse_feedback_html("<html>Pardon Our Interruption</html>"), None)
+
+
+class FakeWeb(R.SellerCheck):
+    def _page(self, username):
+        return page([])
+
+
+e = FakeWeb("", "shadow").apply(ev(), item)
+check("web: shadow note for 0 as seller", (e["verdict"], e["facts"]["seller_fb"][0]), ("buy", "hide"))
 check("rejected lot not checked", Fake("on", fb_xml([]), 23).apply(ev("no"), item)["verdict"], "no")
 
 print(f"FAILS {FAILS}")

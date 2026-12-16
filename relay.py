@@ -1071,8 +1071,44 @@ def seller_tier(info, price, total_score, sale=None, now=None):
     return "hide", note + "; немає відгуків як продавець"
 
 
+FB_ROW_RE = re.compile(r"<tr data-feedback-id=.*?</tr>", re.S)
+FB_TYPE_RE = re.compile(r"data-test-type=\"?(positive|neutral|negative)")
+FB_WHEN_RE = re.compile(r"(More than a year ago|Past year|Past 6 months|Past month)")
+FB_SINCE_RE = re.compile(r"Member since:\s*([A-Z][a-z]{2}-\d{2}-\d{2})")
+
+
+def parse_feedback_html(page):
+    """Public feedback profile page (filter RECEIVED_AS_SELLER) -> dict or None if the page is not recognised."""
+    if "Feedback profile" not in page or "Received as seller" not in page:
+        return None
+    pos = neg_recent = neg_old = 0
+    for row in FB_ROW_RE.findall(page):
+        t = FB_TYPE_RE.search(row)
+        w = FB_WHEN_RE.search(row)
+        if not t:
+            continue
+        if t.group(1) == "positive":
+            pos += 1
+        elif w and w.group(1) == "More than a year ago":
+            neg_old += 1
+        else:
+            neg_recent += 1
+    seen = pos + neg_recent + neg_old
+    m = FB_SINCE_RE.search(page)
+    reg = None
+    if m:
+        try:
+            reg = datetime.strptime(m.group(1), "%b-%d-%y").timestamp()
+        except ValueError:
+            reg = None
+    return {"n": seen, "seen": seen, "neg12": neg_recent, "neg_old": neg_old,
+            "pct": (pos / seen * 100) if seen else None, "reg": reg}
+
+
 class SellerCheck:
+    """With EBAY_USER_TOKEN: Trading API. Without it: the public feedback page (no key needed)."""
     URL = "https://api.ebay.com/ws/api.dll"
+    PAGE = "https://www.ebay.com/fdbk/feedback_profile/{}?filter=feedback_page%3ARECEIVED_AS_SELLER"
 
     def __init__(self, token, mode="shadow", cache_path=None):
         self.token = token
@@ -1089,7 +1125,23 @@ class SellerCheck:
 
     @property
     def active(self):
-        return bool(self.token) and self.mode != "off"
+        return self.mode != "off"
+
+    @property
+    def source(self):
+        return "Trading API" if self.token else "public page"
+
+    def _page(self, username):
+        req = urllib.request.Request(self.PAGE.format(urllib.parse.quote(username)), headers={
+            "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) "
+                          "Chrome/131.0 Safari/537.36", "Accept-Language": "en-US,en;q=0.9"})
+        try:
+            with urllib.request.urlopen(req, timeout=15) as r:
+                return r.read().decode("utf-8", "replace")
+        except urllib.error.HTTPError as e:
+            raise ApiError(f"eBay feedback page: HTTP {e.code}") from None
+        except urllib.error.URLError as e:
+            raise ApiError(f"eBay feedback page: network error: {e.reason}") from None
 
     def _call(self, name, body):
         xml = (f'<?xml version="1.0" encoding="utf-8"?><{name}Request xmlns="urn:ebay:apis:eBLBaseComponents">'
@@ -1112,6 +1164,11 @@ class SellerCheck:
             c = self.cache.get(key)
             if c and time.time() - c.get("t", 0) < SELLER_CACHE_DAYS * 86400:
                 return c
+        if not self.token:
+            fb = parse_feedback_html(self._page(username))
+            if fb is None:
+                raise ApiError("eBay feedback page: not recognised")
+            return self._store(key, fb)
         u = html.escape(username)
         fb = parse_feedback_xml(self._call(
             "GetFeedback", f"<UserID>{u}</UserID><FeedbackType>FeedbackReceivedAsSeller</FeedbackType>"
@@ -1123,6 +1180,9 @@ class SellerCheck:
             fb["reg"] = parse_user_xml(self._call("GetUser", f"<UserID>{u}</UserID>"))
         except Exception:  # noqa: BLE001 - age is optional
             fb["reg"] = None
+        return self._store(key, fb)
+
+    def _store(self, key, fb):
         fb["t"] = time.time()
         with self.lock:
             self.cache[key] = fb
@@ -1965,7 +2025,8 @@ def main():
     SELLER_MODE_ON[0] = smode == "on"
     relay.seller = SellerCheck(os.environ.get("EBAY_USER_TOKEN", "").strip(), smode,
                                os.path.join(sdir, "sellers.json") if sdir else None)
-    log.info("seller feedback check: %s", ("mode=" + relay.seller.mode) if relay.seller.active else "OFF (no EBAY_USER_TOKEN)")
+    log.info("seller feedback check: %s", (f"mode={relay.seller.mode}, source={relay.seller.source}")
+             if relay.seller.active else "OFF")
     if sdir:
         relay.stats = Stats(os.path.join(sdir, "stats.jsonl"), int(os.environ.get("STATS_HOUR", "9")))
     else:
