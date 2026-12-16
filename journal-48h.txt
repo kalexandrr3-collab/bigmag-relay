@@ -1,24 +1,3 @@
-2026-12-14T17:42:05+00:00 localhost python3[581108]: 2026-12-14 17:42:05,900 INFO USD rate 45.55 (minfin)
-2026-12-14T17:42:08+00:00 localhost python3[581108]: 2026-12-14 17:42:08,831 INFO item 407433425874: AI ok in 2.4s (14 img): iPhone 16 Pro Max 256GB White Titanium, корпус і торці без сколів, батарея 94%, Carrier Lock: No SIM
-2026-12-14T17:42:08+00:00 localhost python3[581108]: 2026-12-14 17:42:08,831 INFO item 407433425874: buy in 2.9s; reject=[]; warn=['доставка по США не врахована']
-2026-12-14T17:42:09+00:00 localhost python3[581108]: 2026-12-14 17:42:09,251 INFO relayed message 891 via sendPhoto
-2026-12-14T17:43:11+00:00 localhost python3[581108]: 2026-12-14 17:43:11,663 INFO item 377732576076: AI ok in 6.4s (4 img): Корпус і екран без чітких сколів чи глибоких подряпин; модель схожа на iPhone 14, дрібні сліди лише
-2026-12-14T17:43:11+00:00 localhost python3[581108]: 2026-12-14 17:43:11,663 INFO item 377732576076: buy in 7.0s; reject=[]; warn=['батарея невідома — заміну враховано', 'доставка по США не врахована']
-2026-12-14T17:43:12+00:00 localhost python3[581108]: 2026-12-14 17:43:12,073 INFO relayed message 892 via sendPhoto
-2026-12-14T17:44:06+00:00 localhost python3[581108]: 2026-12-14 17:44:06,984 INFO item 237248269571: AI ok in 2.0s (9 img): iPhone 15 Pro 128GB, три камери, батарея 85%, без видимих сколів чи тріщин, Carrier Lock: No SIM res
-2026-12-14T17:44:06+00:00 localhost python3[581108]: 2026-12-14 17:44:06,985 INFO item 237248269571: no in 2.7s; reject=['маржа $86 < $110']; warn=['є сліди використання (стан 4)']
-2026-12-14T17:44:06+00:00 localhost python3[581108]: 2026-12-14 17:44:06,985 INFO message 893: margin / for-parts reject(s) hidden
-2026-12-14T17:44:15+00:00 localhost python3[581108]: 2026-12-14 17:44:15,814 INFO item 840220768195: AI defect in 8.0s (13 img): Рамка має сколи й питтінг покриття (потрібна заміна корпусу), на екрані багато подряпин, а не «very
-2026-12-14T17:44:15+00:00 localhost python3[581108]: 2026-12-14 17:44:15,815 INFO item 840220768195: no in 8.5s; reject=['маржа $71 < $100']; warn=[]
-2026-12-14T17:44:15+00:00 localhost python3[581108]: 2026-12-14 17:44:15,816 INFO message 894: margin / for-parts reject(s) hidden
-2026-12-14T17:46:05+00:00 localhost python3[581108]: 2026-12-14 17:46:05,284 INFO item 287797893899: no in 0.8s; reject=['блокування / MDM / iCloud: «Activation Lock, or business MDM locks.»']; warn=['є сліди використання (стан 4)', 'без зарядки']
-2026-12-14T17:46:05+00:00 localhost python3[581108]: 2026-12-14 17:46:05,696 INFO relayed message 895 via sendMessage
-2026-12-14T17:48:17+00:00 localhost python3[581108]: 2026-12-14 17:48:17,148 INFO item 407433434822: AI ok in 11.8s (6 img): Косметичних дефектів не видно, але задня панель і скріншот пам'яті не схожі на справжній 17 Pro Max
-2026-12-14T17:48:17+00:00 localhost python3[581108]: 2026-12-14 17:48:17,149 INFO item 407433434822: no in 12.3s; reject=['батарея невідома, а заміна для цієї моделі не робиться']; warn=[]
-2026-12-14T17:48:18+00:00 localhost python3[581108]: 2026-12-14 17:48:18,635 INFO relayed message 896 via sendMessage
-2026-12-14T17:53:07+00:00 localhost python3[581108]: 2026-12-14 17:53:07,658 INFO item 407433445097: AI ok in 2.2s (6 img): Пристрій у коробці, корпус і екран без видимих дефектів; на коробці iPhone 17 Pro Max 1TB Cosmic Ora
-2026-12-14T17:53:07+00:00 localhost python3[581108]: 2026-12-14 17:53:07,659 INFO item 407433445097: no in 2.6s; reject=['батарея невідома, а заміна для цієї моделі не робиться']; warn=['опис шаблонний — стан не описано']
-2026-12-14T17:53:08+00:00 localhost python3[581108]: 2026-12-14 17:53:08,109 INFO relayed message 897 via sendMessage
 2026-12-14T17:58:05+00:00 localhost python3[581108]: 2026-12-14 17:58:05,663 INFO item 307335103487: no in 0.5s; reject=['маржа $38 < $100']; warn=[]
 2026-12-14T17:58:05+00:00 localhost python3[581108]: 2026-12-14 17:58:05,665 INFO message 898: margin / for-parts reject(s) hidden
 2026-12-14T18:01:05+00:00 localhost python3[581108]: 2026-12-14 18:01:05,070 INFO item 377732621797: no in 0.5s; reject=['сколи / відсутня фарба на корпусі — потрібна заміна корпусу: «(See Pictures)   - There is a tiny chip on the corner of the front (See Pics)   - B»', 'неоригінальна / замінена деталь: «the corner of the front (See Pics) \n - Battery Replaced (Message about this in Settings - »', 'маржа $77 < $110']; warn=['є сліди використання (стан 4)']
@@ -2832,3 +2811,13 @@
 2026-12-16T17:32:24+00:00 localhost python3[660338]: 2026-12-16 17:32:24,305 INFO message 1694: margin / for-parts reject(s) hidden
 2026-12-16T17:36:20+00:00 localhost python3[660338]: 2026-12-16 17:36:20,605 INFO item 900175157925: no in 0.4s; reject=['маржа $45 < $100']; warn=['є сліди використання (стан 4)']
 2026-12-16T17:36:20+00:00 localhost python3[660338]: 2026-12-16 17:36:20,606 INFO message 1695: margin / for-parts reject(s) hidden
+2026-12-16T17:40:25+00:00 localhost python3[660338]: 2026-12-16 17:40:25,685 INFO item 227664994142: AI ok in 5.2s (9 img): Корпус Cosmic Orange без видимих сколів і подряпин, екран без тріщин, батарея 98%, без SIM-обмежень.
+2026-12-16T17:40:25+00:00 localhost python3[660338]: 2026-12-16 17:40:25,685 INFO item 227664994142: buy in 5.8s; reject=[]; warn=['доставка по США не врахована']
+2026-12-16T17:40:26+00:00 localhost python3[660338]: 2026-12-16 17:40:26,153 INFO relayed message 1696 via sendPhoto
+2026-12-16T17:44:20+00:00 localhost python3[660338]: 2026-12-16 17:44:20,214 INFO item 840226373904: no in 0.6s; reject=['тріщина / розбито: «luetooth  The original screen cracked and the charging port stopped»', 'маржа $90 < $100 (із заміною батареї, бо батарея невідома; без заміни $121)']; warn=['заміна деталі (Apple?) — перевірити оригінальність', 'батарея невідома — заміну враховано']
+2026-12-16T17:44:20+00:00 localhost python3[660338]: 2026-12-16 17:44:20,214 INFO message 1697: margin / for-parts reject(s) hidden
+2026-12-16T17:46:20+00:00 localhost python3[660338]: 2026-12-16 17:46:20,351 INFO item 940173929891: no in 0.5s; reject=['маржа $13 < $70']; warn=['є сліди використання (стан 4)']
+2026-12-16T17:46:20+00:00 localhost python3[660338]: 2026-12-16 17:46:20,352 INFO message 1698: margin / for-parts reject(s) hidden
+2026-12-16T17:48:22+00:00 localhost python3[660338]: 2026-12-16 17:48:22,980 INFO item 257900815206: AI unclear in 2.3s (2 img): Фото схожі на стокові рекламні зображення, а не реальний пристрій; стан корпусу оцінити неможливо, д
+2026-12-16T17:48:22+00:00 localhost python3[660338]: 2026-12-16 17:48:22,980 INFO item 257900815206: check in 3.4s; reject=[]; warn=['батарея не вказана', 'RAM не вказано в характеристиках — взято з пошуку', 'AI: Фото схожі на стокові рекламні зображення, а не реальний пристрій; стан корпусу оцінити неможливо, дефектів не видно.']
+2026-12-16T17:48:23+00:00 localhost python3[660338]: 2026-12-16 17:48:23,529 INFO relayed message 1699 via sendPhoto
