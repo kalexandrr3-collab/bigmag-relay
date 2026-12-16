@@ -1,5 +1,3 @@
-2026-12-14T23:41:10+00:00 localhost python3[581108]: 2026-12-14 23:41:10,744 INFO item 940169732018: no in 0.6s; reject=['неоригінальна / замінена деталь: «condition, just got a newer model. Has aftermarket privacy screen attached, which could be»', 'маржа $29 < $110 (із заміною батареї, бо батарея невідома; без заміни $64)']; warn=['є сліди використання (стан 4)', 'батарея невідома — заміну враховано']
-2026-12-14T23:41:10+00:00 localhost python3[581108]: 2026-12-14 23:41:10,744 INFO message 1050: margin / for-parts reject(s) hidden
 2026-12-14T23:58:13+00:00 localhost python3[581108]: 2026-12-14 23:58:13,160 INFO USD rate 45.55 (minfin)
 2026-12-14T23:58:20+00:00 localhost python3[581108]: 2026-12-14 23:58:20,730 INFO item 840221439274: AI ok in 7.0s (9 img): Корпус чистий, без сколів; екран у відбитках, тільки легкі сліди. Колір на фото білий/рожевий, а в н
 2026-12-14T23:58:20+00:00 localhost python3[581108]: 2026-12-14 23:58:20,730 INFO item 840221439274: buy in 7.6s; reject=[]; warn=['доставка по США не врахована']
@@ -2939,3 +2937,28 @@
 2026-12-16T23:24:34+00:00 localhost python3[668270]: 2026-12-16 23:24:34,164 INFO item 377739568339: AI ok in 8.2s (10 img): Корпус із легкими слідами використання на рамці, без чітких сколів; екран чистий, батарея 85%, без S
 2026-12-16T23:24:34+00:00 localhost python3[668270]: 2026-12-16 23:24:34,164 INFO item 377739568339: no in 8.6s; reject=['маржа $25 < $110 (із заміною батареї, бо батарея невідома; без заміни $61)']; warn=['опис шаблонний — стан не описано', 'батарея невідома — заміну враховано', 'доставка по США не врахована']
 2026-12-16T23:24:34+00:00 localhost python3[668270]: 2026-12-16 23:24:34,164 INFO message 1855: margin / for-parts reject(s) hidden
+2026-12-16T23:31:28+00:00 localhost python3[668270]: 2026-12-16 23:31:28,884 WARNING seller usedharddrives: feedback check failed: eBay feedback page: not recognised
+2026-12-16T23:31:33+00:00 localhost python3[668270]: 2026-12-16 23:31:33,579 INFO item 287802310170: AI defect in 4.7s (16 img): Специфікація збігається, батарея 100%, але кришка має заломи у верхніх кутах — це деформація корпусу
+2026-12-16T23:31:33+00:00 localhost python3[668270]: 2026-12-16 23:31:33,580 INFO item 287802310170: no in 5.6s; reject=["AI: Вм'ятини/заломи на кришці у верхніх лівому та правому кутах (визнає продавець, видно на фото)"]; warn=['доставка по США не врахована']
+2026-12-16T23:31:33+00:00 localhost python3[668270]: 2026-12-16 23:31:33,855 INFO relayed message 1856 via sendMessage
+2026-12-16T23:31:37+00:00 localhost python3[668270]: 2026-12-16 23:31:37,142 INFO item 860239911752: AI ok in 2.5s (9 img): На екрані на фото під кутом видно багато подряпин; корпус зі слідами використання, сколів фарби нема
+2026-12-16T23:31:37+00:00 localhost python3[668270]: 2026-12-16 23:31:37,142 INFO item 860239911752: no in 3.0s; reject=['маржа $129 < $130']; warn=[]
+2026-12-16T23:31:37+00:00 localhost python3[668270]: 2026-12-16 23:31:37,142 INFO message 1857: margin / for-parts reject(s) hidden
+2026-12-16T23:33:25+00:00 localhost python3[668270]: 2026-12-16 23:33:25,946 INFO item 960320721621: no in 0.5s; reject=["вм'ятина / погнутий корпус: «n due to some deep scratches, dents and wear. All of the ports ar»", 'маржа $48 < $70']; warn=['є сліди використання (стан 4)']
+2026-12-16T23:33:25+00:00 localhost python3[668270]: 2026-12-16 23:33:25,948 INFO message 1858: margin / for-parts reject(s) hidden
+2026-12-16T23:34:26+00:00 localhost python3[668270]: 2026-12-16 23:34:26,434 WARNING seller wecellmobile: feedback check failed: eBay feedback page: not recognised
+2026-12-16T23:34:26+00:00 localhost python3[668270]: 2026-12-16 23:34:26,809 WARNING item 840226959862: AI failed: AI: HTTP 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.
+2026-12-16T23:34:26+00:00 localhost python3[668270]: 2026-12-16 23:34:26,809 INFO item 840226959862: check in 1.2s; reject=[]; warn=['AI недоступний — фото не перевірено']
+2026-12-16T23:34:27+00:00 localhost python3[668270]: 2026-12-16 23:34:27,101 INFO relayed message 1859 via sendPhoto
+2026-12-16T23:34:27+00:00 localhost python3[668270]: 2026-12-16 23:34:27,691 INFO item 128255431724: no in 0.4s; reject=['тріщина / розбито: «arrier worldwide and. Back is cracked. Screen has some light scratc»', 'неоригінальна / замінена деталь: «Battery health 97% (It shows unverified battery so it might be a replacement from the past»']; warn=['продавець просить читати опис']
+2026-12-16T23:34:27+00:00 localhost python3[668270]: 2026-12-16 23:34:27,977 INFO relayed message 1860 via sendMessage
+2026-12-16T23:35:26+00:00 localhost python3[668270]: 2026-12-16 23:35:26,550 WARNING item 960320724267: AI failed: AI: HTTP 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.
+2026-12-16T23:35:26+00:00 localhost python3[668270]: 2026-12-16 23:35:26,550 INFO item 960320724267: no in 0.7s; reject=['маржа $65 < $110']; warn=['є сліди використання (стан 4)', 'AI недоступний — фото не перевірено']
+2026-12-16T23:35:26+00:00 localhost python3[668270]: 2026-12-16 23:35:26,550 INFO message 1861: margin / for-parts reject(s) hidden
+2026-12-16T23:38:26+00:00 localhost python3[668270]: 2026-12-16 23:38:26,037 INFO item 880212897090: no in 0.4s; reject=["вм'ятина / погнутий корпус: «has a few tiny pin point size dings on the edges. See pictures. 🚨»", 'маржа $72 < $100']; warn=[]
+2026-12-16T23:38:26+00:00 localhost python3[668270]: 2026-12-16 23:38:26,037 INFO message 1862: margin / for-parts reject(s) hidden
+2026-12-16T23:42:26+00:00 localhost python3[668270]: 2026-12-16 23:42:26,428 WARNING item 227665318266: AI failed: AI: HTTP 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.
+2026-12-16T23:42:26+00:00 localhost python3[668270]: 2026-12-16 23:42:26,429 INFO item 227665318266: no in 0.8s; reject=['маржа $-21 < $130 (із заміною батареї, бо батарея невідома; без заміни $62)']; warn=['батарея невідома — заміну враховано', 'AI недоступний — фото не перевірено']
+2026-12-16T23:42:26+00:00 localhost python3[668270]: 2026-12-16 23:42:26,429 INFO message 1863: margin / for-parts reject(s) hidden
+2026-12-16T23:44:25+00:00 localhost python3[668270]: 2026-12-16 23:44:25,795 INFO item 257901189398: no in 0.4s; reject=["вм'ятина / погнутий корпус: «ty Creek Mall, Utah. It’s got dings on coiners so look @ photos c»"]; warn=['доставка по США не врахована']
+2026-12-16T23:44:26+00:00 localhost python3[668270]: 2026-12-16 23:44:26,080 INFO relayed message 1864 via sendMessage
