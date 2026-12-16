@@ -1,6 +1,3 @@
-2026-12-14T00:58:01+00:00 localhost python3[563473]: 2026-12-14 00:58:01,850 INFO item 227660866243: AI ok in 2.6s (4 img): Корпус і екран без помітних дефектів, сколів чи тріщин; специфікація M1 Pro 16GB збігається, комплек
-2026-12-14T00:58:01+00:00 localhost python3[563473]: 2026-12-14 00:58:01,852 INFO item 227660866243: buy in 3.1s; reject=[]; warn=['батарея не вказана', 'доставка по США не врахована']
-2026-12-14T00:58:02+00:00 localhost python3[563473]: 2026-12-14 00:58:02,143 INFO relayed message 720 via sendPhoto
 2026-12-14T01:11:01+00:00 localhost python3[563473]: 2026-12-14 01:11:01,464 INFO item 940167389321: AI ok in 2.3s (10 img): Екран і клавіатура без дефектів, специфікація M1 8/256 збігається; корпус під прозорим кейсом, видим
 2026-12-14T01:11:01+00:00 localhost python3[563473]: 2026-12-14 01:11:01,464 INFO item 940167389321: no in 2.8s; reject=['маржа $45 < $70']; warn=['є сліди використання (стан 4)', 'без зарядки', 'батарея не вказана', 'доставка по США не врахована']
 2026-12-14T01:11:01+00:00 localhost python3[563473]: 2026-12-14 01:11:01,465 INFO message 721: margin reject(s) hidden
@@ -2576,3 +2573,17 @@
 2026-12-16T00:47:38+00:00 localhost python3[627565]: 2026-12-16 00:47:38,188 INFO USD rate 45.44 (minfin)
 2026-12-16T00:47:38+00:00 localhost python3[627565]: 2026-12-16 00:47:38,608 INFO item 840224334501: no in 0.4s; reject=['неоригінальна / замінена деталь: «15 - 128GB (Unlocked) - Works Great  - Screen Replaced   (#A326)\n\niCloud is NOT locked \n -»', 'маржа $27 < $110 (із заміною батареї, бо батарея невідома; без заміни $62)']; warn=['є сліди використання (стан 4)', 'батарея невідома — заміну враховано']
 2026-12-16T00:47:38+00:00 localhost python3[627565]: 2026-12-16 00:47:38,608 INFO message 1467: margin / for-parts reject(s) hidden
+2026-12-16T00:53:43+00:00 localhost python3[627565]: 2026-12-16 00:53:43,949 INFO item 407436217508: AI ok in 6.6s (14 img): iPhone 13 Pro Alpine Green: екран з багатьма подряпинами, на задньому склі світла риска, на рамці по
+2026-12-16T00:53:43+00:00 localhost python3[627565]: 2026-12-16 00:53:43,950 INFO item 407436217508: no in 7.0s; reject=['маржа $67 < $100 (із заміною батареї, бо батарея невідома; без заміни $95)']; warn=['є сліди використання (стан 4)', 'батарея невідома — заміну враховано']
+2026-12-16T00:53:43+00:00 localhost python3[627565]: 2026-12-16 00:53:43,950 INFO message 1468: margin / for-parts reject(s) hidden
+2026-12-16T00:54:37+00:00 localhost python3[627565]: 2026-12-16 00:54:37,520 INFO item 860237242308: no in 0.3s; reject=['неоригінальна / замінена деталь: «he factory reset. The phone displays an Important Battery Message indicating that battery »', 'маржа $86 < $100']; warn=['доставка по США не врахована']
+2026-12-16T00:54:37+00:00 localhost python3[627565]: 2026-12-16 00:54:37,521 INFO message 1469: margin / for-parts reject(s) hidden
+2026-12-16T00:55:37+00:00 localhost python3[627565]: 2026-12-16 00:55:37,642 INFO item 920260057492: no in 0.5s; reject=['дефект екрана: «Condition Read Description   Screen has this golden line on top(doesn’t affect functio»']; warn=['продавець просить читати опис', 'доставка по США не врахована']
+2026-12-16T00:55:37+00:00 localhost python3[627565]: 2026-12-16 00:55:37,923 INFO relayed message 1470 via sendMessage
+2026-12-16T00:55:44+00:00 localhost python3[627565]: 2026-12-16 00:55:44,749 INFO item 336944051084: AI ok in 5.5s (13 img): Mint зі слів продавця — косметику на фото не оцінено. Тріщин екрана не видно, батарея 98%, на коробц
+2026-12-16T00:55:44+00:00 localhost python3[627565]: 2026-12-16 00:55:44,749 INFO item 336944051084: buy in 6.0s; reject=[]; warn=['доставка по США не врахована']
+2026-12-16T00:55:45+00:00 localhost python3[627565]: 2026-12-16 00:55:45,037 INFO relayed message 1471 via sendPhoto
+2026-12-16T00:55:45+00:00 localhost python3[627565]: 2026-12-16 00:55:45,661 INFO item 407436219443: no in 0.4s; reject=['дефект екрана: «OS and drivers preinstalled. Screen has lines on it, otherwise fully functi»']; warn=['батарея не вказана']
+2026-12-16T00:55:45+00:00 localhost python3[627565]: 2026-12-16 00:55:45,941 INFO relayed message 1472 via sendMessage
+2026-12-16T00:57:37+00:00 localhost python3[627565]: 2026-12-16 00:57:37,345 INFO item 147731364373: no in 0.4s; reject=["вм'ятина / погнутий корпус: «n fair condition with scuffs, dents, scratches, and general wear,»"]; warn=['є сліди використання (стан 4)']
+2026-12-16T00:57:37+00:00 localhost python3[627565]: 2026-12-16 00:57:37,617 INFO relayed message 1473 via sendMessage
