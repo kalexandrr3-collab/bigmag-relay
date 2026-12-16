@@ -2670,3 +2670,5 @@
 2026-12-16T12:34:40+00:00 localhost python3[629956]: 2026-12-16 12:34:40,599 INFO relayed message 1597 via sendMessage
 2026-12-16T12:37:40+00:00 localhost python3[629956]: 2026-12-16 12:37:40,005 INFO item 920261893297: no in 0.4s; reject=['маржа $51 < $100']; warn=[]
 2026-12-16T12:37:40+00:00 localhost python3[629956]: 2026-12-16 12:37:40,005 INFO message 1598: margin / for-parts reject(s) hidden
+2026-12-16T12:50:41+00:00 localhost python3[629956]: 2026-12-16 12:50:41,757 INFO item 257900475886: no in 0.8s; reject=["вм'ятина / погнутий корпус: «ezel shows many tiny cosmetic dents and many tiny cosmetic dings»", 'неоригінальна / замінена деталь: «erything else in the listing is free!)\n After-market/generic box, USB cable - all that you»']; warn=['продавець просить читати опис', 'є сліди використання (стан 4)']
+2026-12-16T12:50:42+00:00 localhost python3[629956]: 2026-12-16 12:50:42,056 INFO relayed message 1599 via sendMessage
