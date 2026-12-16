@@ -1,7 +1,3 @@
-2026-12-14T23:58:13+00:00 localhost python3[581108]: 2026-12-14 23:58:13,160 INFO USD rate 45.55 (minfin)
-2026-12-14T23:58:20+00:00 localhost python3[581108]: 2026-12-14 23:58:20,730 INFO item 840221439274: AI ok in 7.0s (9 img): Корпус чистий, без сколів; екран у відбитках, тільки легкі сліди. Колір на фото білий/рожевий, а в н
-2026-12-14T23:58:20+00:00 localhost python3[581108]: 2026-12-14 23:58:20,730 INFO item 840221439274: buy in 7.6s; reject=[]; warn=['доставка по США не врахована']
-2026-12-14T23:58:21+00:00 localhost python3[581108]: 2026-12-14 23:58:21,053 INFO relayed message 1051 via sendPhoto
 2026-12-15T00:01:20+00:00 localhost python3[581108]: 2026-12-15 00:01:20,737 INFO item 820482308128: AI defect in 9.5s (3 img): Модель збігається (13 Pro Max, 3 камери), корпус чистий, але на екрані схожа на тріщину тонка лінія.
 2026-12-15T00:01:20+00:00 localhost python3[581108]: 2026-12-15 00:01:20,738 INFO item 820482308128: no in 10.0s; reject=['маржа $61 < $100 (із заміною батареї, бо батарея невідома; без заміни $90)']; warn=['батарея невідома — заміну враховано']
 2026-12-15T00:01:20+00:00 localhost python3[581108]: 2026-12-15 00:01:20,738 INFO message 1052: margin / for-parts reject(s) hidden
@@ -2962,3 +2958,11 @@
 2026-12-16T23:42:26+00:00 localhost python3[668270]: 2026-12-16 23:42:26,429 INFO message 1863: margin / for-parts reject(s) hidden
 2026-12-16T23:44:25+00:00 localhost python3[668270]: 2026-12-16 23:44:25,795 INFO item 257901189398: no in 0.4s; reject=["вм'ятина / погнутий корпус: «ty Creek Mall, Utah. It’s got dings on coiners so look @ photos c»"]; warn=['доставка по США не врахована']
 2026-12-16T23:44:26+00:00 localhost python3[668270]: 2026-12-16 23:44:26,080 INFO relayed message 1864 via sendMessage
+2026-12-16T23:47:26+00:00 localhost python3[668270]: 2026-12-16 23:47:26,059 INFO item 407438411630: no in 0.5s; reject=["вм'ятина / погнутий корпус: «es. The chassis has had a few dings but it does not affect the fu»", 'не вмикається / не завантажується: «One of the two USB-C ports does not charge the machine. Both still work»']; warn=['батарея не вказана']
+2026-12-16T23:47:26+00:00 localhost python3[668270]: 2026-12-16 23:47:26,342 INFO relayed message 1865 via sendMessage
+2026-12-16T23:51:25+00:00 localhost python3[668270]: 2026-12-16 23:51:25,938 INFO item 198871077118: no in 0.7s; reject=["вм'ятина / погнутий корпус: «outer edges and corners have dings, scratches and nicks. The bot»"]; warn=['є сліди використання (стан 4)']
+2026-12-16T23:51:26+00:00 localhost python3[668270]: 2026-12-16 23:51:26,219 INFO relayed message 1866 via sendMessage
+2026-12-16T23:56:26+00:00 localhost python3[668270]: 2026-12-16 23:56:26,421 INFO item 920263377536: no in 0.5s; reject=['маржа $38 < $100']; warn=['є сліди використання (стан 4)']
+2026-12-16T23:56:26+00:00 localhost python3[668270]: 2026-12-16 23:56:26,422 INFO message 1867: margin / for-parts reject(s) hidden
+2026-12-16T23:56:27+00:00 localhost python3[668270]: 2026-12-16 23:56:27,410 INFO item 138012588487: no in 0.3s; reject=['маржа $13 < $70']; warn=[]
+2026-12-16T23:56:27+00:00 localhost python3[668270]: 2026-12-16 23:56:27,410 INFO message 1868: margin / for-parts reject(s) hidden
