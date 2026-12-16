@@ -1,16 +1,3 @@
-2026-12-14T17:27:06+00:00 localhost python3[581108]: 2026-12-14 17:27:06,333 INFO item 257898315202: no in 0.7s; reject=['неоригінальна / замінена деталь: «erything else in the listing is free!)\n After-market/generic box, USB cable - all that you»', 'маржа $115 < $130']; warn=['продавець просить читати опис']
-2026-12-14T17:27:06+00:00 localhost python3[581108]: 2026-12-14 17:27:06,335 INFO message 886: margin / for-parts reject(s) hidden
-2026-12-14T17:32:15+00:00 localhost python3[581108]: 2026-12-14 17:32:15,493 INFO item 366881620375: AI ok in 10.7s (10 img): Видимих дефектів немає, але на скріншоті About модель «iPhone 13 Pro», а в лоті заявлено Pro Max.
-2026-12-14T17:32:15+00:00 localhost python3[581108]: 2026-12-14 17:32:15,493 INFO item 366881620375: no in 11.5s; reject=['маржа $78 < $100']; warn=['є сліди використання (стан 4)']
-2026-12-14T17:32:15+00:00 localhost python3[581108]: 2026-12-14 17:32:15,493 INFO message 887: margin / for-parts reject(s) hidden
-2026-12-14T17:33:15+00:00 localhost python3[581108]: 2026-12-14 17:33:15,014 INFO item 407433414545: AI ok in 10.2s (6 img): Схоже на новий iPhone 17 Pro Max 1TB Deep Blue, дефектів не видно; на скріншоті зайнято 26.83 ГБ, то
-2026-12-14T17:33:15+00:00 localhost python3[581108]: 2026-12-14 17:33:15,015 INFO item 407433414545: no in 10.6s; reject=['батарея невідома, а заміна для цієї моделі не робиться']; warn=[]
-2026-12-14T17:33:15+00:00 localhost python3[581108]: 2026-12-14 17:33:15,432 INFO relayed message 888 via sendMessage
-2026-12-14T17:34:04+00:00 localhost python3[581108]: 2026-12-14 17:34:04,759 INFO item 860233573800: no in 0.5s; reject=['тріщина / розбито: «s December 26, 2026 * Screen: Cracked * Condition: Fully functional»', 'дефект екрана: «ng works normally despite the cracked screen. Please note: The screen is c»']; warn=['продається AS-IS', 'доставка по США не врахована']
-2026-12-14T17:34:05+00:00 localhost python3[581108]: 2026-12-14 17:34:05,204 INFO relayed message 889 via sendMessage
-2026-12-14T17:35:08+00:00 localhost python3[581108]: 2026-12-14 17:35:08,854 INFO item 960312148170: AI defect in 3.6s (13 img): Продавець прямо пише про дуже глибокі подряпини екрана, на макрофото вони видні; батарея 88%, модель
-2026-12-14T17:35:08+00:00 localhost python3[581108]: 2026-12-14 17:35:08,855 INFO item 960312148170: no in 4.2s; reject=['маржа $100 < $110']; warn=['є сліди використання (стан 4)']
-2026-12-14T17:35:08+00:00 localhost python3[581108]: 2026-12-14 17:35:08,856 INFO message 890: margin / for-parts reject(s) hidden
 2026-12-14T17:42:05+00:00 localhost python3[581108]: 2026-12-14 17:42:05,900 INFO USD rate 45.55 (minfin)
 2026-12-14T17:42:08+00:00 localhost python3[581108]: 2026-12-14 17:42:08,831 INFO item 407433425874: AI ok in 2.4s (14 img): iPhone 16 Pro Max 256GB White Titanium, корпус і торці без сколів, батарея 94%, Carrier Lock: No SIM
 2026-12-14T17:42:08+00:00 localhost python3[581108]: 2026-12-14 17:42:08,831 INFO item 407433425874: buy in 2.9s; reject=[]; warn=['доставка по США не врахована']
@@ -2830,3 +2817,18 @@
 2026-12-16T17:24:29+00:00 localhost python3[660338]: 2026-12-16 17:24:29,867 INFO message 1688: margin / for-parts reject(s) hidden
 2026-12-16T17:24:30+00:00 localhost python3[660338]: 2026-12-16 17:24:30,285 INFO item 128255005931: no in 0.4s; reject=['вже недоступний', 'не працює / на запчастини: «tised as working arrives in a non-working condition. Any return shippin»']; warn=['продавець просить читати опис', 'є сліди використання (стан 4)', 'батарея не вказана', 'розбіжність з пошуком: діагональ', 'моделі немає в прайсі — маржу не пораховано']
 2026-12-16T17:24:30+00:00 localhost python3[660338]: 2026-12-16 17:24:30,286 INFO message 1689: margin / for-parts reject(s) hidden
+2026-12-16T17:25:23+00:00 localhost python3[660338]: 2026-12-16 17:25:23,214 INFO item 227664980974: AI ok in 2.5s (7 img): iPhone 17 Pro Cosmic Orange, корпус і торці без видимих сколів чи вм'ятин, екран чистий із захисною
+2026-12-16T17:25:23+00:00 localhost python3[660338]: 2026-12-16 17:25:23,216 INFO item 227664980974: no in 3.1s; reject=['батарея невідома, а заміна для цієї моделі не робиться', 'маржа $58 < $130']; warn=[]
+2026-12-16T17:25:23+00:00 localhost python3[660338]: 2026-12-16 17:25:23,216 INFO message 1690: margin / for-parts reject(s) hidden
+2026-12-16T17:26:20+00:00 localhost python3[660338]: 2026-12-16 17:26:20,939 INFO item 960319846701: no in 0.5s; reject=['вже недоступний']; warn=['є сліди використання (стан 4)', 'доставка по США не врахована']
+2026-12-16T17:26:22+00:00 localhost python3[660338]: 2026-12-16 17:26:22,131 INFO relayed message 1691 via sendMessage
+2026-12-16T17:30:24+00:00 localhost python3[660338]: 2026-12-16 17:30:24,332 INFO item 377738889484: AI ok in 3.2s (16 img): iPhone 16 Pro 512GB, батарея 100%, без прив'язки до оператора; корпус і екран без видимих дефектів,
+2026-12-16T17:30:24+00:00 localhost python3[660338]: 2026-12-16 17:30:24,332 INFO item 377738889484: buy in 4.1s; reject=[]; warn=[]
+2026-12-16T17:30:24+00:00 localhost python3[660338]: 2026-12-16 17:30:24,689 INFO relayed message 1692 via sendPhoto
+2026-12-16T17:32:22+00:00 localhost python3[660338]: 2026-12-16 17:32:22,736 INFO item 227664988727: AI ok in 2.1s (9 img): Корпус Cosmic Orange без видимих сколів і потертостей на рамці та торцях; батарея 96%, carrier lock
+2026-12-16T17:32:22+00:00 localhost python3[660338]: 2026-12-16 17:32:22,737 INFO item 227664988727: buy in 2.9s; reject=[]; warn=['доставка по США не врахована']
+2026-12-16T17:32:23+00:00 localhost python3[660338]: 2026-12-16 17:32:23,183 INFO relayed message 1693 via sendPhoto
+2026-12-16T17:32:24+00:00 localhost python3[660338]: 2026-12-16 17:32:24,304 INFO item 267874282205: no in 0.8s; reject=['тріщина / розбито: «* This device currently has a broken front & back screen as seen i»', 'маржа $63 < $100 (із заміною батареї, бо батарея невідома; без заміни $92)']; warn=['продавець просить читати опис', 'батарея невідома — заміну враховано']
+2026-12-16T17:32:24+00:00 localhost python3[660338]: 2026-12-16 17:32:24,305 INFO message 1694: margin / for-parts reject(s) hidden
+2026-12-16T17:36:20+00:00 localhost python3[660338]: 2026-12-16 17:36:20,605 INFO item 900175157925: no in 0.4s; reject=['маржа $45 < $100']; warn=['є сліди використання (стан 4)']
+2026-12-16T17:36:20+00:00 localhost python3[660338]: 2026-12-16 17:36:20,606 INFO message 1695: margin / for-parts reject(s) hidden
