@@ -1,9 +1,3 @@
-2026-12-14T15:04:12+00:00 localhost python3[581108]: 2026-12-14 15:04:12,394 INFO item 168926887662: AI defect in 6.9s (10 img): На фото торців видно сколи покриття рамки, які продавець називає дрібними вадами; екран чистий, бата
-2026-12-14T15:04:12+00:00 localhost python3[581108]: 2026-12-14 15:04:12,395 INFO item 168926887662: no in 7.3s; reject=['AI: Сколи покриття з оголеним металом на рамці біля нижнього кута; Дрібні світлі сколи на боковій рамці біля кнопки']; warn=['є сліди використання (стан 4)']
-2026-12-14T15:04:12+00:00 localhost python3[581108]: 2026-12-14 15:04:12,727 INFO relayed message 833 via sendMessage
-2026-12-14T15:07:05+00:00 localhost python3[581108]: 2026-12-14 15:07:05,600 INFO item 940168776971: AI ok in 2.0s (10 img): iPhone 16 Pro 256GB, без оператора, батарея 89%; видимих сколів чи тріщин на фото немає, лише легкі
-2026-12-14T15:07:05+00:00 localhost python3[581108]: 2026-12-14 15:07:05,600 INFO item 940168776971: buy in 2.6s; reject=[]; warn=[]
-2026-12-14T15:07:05+00:00 localhost python3[581108]: 2026-12-14 15:07:05,917 INFO relayed message 834 via sendPhoto
 2026-12-14T15:12:02+00:00 localhost python3[581108]: 2026-12-14 15:12:02,929 INFO item 940168781682: no in 0.4s; reject=['вже недоступний', 'батарея невідома, а заміна для цієї моделі не робиться']; warn=['опис шаблонний — стан не описано', 'розбіжність з пошуком: модель (17)']
 2026-12-14T15:12:03+00:00 localhost python3[581108]: 2026-12-14 15:12:03,254 INFO relayed message 835 via sendMessage
 2026-12-14T15:17:09+00:00 localhost python3[581108]: 2026-12-14 15:17:09,080 INFO item 960311770035: AI defect in 5.8s (10 img): Кільця обох камер явно сколоті по краях, потрібне ремонтне втручання; екран чистий, батарея 100%, iP
@@ -2782,3 +2776,15 @@
 2026-12-16T14:53:44+00:00 localhost python3[660338]: 2026-12-16 14:53:44,858 INFO item 227664803932: AI ok in 4.4s (7 img): Корпус і екран без помітних дефектів, торці чисті; на корпусі лише наліпки; батарея 91%, 50 циклів.
 2026-12-16T14:53:44+00:00 localhost python3[660338]: 2026-12-16 14:53:44,860 INFO item 227664803932: buy in 4.9s; reject=[]; warn=['доставка по США не врахована']
 2026-12-16T14:53:45+00:00 localhost python3[660338]: 2026-12-16 14:53:45,194 INFO relayed message 1620 via sendPhoto
+2026-12-16T14:55:40+00:00 localhost python3[660338]: 2026-12-16 14:55:40,661 INFO item 257900580749: no in 0.4s; reject=['не вмикається / не завантажується: «ss). Ships with original box, no power cord. Phone is in fantastic s»', 'маржа $70 < $130']; warn=[]
+2026-12-16T14:55:40+00:00 localhost python3[660338]: 2026-12-16 14:55:40,663 INFO message 1621: margin / for-parts reject(s) hidden
+2026-12-16T15:03:41+00:00 localhost python3[660338]: 2026-12-16 15:03:41,247 WARNING seller fastdew1: feedback check failed: eBay feedback page: not recognised
+2026-12-16T15:03:49+00:00 localhost python3[660338]: 2026-12-16 15:03:49,738 INFO item 307338495926: AI ok in 8.5s (9 img): Корпус без чітких сколів, батарея 100%, але на екрані видно кілька подряпин, скупчення справа вгорі.
+2026-12-16T15:03:49+00:00 localhost python3[660338]: 2026-12-16 15:03:49,739 INFO item 307338495926: check in 9.7s; reject=[]; warn=['заміна деталі (Apple?) — перевірити оригінальність']
+2026-12-16T15:03:50+00:00 localhost python3[660338]: 2026-12-16 15:03:50,082 INFO relayed message 1622 via sendPhoto
+2026-12-16T15:03:50+00:00 localhost python3[660338]: 2026-12-16 15:03:50,768 INFO item 860239022232: no in 0.4s; reject=['дефект екрана: «go and underside/edges; light screen marks/smudges in photos. Battery: 9»', 'маржа $84 < $100']; warn=['є сліди використання (стан 4)', 'без зарядки', 'доставка по США не врахована']
+2026-12-16T15:03:50+00:00 localhost python3[660338]: 2026-12-16 15:03:50,768 INFO message 1623: margin / for-parts reject(s) hidden
+2026-12-16T15:05:40+00:00 localhost python3[660338]: 2026-12-16 15:05:40,588 INFO item 880211800475: no in 0.4s; reject=['вже недоступний']; warn=[]
+2026-12-16T15:05:40+00:00 localhost python3[660338]: 2026-12-16 15:05:40,981 INFO relayed message 1624 via sendMessage
+2026-12-16T15:07:40+00:00 localhost python3[660338]: 2026-12-16 15:07:40,162 INFO item 860239030959: no in 0.4s; reject=['тріщина / розбито: «Unlocked   ***   Device has a cracked back with minor signs of use!»', 'блокування / MDM / iCloud: «***   Device is free of any activation locks!     *CLEAN ESN*   Listing i»', 'маржа $81 < $100']; warn=['продавець просить читати опис']
+2026-12-16T15:07:40+00:00 localhost python3[660338]: 2026-12-16 15:07:40,164 INFO message 1625: margin / for-parts reject(s) hidden
