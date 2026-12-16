@@ -1,7 +1,3 @@
-2026-12-14T00:07:55+00:00 localhost python3[563473]: 2026-12-14 00:07:55,144 INFO item 860231423207: no in 0.4s; reject=['тріщина / розбито: «a non OEM front camera and a broken rear camera with moderate to»', 'функціональна несправність: «Device has a non OEM front camera and a broken rear camera with moderate to»', 'маржа $64 < $100']; warn=['продавець просить читати опис']
-2026-12-14T00:07:55+00:00 localhost python3[563473]: 2026-12-14 00:07:55,145 INFO message 715: margin reject(s) hidden
-2026-12-14T00:08:55+00:00 localhost python3[563473]: 2026-12-14 00:08:55,123 INFO item 336941384513: no in 0.4s; reject=['неоригінальна / замінена деталь: «and the buyer should anticipate that a battery replacement may be desirable.\n **Included:*»', 'маржа $78 < $100']; warn=['є сліди використання (стан 4)']
-2026-12-14T00:08:55+00:00 localhost python3[563473]: 2026-12-14 00:08:55,125 INFO message 716: margin reject(s) hidden
 2026-12-14T00:30:59+00:00 localhost python3[563473]: 2026-12-14 00:30:59,524 INFO USD rate 45.46 (minfin)
 2026-12-14T00:31:06+00:00 localhost python3[563473]: 2026-12-14 00:31:06,539 INFO item 307333711967: AI ok in 6.3s (8 img): Корпус і кришка чисті без сколів чи вм'ятин, на клавіатурі лише забруднення; специфікація M2/16GB зб
 2026-12-14T00:31:06+00:00 localhost python3[563473]: 2026-12-14 00:31:06,539 INFO item 307333711967: buy in 7.0s; reject=[]; warn=['батарея не вказана']
@@ -2556,3 +2552,10 @@
 2026-12-16T00:05:43+00:00 localhost python3[627565]: 2026-12-16 00:05:43,734 INFO message 1452: margin / for-parts reject(s) hidden
 2026-12-16T00:05:44+00:00 localhost python3[627565]: 2026-12-16 00:05:44,420 INFO item 128253431389: no in 0.5s; reject=['функціональна несправність: «es. The device connected to a WiFi network without problems, and audio tested properly wh»', 'маржа $5 < $100']; warn=['є сліди використання (стан 4)']
 2026-12-16T00:05:44+00:00 localhost python3[627565]: 2026-12-16 00:05:44,421 INFO message 1453: margin / for-parts reject(s) hidden
+2026-12-16T00:14:37+00:00 localhost python3[627565]: 2026-12-16 00:14:37,334 INFO item 336944005876: no in 0.5s; reject=['маржа $47 < $100']; warn=[]
+2026-12-16T00:14:37+00:00 localhost python3[627565]: 2026-12-16 00:14:37,334 INFO message 1454: margin / for-parts reject(s) hidden
+2026-12-16T00:16:40+00:00 localhost python3[627565]: 2026-12-16 00:16:40,750 INFO item 860237191432: AI defect in 3.9s (16 img): Камера неоригінальна (Unknown), 0.5x і 3x не працюють, на екрані помітні подряпини, на нижньому торц
+2026-12-16T00:16:40+00:00 localhost python3[627565]: 2026-12-16 00:16:40,751 INFO item 860237191432: no in 4.3s; reject=['маржа $70 < $100']; warn=['є сліди використання (стан 4)']
+2026-12-16T00:16:40+00:00 localhost python3[627565]: 2026-12-16 00:16:40,751 INFO message 1455: margin / for-parts reject(s) hidden
+2026-12-16T00:18:36+00:00 localhost python3[627565]: 2026-12-16 00:18:36,578 INFO item 206772162353: no in 0.5s; reject=['тріщина / розбито: «6GB Gold Unlocked 77% Battery Cracked Back Glass w/Box   Please rea»', 'дефект екрана: «6GB Gold Unlocked 77% Battery Cracked Back Glass w/Box   Please read entire li»', 'проблема батареї: «ity is 77%. Buyer may wish to replace the battery in the future.   Original App»']; warn=['продавець просить читати опис', 'доставка по США не врахована']
+2026-12-16T00:18:36+00:00 localhost python3[627565]: 2026-12-16 00:18:36,859 INFO relayed message 1456 via sendMessage
