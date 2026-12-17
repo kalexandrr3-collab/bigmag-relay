@@ -1397,3 +1397,5 @@
 {"ts": 1797487951.0889397, "id": "237253776329", "cat": "iphone", "v": "no", "price": 845.0, "ai": false, "margin": 162.64083498567982, "why": ["батарея", "дефект за описом"], "hidden": false, "sfb": null}
 {"ts": 1797488007.3108003, "id": "237253778342", "cat": "iphone", "v": "no", "price": 840.0, "ai": false, "margin": 201.43776162150255, "why": ["батарея", "дефект за описом"], "hidden": false, "sfb": null}
 {"ts": 1797488188.1431394, "id": "377740248697", "cat": "iphone", "v": "no", "price": 599.0, "ai": true, "margin": 59.99335756774633, "why": ["маржа"], "hidden": true, "sfb": null}
+{"ts": 1797488668.760138, "id": "801052141209", "cat": "iphone", "v": "no", "price": 227.0, "ai": true, "margin": 75.80833884115452, "why": ["маржа"], "hidden": true, "sfb": null}
+{"ts": 1797488727.361707, "id": "128255872566", "cat": "iphone", "v": "no", "price": 199.95, "ai": false, "margin": 195.04097653668214, "why": ["батарея", "дефект за описом"], "hidden": false, "sfb": null}
