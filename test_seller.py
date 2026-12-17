@@ -230,4 +230,6 @@ bt = out["text"].encode("utf-16-le")
 check("build: bold entity on grade 5 segment",
       [bt[e["offset"] * 2:(e["offset"] + e["length"]) * 2].decode("utf-16-le") for e in out["entities"] if e["type"] == "bold"][1:],
       ["160$ (21%) - 5/5"])
+fb = FakeBuild([[dict(hid_ev, reject=["AI: тріщина на задньому склі"])]])
+check("any ❌ lot is not posted", fb.build(txt if isinstance(txt, dict) else {"message_id": 1, "chat": {"id": 1}, "text": "lot"}), [])
 print(f"FAILS {FAILS}")

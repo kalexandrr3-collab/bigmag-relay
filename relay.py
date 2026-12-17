@@ -350,6 +350,24 @@ def seller_ok(score, pct):
     return pct >= 100
 
 
+# owner, 17.12: the margin threshold is a percent of the SALE (retail) price at the grade we determined
+MIN_MARGIN_PCT = 20
+
+
+def pct_need(s4, s5):
+    """Dollar thresholds (grade 4, grade 5) = MIN_MARGIN_PCT % of the retail sale price."""
+    return (s4 * MIN_MARGIN_PCT / 100, s5 * MIN_MARGIN_PCT / 100)
+
+
+def need_at(need, grade5):
+    return need[1] if grade5 else need[0]
+
+
+def margin_reject(use, need, sale, grade5, extra=""):
+    s = sale[1] if grade5 else sale[0]
+    return f"маржа {use / s * 100:.0f}% < {MIN_MARGIN_PCT}% (${int(use)})" + extra
+
+
 def margin_threshold(cost):
     if cost < 300:
         return 50
@@ -688,19 +706,21 @@ def evaluate_iphone(item, alias, full, prices, rate, rej, warn, facts, bin_price
     if key not in prices:
         key = f"iphone|{model}|{storage}|sim"
     facts["margin"] = None
-    need = iphone_threshold(model)
     if bin_price is None:
         warn.append("ціна невідома")
-    elif key in prices and rate and need:
+    elif key in prices and rate:
         p4, p5 = prices[key]
         cost = bin_price * 1.15 + (ship or 0) + batt_cost
         m4, m5 = p4 / rate - cost, p5 / rate - cost
+        need = pct_need(p4 / rate, p5 / rate)
         facts["margin"] = (m4, m5, need)
         facts["sale"] = (p4 / rate, p5 / rate)
-        use = m5 if facts.get("grade") == 5 else m4
-        if use < need:
-            rej.append(f"маржа ${int(use)} < ${need}" + (f" (із заміною батареї, бо батарея невідома; без заміни ${int(use + batt_cost)})"
-                                                      if batt_cost and pct is None else ""))
+        g5 = facts.get("grade") == 5
+        use = m5 if g5 else m4
+        if use < need_at(need, g5):
+            rej.append(margin_reject(use, need, facts["sale"], g5,
+                                     f" (із заміною батареї, бо батарея невідома; без заміни ${int(use + batt_cost)})"
+                                     if batt_cost and pct is None else ""))
         if ship is None:
             warn.append("доставка по США не врахована")
     else:
@@ -825,23 +845,18 @@ def evaluate(item, alias, prices, rate):
             facts["price_note"] = f"конфігурації немає в прайсі — ціна за {floor_ram}GB RAM (мінімум)"
         p5, p4 = prices[key]
         cost = bin_price * 1.15 + (ship or 0)
-        m5 = p5 / rate - cost
-        m4 = p4 / rate - cost
-        need = margin_threshold(bin_price * 1.15)
-        facts["margin"] = (m4, m5, need)
-        # owner, 15.12: the decision stays on the BUYBACK price (need $ below it), but the card shows the real
-        # margin = RETAIL price − cost and its % of the retail price
+        # owner, 17.12: margin = RETAIL price − cost; the lot passes if it is ≥ MIN_MARGIN_PCT % of the retail price
         r5, r4 = prices.get("retail|" + key, (p5, p4))
+        m5, m4 = r5 / rate - cost, r4 / rate - cost
+        need = pct_need(r4 / rate, r5 / rate)
+        facts["margin"] = (m4, m5, need)
         facts["sale"] = (r4 / rate, r5 / rate)
-        facts["show_margin"] = (r4 / rate - cost, r5 / rate - cost)
         use = m5 if grade5 else m4
-        if need is None:
-            warn.append("ціна понад $1200 — поріг не погоджено")
-        elif use < need:
+        if use < need_at(need, grade5):
             if floor_ram:  # real price is higher than the floor: cannot reject on margin
                 warn.append("моделі немає в прайсі — маржу не пораховано")
             else:
-                rej.append(f"маржа ${int(use)} < ${need}")
+                rej.append(margin_reject(use, need, facts["sale"], grade5))
         if ship is None:
             warn.append("доставка по США не врахована")
     else:
@@ -938,8 +953,6 @@ def render(ev):
         sale = f.get("sale")
         if sale:  # owner, 15.12: show the landed cost, the sale price and the margin in % of the sale price
             s4, s5 = sale
-            if f.get("show_margin"):
-                m4, m5 = f["show_margin"]
             # owner, 17.12: the grade we determined is shown by bold, not by a separate line
             g4 = f"{m4:.0f}$ ({m4 / s4 * 100:.0f}%) - 4/5"
             g5 = f"{m5:.0f}$ ({m5 / s5 * 100:.0f}%) - 5/5"
@@ -947,9 +960,9 @@ def render(ev):
                 g5 = B0 + g5 + B1
             elif f.get("grade") == 4:
                 g4 = B0 + g4 + B1
-            lines.append(f"Маржа: {g4} / {g5}, поріг {(str(need) + '$') if need else 'н/д'}")
+            lines.append(f"Маржа: {g4} / {g5}, поріг {MIN_MARGIN_PCT}%")
         else:
-            lines.append(f"Маржа: ${m4:.0f} (ст.4) / ${m5:.0f} (ст.5), поріг {('$' + str(need)) if need else 'н/д'}")
+            lines.append(f"Маржа: ${m4:.0f} (ст.4) / ${m5:.0f} (ст.5), поріг {MIN_MARGIN_PCT}%")
     # owner, 17.12: the AI comment is not shown in the card (its findings still drive the verdict / notes)
     if f.get("price_note"):
         lines.append(f["price_note"])
@@ -1574,9 +1587,10 @@ def apply_ai(ev, res, item, alias, prices, rate):
                 else "подряпини екрана"
             ev["facts"]["glass_note"] = f"{what} → заміна скла {g_uah} грн (~${g:.0f}) врахована"
             ev["reject"] = [r for r in ev["reject"] if not r.startswith("маржа")]
-            use = (m5 if ev["facts"].get("grade") == 5 else m4) - g
-            if need and use < need:
-                ev["reject"] = ev["reject"] + [f"маржа ${int(use)} < ${need} (з заміною скла екрана)"]
+            g5 = ev["facts"].get("grade") == 5
+            use = (m5 if g5 else m4) - g
+            if need and use < need_at(need, g5):
+                ev["reject"] = ev["reject"] + [margin_reject(use, need, ev["facts"]["sale"], g5, " (з заміною скла екрана)")]
                 ev["verdict"] = "no"
     # owner, 14.12: another model on the photos is not a reject. Better model → note only;
     # worse / unclear model → ⚠️ ПЕРЕВІРИТИ (only matters if the lot passes the margin, else it stays ❌/hidden)
@@ -1595,7 +1609,7 @@ def apply_ai(ev, res, item, alias, prices, rate):
     if not hard and res.get("verdict") == "ok" and res.get("grade") == 5 and ev["facts"].get("grade") == 4 \
             and ev["facts"].get("margin"):
         m4, m5, need = ev["facts"]["margin"]
-        if need is not None and m5 >= need:
+        if need is not None and m5 >= need_at(need, True):
             ev["facts"]["grade"] = 5
             ev["facts"]["grade_ai"] = True
             ev["reject"] = [r for r in ev["reject"] if not r.startswith("маржа")]
@@ -1804,7 +1818,7 @@ class Stats:
                          + (f" · не перевірено {sf.count('err')}" if sf.count("err") else ""))
         hidden = sum(1 for r in recs if r.get("hidden"))
         lines.append("")
-        lines.append(f"Не показано в каналі (маржа, на запчастини): {hidden} · перевірок AI: {sum(1 for r in recs if r.get('ai'))}")
+        lines.append(f"Не показано в каналі (усі ❌): {hidden} · перевірок AI: {sum(1 for r in recs if r.get('ai'))}")
         return "\n".join(lines)
 
 # ---------------------------------------------------------------------------
@@ -1928,7 +1942,7 @@ class Relay:
                     and ev["verdict"] == "no" and all(r.startswith(("маржа", "батарея невідома")) for r in ev["reject"])
                 mg = ev["facts"].get("margin")
                 grade_rescue = (ev["verdict"] == "no" and ev["facts"].get("grade") == 4 and mg and mg[2] is not None
-                                and mg[1] >= mg[2] and all(r.startswith("маржа") for r in ev["reject"]))
+                                and mg[1] >= need_at(mg[2], True) and all(r.startswith("маржа") for r in ev["reject"]))
                 rescuable = rescuable or grade_rescue
                 if self.ai and self.ai.configured and (ev["verdict"] in ("buy", "check") or rescuable):
                     t1 = time.time()
@@ -2033,7 +2047,7 @@ class Relay:
             if self.reject_mode == "hide":
                 return []
             # owner, 13.12: lots that fail the margin or are for parts are not shown at all
-            shown = [ev for ev in results if not any(r.startswith(HIDDEN_REJECTS) for r in ev["reject"])]
+            shown = []  # owner, 17.12: lots we would not buy (❌) are not shown at all
             for ev in results:
                 ev["_hidden"] = ev not in shown
             results = shown

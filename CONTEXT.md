@@ -26,19 +26,18 @@ ANTHROPIC_API_KEY. Never put secrets in the repo, logs or chat. The owner enters
 
 ## Business rules (owner decisions)
 ### Margin
-- Cost = BIN × 1.15 (15% shipping/fees) + US shipping. USD rate = Minfin "продаж", cached 1 h.
-- **MacBook**: margin = buyback price from `prices.json` (grade 5 / grade 4) ÷ rate − cost.
-  The buy/no-buy decision and the threshold stay on the buyback price. The card shows the real margin =
-  RETAIL price (sheet columns «Ціна на продаж», keys `retail|<key>` in `prices.json`) ÷ rate − cost, and its % of retail.
-  Threshold by cost: < $300 → $50; $300–500 → $70; $500–800 → $100; $800–1200 → $120; > $1200 → 35% of cost.
-- **iPhone**: margin = RETAIL price (tab «роздрібна ціна iPhone», grade 4 / grade 5, eSIM column for 14+) ÷ rate − cost.
-  Threshold: 13–14 → $100; 15 → $110; 16, 16e, Air, 17+ → $130.
+- Cost = BIN × 1.15 (15% shipping/fees) + US shipping (+ battery / glass replacement for iPhone). USD rate = Minfin "продаж", cached 1 h.
+- **Owner, 17.12: margin = RETAIL sale price ÷ rate − cost, for MacBook and iPhone. A lot passes only if the margin at the
+  grade we determined is ≥ 20% of that retail price** (`MIN_MARGIN_PCT`). The old dollar thresholds and the MacBook
+  buyback-based decision are no longer used.
+  MacBook retail = sheet columns «Ціна на продаж» (keys `retail|<key>` in `prices.json`); iPhone retail = tab
+  «роздрібна ціна iPhone» (grade 4 / grade 5, eSIM column for 14+).
+- Card: «Маржа: $ (%) - 4/5 / $ (%) - 5/5, поріг 20%», the determined grade in bold.
 - Grade 5 only on explicit words (excellent, mint, like new…) or condition IDs 2010/1500/2000, or if the AI
   sees a clean grade-5 device on the photos and the margin passes only in grade 5.
 - If the configuration is not in `prices.json` but the same model with less RAM is, that price is used as a
   floor ("ціна за 8GB RAM — мінімум"). If the floor fails → ⚠️ "НЕМАЄ В ПРАЙСІ".
-- Lots that fail on margin (13.12) or are for parts / not working (14.12) are **not posted at all**;
-  they are still counted in the daily stats.
+- Owner, 17.12: **no ❌ lot is posted at all** (margin, defects, locks, seller…); all are still counted in the daily stats.
 - Seller return policy does NOT affect the decision.
 
 ### Hard rejects (❌)
