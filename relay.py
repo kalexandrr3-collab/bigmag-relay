@@ -94,7 +94,7 @@ def strip_header(text, entities):
 UBF_DROP_RE = re.compile(r"^\s*(🔍|💰|🕒|🛒|👤|✅|↩️|↩|⭐|📦|🚚)")
 
 
-def slim_ubf(text, entities):
+def slim_ubf(text, entities, link_only=False):
     """Drop duplicate uBuyFirst lines, keeping Telegram entity offsets (UTF-16) valid."""
     if not text:
         return text, entities
@@ -104,7 +104,7 @@ def slim_ubf(text, entities):
     for i, ln in enumerate(lines):
         full = ln + ("\n" if i < len(lines) - 1 else "")
         n = u16len(full)
-        if not UBF_DROP_RE.match(ln):
+        if (ln.lstrip().startswith("🔗") if link_only else not UBF_DROP_RE.match(ln)):
             kept.append(full)
             spans.append((pos, pos + u16len(ln), new_pos))
             new_pos += n
@@ -2001,7 +2001,13 @@ class Relay:
         if results:
             self._last_lot = (time.time(), True)
         if results:
-            text, ents = slim_ubf(text, ents)
+            # owner, 17.12: below the separator only the eBay link
+            url = next((r.get("url") for r in results if r.get("url")), None)
+            if url:
+                text = "🔗 View on eBay"
+                ents = [{"type": "text_link", "offset": 3, "length": 12, "url": url}]
+            else:
+                text, ents = slim_ubf(text, ents, link_only=True)
         prefix = (self.summary(results) + "\n━━━━━━━━━━\n") if results else ""
         body = prefix + (text or "")
         ents = shift_entities(ents, u16len(prefix))

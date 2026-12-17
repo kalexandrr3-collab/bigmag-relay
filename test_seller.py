@@ -197,4 +197,14 @@ check("slim: lines kept", st, "Apple iPhone 15 Pro Max 256GB Natural Unlocked (7
 check("slim: link entity still on 'View on eBay'",
       [(e["type"], st.encode("utf-16-le")[e["offset"] * 2:(e["offset"] + e["length"]) * 2].decode("utf-16-le")) for e in se],
       [("text_link", "View on eBay")])
+st, se = R.slim_ubf(ubf, ents, link_only=True)
+check("slim link_only", (st, [e["type"] for e in se]), ("🔗 View on eBay", ["text_link"]))
+fb = FakeBuild([[ok_ev]])
+out = fb.build({"message_id": 1, "chat": {"id": 1}, "text": ubf, "entities": ents})
+body = out[0][1]["text"]; le = [e for e in out[0][1].get("entities", []) if e["type"] == "text_link"]
+check("card: only the eBay link below the separator", body.split("━━━━━━━━━━\n")[1], "🔗 View on eBay")
+lk = le[0] if le else {}
+check("card: link entity points to eBay url and covers 'View on eBay'",
+      (lk.get("url"), body.encode("utf-16-le")[lk.get("offset", 0) * 2:(lk.get("offset", 0) + lk.get("length", 0)) * 2].decode("utf-16-le")),
+      ("u", "View on eBay"))
 print(f"FAILS {FAILS}")
