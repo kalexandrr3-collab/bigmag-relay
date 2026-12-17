@@ -1,14 +1,3 @@
-2026-12-15T00:50:11+00:00 localhost python3[581108]: 2026-12-15 00:50:11,641 INFO item 920256057846: no in 0.5s; reject=['маржа $34 < $100']; warn=[]
-2026-12-15T00:50:11+00:00 localhost python3[581108]: 2026-12-15 00:50:11,641 INFO message 1068: margin / for-parts reject(s) hidden
-2026-12-15T00:53:11+00:00 localhost python3[581108]: 2026-12-15 00:53:11,921 INFO item 128251572243: no in 0.4s; reject=['маржа $48 < $100']; warn=['є сліди використання (стан 4)', 'батарея не вказана']
-2026-12-15T00:53:11+00:00 localhost python3[581108]: 2026-12-15 00:53:11,921 INFO message 1069: margin / for-parts reject(s) hidden
-2026-12-15T00:53:13+00:00 localhost python3[581108]: 2026-12-15 00:53:13,457 INFO item 287798878292: no in 0.5s; reject=["вм'ятина / погнутий корпус: «e scuffs, scratches, wear and dings along the corner, see photos.»", 'маржа $100 < $110']; warn=['є сліди використання (стан 4)']
-2026-12-15T00:53:13+00:00 localhost python3[581108]: 2026-12-15 00:53:13,458 INFO message 1070: margin / for-parts reject(s) hidden
-2026-12-15T00:57:11+00:00 localhost python3[581108]: 2026-12-15 00:57:11,739 INFO item 801043510067: no in 0.5s; reject=['маржа $-16 < $70']; warn=['батарея не вказана', 'опис шаблонний — стан не описано', 'доставка по США не врахована']
-2026-12-15T00:57:11+00:00 localhost python3[581108]: 2026-12-15 00:57:11,739 INFO message 1071: margin / for-parts reject(s) hidden
-2026-12-15T00:58:17+00:00 localhost python3[581108]: 2026-12-15 00:58:17,165 INFO item 287798882849: AI ok in 5.3s (8 img): Модель збігається (13 Pro Max 256GB); на рамці знизу й зверху помітні потертості та подряпини, але б
-2026-12-15T00:58:17+00:00 localhost python3[581108]: 2026-12-15 00:58:17,166 INFO item 287798882849: no in 5.7s; reject=['маржа $81 < $100']; warn=['є сліди використання (стан 4)']
-2026-12-15T00:58:17+00:00 localhost python3[581108]: 2026-12-15 00:58:17,167 INFO message 1072: margin / for-parts reject(s) hidden
 2026-12-15T01:01:12+00:00 localhost python3[581108]: 2026-12-15 01:01:12,805 INFO USD rate 45.55 (minfin)
 2026-12-15T01:01:13+00:00 localhost python3[581108]: 2026-12-15 01:01:13,534 INFO item 940169883458: no in 0.7s; reject=['тріщина / розбито: «al SIM iOS Front/Rear Camera  Cracked back»', 'маржа $64 < $130 (із заміною батареї, бо батарея невідома; без заміни $132)']; warn=['опис шаблонний — стан не описано', 'батарея невідома — заміну враховано', 'доставка по США не врахована']
 2026-12-15T01:01:13+00:00 localhost python3[581108]: 2026-12-15 01:01:13,535 INFO message 1073: margin / for-parts reject(s) hidden
@@ -2933,3 +2922,8 @@
 2026-12-17T00:38:27+00:00 localhost python3[668270]: 2026-12-17 00:38:27,000 WARNING item 227665373031: AI failed: AI: HTTP 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.
 2026-12-17T00:38:27+00:00 localhost python3[668270]: 2026-12-17 00:38:27,001 INFO item 227665373031: no in 1.0s; reject=['батарея невідома, а заміна для цієї моделі не робиться']; warn=['AI недоступний — фото не перевірено']
 2026-12-17T00:38:27+00:00 localhost python3[668270]: 2026-12-17 00:38:27,287 INFO relayed message 1871 via sendMessage
+2026-12-17T00:52:26+00:00 localhost python3[668270]: 2026-12-17 00:52:26,600 INFO item 128255527218: no in 0.6s; reject=['маржа $46 < $110']; warn=['є сліди використання (стан 4)']
+2026-12-17T00:52:26+00:00 localhost python3[668270]: 2026-12-17 00:52:26,604 INFO message 1872: margin / for-parts reject(s) hidden
+2026-12-17T00:56:27+00:00 localhost python3[668270]: 2026-12-17 00:56:27,367 WARNING item 840227093977: AI failed: AI: HTTP 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.
+2026-12-17T00:56:27+00:00 localhost python3[668270]: 2026-12-17 00:56:27,367 INFO item 840227093977: no in 0.8s; reject=['маржа $30 < $110 (із заміною батареї, бо батарея невідома; без заміни $66)']; warn=['опис шаблонний — стан не описано', 'батарея невідома — заміну враховано', 'доставка по США не врахована', 'AI недоступний — фото не перевірено']
+2026-12-17T00:56:27+00:00 localhost python3[668270]: 2026-12-17 00:56:27,368 INFO message 1873: margin / for-parts reject(s) hidden
