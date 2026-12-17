@@ -1,7 +1,3 @@
-2026-12-15T04:08:15+00:00 localhost python3[606606]: 2026-12-15 04:08:15,022 INFO item 138009180834: no in 0.6s; reject=['маржа $23 < $70']; warn=['є сліди використання (стан 4)', 'доставка по США не врахована']
-2026-12-15T04:08:15+00:00 localhost python3[606606]: 2026-12-15 04:08:15,023 INFO message 1105: margin / for-parts reject(s) hidden
-2026-12-15T04:17:14+00:00 localhost python3[606606]: 2026-12-15 04:17:14,512 INFO item 257898845736: no in 0.4s; reject=['тріщина / розбито: «r glass on one rear camera is cracked, but the camera works great!»', 'маржа $95 < $100']; warn=['продається AS-IS', 'є сліди використання (стан 4)', 'доставка по США не врахована']
-2026-12-15T04:17:14+00:00 localhost python3[606606]: 2026-12-15 04:17:14,512 INFO message 1106: margin / for-parts reject(s) hidden
 2026-12-15T04:19:15+00:00 localhost python3[606606]: 2026-12-15 04:19:15,202 INFO item 327508838103: no in 0.4s; reject=['маржа $62 < $100']; warn=[]
 2026-12-15T04:19:15+00:00 localhost python3[606606]: 2026-12-15 04:19:15,203 INFO message 1107: margin / for-parts reject(s) hidden
 2026-12-15T04:23:15+00:00 localhost python3[606606]: 2026-12-15 04:23:15,040 INFO item 287799170389: no in 0.7s; reject=["вм'ятина / погнутий корпус: «00% Battery Health Very minor dent on top case near apple logo.»", 'маржа $46 < $70']; warn=[]
@@ -2957,3 +2953,8 @@
 2026-12-17T04:00:29+00:00 localhost python3[670467]: 2026-12-17 04:00:29,981 INFO message 1910: margin / for-parts reject(s) hidden
 2026-12-17T04:02:27+00:00 localhost python3[670467]: 2026-12-17 04:02:27,189 INFO item 128255729987: no in 0.4s; reject=['тріщина / розбито: «here is a very small hairline crack on the back screen which can»']; warn=['доставка по США не врахована']
 2026-12-17T04:02:27+00:00 localhost python3[670467]: 2026-12-17 04:02:27,480 INFO relayed message 1911 via sendMessage
+2026-12-17T04:14:27+00:00 localhost python3[670467]: 2026-12-17 04:14:27,386 INFO item 237253632820: no in 0.5s; reject=['тріщина / розбито: «unlocked iphone 14 plus with broken back glass and 3rd party repl»', 'дефект екрана: «unlocked iphone 14 plus with broken back glass and 3rd party replacement scr»', 'неоригінальна / замінена деталь: «sed unlocked iphone 14 plus with broken back glass and 3rd party replacement screen. Other»']; warn=['батарея невідома — заміну враховано', 'доставка по США не врахована']
+2026-12-17T04:14:27+00:00 localhost python3[670467]: 2026-12-17 04:14:27,780 INFO relayed message 1912 via sendMessage
+2026-12-17T04:17:27+00:00 localhost python3[670467]: 2026-12-17 04:17:27,991 WARNING seller selectphones: feedback check failed: eBay feedback page: not recognised
+2026-12-17T04:17:28+00:00 localhost python3[670467]: 2026-12-17 04:17:28,418 WARNING item 407438803567: AI failed: AI: HTTP 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.
+2026-12-17T04:17:28+00:00 localhost python3[670467]: 2026-12-17 04:17:28,418 INFO item 407438803567: check in 1.4s; reject=[]; warn=['AI недоступний — фото не перевірено']
