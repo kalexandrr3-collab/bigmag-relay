@@ -1347,3 +1347,11 @@
 {"ts": 1797471090.7176383, "id": "940174636088", "cat": "iphone", "v": "no", "price": 499.99, "ai": true, "margin": 68.52659142983043, "why": ["маржа"], "hidden": true, "sfb": null}
 {"ts": 1797471147.2055626, "id": "206774255268", "cat": "iphone", "v": "check", "price": 600.0, "ai": true, "margin": 133.7497246089447, "why": [], "hidden": false, "sfb": "err"}
 {"ts": 1797471566.6111956, "id": "880213154196", "cat": "iphone", "v": "no", "price": 410.0, "ai": false, "margin": 72.45241242564452, "why": ["маржа"], "hidden": true, "sfb": null}
+{"ts": 1797471987.6010666, "id": "860240147453", "cat": "iphone", "v": "check", "price": 315.0, "ai": true, "margin": 128.82732980832782, "why": [], "hidden": false, "sfb": "err"}
+{"ts": 1797472350.1863163, "id": "128255581923", "cat": "iphone", "v": "no", "price": 849.0, "ai": true, "margin": 69.91569729015214, "why": ["батарея", "маржа"], "hidden": true, "sfb": null}
+{"ts": 1797472351.2593036, "id": "840227189304", "cat": "iphone", "v": "no", "price": 885.0, "ai": true, "margin": 116.64083498567982, "why": ["батарея", "маржа"], "hidden": true, "sfb": null}
+{"ts": 1797472466.5926266, "id": "257901295867", "cat": "iphone", "v": "no", "price": 550.0, "ai": false, "margin": 26.015091429830363, "why": ["маржа"], "hidden": true, "sfb": null}
+{"ts": 1797472648.26644, "id": "801051533985", "cat": "iphone", "v": "no", "price": 228.0, "ai": true, "margin": 74.65833884115449, "why": ["маржа"], "hidden": true, "sfb": null}
+{"ts": 1797472706.6136897, "id": "900175933841", "cat": "iphone", "v": "no", "price": 535.0, "ai": false, "margin": 96.14017404714696, "why": ["маржа"], "hidden": true, "sfb": null}
+{"ts": 1797472767.8851824, "id": "820491062459", "cat": "macbook", "v": "check", "price": 599.99, "ai": true, "margin": 103.13773925974886, "why": [], "hidden": false, "sfb": "err"}
+{"ts": 1797472827.1952174, "id": "840226157859", "cat": "iphone", "v": "no", "price": 235.0, "ai": false, "margin": 55.59269662921349, "why": ["маржа"], "hidden": true, "sfb": null}
