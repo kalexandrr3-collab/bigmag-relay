@@ -1,16 +1,3 @@
-2026-12-15T14:38:29+00:00 localhost python3[615185]: 2026-12-15 14:38:29,221 INFO item 366883712122: no in 0.4s; reject=['не працює / на запчастини: «------------  Parts & Repair: non-working, buy only if you can fix it.»']; warn=['продається AS-IS', 'є сліди використання (стан 4)', 'без зарядки', 'батарея не вказана', 'доставка по США не врахована']
-2026-12-15T14:38:29+00:00 localhost python3[615185]: 2026-12-15 14:38:29,221 INFO message 1177: margin / for-parts reject(s) hidden
-2026-12-15T14:40:33+00:00 localhost python3[615185]: 2026-12-15 14:40:33,956 INFO item 138010027373: AI defect in 4.1s (16 img): На рамці біля кнопок явні сколи фарби з оголеним металом, потрібна заміна корпусу.
-2026-12-15T14:40:33+00:00 localhost python3[615185]: 2026-12-15 14:40:33,956 INFO item 138010027373: no in 4.6s; reject=['маржа $41 < $130 (із заміною батареї, бо батарея невідома; без заміни $124)']; warn=['батарея невідома — заміну враховано']
-2026-12-15T14:40:33+00:00 localhost python3[615185]: 2026-12-15 14:40:33,956 INFO message 1178: margin / for-parts reject(s) hidden
-2026-12-15T14:41:40+00:00 localhost python3[615185]: 2026-12-15 14:41:40,074 INFO item 327509678432: AI defect in 10.4s (9 img): Трекпад підлагує, на верхньому краї дисплея дрібні сколи, клавіші лисніють; батарея 86%, модель збіг
-2026-12-15T14:41:40+00:00 localhost python3[615185]: 2026-12-15 14:41:40,074 INFO item 327509678432: no in 10.7s; reject=['AI: Трекпад підлагує (за описом продавця); Нерівний край з дрібними сколами на верхній рамці дисплея']; warn=[]
-2026-12-15T14:41:40+00:00 localhost python3[615185]: 2026-12-15 14:41:40,463 INFO relayed message 1179 via sendMessage
-2026-12-15T14:41:41+00:00 localhost python3[615185]: 2026-12-15 14:41:41,210 INFO item 257899336563: no in 0.5s; reject=['неоригінальна / замінена деталь: «erything else in the listing is free!)\n After-market/generic box, USB cable - all that you»']; warn=['продавець просить читати опис', 'є сліди використання (стан 4)']
-2026-12-15T14:41:41+00:00 localhost python3[615185]: 2026-12-15 14:41:41,511 INFO relayed message 1180 via sendMessage
-2026-12-15T14:52:32+00:00 localhost python3[615185]: 2026-12-15 14:52:32,313 INFO item 407435376440: AI ok in 2.7s (5 img): Дефектів не видно: корпус і торці чисті, екран без тріщин, батарея 81%, модель збігається.
-2026-12-15T14:52:32+00:00 localhost python3[615185]: 2026-12-15 14:52:32,314 INFO item 407435376440: no in 3.4s; reject=['маржа $24 < $110 (із заміною батареї, бо батарея невідома; без заміни $59)']; warn=['батарея невідома — заміну враховано', 'доставка по США не врахована']
-2026-12-15T14:52:32+00:00 localhost python3[615185]: 2026-12-15 14:52:32,314 INFO message 1181: margin / for-parts reject(s) hidden
 2026-12-15T14:57:40+00:00 localhost python3[615185]: 2026-12-15 14:57:40,360 INFO item 237250213906: AI defect in 11.5s (2 img): Оголошення виглядає як шахрайське: оплата поза eBay зі знижкою 15%; на фото лише задня панель без ви
 2026-12-15T14:57:40+00:00 localhost python3[615185]: 2026-12-15 14:57:40,360 INFO item 237250213906: no in 11.9s; reject=['батарея невідома, а заміна для цієї моделі не робиться']; warn=['продавець просить читати опис', 'опис шаблонний — стан не описано']
 2026-12-15T14:57:40+00:00 localhost python3[615185]: 2026-12-15 14:57:40,687 INFO relayed message 1182 via sendMessage
@@ -3028,3 +3015,8 @@
 2026-12-17T14:37:17+00:00 localhost systemd[1]: Started ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot).
 2026-12-17T14:37:17+00:00 localhost python3[682248]: 2026-12-17 14:37:17,361 INFO seller feedback check: mode=shadow, source=Trading API
 2026-12-17T14:37:17+00:00 localhost python3[682248]: 2026-12-17 14:37:17,620 INFO started v2 as @EbayCleanRelayBot; source=-1005637041920 target=-1005618256584; ebay api=on; ai=on; prices=297; reject_mode=short
+2026-12-17T14:48:51+00:00 localhost python3[682248]: 2026-12-17 14:48:51,479 INFO USD rate 45.35 (minfin)
+2026-12-17T14:48:52+00:00 localhost python3[682248]: 2026-12-17 14:48:52,239 INFO item 900177355292: no in 0.8s; reject=['маржа $88 < $100']; warn=['доставка по США не врахована']
+2026-12-17T14:48:52+00:00 localhost python3[682248]: 2026-12-17 14:48:52,239 INFO message 1994: margin / for-parts reject(s) hidden
+2026-12-17T14:50:50+00:00 localhost python3[682248]: 2026-12-17 14:50:50,257 INFO item 168933469171: no in 0.5s; reject=['неоригінальна / замінена деталь: «14 Pro Max 128GB Unlocked Space Black - Battery Replaced, 100%\nIPhone 14 Pro Max, 128GB, f»']; warn=['є сліди використання (стан 4)', 'доставка по США не врахована']
+2026-12-17T14:50:50+00:00 localhost python3[682248]: 2026-12-17 14:50:50,556 INFO relayed message 1995 via sendMessage
