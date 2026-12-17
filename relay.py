@@ -875,6 +875,36 @@ def money(v):
     return "?" if v is None else (f"${v:,.0f}" if v == int(v) else f"${v:,.2f}")
 
 
+def _pct(p):
+    return "" if p is None else (f" ({p:.0f}%)" if round(p, 1) == int(p) else f" ({p:.1f}%)")
+
+
+def seller_line(f):
+    """Owner, 17.12: one line — feedback as seller and as buyer, each with its %; no separate total."""
+    sfb, c = f.get("seller_fb"), f.get("seller_counts")
+    score, total_pct = f.get("seller_score"), f.get("seller_pct")
+    parts = [f"Продавець: {f['seller_name']}"]
+    if c and (c["exact"] or c["sn"] < 25):
+        parts.append(f"як продавець {c['sn']}{_pct(c['spct'])}")
+        if c.get("bn") is not None:
+            parts.append(f"як покупець {c['bn']}{_pct(c['bpct'])}")
+        elif score is not None:
+            parts.append(f"як покупець ~{max(score - c['sn'], 0)}")
+    elif c:
+        parts.append(f"як продавець 25+{_pct(c['spct'])}")
+        parts.append(f"всього {score if score is not None else '?'}{_pct(total_pct)}")
+    else:
+        parts.append(f"всього {score if score is not None else '?'}{_pct(total_pct)}")
+        if sfb:
+            parts.append("відгуки як продавця не перевірено")
+    line = " · ".join(parts)
+    if sfb and sfb[0] != "err" and not SELLER_MODE_ON[0]:
+        would = {"ok": "✅", "warn": "було б ⚠️", "hide": "було б приховано"}[sfb[0]]
+        reason = sfb[3] if len(sfb) > 3 else ""
+        line += f" (тест: {would}{' — ' + reason if reason and sfb[0] != 'ok' else ''})"
+    return line
+
+
 def render(ev):
     f = ev["facts"]
     label = VERDICT_LABEL[ev["verdict"]]
@@ -898,7 +928,7 @@ def render(ev):
     # owner, 17.12: the AI comment is not shown in the card (its findings still drive the verdict / notes)
     if f.get("price_note"):
         lines.append(f["price_note"])
-    if f.get("battery_note"):
+    if f.get("battery_note") and ev["verdict"] == "no":  # otherwise it goes into the «Стан» line (owner, 17.12)
         lines.append(f["battery_note"])
     if f.get("glass_note"):
         lines.append(f["glass_note"])
@@ -907,36 +937,17 @@ def render(ev):
     if ev["reject"]:
         lines.append("Причина: " + "; ".join(ev["reject"]))
     batt = []
-    if f.get("battery") is not None:
+    if f.get("battery_note"):
+        batt.append(f["battery_note"])
+    elif f.get("battery") is not None:
         batt.append(f"батарея {f['battery']}%")
     if f.get("cycles") is not None:
         batt.append(f"{f['cycles']} цикл.")
     if ev["verdict"] != "no":
         lines.append(f"Стан: {f.get('condition')}, оцінка {f.get('grade')}/5" + (" (за фото, AI)" if f.get("grade_ai") else "")
                      + (", " + ", ".join(batt) if batt else ""))
-        sfb = f.get("seller_fb")
-        if "seller_name" in f:  # owner, 16.12: rating % + feedback as buyer / as seller
-            pct = f.get("seller_pct")
-            pct_s = "?" if pct is None else (f"{pct:.0f}%" if pct == int(pct) else f"{pct:.1f}%")
-            lines.append(f"Продавець: {f['seller_name']} · {pct_s}")  # owner, 17.12: no returns / shipping here
-            score = f.get("seller_score")
-            if sfb and len(sfb) > 2:
-                n = sfb[2]
-                exact = len(sfb) > 4 and sfb[4]  # Trading API gives the exact total
-                if n >= 25 and not exact:  # public page: one page of 25, exact split unknown
-                    fb = f"всього {score if score is not None else '?'} · як продавець 25+"
-                else:
-                    buyer = max((score or 0) - n, 0) if score is not None else "?"
-                    fb = f"як покупець {buyer} · як продавець {n}"
-            elif sfb:
-                fb = f"всього {score if score is not None else '?'} · як продавець не перевірено"
-            else:
-                fb = f"всього {score if score is not None else '?'}"
-            if sfb and sfb[0] != "err" and not SELLER_MODE_ON[0]:
-                would = {"ok": "✅", "warn": "було б ⚠️", "hide": "було б приховано"}[sfb[0]]
-                reason = sfb[3] if len(sfb) > 3 else ""
-                fb += f" (тест: {would}{' — ' + reason if reason and sfb[0] != 'ok' else ''})"
-            lines.append("Відгуки: " + fb)
+        if "seller_name" in f:
+            lines.append(seller_line(f))
         else:
             lines.append(f"Продавець: {f.get('seller')}")
         if ev["warn"]:
@@ -1259,6 +1270,15 @@ class SellerCheck:
             fb["reg"] = parse_user_xml(self._call("GetUser", f"<UserID>{u}</UserID>"))
         except Exception:  # noqa: BLE001 - age is optional
             fb["reg"] = None
+        try:  # owner, 17.12: buyer-side count and % for the card
+            fbb = parse_feedback_xml(self._call(
+                "GetFeedback", f"<UserID>{u}</UserID><FeedbackType>FeedbackReceivedAsBuyer</FeedbackType>"
+                               "<DetailLevel>ReturnAll</DetailLevel>"
+                               "<Pagination><EntriesPerPage>200</EntriesPerPage><PageNumber>1</PageNumber></Pagination>"))
+            if fbb:
+                fb["bn"], fb["bpct"] = fbb["n"], fbb["pct"]
+        except Exception:  # noqa: BLE001 - buyer side is optional (card falls back to total − seller)
+            pass
         return self._store(key, fb)
 
     def _store(self, key, fb):
@@ -1303,6 +1323,8 @@ class SellerCheck:
         ref = (mg[0] + b * 1.15) if (mg and b) else None
         action, note = seller_tier(info, b, sel.get("feedbackScore"), sale=ref)
         f["seller_fb"] = (action, note, info["n"], note.split("; ", 1)[1] if "; " in note else "", bool(self.token))
+        f["seller_counts"] = {"sn": info["n"], "spct": info.get("pct"), "bn": info.get("bn"), "bpct": info.get("bpct"),
+                              "exact": bool(self.token)}
         if self.mode == "on":
             if action == "hide":
                 ev["reject"] = ev["reject"] + [f"{SELLER_CHECK_PREFIX}: {note}"]

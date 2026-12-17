@@ -88,13 +88,14 @@ sc = Fake("shadow", fb_xml([]), 23)
 e = sc.apply(ev(), item)
 check("shadow keeps verdict", (e["verdict"], e["facts"]["seller_fb"][0]), ("buy", "hide"))
 sc.apply(ev(), item)
-check("cache: 2 calls for 2 lots", sc.calls, 2)
+check("cache: 3 calls (seller fb, user, buyer fb) for 2 lots of one seller", sc.calls, 3)
 R.SELLER_MODE_ON[0] = False
 txt = R.render(dict(e, facts=dict(e["facts"], condition="Used", grade=4, seller="kaynetty 199 / 100%", returns="так")))
 txt = R.render(dict(e, facts=dict(e["facts"], condition="Used", grade=4, returns="так", seller_name="kaynetty",
                                   seller_score=199, seller_pct=100.0)))
-check("card: rating line", "Продавець: kaynetty · 100%\n" in txt and "Повернення" not in txt, True)
-check("card: buyer/seller line", "Відгуки: як покупець 199 · як продавець 0 (тест: було б приховано — немає відгуків як продавець)" in txt, True)
+check("card: one seller line with both roles",
+      "Продавець: kaynetty · як продавець 0 · як покупець 0 (тест: було б приховано — немає відгуків як продавець)" in txt
+      and "Відгуки:" not in txt and "Повернення" not in txt, True)
 sc = Fake("on", fb_xml([]), 23)
 e = sc.apply(ev(), item)
 check("on: hidden reject", (e["verdict"], any(r.startswith(R.HIDDEN_REJECTS) for r in e["reject"])), ("no", True))
@@ -207,4 +208,10 @@ lk = le[0] if le else {}
 check("card: link entity points to eBay url and covers 'View on eBay'",
       (lk.get("url"), body.encode("utf-16-le")[lk.get("offset", 0) * 2:(lk.get("offset", 0) + lk.get("length", 0)) * 2].decode("utf-16-le")),
       ("u", "View on eBay"))
+fx = dict(f0, seller_name="w", seller_score=7323, seller_pct=99.9,
+          seller_fb=("ok", "", 6890, "", True), seller_counts={"sn": 6890, "spct": 99.9, "bn": 433, "bpct": 100.0, "exact": True},
+          battery=78, battery_note="батарея 78% < 87% → заміна 1600 грн (~$35) врахована")
+txt = R.render({"verdict": "buy", "reject": [], "warn": [], "facts": fx})
+check("card: seller line exact", "Продавець: w · як продавець 6890 (99.9%) · як покупець 433 (100%) (тест: ✅)" in txt, True)
+check("card: battery once", (txt.count("78%"), "Стан: Used, оцінка 4/5, батарея 78% < 87% → заміна" in txt), (1, True))
 print(f"FAILS {FAILS}")

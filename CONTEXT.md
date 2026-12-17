@@ -93,7 +93,9 @@ functional faults (keyboard, trackpad, ports…).
 - 3+ as seller, no negative in 12 months → ok (neutral ignored). Old negative ok only with 20+ and 98%+.
 - 1–2 as seller → ⚠️ only if price ≤ $500, account ≥ 2 years, total rating ≥ 20; else hide.
 - 0 as seller → ⚠️ only if price ≤ $400, account ≥ 5 years, total rating ≥ 50; else hide.
-- Card (17.12): price = one number with US shipping included; no returns, no AI comment line.
+- Card (17.12): price = one number with US shipping included; no returns, no AI comment line; battery only in the
+  «Стан» line (with the replacement note); one seller line «Продавець: X · як продавець N (P%) · як покупець M (Q%)»
+  (buyer side via GetFeedback FeedbackReceivedAsBuyer).
 - MDM text rule also catches Apple Business Account/Manager, ABM, DEP enrolled, corporate/managed/supervised device (17.12).
 - Always hide: account < 6 months. Price < 50% of the price the margin is based on (MacBook buyback, iPhone retail)
   → ⚠️ «перевірити», never hidden (owner 17.12: may be a great deal).
@@ -101,7 +103,7 @@ functional faults (keyboard, trackpad, ports…).
   captcha (307 → /splashui/captcha); the page check then pauses 6 h. Reliable source = Trading API with EBAY_USER_TOKEN.
 - Below the separator only «🔗 View on eBay» (direct eBay link) is kept (17.12).
 - uBuyFirst may send the photo as a separate message without a link: relayed only right after a shown lot (17.12).
-- `SELLER_MODE=shadow` (default, first week): nothing hidden, card line «Відгуки: як покупець N · як продавець N (тест: ✅ / було б ⚠️ / було б приховано)»,
+- `SELLER_MODE=shadow` (default, first week): nothing hidden, seller line ends with «(тест: ✅ / було б ⚠️ / було б приховано)»,
   daily stats count what would be hidden. `SELLER_MODE=on` to enforce, `off` to disable.
 
 ## Safety rules
