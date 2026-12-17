@@ -1,11 +1,3 @@
-2026-12-15T23:03:39+00:00 localhost python3[624792]: 2026-12-15 23:03:39,907 INFO item 960316902128: AI ok in 3.2s (3 img): Видимих сколів чи вм'ятин немає; на екрані дрібні подряпини, стоїть захисне скло, батарея 89%, прист
-2026-12-15T23:03:39+00:00 localhost python3[624792]: 2026-12-15 23:03:39,908 INFO item 960316902128: no in 3.7s; reject=['маржа $81 < $110 (з заміною скла екрана)']; warn=['є сліди використання (стан 4)', 'доставка по США не врахована']
-2026-12-15T23:03:39+00:00 localhost python3[624792]: 2026-12-15 23:03:39,908 INFO message 1438: margin / for-parts reject(s) hidden
-2026-12-15T23:08:39+00:00 localhost python3[624792]: 2026-12-15 23:08:39,601 INFO item 138010751171: AI ok in 2.7s (4 img): Корпус Blue Titanium виглядає як новий, сколів і вм'ятин не видно; на камерах і екрані є захисне скл
-2026-12-15T23:08:39+00:00 localhost python3[624792]: 2026-12-15 23:08:39,601 INFO item 138010751171: buy in 3.4s; reject=[]; warn=['батарея невідома — заміну враховано', 'доставка по США не врахована']
-2026-12-15T23:08:39+00:00 localhost python3[624792]: 2026-12-15 23:08:39,890 INFO relayed message 1439 via sendPhoto
-2026-12-15T23:10:36+00:00 localhost python3[624792]: 2026-12-15 23:10:36,053 INFO item 860237087531: no in 0.5s; reject=['вода / рідина: «idental or physical damage  • Liquid damage    • Unauthorized repairs or»', 'маржа $71 < $110']; warn=['є сліди використання (стан 4)']
-2026-12-15T23:10:36+00:00 localhost python3[624792]: 2026-12-15 23:10:36,055 INFO message 1440: margin / for-parts reject(s) hidden
 2026-12-15T23:16:36+00:00 localhost python3[624792]: 2026-12-15 23:16:36,135 INFO item 860237096131: no in 0.4s; reject=['вода / рідина: «idental or physical damage  • Liquid damage    • Unauthorized repairs or»', 'маржа $105 < $130']; warn=[]
 2026-12-15T23:16:36+00:00 localhost python3[624792]: 2026-12-15 23:16:36,135 INFO message 1441: margin / for-parts reject(s) hidden
 2026-12-15T23:22:47+00:00 localhost python3[624792]: 2026-12-15 23:22:47,803 INFO item 407436098576: AI defect in 9.9s (13 img): На рамці видно сколи фарби з оголеним металом біля камери, потрібна заміна корпусу; батарея 70–80%,
@@ -3163,3 +3155,7 @@
 2026-12-17T22:54:07+00:00 localhost python3[685818]: 2026-12-17 22:54:07,215 INFO item 206776066258: AI ok in 5.5s (7 img): Корпус і екран без видимих дефектів, лише слабкий слід від наклейки на кришці; батарея 85%, 197 цикл
 2026-12-17T22:54:07+00:00 localhost python3[685818]: 2026-12-17 22:54:07,217 INFO item 206776066258: buy in 13.8s; reject=[]; warn=['доставка по США не врахована']
 2026-12-17T22:54:07+00:00 localhost python3[685818]: 2026-12-17 22:54:07,512 INFO relayed message 2244 via sendPhoto
+2026-12-17T22:57:59+00:00 localhost python3[685818]: 2026-12-17 22:57:59,614 INFO item 307340778583: no in 0.4s; reject=['маржа 10% < 20% ($47)']; warn=[]
+2026-12-17T22:57:59+00:00 localhost python3[685818]: 2026-12-17 22:57:59,614 INFO message 2245: margin / for-parts reject(s) hidden
+2026-12-17T22:58:53+00:00 localhost python3[685818]: 2026-12-17 22:58:53,610 INFO item 128257155735: no in 0.4s; reject=['тріщина / розбито: «5 Pro Max 256GB Silver iOS - (Cracked Back, Scratches, Few Dead Pix»']; warn=['є сліди використання (стан 4)', 'доставка по США не врахована']
+2026-12-17T22:58:53+00:00 localhost python3[685818]: 2026-12-17 22:58:53,610 INFO message 2246: margin / for-parts reject(s) hidden
