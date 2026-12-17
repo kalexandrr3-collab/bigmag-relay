@@ -1,6 +1,3 @@
-2026-12-15T03:31:15+00:00 localhost python3[606606]: 2026-12-15 03:31:15,353 INFO USD rate 45.55 (minfin)
-2026-12-15T03:31:16+00:00 localhost python3[606606]: 2026-12-15 03:31:16,118 INFO item 117569548452: no in 0.8s; reject=["вм'ятина / погнутий корпус: «e of the trackpad and a small ding on the edge of the display li»", 'сколи / відсутня фарба на корпусі — потрібна заміна корпусу: «metic imperfections include a small chip along the right edge of the trackpad and a small »', 'маржа $42 < $100']; warn=['є сліди використання (стан 4)', 'без зарядки', 'доставка по США не врахована']
-2026-12-15T03:31:16+00:00 localhost python3[606606]: 2026-12-15 03:31:16,118 INFO message 1100: margin / for-parts reject(s) hidden
 2026-12-15T03:39:14+00:00 localhost python3[606606]: 2026-12-15 03:39:14,380 INFO item 206770310458: no in 0.4s; reject=['маржа $29 < $100']; warn=[]
 2026-12-15T03:39:14+00:00 localhost python3[606606]: 2026-12-15 03:39:14,380 INFO message 1101: margin / for-parts reject(s) hidden
 2026-12-15T03:41:14+00:00 localhost python3[606606]: 2026-12-15 03:41:14,107 INFO item 801043954050: no in 0.4s; reject=["проблема батареї: «y Health is 72%, so there's a service battery message. The cycle count is 7»", 'маржа $105 < $110']; warn=[]
@@ -2939,3 +2936,13 @@
 2026-12-17T03:08:27+00:00 localhost python3[670467]: 2026-12-17 03:08:27,208 INFO message 1900: margin / for-parts reject(s) hidden
 2026-12-17T03:13:26+00:00 localhost python3[670467]: 2026-12-17 03:13:26,653 INFO item 147732915694: no in 0.5s; reject=['проблема батареї: «GB Space Black Unlocked - 76% Battery Needs Service - Box Apple iPhone 14»', 'неоригінальна / замінена деталь: «ice: 76% maximum capacity. iOS shows an Important Battery Message that the battery health »', 'маржа $40 < $100']; warn=['продавець просить читати опис', 'є сліди використання (стан 4)']
 2026-12-17T03:13:26+00:00 localhost python3[670467]: 2026-12-17 03:13:26,654 INFO message 1901: margin / for-parts reject(s) hidden
+2026-12-17T03:21:27+00:00 localhost python3[670467]: 2026-12-17 03:21:27,149 WARNING item 267874732372: AI failed: AI: HTTP 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.
+2026-12-17T03:21:27+00:00 localhost python3[670467]: 2026-12-17 03:21:27,151 INFO item 267874732372: no in 0.8s; reject=['маржа $69 < $130 (із заміною батареї, бо батарея невідома; без заміни $138)']; warn=['батарея невідома — заміну враховано', 'доставка по США не врахована', 'AI недоступний — фото не перевірено']
+2026-12-17T03:21:27+00:00 localhost python3[670467]: 2026-12-17 03:21:27,151 INFO message 1902: margin / for-parts reject(s) hidden
+2026-12-17T03:22:27+00:00 localhost python3[670467]: 2026-12-17 03:22:27,298 WARNING seller shift_into: feedback check failed: eBay feedback page: not recognised
+2026-12-17T03:22:27+00:00 localhost python3[670467]: 2026-12-17 03:22:27,727 WARNING item 880213331271: AI failed: AI: HTTP 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.
+2026-12-17T03:22:27+00:00 localhost python3[670467]: 2026-12-17 03:22:27,736 INFO item 880213331271: check in 1.1s; reject=[]; warn=['доставка по США не врахована', 'AI недоступний — фото не перевірено']
+2026-12-17T03:22:28+00:00 localhost python3[670467]: 2026-12-17 03:22:28,042 INFO relayed message 1903 via sendPhoto
+2026-12-17T03:31:27+00:00 localhost python3[670467]: 2026-12-17 03:31:27,906 WARNING item 920263872677: AI failed: AI: HTTP 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.
+2026-12-17T03:31:27+00:00 localhost python3[670467]: 2026-12-17 03:31:27,907 INFO item 920263872677: no in 1.1s; reject=['маржа $30 < $110 (із заміною батареї, бо батарея невідома; без заміни $66)']; warn=['батарея невідома — заміну враховано', 'доставка по США не врахована', 'AI недоступний — фото не перевірено']
+2026-12-17T03:31:27+00:00 localhost python3[670467]: 2026-12-17 03:31:27,907 INFO message 1904: margin / for-parts reject(s) hidden
