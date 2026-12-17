@@ -214,6 +214,4 @@ fx = dict(f0, seller_name="w", seller_score=7323, seller_pct=99.9,
 txt = R.render({"verdict": "buy", "reject": [], "warn": [], "facts": fx})
 check("card: seller line exact", "Продавець: w · як продавець 6890 (99.9%) · як покупець 433 (100%) (тест: ✅)" in txt, True)
 check("card: battery once", (txt.count("78%"), "Стан: Used, оцінка 4/5, батарея 78% < 87% → заміна" in txt), (1, True))
-txt = R.render({"verdict": "buy", "reject": [], "warn": [], "facts": dict(fx, attention="подряпина на рамці біля кнопки — глянути фото 5")})
-check("card: attention line", "❗ подряпина на рамці біля кнопки — глянути фото 5" in txt, True)
 print(f"FAILS {FAILS}")

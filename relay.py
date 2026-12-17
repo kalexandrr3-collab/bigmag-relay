@@ -950,8 +950,6 @@ def render(ev):
             lines.append(seller_line(f))
         else:
             lines.append(f"Продавець: {f.get('seller')}")
-        if f.get("attention"):
-            lines.append(f"❗ {f['attention']}")
         if ev["warn"]:
             lines.append(("Примітки: " if ev["verdict"] == "buy" else "Ризики: ") + "; ".join(ev["warn"]))
     return "\n".join(lines)
@@ -1381,7 +1379,7 @@ AI_SYSTEM = """Ти перевіряєш оголошення eBay з вжива
 {"verdict":"ok|defect|unclear","defects":["лише знайдені дефекти, до 3 пунктів, кожен до 12 слів"],"battery_pct":число або null,
 "unknown_part":true/false,"locked":true/false,"grade":4 або 5 або null,
 "screen_scratches":"none|light|heavy" — подряпини на склі ЕКРАНА: heavy = багато подряпин або хоча б одна глибока, помітна на фото; light = поодинокі дрібні; none = не видно (для Mint — null),
-"screen_protector":true якщо на екрані наклеєне захисне скло / плівка (видно край, бульбашки, відклеєний кут, виріз), false якщо ні, null якщо не видно; подряпини на захисному склі теж записуй у screen_scratches,"note":"1 речення українською, до 20 слів","attention":"ОДНА коротка фраза українською до 10 слів — найважливіше, на що покупцю звернути увагу саме в цьому лоті (напр. «подряпина на рамці біля кнопки — оцінити на фото 5», «батарея з описом не збігається», «нема скриншота батареї»); null якщо нічого важливого",
+"screen_protector":true якщо на екрані наклеєне захисне скло / плівка (видно край, бульбашки, відклеєний кут, виріз), false якщо ні, null якщо не видно; подряпини на захисному склі теж записуй у screen_scratches,"note":"1 речення українською, до 20 слів",
 "unlocked":true якщо з назви/опису/скріншота (напр. «Carrier Lock: No SIM restrictions») видно, що iPhone без прив'язки до оператора, false якщо видно прив'язку, null якщо не видно (для MacBook null),
 "photo_model":"яку модель видно на ФОТО (напр. «iPhone 15» / «iPhone 15 Pro» / «MacBook Air M2»), за зовнішніми ознаками: кількість камер, форма блоку камер, Dynamic Island / виріз, кнопки, кольори, корпус; або зі скріншота About; null якщо не видно",
 "model_match":false ЛИШЕ якщо на фото явно ІНША модель, ніж в очікуваній специфікації (напр. очікується 15 Pro з 3 камерами, а на фото 2 камери = iPhone 15); true якщо збігається; null якщо не можна визначити,
@@ -1508,9 +1506,6 @@ def apply_ai(ev, res, item, alias, prices, rate):
                 ev = ev2
         except (TypeError, ValueError):
             pass
-    att = (res.get("attention") or "").strip().rstrip(".")
-    if att and att.lower() not in ("null", "немає", "нічого"):
-        ev["facts"]["attention"] = " ".join(att.split()[:14])  # owner, 17.12: one short phrase
     defects = [d for d in (res.get("defects") or []) if d]
     if res.get("unknown_part"):
         defects.append("неоригінальна деталь / Unknown Part на фото")
