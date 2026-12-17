@@ -1,13 +1,11 @@
-updated: 2026-12-17T16:39:13Z
+updated: 2026-12-17T16:54:13Z
 ebay-relay: active
 moneymaking: inactive / static
-relay.py sha256: 59c0b3ceb807139d
+relay.py sha256: ff5aebebff02dd2a
 prices.json sha256: ca2bcbf685ec723b
-deployed commit: c35b461d02b1f9ccd5db976ed6c1a4ac51f55f64
+deployed commit: caf70e5dd266f07f59a0d766791b629ab99c2cdf
 
 deploy log (last 20):
-2026-12-17T13:44:47Z new commit eebb1e65b08c63a9dd30de93d9546e15756f9238
-2026-12-17T13:44:58Z OK deployed eebb1e65b08c63a9dd30de93d9546e15756f9238 (db74ccc7735de631)
 2026-12-17T13:49:08Z new commit 99f3242db068ccd7d2aa8cecf4cd40c5e0ee4d74
 2026-12-17T13:49:19Z OK deployed 99f3242db068ccd7d2aa8cecf4cd40c5e0ee4d74 (cdcf4f18bb6178e1)
 2026-12-17T13:51:06Z new commit 5d531c07549ea9616e6418df262a0477f3b6ae4f
@@ -26,3 +24,5 @@ deploy log (last 20):
 2026-12-17T16:12:25Z OK deployed 8c6b7460d2bf4eb48a145d5f09846f7db30cc59a (a3b2ab9b6112e90e)
 2026-12-17T16:14:36Z new commit c35b461d02b1f9ccd5db976ed6c1a4ac51f55f64
 2026-12-17T16:14:46Z OK deployed c35b461d02b1f9ccd5db976ed6c1a4ac51f55f64 (59c0b3ceb807139d)
+2026-12-17T16:51:28Z new commit caf70e5dd266f07f59a0d766791b629ab99c2cdf
+2026-12-17T16:51:39Z OK deployed caf70e5dd266f07f59a0d766791b629ab99c2cdf (ff5aebebff02dd2a)
