@@ -1,9 +1,3 @@
-2026-12-15T13:23:37+00:00 localhost python3[615185]: 2026-12-15 13:23:37,883 INFO item 366883569451: AI ok in 8.2s (5 img): Це iPhone 15 Pro Blue Titanium: на екрані дрібні подряпини та сліди, чітких сколів чи тріщин не видн
-2026-12-15T13:23:37+00:00 localhost python3[615185]: 2026-12-15 13:23:37,886 INFO item 366883569451: no in 8.7s; reject=['маржа $87 < $110 (із заміною батареї, бо батарея невідома; без заміни $122)']; warn=['батарея невідома — заміну враховано', 'доставка по США не врахована']
-2026-12-15T13:23:37+00:00 localhost python3[615185]: 2026-12-15 13:23:37,887 INFO message 1164: margin / for-parts reject(s) hidden
-2026-12-15T13:23:40+00:00 localhost python3[615185]: 2026-12-15 13:23:40,885 INFO item 168928967162: AI ok in 2.4s (6 img): iPhone 16 Pro 128GB збігається зі специфікацією; видно лише дрібні подряпини на екрані, сколів і трі
-2026-12-15T13:23:40+00:00 localhost python3[615185]: 2026-12-15 13:23:40,885 INFO item 168928967162: no in 2.8s; reject=['маржа $110 < $130']; warn=['є сліди використання (стан 4)', 'доставка по США не врахована']
-2026-12-15T13:23:40+00:00 localhost python3[615185]: 2026-12-15 13:23:40,885 INFO message 1165: margin / for-parts reject(s) hidden
 2026-12-15T13:44:42+00:00 localhost python3[615185]: 2026-12-15 13:44:42,794 INFO item 237250112710: AI unclear in 13.8s (2 img): Оголошення схоже на шахрайство (оплата поза eBay); є лише одне фото задньої панелі, екран не видно.
 2026-12-15T13:44:42+00:00 localhost python3[615185]: 2026-12-15 13:44:42,795 INFO item 237250112710: no in 14.3s; reject=['маржа $-26 < $130 (із заміною батареї, бо батарея невідома; без заміни $56)']; warn=['продавець просить читати опис', 'опис шаблонний — стан не описано', 'батарея невідома — заміну враховано']
 2026-12-15T13:44:42+00:00 localhost python3[615185]: 2026-12-15 13:44:42,795 INFO message 1166: margin / for-parts reject(s) hidden
@@ -2981,3 +2975,5 @@
 2026-12-17T13:19:47+00:00 localhost python3[670467]: 2026-12-17 13:19:47,944 INFO USD rate 45.38 (minfin)
 2026-12-17T13:19:48+00:00 localhost python3[670467]: 2026-12-17 13:19:48,381 INFO item 257901920763: no in 0.4s; reject=['неоригінальна / замінена деталь: «erything else in the listing is free!)\n After-market/generic box, USB cable - all that you»', 'маржа $110 < $130']; warn=['продавець просить читати опис']
 2026-12-17T13:19:48+00:00 localhost python3[670467]: 2026-12-17 13:19:48,381 INFO message 1978: margin / for-parts reject(s) hidden
+2026-12-17T13:34:50+00:00 localhost python3[670467]: 2026-12-17 13:34:50,950 INFO item 960322909065: no in 0.6s; reject=['не працює / на запчастини: «ght side, and the charge port does not work perfectly well, you need to w»', 'тріщина / розбито: «ttery health: 85%. There is a crack on the screen on the right si»', 'функціональна несправність: «he right side, and the charge port does not work perfectly well, you need to w»']; warn=['продається AS-IS', 'доставка по США не врахована']
+2026-12-17T13:34:50+00:00 localhost python3[670467]: 2026-12-17 13:34:50,951 INFO message 1979: margin / for-parts reject(s) hidden
