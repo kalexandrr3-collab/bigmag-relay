@@ -88,7 +88,7 @@ functional faults (keyboard, trackpad, ports…).
   FeedbackReceivedAsSeller; account age from GetUser) when `EBAY_USER_TOKEN` is set; otherwise (default) the
   public feedback page ebay.com/fdbk/feedback_profile/<user>?filter=feedback_page:RECEIVED_AS_SELLER
   (first page = 25 rows is enough (owner 17.12), neutral ignored like eBay %, + «Member since»). Cached 7 days per seller.
-- 3+ as seller, no negative/neutral in 12 months → ok. Old negative ok only with 20+ and 98%+.
+- 3+ as seller, no negative in 12 months → ok (neutral ignored). Old negative ok only with 20+ and 98%+.
 - 1–2 as seller → ⚠️ only if price ≤ $500, account ≥ 2 years, total rating ≥ 20; else hide.
 - 0 as seller → ⚠️ only if price ≤ $400, account ≥ 5 years, total rating ≥ 50; else hide.
 - Card (17.12): price = one number with US shipping included; no returns, no AI comment line.
@@ -96,7 +96,7 @@ functional faults (keyboard, trackpad, ports…).
 - Always hide: account < 6 months. Price < 50% of the price the margin is based on (MacBook buyback, iPhone retail)
   → ⚠️ «перевірити», never hidden (owner 17.12: may be a great deal).
 - API error → ⚠️ «відгуки продавця не перевірено», never a reject.
-- `SELLER_MODE=shadow` (default, first week): nothing hidden, card shows «Відгуки як продавець (тест) … → було б …»,
+- `SELLER_MODE=shadow` (default, first week): nothing hidden, card line «Відгуки: як покупець N · як продавець N (тест: ✅ / було б ⚠️ / було б приховано)»,
   daily stats count what would be hidden. `SELLER_MODE=on` to enforce, `off` to disable.
 
 ## Safety rules
@@ -107,7 +107,7 @@ functional faults (keyboard, trackpad, ports…).
 
 ## Files
 - `relay.py` — the service. `prices.json` — buyback (MacBook) / retail (iPhone) prices.
-- `test_relay.py`, `test_iphone.py` — must print `FAILS 0`. `test_intel.py` prints sample Intel cards
+- `test_relay.py`, `test_iphone.py`, `test_seller.py` — must print `FAILS 0`. `test_intel.py` prints sample Intel cards
   (no FAILS line): compare its output before / after a change.
 - `maxprice.py` — computes uBuyFirst priceMax per search from `prices.json`.
 - `deploy/` — deploy / status scripts and systemd units for the server.
