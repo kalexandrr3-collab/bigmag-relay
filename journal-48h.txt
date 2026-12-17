@@ -1,125 +1,3 @@
-2026-12-15T01:01:12+00:00 localhost python3[581108]: 2026-12-15 01:01:12,805 INFO USD rate 45.55 (minfin)
-2026-12-15T01:01:13+00:00 localhost python3[581108]: 2026-12-15 01:01:13,534 INFO item 940169883458: no in 0.7s; reject=['тріщина / розбито: «al SIM iOS Front/Rear Camera  Cracked back»', 'маржа $64 < $130 (із заміною батареї, бо батарея невідома; без заміни $132)']; warn=['опис шаблонний — стан не описано', 'батарея невідома — заміну враховано', 'доставка по США не врахована']
-2026-12-15T01:01:13+00:00 localhost python3[581108]: 2026-12-15 01:01:13,535 INFO message 1073: margin / for-parts reject(s) hidden
-2026-12-15T01:01:20+00:00 localhost python3[581108]: 2026-12-15 01:01:20,070 INFO item 267872675274: AI ok in 5.6s (2 img): Видимих дефектів немає. Це iPhone 13 Pro з трьома камерами, але колір на фото скоріше синій, а не Go
-2026-12-15T01:01:20+00:00 localhost python3[581108]: 2026-12-15 01:01:20,070 INFO item 267872675274: buy in 6.3s; reject=[]; warn=[]
-2026-12-15T01:01:20+00:00 localhost python3[581108]: 2026-12-15 01:01:20,369 INFO relayed message 1074 via sendPhoto
-2026-12-15T01:02:12+00:00 localhost python3[581108]: 2026-12-15 01:02:12,057 INFO item 407434036097: no in 0.5s; reject=['тріщина / розбито: «ector since the protector had cracks and scratches   Screen is in»', 'блокування / оператор: «79% battery\n\nUnlocked \n Blacklist clean as shown in a pict»', 'маржа $60 < $100']; warn=['доставка по США не врахована']
-2026-12-15T01:02:12+00:00 localhost python3[581108]: 2026-12-15 01:02:12,057 INFO message 1075: margin / for-parts reject(s) hidden
-2026-12-15T01:10:12+00:00 localhost python3[581108]: 2026-12-15 01:10:12,642 INFO item 307335536029: no in 0.5s; reject=['маржа $33 < $100']; warn=['опис шаблонний — стан не описано']
-2026-12-15T01:10:12+00:00 localhost python3[581108]: 2026-12-15 01:10:12,643 INFO message 1076: margin / for-parts reject(s) hidden
-2026-12-15T01:11:53+00:00 localhost python3[581108]: 2026-12-15 01:11:53,371 WARNING getUpdates: Too Many Requests: retry after 5 - retry in 5s
-2026-12-15T01:11:58+00:00 localhost python3[581108]: 2026-12-15 01:11:58,685 WARNING getUpdates: Bad Gateway - retry in 5s
-2026-12-15T01:13:14+00:00 localhost python3[581108]: Traceback (most recent call last):
-2026-12-15T01:13:14+00:00 localhost python3[581108]:   File "/opt/ebay-relay/relay.py", line 1750, in <module>
-2026-12-15T01:13:14+00:00 localhost python3[581108]:     main()
-2026-12-15T01:13:14+00:00 localhost python3[581108]:   File "/opt/ebay-relay/relay.py", line 1746, in main
-2026-12-15T01:13:14+00:00 localhost python3[581108]:     relay.run()
-2026-12-15T01:13:14+00:00 localhost python3[581108]:   File "/opt/ebay-relay/relay.py", line 1687, in run
-2026-12-15T01:13:14+00:00 localhost python3[581108]:     updates = self.call("getUpdates", params)
-2026-12-15T01:13:14+00:00 localhost python3[581108]:               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-2026-12-15T01:13:14+00:00 localhost python3[581108]:   File "/opt/ebay-relay/relay.py", line 1424, in call
-2026-12-15T01:13:14+00:00 localhost python3[581108]:     with urllib.request.urlopen(req, timeout=timeout) as r:
-2026-12-15T01:13:14+00:00 localhost python3[581108]:          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-2026-12-15T01:13:14+00:00 localhost python3[581108]:   File "/usr/lib/python3.12/urllib/request.py", line 215, in urlopen
-2026-12-15T01:13:14+00:00 localhost python3[581108]:     return opener.open(url, data, timeout)
-2026-12-15T01:13:14+00:00 localhost python3[581108]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-2026-12-15T01:13:14+00:00 localhost python3[581108]:   File "/usr/lib/python3.12/urllib/request.py", line 515, in open
-2026-12-15T01:13:14+00:00 localhost python3[581108]:     response = self._open(req, data)
-2026-12-15T01:13:14+00:00 localhost python3[581108]:                ^^^^^^^^^^^^^^^^^^^^^
-2026-12-15T01:13:14+00:00 localhost python3[581108]:   File "/usr/lib/python3.12/urllib/request.py", line 532, in _open
-2026-12-15T01:13:14+00:00 localhost python3[581108]:     result = self._call_chain(self.handle_open, protocol, protocol +
-2026-12-15T01:13:14+00:00 localhost python3[581108]:              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-2026-12-15T01:13:14+00:00 localhost python3[581108]:   File "/usr/lib/python3.12/urllib/request.py", line 492, in _call_chain
-2026-12-15T01:13:14+00:00 localhost python3[581108]:     result = func(*args)
-2026-12-15T01:13:14+00:00 localhost python3[581108]:              ^^^^^^^^^^^
-2026-12-15T01:13:14+00:00 localhost python3[581108]:   File "/usr/lib/python3.12/urllib/request.py", line 1392, in https_open
-2026-12-15T01:13:14+00:00 localhost python3[581108]:     return self.do_open(http.client.HTTPSConnection, req,
-2026-12-15T01:13:14+00:00 localhost python3[581108]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-2026-12-15T01:13:14+00:00 localhost python3[581108]:   File "/usr/lib/python3.12/urllib/request.py", line 1348, in do_open
-2026-12-15T01:13:14+00:00 localhost python3[581108]:     r = h.getresponse()
-2026-12-15T01:13:14+00:00 localhost python3[581108]:         ^^^^^^^^^^^^^^^
-2026-12-15T01:13:14+00:00 localhost python3[581108]:   File "/usr/lib/python3.12/http/client.py", line 1457, in getresponse
-2026-12-15T01:13:14+00:00 localhost python3[581108]:     response.begin()
-2026-12-15T01:13:14+00:00 localhost python3[581108]:   File "/usr/lib/python3.12/http/client.py", line 336, in begin
-2026-12-15T01:13:14+00:00 localhost python3[581108]:     version, status, reason = self._read_status()
-2026-12-15T01:13:14+00:00 localhost python3[581108]:                               ^^^^^^^^^^^^^^^^^^^
-2026-12-15T01:13:14+00:00 localhost python3[581108]:   File "/usr/lib/python3.12/http/client.py", line 297, in _read_status
-2026-12-15T01:13:14+00:00 localhost python3[581108]:     line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
-2026-12-15T01:13:14+00:00 localhost python3[581108]:                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-2026-12-15T01:13:14+00:00 localhost python3[581108]:   File "/usr/lib/python3.12/socket.py", line 707, in readinto
-2026-12-15T01:13:14+00:00 localhost python3[581108]:     return self._sock.recv_into(b)
-2026-12-15T01:13:14+00:00 localhost python3[581108]:            ^^^^^^^^^^^^^^^^^^^^^^^
-2026-12-15T01:13:14+00:00 localhost python3[581108]:   File "/usr/lib/python3.12/ssl.py", line 1265, in recv_into
-2026-12-15T01:13:14+00:00 localhost python3[581108]:     return self.read(nbytes, buffer)
-2026-12-15T01:13:14+00:00 localhost python3[581108]:            ^^^^^^^^^^^^^^^^^^^^^^^^^
-2026-12-15T01:13:14+00:00 localhost python3[581108]:   File "/usr/lib/python3.12/ssl.py", line 1117, in read
-2026-12-15T01:13:14+00:00 localhost python3[581108]:     return self._sslobj.read(len, buffer)
-2026-12-15T01:13:14+00:00 localhost python3[581108]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-2026-12-15T01:13:14+00:00 localhost python3[581108]: TimeoutError: The read operation timed out
-2026-12-15T01:13:14+00:00 localhost python3[581108]: Error in sys.excepthook:
-2026-12-15T01:13:14+00:00 localhost python3[581108]: Traceback (most recent call last):
-2026-12-15T01:13:14+00:00 localhost python3[581108]:   File "/usr/lib/python3/dist-packages/apport_python_hook.py", line 228, in partial_apport_excepthook
-2026-12-15T01:13:14+00:00 localhost python3[581108]:     return apport_excepthook(binary, exc_type, exc_obj, exc_tb)
-2026-12-15T01:13:14+00:00 localhost python3[581108]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-2026-12-15T01:13:14+00:00 localhost python3[581108]:   File "/usr/lib/python3/dist-packages/apport_python_hook.py", line 144, in apport_excepthook
-2026-12-15T01:13:14+00:00 localhost python3[581108]:     os.open(pr_filename, os.O_WRONLY | os.O_CREAT | os.O_EXCL, 0o640), "wb"
-2026-12-15T01:13:14+00:00 localhost python3[581108]:     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-2026-12-15T01:13:14+00:00 localhost python3[581108]: OSError: [Errno 30] Read-only file system: '/var/crash/_opt_ebay-relay_relay.py.63165.crash'
-2026-12-15T01:13:14+00:00 localhost python3[581108]: Original exception was:
-2026-12-15T01:13:14+00:00 localhost python3[581108]: Traceback (most recent call last):
-2026-12-15T01:13:14+00:00 localhost python3[581108]:   File "/opt/ebay-relay/relay.py", line 1750, in <module>
-2026-12-15T01:13:14+00:00 localhost python3[581108]:     main()
-2026-12-15T01:13:14+00:00 localhost python3[581108]:   File "/opt/ebay-relay/relay.py", line 1746, in main
-2026-12-15T01:13:14+00:00 localhost python3[581108]:     relay.run()
-2026-12-15T01:13:14+00:00 localhost python3[581108]:   File "/opt/ebay-relay/relay.py", line 1687, in run
-2026-12-15T01:13:14+00:00 localhost python3[581108]:     updates = self.call("getUpdates", params)
-2026-12-15T01:13:14+00:00 localhost python3[581108]:               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-2026-12-15T01:13:14+00:00 localhost python3[581108]:   File "/opt/ebay-relay/relay.py", line 1424, in call
-2026-12-15T01:13:14+00:00 localhost python3[581108]:     with urllib.request.urlopen(req, timeout=timeout) as r:
-2026-12-15T01:13:14+00:00 localhost python3[581108]:          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-2026-12-15T01:13:14+00:00 localhost python3[581108]:   File "/usr/lib/python3.12/urllib/request.py", line 215, in urlopen
-2026-12-15T01:13:14+00:00 localhost python3[581108]:     return opener.open(url, data, timeout)
-2026-12-15T01:13:14+00:00 localhost python3[581108]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-2026-12-15T01:13:14+00:00 localhost python3[581108]:   File "/usr/lib/python3.12/urllib/request.py", line 515, in open
-2026-12-15T01:13:14+00:00 localhost python3[581108]:     response = self._open(req, data)
-2026-12-15T01:13:14+00:00 localhost python3[581108]:                ^^^^^^^^^^^^^^^^^^^^^
-2026-12-15T01:13:14+00:00 localhost python3[581108]:   File "/usr/lib/python3.12/urllib/request.py", line 532, in _open
-2026-12-15T01:13:14+00:00 localhost python3[581108]:     result = self._call_chain(self.handle_open, protocol, protocol +
-2026-12-15T01:13:14+00:00 localhost python3[581108]:              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-2026-12-15T01:13:14+00:00 localhost python3[581108]:   File "/usr/lib/python3.12/urllib/request.py", line 492, in _call_chain
-2026-12-15T01:13:14+00:00 localhost python3[581108]:     result = func(*args)
-2026-12-15T01:13:14+00:00 localhost python3[581108]:              ^^^^^^^^^^^
-2026-12-15T01:13:14+00:00 localhost python3[581108]:   File "/usr/lib/python3.12/urllib/request.py", line 1392, in https_open
-2026-12-15T01:13:14+00:00 localhost python3[581108]:     return self.do_open(http.client.HTTPSConnection, req,
-2026-12-15T01:13:14+00:00 localhost python3[581108]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-2026-12-15T01:13:14+00:00 localhost python3[581108]:   File "/usr/lib/python3.12/urllib/request.py", line 1348, in do_open
-2026-12-15T01:13:14+00:00 localhost python3[581108]:     r = h.getresponse()
-2026-12-15T01:13:14+00:00 localhost python3[581108]:         ^^^^^^^^^^^^^^^
-2026-12-15T01:13:14+00:00 localhost python3[581108]:   File "/usr/lib/python3.12/http/client.py", line 1457, in getresponse
-2026-12-15T01:13:14+00:00 localhost python3[581108]:     response.begin()
-2026-12-15T01:13:14+00:00 localhost python3[581108]:   File "/usr/lib/python3.12/http/client.py", line 336, in begin
-2026-12-15T01:13:14+00:00 localhost python3[581108]:     version, status, reason = self._read_status()
-2026-12-15T01:13:14+00:00 localhost python3[581108]:                               ^^^^^^^^^^^^^^^^^^^
-2026-12-15T01:13:14+00:00 localhost python3[581108]:   File "/usr/lib/python3.12/http/client.py", line 297, in _read_status
-2026-12-15T01:13:14+00:00 localhost python3[581108]:     line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
-2026-12-15T01:13:14+00:00 localhost python3[581108]:                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-2026-12-15T01:13:14+00:00 localhost python3[581108]:   File "/usr/lib/python3.12/socket.py", line 707, in readinto
-2026-12-15T01:13:14+00:00 localhost python3[581108]:     return self._sock.recv_into(b)
-2026-12-15T01:13:14+00:00 localhost python3[581108]:            ^^^^^^^^^^^^^^^^^^^^^^^
-2026-12-15T01:13:14+00:00 localhost python3[581108]:   File "/usr/lib/python3.12/ssl.py", line 1265, in recv_into
-2026-12-15T01:13:14+00:00 localhost python3[581108]:     return self.read(nbytes, buffer)
-2026-12-15T01:13:14+00:00 localhost python3[581108]:            ^^^^^^^^^^^^^^^^^^^^^^^^^
-2026-12-15T01:13:14+00:00 localhost python3[581108]:   File "/usr/lib/python3.12/ssl.py", line 1117, in read
-2026-12-15T01:13:14+00:00 localhost python3[581108]:     return self._sslobj.read(len, buffer)
-2026-12-15T01:13:14+00:00 localhost python3[581108]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-2026-12-15T01:13:14+00:00 localhost python3[581108]: TimeoutError: The read operation timed out
-2026-12-15T01:13:14+00:00 localhost systemd[1]: ebay-relay.service: Main process exited, code=exited, status=1/FAILURE
-2026-12-15T01:13:14+00:00 localhost systemd[1]: ebay-relay.service: Failed with result 'exit-code'.
-2026-12-15T01:13:14+00:00 localhost systemd[1]: ebay-relay.service: Consumed 20.243s CPU time.
-2026-12-15T01:13:19+00:00 localhost systemd[1]: ebay-relay.service: Scheduled restart job, restart counter is at 1.
-2026-12-15T01:13:19+00:00 localhost systemd[1]: Started ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot).
-2026-12-15T01:13:47+00:00 localhost python3[606606]: 2026-12-15 01:13:47,094 INFO started v2 as @EbayCleanRelayBot; source=-1005637041920 target=-1005618256584; ebay api=on; ai=on; prices=218; reject_mode=short
 2026-12-15T01:29:13+00:00 localhost python3[606606]: 2026-12-15 01:29:13,353 INFO USD rate 45.55 (minfin)
 2026-12-15T01:29:14+00:00 localhost python3[606606]: 2026-12-15 01:29:14,028 INFO item 287798914020: no in 0.7s; reject=["вм'ятина / погнутий корпус: «00% Battery Health Very minor dent on top case near apple logo V»", 'маржа $69 < $70']; warn=['опис шаблонний — стан не описано']
 2026-12-15T01:29:14+00:00 localhost python3[606606]: 2026-12-15 01:29:14,028 INFO message 1077: margin / for-parts reject(s) hidden
@@ -2927,3 +2805,118 @@
 2026-12-17T00:56:27+00:00 localhost python3[668270]: 2026-12-17 00:56:27,367 WARNING item 840227093977: AI failed: AI: HTTP 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.
 2026-12-17T00:56:27+00:00 localhost python3[668270]: 2026-12-17 00:56:27,367 INFO item 840227093977: no in 0.8s; reject=['маржа $30 < $110 (із заміною батареї, бо батарея невідома; без заміни $66)']; warn=['опис шаблонний — стан не описано', 'батарея невідома — заміну враховано', 'доставка по США не врахована', 'AI недоступний — фото не перевірено']
 2026-12-17T00:56:27+00:00 localhost python3[668270]: 2026-12-17 00:56:27,368 INFO message 1873: margin / for-parts reject(s) hidden
+2026-12-17T01:04:26+00:00 localhost python3[668270]: 2026-12-17 01:04:26,770 WARNING item 377739773048: AI failed: AI: HTTP 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.
+2026-12-17T01:04:26+00:00 localhost python3[668270]: 2026-12-17 01:04:26,770 INFO item 377739773048: no in 0.8s; reject=['батарея невідома, а заміна для цієї моделі не робиться']; warn=['опис шаблонний — стан не описано', 'доставка по США не врахована', 'AI недоступний — фото не перевірено']
+2026-12-17T01:04:27+00:00 localhost python3[668270]: 2026-12-17 01:04:27,074 INFO relayed message 1874 via sendMessage
+2026-12-17T01:11:49+00:00 localhost python3[668270]: 2026-12-17 01:11:49,918 WARNING getUpdates: Bad Gateway - retry in 5s
+2026-12-17T01:13:05+00:00 localhost python3[668270]: Traceback (most recent call last):
+2026-12-17T01:13:05+00:00 localhost python3[668270]:   File "/opt/ebay-relay/relay.py", line 2038, in <module>
+2026-12-17T01:13:05+00:00 localhost python3[668270]:     main()
+2026-12-17T01:13:05+00:00 localhost python3[668270]:   File "/opt/ebay-relay/relay.py", line 2034, in main
+2026-12-17T01:13:05+00:00 localhost python3[668270]:     relay.run()
+2026-12-17T01:13:05+00:00 localhost python3[668270]:   File "/opt/ebay-relay/relay.py", line 1969, in run
+2026-12-17T01:13:05+00:00 localhost python3[668270]:     updates = self.call("getUpdates", params)
+2026-12-17T01:13:05+00:00 localhost python3[668270]:               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-17T01:13:05+00:00 localhost python3[668270]:   File "/opt/ebay-relay/relay.py", line 1704, in call
+2026-12-17T01:13:05+00:00 localhost python3[668270]:     with urllib.request.urlopen(req, timeout=timeout) as r:
+2026-12-17T01:13:05+00:00 localhost python3[668270]:          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-17T01:13:05+00:00 localhost python3[668270]:   File "/usr/lib/python3.12/urllib/request.py", line 215, in urlopen
+2026-12-17T01:13:05+00:00 localhost python3[668270]:     return opener.open(url, data, timeout)
+2026-12-17T01:13:05+00:00 localhost python3[668270]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-17T01:13:05+00:00 localhost python3[668270]:   File "/usr/lib/python3.12/urllib/request.py", line 515, in open
+2026-12-17T01:13:05+00:00 localhost python3[668270]:     response = self._open(req, data)
+2026-12-17T01:13:05+00:00 localhost python3[668270]:                ^^^^^^^^^^^^^^^^^^^^^
+2026-12-17T01:13:05+00:00 localhost python3[668270]:   File "/usr/lib/python3.12/urllib/request.py", line 532, in _open
+2026-12-17T01:13:05+00:00 localhost python3[668270]:     result = self._call_chain(self.handle_open, protocol, protocol +
+2026-12-17T01:13:05+00:00 localhost python3[668270]:              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-17T01:13:05+00:00 localhost python3[668270]:   File "/usr/lib/python3.12/urllib/request.py", line 492, in _call_chain
+2026-12-17T01:13:05+00:00 localhost python3[668270]:     result = func(*args)
+2026-12-17T01:13:05+00:00 localhost python3[668270]:              ^^^^^^^^^^^
+2026-12-17T01:13:05+00:00 localhost python3[668270]:   File "/usr/lib/python3.12/urllib/request.py", line 1392, in https_open
+2026-12-17T01:13:05+00:00 localhost python3[668270]:     return self.do_open(http.client.HTTPSConnection, req,
+2026-12-17T01:13:05+00:00 localhost python3[668270]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-17T01:13:05+00:00 localhost python3[668270]:   File "/usr/lib/python3.12/urllib/request.py", line 1348, in do_open
+2026-12-17T01:13:05+00:00 localhost python3[668270]:     r = h.getresponse()
+2026-12-17T01:13:05+00:00 localhost python3[668270]:         ^^^^^^^^^^^^^^^
+2026-12-17T01:13:05+00:00 localhost python3[668270]:   File "/usr/lib/python3.12/http/client.py", line 1457, in getresponse
+2026-12-17T01:13:05+00:00 localhost python3[668270]:     response.begin()
+2026-12-17T01:13:05+00:00 localhost python3[668270]:   File "/usr/lib/python3.12/http/client.py", line 336, in begin
+2026-12-17T01:13:05+00:00 localhost python3[668270]:     version, status, reason = self._read_status()
+2026-12-17T01:13:05+00:00 localhost python3[668270]:                               ^^^^^^^^^^^^^^^^^^^
+2026-12-17T01:13:05+00:00 localhost python3[668270]:   File "/usr/lib/python3.12/http/client.py", line 297, in _read_status
+2026-12-17T01:13:05+00:00 localhost python3[668270]:     line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+2026-12-17T01:13:05+00:00 localhost python3[668270]:                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-17T01:13:05+00:00 localhost python3[668270]:   File "/usr/lib/python3.12/socket.py", line 707, in readinto
+2026-12-17T01:13:05+00:00 localhost python3[668270]:     return self._sock.recv_into(b)
+2026-12-17T01:13:05+00:00 localhost python3[668270]:            ^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-17T01:13:05+00:00 localhost python3[668270]:   File "/usr/lib/python3.12/ssl.py", line 1265, in recv_into
+2026-12-17T01:13:05+00:00 localhost python3[668270]:     return self.read(nbytes, buffer)
+2026-12-17T01:13:05+00:00 localhost python3[668270]:            ^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-17T01:13:05+00:00 localhost python3[668270]:   File "/usr/lib/python3.12/ssl.py", line 1117, in read
+2026-12-17T01:13:05+00:00 localhost python3[668270]:     return self._sslobj.read(len, buffer)
+2026-12-17T01:13:05+00:00 localhost python3[668270]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-17T01:13:05+00:00 localhost python3[668270]: TimeoutError: The read operation timed out
+2026-12-17T01:13:05+00:00 localhost python3[668270]: Error in sys.excepthook:
+2026-12-17T01:13:05+00:00 localhost python3[668270]: Traceback (most recent call last):
+2026-12-17T01:13:05+00:00 localhost python3[668270]:   File "/usr/lib/python3/dist-packages/apport_python_hook.py", line 228, in partial_apport_excepthook
+2026-12-17T01:13:05+00:00 localhost python3[668270]:     return apport_excepthook(binary, exc_type, exc_obj, exc_tb)
+2026-12-17T01:13:05+00:00 localhost python3[668270]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-17T01:13:05+00:00 localhost python3[668270]:   File "/usr/lib/python3/dist-packages/apport_python_hook.py", line 144, in apport_excepthook
+2026-12-17T01:13:05+00:00 localhost python3[668270]:     os.open(pr_filename, os.O_WRONLY | os.O_CREAT | os.O_EXCL, 0o640), "wb"
+2026-12-17T01:13:05+00:00 localhost python3[668270]:     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-17T01:13:05+00:00 localhost python3[668270]: OSError: [Errno 30] Read-only file system: '/var/crash/_opt_ebay-relay_relay.py.63165.crash'
+2026-12-17T01:13:05+00:00 localhost python3[668270]: Original exception was:
+2026-12-17T01:13:05+00:00 localhost python3[668270]: Traceback (most recent call last):
+2026-12-17T01:13:05+00:00 localhost python3[668270]:   File "/opt/ebay-relay/relay.py", line 2038, in <module>
+2026-12-17T01:13:05+00:00 localhost python3[668270]:     main()
+2026-12-17T01:13:05+00:00 localhost python3[668270]:   File "/opt/ebay-relay/relay.py", line 2034, in main
+2026-12-17T01:13:05+00:00 localhost python3[668270]:     relay.run()
+2026-12-17T01:13:05+00:00 localhost python3[668270]:   File "/opt/ebay-relay/relay.py", line 1969, in run
+2026-12-17T01:13:05+00:00 localhost python3[668270]:     updates = self.call("getUpdates", params)
+2026-12-17T01:13:05+00:00 localhost python3[668270]:               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-17T01:13:05+00:00 localhost python3[668270]:   File "/opt/ebay-relay/relay.py", line 1704, in call
+2026-12-17T01:13:05+00:00 localhost python3[668270]:     with urllib.request.urlopen(req, timeout=timeout) as r:
+2026-12-17T01:13:05+00:00 localhost python3[668270]:          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-17T01:13:05+00:00 localhost python3[668270]:   File "/usr/lib/python3.12/urllib/request.py", line 215, in urlopen
+2026-12-17T01:13:05+00:00 localhost python3[668270]:     return opener.open(url, data, timeout)
+2026-12-17T01:13:05+00:00 localhost python3[668270]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-17T01:13:05+00:00 localhost python3[668270]:   File "/usr/lib/python3.12/urllib/request.py", line 515, in open
+2026-12-17T01:13:05+00:00 localhost python3[668270]:     response = self._open(req, data)
+2026-12-17T01:13:05+00:00 localhost python3[668270]:                ^^^^^^^^^^^^^^^^^^^^^
+2026-12-17T01:13:05+00:00 localhost python3[668270]:   File "/usr/lib/python3.12/urllib/request.py", line 532, in _open
+2026-12-17T01:13:05+00:00 localhost python3[668270]:     result = self._call_chain(self.handle_open, protocol, protocol +
+2026-12-17T01:13:05+00:00 localhost python3[668270]:              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-17T01:13:05+00:00 localhost python3[668270]:   File "/usr/lib/python3.12/urllib/request.py", line 492, in _call_chain
+2026-12-17T01:13:05+00:00 localhost python3[668270]:     result = func(*args)
+2026-12-17T01:13:05+00:00 localhost python3[668270]:              ^^^^^^^^^^^
+2026-12-17T01:13:05+00:00 localhost python3[668270]:   File "/usr/lib/python3.12/urllib/request.py", line 1392, in https_open
+2026-12-17T01:13:05+00:00 localhost python3[668270]:     return self.do_open(http.client.HTTPSConnection, req,
+2026-12-17T01:13:05+00:00 localhost python3[668270]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-17T01:13:05+00:00 localhost python3[668270]:   File "/usr/lib/python3.12/urllib/request.py", line 1348, in do_open
+2026-12-17T01:13:05+00:00 localhost python3[668270]:     r = h.getresponse()
+2026-12-17T01:13:05+00:00 localhost python3[668270]:         ^^^^^^^^^^^^^^^
+2026-12-17T01:13:05+00:00 localhost python3[668270]:   File "/usr/lib/python3.12/http/client.py", line 1457, in getresponse
+2026-12-17T01:13:05+00:00 localhost python3[668270]:     response.begin()
+2026-12-17T01:13:05+00:00 localhost python3[668270]:   File "/usr/lib/python3.12/http/client.py", line 336, in begin
+2026-12-17T01:13:05+00:00 localhost python3[668270]:     version, status, reason = self._read_status()
+2026-12-17T01:13:05+00:00 localhost python3[668270]:                               ^^^^^^^^^^^^^^^^^^^
+2026-12-17T01:13:05+00:00 localhost python3[668270]:   File "/usr/lib/python3.12/http/client.py", line 297, in _read_status
+2026-12-17T01:13:05+00:00 localhost python3[668270]:     line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+2026-12-17T01:13:05+00:00 localhost python3[668270]:                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-17T01:13:05+00:00 localhost python3[668270]:   File "/usr/lib/python3.12/socket.py", line 707, in readinto
+2026-12-17T01:13:05+00:00 localhost python3[668270]:     return self._sock.recv_into(b)
+2026-12-17T01:13:05+00:00 localhost python3[668270]:            ^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-17T01:13:05+00:00 localhost python3[668270]:   File "/usr/lib/python3.12/ssl.py", line 1265, in recv_into
+2026-12-17T01:13:05+00:00 localhost python3[668270]:     return self.read(nbytes, buffer)
+2026-12-17T01:13:05+00:00 localhost python3[668270]:            ^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-17T01:13:05+00:00 localhost python3[668270]:   File "/usr/lib/python3.12/ssl.py", line 1117, in read
+2026-12-17T01:13:05+00:00 localhost python3[668270]:     return self._sslobj.read(len, buffer)
+2026-12-17T01:13:05+00:00 localhost python3[668270]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-17T01:13:05+00:00 localhost python3[668270]: TimeoutError: The read operation timed out
+2026-12-17T01:13:05+00:00 localhost systemd[1]: ebay-relay.service: Main process exited, code=exited, status=1/FAILURE
+2026-12-17T01:13:05+00:00 localhost systemd[1]: ebay-relay.service: Failed with result 'exit-code'.
+2026-12-17T01:13:05+00:00 localhost systemd[1]: ebay-relay.service: Consumed 8.297s CPU time.
+2026-12-17T01:13:11+00:00 localhost systemd[1]: ebay-relay.service: Scheduled restart job, restart counter is at 2.
+2026-12-17T01:13:11+00:00 localhost systemd[1]: Started ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot).
+2026-12-17T01:13:11+00:00 localhost python3[670467]: 2026-12-17 01:13:11,460 INFO seller feedback check: mode=shadow, source=public page
+2026-12-17T01:13:12+00:00 localhost python3[670467]: 2026-12-17 01:13:12,018 INFO started v2 as @EbayCleanRelayBot; source=-1005637041920 target=-1005618256584; ebay api=on; ai=on; prices=297; reject_mode=short
