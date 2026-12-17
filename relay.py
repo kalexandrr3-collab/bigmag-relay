@@ -144,7 +144,12 @@ HARD = [
      "сколи / відсутня фарба на корпусі — потрібна заміна корпусу"),
     (r"\bmdm\b|remote management|device enrollment|activation lock|icloud[- ]?lock\w*|"
      r"\bfmi on\b|find my (mac )?(is )?on|bypass\w*|firmware (lock|password)|efi (lock|password)|"
-     r"bios (lock|password)|(is |are |still )locked\b|password locked|blacklist\w*", "блокування / MDM / iCloud"),
+     r"bios (lock|password)|(is |are |still )locked\b|password locked|blacklist\w*|"
+     # owner, 17.12: Apple Business Manager / DEP enrollment = Remote Management on setup
+     r"apple business (account|manager)|business (account|manager) (is )?(activated|enrolled|registered|locked)|"
+     r"\babm\b|\bdep\b[- ]?(enrolled|lock\w*|registered)|(enrolled|registered) (in|with|to) (dep|abm|apple business|mdm|an? (company|organization))|"
+     r"(company|corporate|enterprise|school|business)[- ](owned|managed|enrolled) (device|mac|macbook|iphone|unit)|"
+     r"\bmanaged (device|mac|macbook|iphone)|\bsupervised (device|mac|iphone|by)", "блокування / MDM / iCloud"),
     (r"service (battery|recommended)|replace (the )?battery|battery (needs|requires)|swollen|"
      r"(only )?works? (only )?(when |while )?plugged|won'?t hold (a )?charge|doesn'?t hold (a )?charge|"
      r"does not hold (a )?charge|no battery", "проблема батареї"),
@@ -1298,7 +1303,7 @@ AI_SYSTEM = """Ти перевіряєш оголошення eBay з вжива
 - лише дрібні подряпини і легкі потертості без сколів фарби — НЕ дефект (стан 4);
 - скріншоти з повідомленнями «Unknown Part», «Unable to verify … genuine Apple part», «Important Display/Camera Message», неоригінальні деталі;
 - «Important Battery Message» з текстом «battery's health is significantly degraded» — це НЕ дефект і НЕ неоригінальна деталь, а просто зношена оригінальна батарея: лише вкажи battery_pct (заміну рахує програма); дефектом є тільки «Unable to verify … genuine» / «Unknown Part»;
-- екрани блокування iCloud/Activation Lock, MDM / Remote Management;
+- екрани блокування iCloud/Activation Lock, MDM / Remote Management; також згадки в описі «Apple Business Account / Apple Business Manager / ABM / DEP / enrolled / managed / supervised / corporate device» — це MDM (locked=true, verdict=defect);
 - відсоток здоров'я батареї: зі скріншота (Settings → Battery → Maximum Capacity) АБО з тексту опису (Battery Health / Battery Life / Maximum Capacity: NN%) — заповни battery_pct.
 Ігноруй шкали станів продавця, політики повернення, загальні фрази. Мовчання продавця — не дефект.
 Відповідай ЛИШЕ JSON без пояснень:

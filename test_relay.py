@@ -39,4 +39,14 @@ for name, alias, item, exp in C:
     ok = ev["verdict"]==exp
     bad += not ok
     print(("OK " if ok else "XX ")+name, "->", ev["verdict"]); print("   ", relay.render(ev).replace("\n","\n    "))
+MDM_TP = ["Apple Business Account Activated", "Device is enrolled in DEP.", "ABM enrolled, read description",
+          "Corporate-owned device, sold as is.", "Supervised device.", "Business account activated."]
+MDM_FP = ["No MDM, not enrolled in any business account.", "Great for business use.", "Apple Business Account: removed",
+          "Not managed, no supervision.", "Department store box included."]
+for t_ in MDM_TP:
+    h = relay.find_hard(relay.clean_boilerplate(t_)); ok = any("MDM" in x[0] for x in h); bad += not ok
+    print("MDM-TP-OK" if ok else "MDM-TP-XX", t_)
+for t_ in MDM_FP:
+    h = relay.find_hard(relay.clean_boilerplate(t_)); ok = not any("MDM" in x[0] for x in h); bad += not ok
+    print("MDM-FP-OK" if ok else "MDM-FP-XX", t_, h)
 print("FAILS", bad)
