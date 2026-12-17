@@ -2972,3 +2972,5 @@
 2026-12-17T10:21:49+00:00 localhost python3[670467]: 2026-12-17 10:21:49,037 INFO message 1966: margin / for-parts reject(s) hidden
 2026-12-17T10:41:47+00:00 localhost python3[670467]: 2026-12-17 10:41:47,104 INFO item 860241171259: no in 0.5s; reject=['тріщина / розбито: «d). The back glass is heavily cracked and shattered, as shown in th»', 'маржа $71 < $100 (із заміною батареї, бо батарея невідома; без заміни $102)']; warn=['батарея невідома — заміну враховано', 'доставка по США не врахована']
 2026-12-17T10:41:47+00:00 localhost python3[670467]: 2026-12-17 10:41:47,105 INFO message 1967: margin / for-parts reject(s) hidden
+2026-12-17T11:04:47+00:00 localhost python3[670467]: 2026-12-17 11:04:47,196 INFO item 307339844651: no in 0.4s; reject=["вм'ятина / погнутий корпус: «the form of scratches, minor dents and/or black markings on the»", 'маржа $-20 < $70']; warn=['продавець просить читати опис', 'є сліди використання (стан 4)', 'батарея не вказана']
+2026-12-17T11:04:47+00:00 localhost python3[670467]: 2026-12-17 11:04:47,197 INFO message 1968: margin / for-parts reject(s) hidden
