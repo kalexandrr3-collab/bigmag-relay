@@ -1,10 +1,3 @@
-2026-12-15T23:16:36+00:00 localhost python3[624792]: 2026-12-15 23:16:36,135 INFO item 860237096131: no in 0.4s; reject=['вода / рідина: «idental or physical damage  • Liquid damage    • Unauthorized repairs or»', 'маржа $105 < $130']; warn=[]
-2026-12-15T23:16:36+00:00 localhost python3[624792]: 2026-12-15 23:16:36,135 INFO message 1441: margin / for-parts reject(s) hidden
-2026-12-15T23:22:47+00:00 localhost python3[624792]: 2026-12-15 23:22:47,803 INFO item 407436098576: AI defect in 9.9s (13 img): На рамці видно сколи фарби з оголеним металом біля камери, потрібна заміна корпусу; батарея 70–80%,
-2026-12-15T23:22:47+00:00 localhost python3[624792]: 2026-12-15 23:22:47,803 INFO item 407436098576: no in 10.3s; reject=['AI: Сколи фарби на рамці, світла смуга оголеного металу біля кута камери; Дрібні сколи покриття по периметру рамки (видно на фото торців); Скло блоку камер подряпане, лінзи виглядають потертими']; warn=['є сліди використання (стан 4)', 'доставка по США не врахована']
-2026-12-15T23:22:48+00:00 localhost python3[624792]: 2026-12-15 23:22:48,087 INFO relayed message 1442 via sendMessage
-2026-12-15T23:23:36+00:00 localhost python3[624792]: 2026-12-15 23:23:36,445 INFO item 128253378907: no in 0.5s; reject=['маржа $36 < $110']; warn=['є сліди використання (стан 4)']
-2026-12-15T23:23:36+00:00 localhost python3[624792]: 2026-12-15 23:23:36,445 INFO message 1443: margin / for-parts reject(s) hidden
 2026-12-15T23:33:39+00:00 localhost python3[624792]: 2026-12-15 23:33:39,450 INFO item 327510301226: AI ok in 3.0s (3 img): MacBook Air M2 Starlight з вирізом, корпус і екран без видимих дефектів, комплектний зарядний блок M
 2026-12-15T23:33:39+00:00 localhost python3[624792]: 2026-12-15 23:33:39,450 INFO item 327510301226: buy in 3.4s; reject=[]; warn=['батарея не вказана', 'доставка по США не врахована']
 2026-12-15T23:33:39+00:00 localhost python3[624792]: 2026-12-15 23:33:39,743 INFO relayed message 1444 via sendPhoto
@@ -3159,3 +3152,20 @@
 2026-12-17T22:57:59+00:00 localhost python3[685818]: 2026-12-17 22:57:59,614 INFO message 2245: margin / for-parts reject(s) hidden
 2026-12-17T22:58:53+00:00 localhost python3[685818]: 2026-12-17 22:58:53,610 INFO item 128257155735: no in 0.4s; reject=['тріщина / розбито: «5 Pro Max 256GB Silver iOS - (Cracked Back, Scratches, Few Dead Pix»']; warn=['є сліди використання (стан 4)', 'доставка по США не врахована']
 2026-12-17T22:58:53+00:00 localhost python3[685818]: 2026-12-17 22:58:53,610 INFO message 2246: margin / for-parts reject(s) hidden
+2026-12-17T23:12:54+00:00 localhost python3[685818]: 2026-12-17 23:12:54,268 INFO item 128257167098: no in 0.6s; reject=['блокування / MDM / iCloud: «and only light signs of use. MDM Bypassed, Fully functional wi»', 'маржа 12% < 20% ($36) (із заміною батареї, бо батарея невідома; без заміни $60)']; warn=['продавець просить читати опис', 'є сліди використання (стан 4)', 'батарея невідома — заміну враховано', 'доставка по США не врахована']
+2026-12-17T23:12:54+00:00 localhost python3[685818]: 2026-12-17 23:12:54,269 INFO message 2247: margin / for-parts reject(s) hidden
+2026-12-17T23:13:57+00:00 localhost python3[685818]: 2026-12-17 23:13:57,148 INFO item 307340792538: AI ok in 2.3s (3 img): Корпус виглядить чистим без видимих сколів і вм'ятин; специфікація 2020 i5 2.0 16 ГБ збігається (512
+2026-12-17T23:13:57+00:00 localhost python3[685818]: 2026-12-17 23:13:57,148 INFO item 307340792538: buy in 4.3s; reject=[]; warn=['батарея не вказана']
+2026-12-17T23:13:57+00:00 localhost python3[685818]: 2026-12-17 23:13:57,442 INFO relayed message 2248 via sendPhoto
+2026-12-17T23:13:58+00:00 localhost python3[685818]: 2026-12-17 23:13:58,059 INFO item 336947048570: no in 0.4s; reject=['неоригінальна / замінена деталь: «Battery health is 79%. iOS displays an important battery message stating that the battery »', 'маржа 5% < 20% ($15)']; warn=['є сліди використання (стан 4)', 'доставка по США не врахована']
+2026-12-17T23:13:58+00:00 localhost python3[685818]: 2026-12-17 23:13:58,059 INFO message 2249: margin / for-parts reject(s) hidden
+2026-12-17T23:15:57+00:00 localhost python3[685818]: 2026-12-17 23:15:57,063 INFO item 840229761947: AI ok in 2.3s (6 img): iPhone 15 Pro Max 256GB, батарея 78%, без прив'язки до оператора; корпус чистий, сколів на фото торц
+2026-12-17T23:15:58+00:00 localhost python3[685818]: 2026-12-17 23:15:58,567 INFO item 840229761947: buy in 4.2s; reject=[]; warn=['доставка по США не врахована']
+2026-12-17T23:15:58+00:00 localhost python3[685818]: 2026-12-17 23:15:58,861 INFO relayed message 2250 via sendPhoto
+2026-12-17T23:17:08+00:00 localhost python3[685818]: 2026-12-17 23:17:08,935 INFO item 880216253312: AI defect in 3.7s (5 img): Заднє скло iPhone 13 сильно розбите, потрібна заміна; батарея 76%, телефон розблокований, модель збі
+2026-12-17T23:17:08+00:00 localhost python3[685818]: 2026-12-17 23:17:08,937 INFO item 880216253312: no in 6.6s; reject=['AI: Заднє скло сильно потріскане по всій поверхні; Видні сколи скла та оголені ділянки на задній панелі; На рамці помітні сліди зносу та потертості']; warn=['доставка по США не врахована']
+2026-12-17T23:17:08+00:00 localhost python3[685818]: 2026-12-17 23:17:08,937 INFO message 2251: margin / for-parts reject(s) hidden
+2026-12-17T23:17:09+00:00 localhost python3[685818]: 2026-12-17 23:17:09,748 INFO item 860242633392: no in 0.6s; reject=['маржа 8% < 20% ($37)']; warn=[]
+2026-12-17T23:17:09+00:00 localhost python3[685818]: 2026-12-17 23:17:09,748 INFO message 2252: margin / for-parts reject(s) hidden
+2026-12-17T23:24:53+00:00 localhost python3[685818]: 2026-12-17 23:24:53,656 INFO item 168934247443: no in 0.5s; reject=['дефект екрана: «8GB RAM 512GB SSD Gray macOS-screen lines‼️  It works completely well a»']; warn=['батарея не вказана', 'доставка по США не врахована']
+2026-12-17T23:24:53+00:00 localhost python3[685818]: 2026-12-17 23:24:53,658 INFO message 2253: margin / for-parts reject(s) hidden
