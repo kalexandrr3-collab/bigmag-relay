@@ -1,27 +1,3 @@
-2026-12-15T17:39:30+00:00 localhost python3[615185]: 2026-12-15 17:39:30,615 INFO item 307336981417: no in 0.4s; reject=['вже недоступний']; warn=[]
-2026-12-15T17:39:31+00:00 localhost python3[615185]: 2026-12-15 17:39:31,025 INFO relayed message 1249 via sendMessage
-2026-12-15T17:44:37+00:00 localhost python3[615185]: 2026-12-15 17:44:37,556 INFO item 407435681515: AI ok in 5.2s (9 img): iPhone 17 Pro 256GB Silver збігається зі специфікацією, на корпусі та екрані дефектів не видно, бата
-2026-12-15T17:44:37+00:00 localhost python3[615185]: 2026-12-15 17:44:37,557 INFO item 407435681515: buy in 5.8s; reject=[]; warn=[]
-2026-12-15T17:44:38+00:00 localhost python3[615185]: 2026-12-15 17:44:38,022 INFO relayed message 1250 via sendPhoto
-2026-12-15T17:45:39+00:00 localhost python3[615185]: 2026-12-15 17:45:39,675 INFO item 168929361983: AI ok in 6.5s (7 img): MacBook Air M1 8/256 збігається зі специфікацією; корпус чистий без видимих сколів, система завантаж
-2026-12-15T17:45:39+00:00 localhost python3[615185]: 2026-12-15 17:45:39,675 INFO item 168929361983: buy in 6.9s; reject=[]; warn=['батарея не вказана', 'доставка по США не врахована']
-2026-12-15T17:45:41+00:00 localhost python3[615185]: 2026-12-15 17:45:41,140 INFO relayed message 1251 via sendPhoto
-2026-12-15T17:47:31+00:00 localhost python3[615185]: 2026-12-15 17:47:31,133 INFO item 267873364890: no in 0.4s; reject=['маржа $89 < $110']; warn=[]
-2026-12-15T17:47:31+00:00 localhost python3[615185]: 2026-12-15 17:47:31,134 INFO message 1252: margin / for-parts reject(s) hidden
-2026-12-15T17:52:31+00:00 localhost python3[615185]: 2026-12-15 17:52:31,540 INFO item 940171625325: no in 0.7s; reject=['не працює / на запчастини: «for the FaceID scanner, which does not work. The phone can still be secur»', 'Face ID не працює', 'маржа $34 < $110 (із заміною батареї, бо батарея невідома; без заміни $70)']; warn=['продавець просить читати опис', 'батарея невідома — заміну враховано']
-2026-12-15T17:52:31+00:00 localhost python3[615185]: 2026-12-15 17:52:31,540 INFO message 1253: margin / for-parts reject(s) hidden
-2026-12-15T17:52:32+00:00 localhost python3[615185]: 2026-12-15 17:52:32,779 INFO item 940171625290: no in 0.6s; reject=['не працює / на запчастини: «for the FaceID scanner, which does not work. The phone can still be secur»', 'Face ID не працює', 'маржа $40 < $100 (із заміною батареї, бо батарея невідома; без заміни $71)']; warn=['продавець просить читати опис', 'батарея невідома — заміну враховано']
-2026-12-15T17:52:32+00:00 localhost python3[615185]: 2026-12-15 17:52:32,780 INFO message 1254: margin / for-parts reject(s) hidden
-2026-12-15T17:53:34+00:00 localhost python3[615185]: 2026-12-15 17:53:34,235 INFO item 407435688737: AI ok in 2.1s (7 img): Три камери, Dynamic Island, синій титан; на рамці лише дрібні сліди використання, чітких сколів фарб
-2026-12-15T17:53:34+00:00 localhost python3[615185]: 2026-12-15 17:53:34,235 INFO item 407435688737: no in 2.8s; reject=['маржа $72 < $110 (з заміною скла екрана)']; warn=['батарея невідома — заміну враховано']
-2026-12-15T17:53:34+00:00 localhost python3[615185]: 2026-12-15 17:53:34,236 INFO message 1255: margin / for-parts reject(s) hidden
-2026-12-15T17:54:30+00:00 localhost python3[615185]: 2026-12-15 17:54:30,944 INFO item 287800270872: no in 0.5s; reject=["вм'ятина / погнутий корпус: «be ignored.   There are a few dings around the housing of the dev»", 'батарея невідома, а заміна для цієї моделі не робиться']; warn=['доставка по США не врахована']
-2026-12-15T17:54:31+00:00 localhost python3[615185]: 2026-12-15 17:54:31,409 INFO relayed message 1256 via sendMessage
-2026-12-15T17:54:32+00:00 localhost python3[615185]: 2026-12-15 17:54:32,855 INFO item 960316162932: no in 0.6s; reject=['проблема батареї: «ni - 128GB - Red (Unlocked) - Service Battery  Description:   Apple iPhone»']; warn=['батарея невідома — заміну враховано']
-2026-12-15T17:54:33+00:00 localhost python3[615185]: 2026-12-15 17:54:33,288 INFO relayed message 1257 via sendMessage
-2026-12-15T17:54:38+00:00 localhost python3[615185]: 2026-12-15 17:54:38,350 INFO item 147730982619: AI defect in 4.2s (13 img): На рамці чітко видно сколи фарби з оголеним металом — потрібна заміна корпусу; на екрані є захисне с
-2026-12-15T17:54:38+00:00 localhost python3[615185]: 2026-12-15 17:54:38,350 INFO item 147730982619: no in 4.7s; reject=['маржа $88 < $130']; warn=['продається AS-IS', 'є сліди використання (стан 4)']
-2026-12-15T17:54:38+00:00 localhost python3[615185]: 2026-12-15 17:54:38,351 INFO message 1258: margin / for-parts reject(s) hidden
 2026-12-15T17:55:38+00:00 localhost python3[615185]: 2026-12-15 17:55:38,832 INFO item 407435691357: AI defect in 8.0s (7 img): На торці біля порту та нижніх кутах рамки видно задири з вибитим металом, потрібна заміна корпусу.
 2026-12-15T17:55:38+00:00 localhost python3[615185]: 2026-12-15 17:55:38,833 INFO item 407435691357: no in 8.5s; reject=['маржа $-7 < $130 (із заміною батареї, бо батарея невідома; без заміни $78)']; warn=['батарея невідома — заміну враховано']
 2026-12-15T17:55:38+00:00 localhost python3[615185]: 2026-12-15 17:55:38,833 INFO message 1259: margin / for-parts reject(s) hidden
@@ -3117,3 +3093,7 @@
 2026-12-17T17:36:50+00:00 localhost python3[684393]: 2026-12-17 17:36:50,417 INFO message 2072: margin / for-parts reject(s) hidden
 2026-12-17T17:36:51+00:00 localhost python3[684393]: 2026-12-17 17:36:51,484 WARNING no listing link found; entity types=[]; links=[]
 2026-12-17T17:36:51+00:00 localhost python3[684393]: 2026-12-17 17:36:51,484 INFO message 2073: photo without a listing link skipped (lot hidden or unknown)
+2026-12-17T17:49:51+00:00 localhost python3[684393]: 2026-12-17 17:49:51,106 INFO item 407440058651: no in 0.4s; reject=['блокування / MDM / iCloud: «the previous motherboard was iCloud locked. The phone is now fully unloc»', 'маржа 3% < 20% ($20)']; warn=['продавець просить читати опис']
+2026-12-17T17:49:51+00:00 localhost python3[684393]: 2026-12-17 17:49:51,106 INFO message 2074: margin / for-parts reject(s) hidden
+2026-12-17T17:50:51+00:00 localhost python3[684393]: 2026-12-17 17:50:51,501 INFO item 366888818538: no in 0.4s; reject=['маржа 8% < 20% ($34)']; warn=['є сліди використання (стан 4)']
+2026-12-17T17:50:51+00:00 localhost python3[684393]: 2026-12-17 17:50:51,502 INFO message 2075: margin / for-parts reject(s) hidden
