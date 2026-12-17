@@ -851,6 +851,7 @@ def evaluate(item, alias, prices, rate):
         need = pct_need(r4 / rate, r5 / rate)
         facts["margin"] = (m4, m5, need)
         facts["sale"] = (r4 / rate, r5 / rate)
+        facts["buyback"] = (p4 / rate, p5 / rate)  # only for the "suspiciously cheap" check
         use = m5 if grade5 else m4
         if use < need_at(need, grade5):
             if floor_ram:  # real price is higher than the floor: cannot reject on margin
@@ -1360,7 +1361,7 @@ class SellerCheck:
             return ev
         # "suspiciously cheap" is measured against the price the margin uses (MacBook: buyback, iPhone: retail)
         mg, b = f.get("margin"), f.get("bin")
-        ref = (mg[0] + b * 1.15) if (mg and b) else None
+        ref = f["buyback"][0] if f.get("buyback") else ((mg[0] + b * 1.15) if (mg and b) else None)
         action, note = seller_tier(info, b, sel.get("feedbackScore"), sale=ref)
         f["seller_fb"] = (action, note, info["n"], note.split("; ", 1)[1] if "; " in note else "", bool(self.token))
         f["seller_counts"] = {"sn": info["n"], "spct": info.get("pct"), "bn": info.get("bn"), "bpct": info.get("bpct"),

@@ -232,4 +232,13 @@ check("build: bold entity on grade 5 segment",
       ["160$ (21%) - 5/5"])
 fb = FakeBuild([[dict(hid_ev, reject=["AI: тріщина на задньому склі"])]])
 check("any ❌ lot is not posted", fb.build(txt if isinstance(txt, dict) else {"message_id": 1, "chat": {"id": 1}, "text": "lot"}), [])
+class FakeInfo(R.SellerCheck):
+    def info(self, u):
+        return {"n": 50, "neg12": 0, "neg_old": 0, "pct": 100.0, "reg": NOW - 10 * Y}
+
+
+evm = {"verdict": "buy", "reject": [], "warn": [], "title": "t",
+       "facts": {"bin": 499.98, "margin": (482, 548, (210, 223)), "buyback": (747, 813), "sale": (1053, 1117)}}
+evm = FakeInfo("", "shadow").apply(evm, {"seller": {"username": "x", "feedbackScore": 100}})
+check("MacBook $500 vs buyback $747: not 'cheap'", evm["facts"]["seller_fb"][0], "ok")
 print(f"FAILS {FAILS}")
