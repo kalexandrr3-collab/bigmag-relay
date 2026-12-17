@@ -1,6 +1,3 @@
-2026-12-15T14:01:29+00:00 localhost python3[615185]: 2026-12-15 14:01:29,918 INFO USD rate 45.49 (minfin)
-2026-12-15T14:01:30+00:00 localhost python3[615185]: 2026-12-15 14:01:30,349 INFO item 117569153391: no in 0.4s; reject=['маржа $14 < $100']; warn=['є сліди використання (стан 4)']
-2026-12-15T14:01:30+00:00 localhost python3[615185]: 2026-12-15 14:01:30,349 INFO message 1170: margin / for-parts reject(s) hidden
 2026-12-15T14:09:31+00:00 localhost python3[615185]: 2026-12-15 14:09:31,955 INFO item 860236157298: AI defect in 3.1s (7 img): На 4-му фото видно тріщини заднього скла біля камер; на екрані помітні подряпини, батарея 86%.
 2026-12-15T14:09:31+00:00 localhost python3[615185]: 2026-12-15 14:09:31,956 INFO item 860236157298: no in 3.6s; reject=['маржа $72 < $100']; warn=['продавець просить читати опис', 'є сліди використання (стан 4)', 'доставка по США не врахована']
 2026-12-15T14:09:31+00:00 localhost python3[615185]: 2026-12-15 14:09:31,956 INFO message 1171: margin / for-parts reject(s) hidden
@@ -2994,3 +2991,14 @@
 2026-12-17T13:52:00+00:00 localhost python3[681561]: 2026-12-17 13:52:00,178 INFO item 237254532653: AI defect in 3.7s (9 img): Екран з помітними подряпинами та потертостями вгорі, скло камер подряпане; модель відповідає iPhone
 2026-12-17T13:52:00+00:00 localhost python3[681561]: 2026-12-17 13:52:00,179 INFO item 237254532653: no in 4.8s; reject=['AI: Багато подряпин і затертостей на склі екрана, особливо вгорі; Подряпини на склі камер, видима лінія на одній лінзі; Подряпини на скляному блоці камер і лінзах']; warn=['є сліди використання (стан 4)', 'батарея невідома — заміну враховано']
 2026-12-17T13:52:00+00:00 localhost python3[681561]: 2026-12-17 13:52:00,487 INFO relayed message 1981 via sendMessage
+2026-12-17T13:57:50+00:00 localhost python3[681561]: 2026-12-17 13:57:50,693 INFO item 237254541356: no in 0.5s; reject=['тріщина / розбито: «649   Original Box Used.  Has cracked glass on the back.  it functi»', 'дефект екрана: «649   Original Box Used.  Has cracked glass on the back.  it functions wi»', 'маржа $72 < $100 (із заміною батареї, бо батарея невідома; без заміни $100)']; warn=['є сліди використання (стан 4)', 'батарея невідома — заміну враховано']
+2026-12-17T13:57:50+00:00 localhost python3[681561]: 2026-12-17 13:57:50,694 INFO message 1982: margin / for-parts reject(s) hidden
+2026-12-17T13:58:43+00:00 localhost systemd[1]: Stopping ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot)...
+2026-12-17T13:58:43+00:00 localhost systemd[1]: ebay-relay.service: Deactivated successfully.
+2026-12-17T13:58:43+00:00 localhost systemd[1]: Stopped ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot).
+2026-12-17T13:58:43+00:00 localhost systemd[1]: Started ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot).
+2026-12-17T13:58:43+00:00 localhost python3[681746]: 2026-12-17 13:58:43,233 INFO seller feedback check: mode=shadow, source=public page
+2026-12-17T13:58:43+00:00 localhost python3[681746]: 2026-12-17 13:58:43,497 INFO started v2 as @EbayCleanRelayBot; source=-1005637041920 target=-1005618256584; ebay api=on; ai=on; prices=297; reject_mode=short
+2026-12-17T14:06:51+00:00 localhost python3[681746]: 2026-12-17 14:06:51,338 INFO USD rate 45.35 (minfin)
+2026-12-17T14:06:52+00:00 localhost python3[681746]: 2026-12-17 14:06:52,002 INFO item 227666221183: no in 0.7s; reject=['тріщина / розбито: «. The whole time I owned it I cracked 1 screen protector then had B»', 'дефект екрана: «. The whole time I owned it I cracked 1 screen protector then had Best Buy i»', 'маржа $91 < $110 (із заміною батареї, бо батарея невідома; без заміни $126)']; warn=['батарея невідома — заміну враховано']
+2026-12-17T14:06:52+00:00 localhost python3[681746]: 2026-12-17 14:06:52,002 INFO message 1983: margin / for-parts reject(s) hidden
