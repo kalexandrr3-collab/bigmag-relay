@@ -142,7 +142,8 @@ check("rejected lot not checked", Fake("on", fb_xml([]), 23).apply(ev("no"), ite
 
 f0 = {"bin": 499.98, "spec": "MBP", "condition": "Used", "grade": 4}
 hdr = lambda **k: R.render({"verdict": "buy", "reject": [], "warn": [], "facts": dict(f0, **k)}).split("\n")[0]
-check("header: paid shipping", hdr(ship=25.5), "✅ КУПУВАТИ · MBP · $499.98 + $25.50 доставка = $525.48")
-check("header: free shipping", hdr(ship=0), "✅ КУПУВАТИ · MBP · $499.98 з доставкою")
+check("header: paid shipping", hdr(ship=25.5), "✅ КУПУВАТИ · MBP · $525.48")
+check("header: free shipping", hdr(ship=0), "✅ КУПУВАТИ · MBP · $499.98")
 check("header: unknown shipping", hdr(), "✅ КУПУВАТИ · MBP · $499.98")
+check("no AI line in card", "AI:" in R.render({"verdict": "buy", "reject": [], "warn": [], "facts": dict(f0, ai="AI: ok")}), False)
 print(f"FAILS {FAILS}")

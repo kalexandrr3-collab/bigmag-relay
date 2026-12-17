@@ -848,12 +848,7 @@ def render(ev):
         label = "⚠️ НЕМАЄ В ПРАЙСІ — оцініть ціну самі"
     # owner, 17.12: US shipping is always shown together with the price
     b, ship = f.get("bin"), f.get("ship")
-    if b is not None and ship:
-        price = f"{money(b)} + {money(ship)} доставка = {money(b + ship)}"
-    elif b is not None and ship == 0:
-        price = f"{money(b)} з доставкою"
-    else:
-        price = money(b)
+    price = money(b + ship) if (b is not None and ship) else money(b)  # owner: one number, shipping included
     lines = [f"{label} · {f.get('spec', '?')} · {price}"]
     if f.get("margin"):
         m4, m5, need = f["margin"]
@@ -866,8 +861,7 @@ def render(ev):
                          f"поріг {(str(need) + '$') if need else 'н/д'}")
         else:
             lines.append(f"Маржа: ${m4:.0f} (ст.4) / ${m5:.0f} (ст.5), поріг {('$' + str(need)) if need else 'н/д'}")
-    if f.get("ai"):
-        lines.append(f["ai"])
+    # owner, 17.12: the AI comment is not shown in the card (its findings still drive the verdict / notes)
     if f.get("price_note"):
         lines.append(f["price_note"])
     if f.get("battery_note"):
