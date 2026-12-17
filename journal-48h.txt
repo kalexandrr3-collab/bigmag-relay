@@ -1,9 +1,3 @@
-2026-12-15T03:39:14+00:00 localhost python3[606606]: 2026-12-15 03:39:14,380 INFO item 206770310458: no in 0.4s; reject=['маржа $29 < $100']; warn=[]
-2026-12-15T03:39:14+00:00 localhost python3[606606]: 2026-12-15 03:39:14,380 INFO message 1101: margin / for-parts reject(s) hidden
-2026-12-15T03:41:14+00:00 localhost python3[606606]: 2026-12-15 03:41:14,107 INFO item 801043954050: no in 0.4s; reject=["проблема батареї: «y Health is 72%, so there's a service battery message. The cycle count is 7»", 'маржа $105 < $110']; warn=[]
-2026-12-15T03:41:14+00:00 localhost python3[606606]: 2026-12-15 03:41:14,107 INFO message 1102: margin / for-parts reject(s) hidden
-2026-12-15T03:47:15+00:00 localhost python3[606606]: 2026-12-15 03:47:15,029 INFO item 407434276750: no in 0.7s; reject=['дефект екрана: «OS and drivers preinstalled. Screen has lines on it, otherwise fully functi»']; warn=['батарея не вказана']
-2026-12-15T03:47:15+00:00 localhost python3[606606]: 2026-12-15 03:47:15,319 INFO relayed message 1103 via sendMessage
 2026-12-15T03:53:14+00:00 localhost python3[606606]: 2026-12-15 03:53:14,510 INFO item 940170142699: no in 0.4s; reject=['тріщина / розбито: «ng. Back glass is chipped and cracked at the bottom-left corner (sm»', 'сколи / відсутня фарба на корпусі — потрібна заміна корпусу: «Fully working. Back glass is chipped and cracked at the bottom-left corner (small chips al»', 'неоригінальна / замінена деталь: «iOS shows "Service" message - plan on a battery replacement. Screen clean with protector i»']; warn=['продавець просить читати опис', 'є сліди використання (стан 4)']
 2026-12-15T03:53:14+00:00 localhost python3[606606]: 2026-12-15 03:53:14,790 INFO relayed message 1104 via sendMessage
 2026-12-15T04:08:15+00:00 localhost python3[606606]: 2026-12-15 04:08:15,022 INFO item 138009180834: no in 0.6s; reject=['маржа $23 < $70']; warn=['є сліди використання (стан 4)', 'доставка по США не врахована']
