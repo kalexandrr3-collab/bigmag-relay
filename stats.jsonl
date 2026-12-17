@@ -1659,3 +1659,12 @@
 {"ts": 1797541493.1351714, "id": "407440311219", "cat": "macbook", "v": "no", "price": 349.99, "ai": false, "margin": 170.6096256890849, "why": ["дефект за описом"], "hidden": true, "sfb": null}
 {"ts": 1797541494.6595457, "id": "336946879029", "cat": "iphone", "v": "no", "price": 424.99, "ai": false, "margin": 21.447905733186303, "why": ["маржа"], "hidden": true, "sfb": null}
 {"ts": 1797541792.8915224, "id": "920266646528", "cat": "iphone", "v": "no", "price": 229.99, "ai": false, "margin": 46.206097574421165, "why": ["дефект за описом", "маржа"], "hidden": true, "sfb": null}
+{"ts": 1797541862.3312876, "id": "407440316878", "cat": "macbook", "v": "buy", "price": 349.99, "ai": true, "margin": 214.71105898566708, "why": [], "hidden": false, "sfb": "ok"}
+{"ts": 1797541927.223795, "id": "377742644976", "cat": "iphone", "v": "buy", "price": 330.0, "ai": true, "margin": 275.18577728776194, "why": [], "hidden": false, "sfb": "hide"}
+{"ts": 1797541972.5600603, "id": "287803796813", "cat": "iphone", "v": "no", "price": 519.99, "ai": false, "margin": 184.5914338478501, "why": ["блокування / оператор", "дефект за описом"], "hidden": true, "sfb": null}
+{"ts": 1797542333.0203304, "id": "407440328436", "cat": "iphone", "v": "no", "price": 115.0, "ai": false, "margin": 319.569184123484, "why": ["вже продано / недоступний", "дефект за описом"], "hidden": true, "sfb": null}
+{"ts": 1797542392.8550222, "id": "880216006130", "cat": "iphone", "v": "no", "price": 330.0, "ai": false, "margin": 52.47353914002207, "why": ["маржа"], "hidden": true, "sfb": null}
+{"ts": 1797542512.6420832, "id": "336946908066", "cat": "iphone", "v": "no", "price": 364.99, "ai": false, "margin": 45.311114112458654, "why": ["маржа"], "hidden": true, "sfb": null}
+{"ts": 1797542525.8975134, "id": "880216003020", "cat": "iphone", "v": "buy", "price": 250.0, "ai": true, "margin": 78.32138919514881, "why": [], "hidden": false, "sfb": "ok"}
+{"ts": 1797542634.9548979, "id": "327513350703", "cat": "iphone", "v": "no", "price": 225.0, "ai": true, "margin": 17.688809261301003, "why": ["маржа"], "hidden": true, "sfb": null}
+{"ts": 1797542706.2591846, "id": "820494220856", "cat": "iphone", "v": "no", "price": 274.99, "ai": true, "margin": 115.73503914002202, "why": ["дефект на фото / в описі (AI)"], "hidden": true, "sfb": "hide"}
