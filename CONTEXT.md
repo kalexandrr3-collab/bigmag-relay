@@ -102,6 +102,7 @@ functional faults (keyboard, trackpad, ports…).
 - API error → ⚠️ «відгуки продавця не перевірено», never a reject. 17.12: eBay answers the server's page request with a
   captcha (307 → /splashui/captcha); the page check then pauses 6 h. Reliable source = Trading API with EBAY_USER_TOKEN.
 - Below the separator only «🔗 View on eBay» (direct eBay link) is kept (17.12).
+- AI field `attention` (one phrase ≤ 10 words, or null) → card line «❗ …» above the notes (17.12).
 - uBuyFirst may send the photo as a separate message without a link: relayed only right after a shown lot (17.12).
 - `SELLER_MODE=shadow` (default, first week): nothing hidden, seller line ends with «(тест: ✅ / було б ⚠️ / було б приховано)»,
   daily stats count what would be hidden. `SELLER_MODE=on` to enforce, `off` to disable.
