@@ -2974,3 +2974,10 @@
 2026-12-17T12:19:54+00:00 localhost python3[670467]: 2026-12-17 12:19:54,185 WARNING item 900177067858: AI failed: AI: HTTP 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.
 2026-12-17T12:19:54+00:00 localhost python3[670467]: 2026-12-17 12:19:54,185 INFO item 900177067858: check in 2.3s; reject=[]; warn=['батарея невідома — заміну враховано', 'доставка по США не врахована', 'AI недоступний — фото не перевірено']
 2026-12-17T12:19:54+00:00 localhost python3[670467]: 2026-12-17 12:19:54,502 INFO relayed message 1970 via sendPhoto
+2026-12-17T12:21:47+00:00 localhost python3[670467]: 2026-12-17 12:21:47,868 WARNING item 206775171979: AI failed: AI: HTTP 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.
+2026-12-17T12:21:47+00:00 localhost python3[670467]: 2026-12-17 12:21:47,869 INFO item 206775171979: no in 0.9s; reject=['маржа $116 < $130']; warn=['є сліди використання (стан 4)', 'AI недоступний — фото не перевірено']
+2026-12-17T12:21:47+00:00 localhost python3[670467]: 2026-12-17 12:21:47,869 INFO message 1971: margin / for-parts reject(s) hidden
+2026-12-17T12:34:47+00:00 localhost python3[670467]: 2026-12-17 12:34:47,296 WARNING seller alexsh-72: feedback check failed: eBay feedback page: not recognised
+2026-12-17T12:34:47+00:00 localhost python3[670467]: 2026-12-17 12:34:47,684 WARNING item 900177109870: AI failed: AI: HTTP 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.
+2026-12-17T12:34:47+00:00 localhost python3[670467]: 2026-12-17 12:34:47,685 INFO item 900177109870: check in 1.2s; reject=[]; warn=['батарея невідома — заміну враховано', 'доставка по США не врахована', 'AI недоступний — фото не перевірено']
+2026-12-17T12:34:47+00:00 localhost python3[670467]: 2026-12-17 12:34:47,984 INFO relayed message 1972 via sendPhoto
