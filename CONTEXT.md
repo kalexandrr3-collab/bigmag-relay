@@ -91,6 +91,7 @@ functional faults (keyboard, trackpad, ports…).
 - 3+ as seller, no negative/neutral in 12 months → ok. Old negative ok only with 20+ and 98%+.
 - 1–2 as seller → ⚠️ only if price ≤ $500, account ≥ 2 years, total rating ≥ 20; else hide.
 - 0 as seller → ⚠️ only if price ≤ $400, account ≥ 5 years, total rating ≥ 50; else hide.
+- Card (17.12): price shows US shipping together («$X + $Y доставка = $Z» / «$X з доставкою»); returns not shown.
 - MDM text rule also catches Apple Business Account/Manager, ABM, DEP enrolled, corporate/managed/supervised device (17.12).
 - Always hide: account < 6 months. Price < 50% of the price the margin is based on (MacBook buyback, iPhone retail)
   → ⚠️ «перевірити», never hidden (owner 17.12: may be a great deal).

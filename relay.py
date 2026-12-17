@@ -846,7 +846,15 @@ def render(ev):
     label = VERDICT_LABEL[ev["verdict"]]
     if ev["verdict"] == "check" and "моделі немає в прайсі — маржу не пораховано" in ev["warn"]:
         label = "⚠️ НЕМАЄ В ПРАЙСІ — оцініть ціну самі"
-    lines = [f"{label} · {f.get('spec', '?')} · {money(f.get('bin'))}"]
+    # owner, 17.12: US shipping is always shown together with the price
+    b, ship = f.get("bin"), f.get("ship")
+    if b is not None and ship:
+        price = f"{money(b)} + {money(ship)} доставка = {money(b + ship)}"
+    elif b is not None and ship == 0:
+        price = f"{money(b)} з доставкою"
+    else:
+        price = money(b)
+    lines = [f"{label} · {f.get('spec', '?')} · {price}"]
     if f.get("margin"):
         m4, m5, need = f["margin"]
         sale = f.get("sale")
@@ -882,8 +890,7 @@ def render(ev):
         if "seller_name" in f:  # owner, 16.12: rating % + feedback as buyer / as seller
             pct = f.get("seller_pct")
             pct_s = "?" if pct is None else (f"{pct:.0f}%" if pct == int(pct) else f"{pct:.1f}%")
-            lines.append(f"Продавець: {f['seller_name']} · {pct_s} · Повернення: {f.get('returns')}"
-                         + (f" · Доставка США: {money(f['ship'])}" if f.get("ship") is not None else ""))
+            lines.append(f"Продавець: {f['seller_name']} · {pct_s}")  # owner, 17.12: no returns / shipping here
             score = f.get("seller_score")
             if sfb and len(sfb) > 2:
                 n = sfb[2]
@@ -902,8 +909,7 @@ def render(ev):
                 fb += f" (тест: {would}{' — ' + reason if reason and sfb[0] != 'ok' else ''})"
             lines.append("Відгуки: " + fb)
         else:
-            lines.append(f"Продавець: {f.get('seller')} · Повернення: {f.get('returns')}"
-                         + (f" · Доставка США: {money(f['ship'])}" if f.get("ship") is not None else ""))
+            lines.append(f"Продавець: {f.get('seller')}")
         if ev["warn"]:
             lines.append(("Примітки: " if ev["verdict"] == "buy" else "Ризики: ") + "; ".join(ev["warn"]))
     return "\n".join(lines)

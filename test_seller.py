@@ -93,7 +93,7 @@ R.SELLER_MODE_ON[0] = False
 txt = R.render(dict(e, facts=dict(e["facts"], condition="Used", grade=4, seller="kaynetty 199 / 100%", returns="так")))
 txt = R.render(dict(e, facts=dict(e["facts"], condition="Used", grade=4, returns="так", seller_name="kaynetty",
                                   seller_score=199, seller_pct=100.0)))
-check("card: rating line", "Продавець: kaynetty · 100% · Повернення: так" in txt, True)
+check("card: rating line", "Продавець: kaynetty · 100%\n" in txt and "Повернення" not in txt, True)
 check("card: buyer/seller line", "Відгуки: як покупець 199 · як продавець 0 (тест: було б приховано — немає відгуків як продавець)" in txt, True)
 sc = Fake("on", fb_xml([]), 23)
 e = sc.apply(ev(), item)
@@ -140,4 +140,9 @@ e = FakeWeb("", "shadow").apply(ev(), item)
 check("web: shadow note for 0 as seller", (e["verdict"], e["facts"]["seller_fb"][0]), ("buy", "hide"))
 check("rejected lot not checked", Fake("on", fb_xml([]), 23).apply(ev("no"), item)["verdict"], "no")
 
+f0 = {"bin": 499.98, "spec": "MBP", "condition": "Used", "grade": 4}
+hdr = lambda **k: R.render({"verdict": "buy", "reject": [], "warn": [], "facts": dict(f0, **k)}).split("\n")[0]
+check("header: paid shipping", hdr(ship=25.5), "✅ КУПУВАТИ · MBP · $499.98 + $25.50 доставка = $525.48")
+check("header: free shipping", hdr(ship=0), "✅ КУПУВАТИ · MBP · $499.98 з доставкою")
+check("header: unknown shipping", hdr(), "✅ КУПУВАТИ · MBP · $499.98")
 print(f"FAILS {FAILS}")
