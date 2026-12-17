@@ -93,7 +93,7 @@ functional faults (keyboard, trackpad, ports…).
 - 3+ as seller, no negative in 12 months → ok (neutral ignored). Old negative ok only with 20+ and 98%+.
 - 1–2 as seller → ⚠️ only if price ≤ $500, account ≥ 2 years, total rating ≥ 20; else hide.
 - 0 as seller → ⚠️ only if price ≤ $400, account ≥ 5 years, total rating ≥ 50; else hide.
-- Card (17.12): price = one number with US shipping included; no returns, no AI comment line; battery only in the
+- Card (17.12): price = one number with US shipping included; no returns, no AI comment line;
   grade = **bold** part of the margin line (4/5 or 5/5), no separate grade / «Used»; battery line only (with the
   replacement note); one line «Відгуки: як продавець N (P%) · як покупець M (Q%)»
   without the seller name (buyer side via GetFeedback FeedbackReceivedAsBuyer). No «Примітки» on ✅ cards;
