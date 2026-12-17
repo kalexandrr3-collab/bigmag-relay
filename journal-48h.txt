@@ -1,39 +1,3 @@
-2026-12-15T20:25:46+00:00 localhost python3[624792]: 2026-12-15 20:25:46,995 INFO item 267873478129: AI defect in 5.3s (6 img): Продавець сам пише про ремонт задньої камери та Unknown Part; корпус чистий, без сколів, на екрані з
-2026-12-15T20:25:46+00:00 localhost python3[624792]: 2026-12-15 20:25:46,996 INFO item 267873478129: no in 5.8s; reject=['AI: Задня камера замінена, у налаштуваннях «Unknown Part» (неоригінальна деталь); неоригінальна деталь / Unknown Part на фото']; warn=[]
-2026-12-15T20:25:47+00:00 localhost python3[624792]: 2026-12-15 20:25:47,406 INFO relayed message 1352 via sendMessage
-2026-12-15T20:26:33+00:00 localhost python3[624792]: 2026-12-15 20:26:33,154 INFO item 366884293007: no in 0.5s; reject=['неоригінальна / замінена деталь: «ID\n BCGE8684A\n Cosmetic condition:\n The screen has been replaced with a non-genuine screen»', 'маржа $90 < $130']; warn=['є сліди використання (стан 4)']
-2026-12-15T20:26:33+00:00 localhost python3[624792]: 2026-12-15 20:26:33,155 INFO message 1353: margin / for-parts reject(s) hidden
-2026-12-15T20:27:35+00:00 localhost python3[624792]: 2026-12-15 20:27:35,876 INFO item 840223908228: AI defect in 2.5s (3 img): Заднє скло тріснуте в куті, скло камер побите, на рамці помітні подряпини — потрібен ремонт корпусу.
-2026-12-15T20:27:35+00:00 localhost python3[624792]: 2026-12-15 20:27:35,878 INFO item 840223908228: no in 3.0s; reject=["AI: Тріщини на задньому склі в лівому нижньому куті; Пошкоджене скло/кільця камер, видно сколи й тріщини навколо об'єктивів; Подряпини та сколи на рамці, видно на фото торця"]; warn=['батарея невідома — заміну враховано', 'доставка по США не врахована']
-2026-12-15T20:27:36+00:00 localhost python3[624792]: 2026-12-15 20:27:36,315 INFO relayed message 1354 via sendMessage
-2026-12-15T20:29:18+00:00 localhost python3[624792]: 2026-12-15 20:29:18,671 WARNING getUpdates: network error: [Errno 104] Connection reset by peer - retry in 5s
-2026-12-15T20:32:33+00:00 localhost python3[624792]: 2026-12-15 20:32:33,444 INFO item 860236846301: no in 0.5s; reject=["вм'ятина / погнутий корпус: «e scuffs, scratches, wear and dings along the corner, see photos.»"]; warn=['є сліди використання (стан 4)']
-2026-12-15T20:32:33+00:00 localhost python3[624792]: 2026-12-15 20:32:33,838 INFO relayed message 1355 via sendMessage
-2026-12-15T20:32:39+00:00 localhost python3[624792]: 2026-12-15 20:32:39,666 INFO item 307337142175: AI ok in 4.9s (3 img): Корпус і клавіатура чисті, без видимих подряпин чи вм'ятин; батарея 94%, 49 циклів, стан Normal.
-2026-12-15T20:32:39+00:00 localhost python3[624792]: 2026-12-15 20:32:39,666 INFO item 307337142175: buy in 5.5s; reject=[]; warn=['доставка по США не врахована']
-2026-12-15T20:32:40+00:00 localhost python3[624792]: 2026-12-15 20:32:40,081 INFO relayed message 1356 via sendPhoto
-2026-12-15T20:32:43+00:00 localhost python3[624792]: 2026-12-15 20:32:43,476 INFO item 801046762605: AI defect in 2.6s (9 img): На рамці по всьому периметру чітко видно сколи фарби з оголеним металом, потрібна заміна корпусу; ек
-2026-12-15T20:32:43+00:00 localhost python3[624792]: 2026-12-15 20:32:43,476 INFO item 801046762605: no in 3.0s; reject=['маржа $99 < $100']; warn=['продавець просить читати опис']
-2026-12-15T20:32:43+00:00 localhost python3[624792]: 2026-12-15 20:32:43,476 INFO message 1357: margin / for-parts reject(s) hidden
-2026-12-15T20:33:32+00:00 localhost python3[624792]: 2026-12-15 20:33:32,783 INFO item 900172952652: no in 0.5s; reject=["вм'ятина / погнутий корпус: «[шкала станів продавця]     dents.  IMPORTANT   All items are f»"]; warn=['батарея невідома — заміну враховано']
-2026-12-15T20:33:33+00:00 localhost python3[624792]: 2026-12-15 20:33:33,183 INFO relayed message 1358 via sendMessage
-2026-12-15T20:33:38+00:00 localhost python3[624792]: 2026-12-15 20:33:38,712 INFO item 900172952601: AI ok in 4.7s (1 img): На фото сколів чи вм'ятин не видно; продавець сам вказує сильні подряпини на екрані та потертості ра
-2026-12-15T20:33:38+00:00 localhost python3[624792]: 2026-12-15 20:33:38,712 INFO item 900172952601: no in 5.1s; reject=['маржа $82 < $100']; warn=['є сліди використання (стан 4)']
-2026-12-15T20:33:38+00:00 localhost python3[624792]: 2026-12-15 20:33:38,712 INFO message 1359: margin / for-parts reject(s) hidden
-2026-12-15T20:34:36+00:00 localhost python3[624792]: 2026-12-15 20:34:36,113 INFO item 820485938205: AI ok in 2.3s (6 img): Фото та скріншоти відповідають iPhone 15 Pink, видимих дефектів немає, батарея 90%, без прив'язки до
-2026-12-15T20:34:36+00:00 localhost python3[624792]: 2026-12-15 20:34:36,114 INFO item 820485938205: buy in 2.8s; reject=[]; warn=[]
-2026-12-15T20:34:36+00:00 localhost python3[624792]: 2026-12-15 20:34:36,560 INFO relayed message 1360 via sendPhoto
-2026-12-15T20:35:38+00:00 localhost python3[624792]: 2026-12-15 20:35:38,280 INFO item 801046781540: AI defect in 5.5s (7 img): На рамці й куті біля камер помітні сколи фарби, а екран густо вкритий подряпинами.
-2026-12-15T20:35:38+00:00 localhost python3[624792]: 2026-12-15 20:35:38,281 INFO item 801046781540: no in 5.9s; reject=['маржа $99 < $100']; warn=['продавець просить читати опис']
-2026-12-15T20:35:38+00:00 localhost python3[624792]: 2026-12-15 20:35:38,281 INFO message 1361: margin / for-parts reject(s) hidden
-2026-12-15T20:36:35+00:00 localhost python3[624792]: 2026-12-15 20:36:35,721 INFO item 840223934467: AI ok in 2.3s (6 img): Продавець зазначає помітні потертості екрана; корпус на фото чистий, батарея 81%, модель збігається,
-2026-12-15T20:36:35+00:00 localhost python3[624792]: 2026-12-15 20:36:35,723 INFO item 840223934467: buy in 2.8s; reject=[]; warn=[]
-2026-12-15T20:36:36+00:00 localhost python3[624792]: 2026-12-15 20:36:36,125 INFO relayed message 1362 via sendPhoto
-2026-12-15T20:39:34+00:00 localhost python3[624792]: 2026-12-15 20:39:34,053 INFO USD rate 45.44 (minfin)
-2026-12-15T20:39:34+00:00 localhost python3[624792]: 2026-12-15 20:39:34,597 INFO item 840223938172: no in 0.5s; reject=["вм'ятина / погнутий корпус: «n due to some deep scratches, dents and wear. The bottom is in fa»"]; warn=['є сліди використання (стан 4)']
-2026-12-15T20:39:34+00:00 localhost python3[624792]: 2026-12-15 20:39:34,993 INFO relayed message 1363 via sendMessage
-2026-12-15T20:40:33+00:00 localhost python3[624792]: 2026-12-15 20:40:33,367 INFO item 960316555876: no in 0.5s; reject=['тріщина / розбито: «Unlocked   ***   Device has a broken ear speaker with minor s igns»', 'маржа $99 < $100']; warn=['продавець просить читати опис']
-2026-12-15T20:40:33+00:00 localhost python3[624792]: 2026-12-15 20:40:33,369 INFO message 1364: margin / for-parts reject(s) hidden
 2026-12-15T20:43:35+00:00 localhost python3[624792]: 2026-12-15 20:43:35,943 INFO item 227663649378: no in 0.5s; reject=['неоригінальна / замінена деталь: «e 13 Pro Max 512GB Gold (UNLOCKED)\n\nHad screen replaced but not calibrated yet. Also will »', 'маржа $46 < $100 (із заміною батареї, бо батарея невідома; без заміни $75)']; warn=['батарея невідома — заміну враховано']
 2026-12-15T20:43:35+00:00 localhost python3[624792]: 2026-12-15 20:43:35,945 INFO message 1365: margin / for-parts reject(s) hidden
 2026-12-15T20:44:32+00:00 localhost python3[624792]: 2026-12-15 20:44:32,992 INFO item 860236857264: no in 0.5s; reject=['тріщина / розбито: «Unlocked   ***   Device has a broken charge port with minor s igns»', 'маржа $99 < $100']; warn=['продавець просить читати опис']
@@ -3186,3 +3150,19 @@
 2026-12-17T20:25:11+00:00 localhost python3[685818]: 2026-12-17 20:25:11,423 INFO item 237255258523: AI ok in 6.5s (16 img): Корпус і торці чисті, без сколів; батарея 85%, без SIM-блокування; на фото колір темний, а в назві S
 2026-12-17T20:25:11+00:00 localhost python3[685818]: 2026-12-17 20:25:11,424 INFO item 237255258523: no in 7.2s; reject=['маржа 11% < 20% ($76) (із заміною батареї, бо батарея невідома; без заміни $112)']; warn=['батарея невідома — заміну враховано']
 2026-12-17T20:25:11+00:00 localhost python3[685818]: 2026-12-17 20:25:11,424 INFO message 2161: margin / for-parts reject(s) hidden
+2026-12-17T20:25:58+00:00 localhost python3[685818]: 2026-12-17 20:25:58,392 INFO item 336946814059: no in 0.5s; reject=['вже недоступний', 'дефект екрана: «peration.    Devices can have screen issues of all types or other minor i»', 'дефект екрана: «re may be screen burns, white spots, other LCD marks, nonfunctional buttons»', 'блокування / MDM / iCloud: «show what carrier the device is locked to  If the device is unlocked»', 'маржа 7% < 20% ($25)']; warn=['є сліди використання (стан 4)']
+2026-12-17T20:25:58+00:00 localhost python3[685818]: 2026-12-17 20:25:58,393 INFO message 2162: margin / for-parts reject(s) hidden
+2026-12-17T20:26:02+00:00 localhost python3[685818]: 2026-12-17 20:26:02,513 INFO item 860242336835: AI ok in 2.7s (7 img): Видимих дефектів корпусу чи скла немає; батарея 78%, пристрій unlocked, фото відповідають iPhone 14
+2026-12-17T20:26:02+00:00 localhost python3[685818]: 2026-12-17 20:26:02,514 INFO item 860242336835: no in 3.1s; reject=['маржа 14% < 20% ($63)']; warn=['доставка по США не врахована']
+2026-12-17T20:26:02+00:00 localhost python3[685818]: 2026-12-17 20:26:02,514 INFO message 2163: margin / for-parts reject(s) hidden
+2026-12-17T20:27:00+00:00 localhost python3[685818]: 2026-12-17 20:27:00,696 INFO item 820494055410: no in 0.4s; reject=["вм'ятина / погнутий корпус: «stickers, along with scuffs, dents, scratches, and overall wear,»"]; warn=['є сліди використання (стан 4)']
+2026-12-17T20:27:00+00:00 localhost python3[685818]: 2026-12-17 20:27:00,696 INFO message 2164: margin / for-parts reject(s) hidden
+2026-12-17T20:27:52+00:00 localhost python3[685818]: 2026-12-17 20:27:52,286 INFO item 336946817888: no in 0.5s; reject=['вже недоступний', 'дефект екрана: «peration.    Devices can have screen issues of all types or other minor i»', 'дефект екрана: «re may be screen burns, white spots, other LCD marks, nonfunctional buttons»', 'блокування / MDM / iCloud: «show what carrier the device is locked to  If the device is unlocked»', 'маржа 15% < 20% ($52)']; warn=['є сліди використання (стан 4)']
+2026-12-17T20:27:52+00:00 localhost python3[685818]: 2026-12-17 20:27:52,287 INFO message 2165: margin / for-parts reject(s) hidden
+2026-12-17T20:28:54+00:00 localhost python3[685818]: 2026-12-17 20:28:54,002 INFO item 940176498392: no in 0.6s; reject=['маржа 7% < 20% ($21)']; warn=['продається AS-IS', 'є сліди використання (стан 4)']
+2026-12-17T20:28:54+00:00 localhost python3[685818]: 2026-12-17 20:28:54,004 INFO message 2166: margin / for-parts reject(s) hidden
+2026-12-17T20:29:58+00:00 localhost python3[685818]: 2026-12-17 20:29:58,435 INFO item 267875306751: AI ok in 5.9s (12 img): iPhone 16 Pro 128GB (A3083) збігається зі специфікацією; на рамці лише легкі потертості без явних ск
+2026-12-17T20:29:58+00:00 localhost python3[685818]: 2026-12-17 20:29:58,436 INFO item 267875306751: no in 6.6s; reject=['маржа 13% < 15% ($95)']; warn=['є сліди використання (стан 4)', 'доставка по США не врахована']
+2026-12-17T20:29:58+00:00 localhost python3[685818]: 2026-12-17 20:29:58,437 INFO message 2167: margin / for-parts reject(s) hidden
+2026-12-17T20:34:52+00:00 localhost python3[685818]: 2026-12-17 20:34:52,173 INFO item 960323980903: no in 0.4s; reject=['не працює / на запчастини: «[шкала станів продавця]   P For parts / repair Not sold as a fully»', 'блокування / MDM / iCloud: «it. Overall functionality and Activation Lock / MDM status require verifica»']; warn=['батарея не вказана']
+2026-12-17T20:34:52+00:00 localhost python3[685818]: 2026-12-17 20:34:52,175 INFO message 2168: margin / for-parts reject(s) hidden
