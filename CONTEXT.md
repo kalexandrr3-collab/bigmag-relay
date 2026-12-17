@@ -94,8 +94,10 @@ functional faults (keyboard, trackpad, ports…).
 - 1–2 as seller → ⚠️ only if price ≤ $500, account ≥ 2 years, total rating ≥ 20; else hide.
 - 0 as seller → ⚠️ only if price ≤ $400, account ≥ 5 years, total rating ≥ 50; else hide.
 - Card (17.12): price = one number with US shipping included; no returns, no AI comment line; battery only in the
-  «Стан» line (with the replacement note); one seller line «Продавець: X · як продавець N (P%) · як покупець M (Q%)»
-  (buyer side via GetFeedback FeedbackReceivedAsBuyer).
+  grade = **bold** part of the margin line (4/5 or 5/5), no separate grade / «Used»; battery line only (with the
+  replacement note); one line «Відгуки: як продавець N (P%) · як покупець M (Q%)»
+  without the seller name (buyer side via GetFeedback FeedbackReceivedAsBuyer). No «Примітки» on ✅ cards;
+  ⚠️ cards keep «Ризики». Seller check also runs on lots the AI rescued to ✅/⚠️.
 - MDM text rule also catches Apple Business Account/Manager, ABM, DEP enrolled, corporate/managed/supervised device (17.12).
 - Always hide: account < 6 months. Price < 50% of the price the margin is based on (MacBook buyback, iPhone retail)
   → ⚠️ «перевірити», never hidden (owner 17.12: may be a great deal).

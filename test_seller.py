@@ -94,8 +94,8 @@ txt = R.render(dict(e, facts=dict(e["facts"], condition="Used", grade=4, seller=
 txt = R.render(dict(e, facts=dict(e["facts"], condition="Used", grade=4, returns="так", seller_name="kaynetty",
                                   seller_score=199, seller_pct=100.0)))
 check("card: one seller line with both roles",
-      "Продавець: kaynetty · як продавець 0 · як покупець 0 (тест: було б приховано — немає відгуків як продавець)" in txt
-      and "Відгуки:" not in txt and "Повернення" not in txt, True)
+      "Відгуки: як продавець 0 · як покупець 0 (тест: було б приховано — немає відгуків як продавець)" in txt
+      and txt.count("Відгуки:") == 1 and "Повернення" not in txt and "kaynetty" not in txt, True)
 sc = Fake("on", fb_xml([]), 23)
 e = sc.apply(ev(), item)
 check("on: hidden reject", (e["verdict"], any(r.startswith(R.HIDDEN_REJECTS) for r in e["reject"])), ("no", True))
@@ -212,6 +212,22 @@ fx = dict(f0, seller_name="w", seller_score=7323, seller_pct=99.9,
           seller_fb=("ok", "", 6890, "", True), seller_counts={"sn": 6890, "spct": 99.9, "bn": 433, "bpct": 100.0, "exact": True},
           battery=78, battery_note="батарея 78% < 87% → заміна 1600 грн (~$35) врахована")
 txt = R.render({"verdict": "buy", "reject": [], "warn": [], "facts": fx})
-check("card: seller line exact", "Продавець: w · як продавець 6890 (99.9%) · як покупець 433 (100%) (тест: ✅)" in txt, True)
-check("card: battery once", (txt.count("78%"), "Стан: Used, оцінка 4/5, батарея 78% < 87% → заміна" in txt), (1, True))
+check("card: seller line exact", "Відгуки: як продавець 6890 (99.9%) · як покупець 433 (100%) (тест: ✅)" in txt, True)
+check("card: battery once", (txt.count("78%"), "\nБатарея 78% < 87% → заміна" in txt, "Оцінка" in txt), (1, True, False))
+txt2 = R.render({"verdict": "buy", "reject": [], "warn": ["є сліди використання (стан 4)"], "facts": fx})
+check("card ✅: no name, no Used, no notes", ("w ·" in txt2, "Used" in txt2, "Примітки" in txt2), (False, False, False))
+txt3 = R.render({"verdict": "check", "reject": [], "warn": ["батарея не вказана"], "facts": fx})
+check("card ⚠️: risks kept", "Ризики: батарея не вказана" in txt3, True)
+fm = dict(fx, margin=(107, 160, 110), sale=(700, 760), grade=5)
+clean, bents = R.take_bold(R.render({"verdict": "buy", "reject": [], "warn": [], "facts": fm}))
+u = clean.encode("utf-16-le")
+check("grade 5 is bold in the margin line",
+      [u[e["offset"] * 2:(e["offset"] + e["length"]) * 2].decode("utf-16-le") for e in bents], ["160$ (21%) - 5/5"])
+check("no markers left", ("\x01" in clean, "\x02" in clean), (False, False))
+fb = FakeBuild([[dict(ok_ev, facts=dict(fm))]])
+out = fb.build({"message_id": 1, "chat": {"id": 1}, "text": "lot"})[0][1]
+bt = out["text"].encode("utf-16-le")
+check("build: bold entity on grade 5 segment",
+      [bt[e["offset"] * 2:(e["offset"] + e["length"]) * 2].decode("utf-16-le") for e in out["entities"] if e["type"] == "bold"][1:],
+      ["160$ (21%) - 5/5"])
 print(f"FAILS {FAILS}")

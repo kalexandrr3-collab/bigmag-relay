@@ -875,6 +875,25 @@ def money(v):
     return "?" if v is None else (f"${v:,.0f}" if v == int(v) else f"${v:,.2f}")
 
 
+B0, B1 = "\x01", "\x02"  # bold markers inside rendered cards; turned into Telegram entities by take_bold()
+
+
+def take_bold(text):
+    """Strip B0/B1 markers and return (clean_text, bold entities with UTF-16 offsets)."""
+    out, ents, start, pos = [], [], None, 0
+    for ch in text:
+        if ch == B0:
+            start = pos
+        elif ch == B1:
+            if start is not None and pos > start:
+                ents.append({"type": "bold", "offset": start, "length": pos - start})
+            start = None
+        else:
+            out.append(ch)
+            pos += u16len(ch)
+    return "".join(out), ents
+
+
 def _pct(p):
     return "" if p is None else (f" ({p:.0f}%)" if round(p, 1) == int(p) else f" ({p:.1f}%)")
 
@@ -883,7 +902,7 @@ def seller_line(f):
     """Owner, 17.12: one line — feedback as seller and as buyer, each with its %; no separate total."""
     sfb, c = f.get("seller_fb"), f.get("seller_counts")
     score, total_pct = f.get("seller_score"), f.get("seller_pct")
-    parts = [f"Продавець: {f['seller_name']}"]
+    parts = ["Відгуки:"]  # owner, 17.12: no seller name
     if c and (c["exact"] or c["sn"] < 25):
         parts.append(f"як продавець {c['sn']}{_pct(c['spct'])}")
         if c.get("bn") is not None:
@@ -897,7 +916,7 @@ def seller_line(f):
         parts.append(f"всього {score if score is not None else '?'}{_pct(total_pct)}")
         if sfb:
             parts.append("відгуки як продавця не перевірено")
-    line = " · ".join(parts)
+    line = parts[0] + " " + " · ".join(parts[1:])
     if sfb and sfb[0] != "err" and not SELLER_MODE_ON[0]:
         would = {"ok": "✅", "warn": "було б ⚠️", "hide": "було б приховано"}[sfb[0]]
         reason = sfb[3] if len(sfb) > 3 else ""
@@ -921,8 +940,14 @@ def render(ev):
             s4, s5 = sale
             if f.get("show_margin"):
                 m4, m5 = f["show_margin"]
-            lines.append(f"Маржа: {m4:.0f}$ ({m4 / s4 * 100:.0f}%) - 4/5 / {m5:.0f}$ ({m5 / s5 * 100:.0f}%) - 5/5, "
-                         f"поріг {(str(need) + '$') if need else 'н/д'}")
+            # owner, 17.12: the grade we determined is shown by bold, not by a separate line
+            g4 = f"{m4:.0f}$ ({m4 / s4 * 100:.0f}%) - 4/5"
+            g5 = f"{m5:.0f}$ ({m5 / s5 * 100:.0f}%) - 5/5"
+            if f.get("grade") == 5:
+                g5 = B0 + g5 + B1
+            elif f.get("grade") == 4:
+                g4 = B0 + g4 + B1
+            lines.append(f"Маржа: {g4} / {g5}, поріг {(str(need) + '$') if need else 'н/д'}")
         else:
             lines.append(f"Маржа: ${m4:.0f} (ст.4) / ${m5:.0f} (ст.5), поріг {('$' + str(need)) if need else 'н/д'}")
     # owner, 17.12: the AI comment is not shown in the card (its findings still drive the verdict / notes)
@@ -944,14 +969,16 @@ def render(ev):
     if f.get("cycles") is not None:
         batt.append(f"{f['cycles']} цикл.")
     if ev["verdict"] != "no":
-        lines.append(f"Стан: {f.get('condition')}, оцінка {f.get('grade')}/5" + (" (за фото, AI)" if f.get("grade_ai") else "")
-                     + (", " + ", ".join(batt) if batt else ""))
+        if batt:  # grade is bold in the margin line; here only the battery
+            b0 = ", ".join(batt)
+            lines.append(b0[0].upper() + b0[1:])
         if "seller_name" in f:
             lines.append(seller_line(f))
         else:
             lines.append(f"Продавець: {f.get('seller')}")
         if ev["warn"]:
-            lines.append(("Примітки: " if ev["verdict"] == "buy" else "Ризики: ") + "; ".join(ev["warn"]))
+            if ev["verdict"] != "buy":  # owner, 17.12: no «Примітки» on ✅; ⚠️ keeps its reasons
+                lines.append("Ризики: " + "; ".join(ev["warn"]))
     return "\n".join(lines)
 
 
@@ -1928,6 +1955,8 @@ class Relay:
                         if ev["verdict"] == "buy":
                             ev["verdict"] = "check"
                         ev["warn"] = ev["warn"] + ["AI недоступний — фото не перевірено"]
+                if self.seller and ev["verdict"] in ("buy", "check") and "seller_fb" not in ev["facts"]:
+                    ev = self.seller.apply(ev, item)  # lot rescued by the AI after the first seller pass
                 log.info("item %s: %s in %.1fs; reject=%s; warn=%s", iid, ev["verdict"], time.time() - t0,
                          ev["reject"], ev["warn"])
                 results.append(ev)
@@ -2031,10 +2060,11 @@ class Relay:
             else:
                 text, ents = slim_ubf(text, ents, link_only=True)
         prefix = (self.summary(results) + "\n━━━━━━━━━━\n") if results else ""
+        prefix, bold = take_bold(prefix)
         body = prefix + (text or "")
         ents = shift_entities(ents, u16len(prefix))
         if prefix:
-            ents = [{"type": "bold", "offset": 0, "length": u16len(prefix.split("\n")[0])}] + ents
+            ents = [{"type": "bold", "offset": 0, "length": u16len(prefix.split("\n")[0])}] + bold + ents
         kb = [[{"text": b["text"], "url": b["url"]} for b in row if isinstance(b, dict) and b.get("url")]
               for row in ((msg.get("reply_markup") or {}).get("inline_keyboard") or [])]
         kb = [r for r in kb if r]
