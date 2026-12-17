@@ -163,4 +163,26 @@ fr.ai_alert(None); fr.ai_alert(None)
 check("AI alert: back to normal sent once", (len(fr.sent), fr.sent[-1].startswith("✅ AI знову")), (2, True))
 fr2 = FakeRelay(); fr2.ai_alert(None)
 check("AI alert: nothing when AI never failed", fr2.sent, [])
+class FakeBuild(R.Relay):
+    def __init__(self, res):
+        self.target_chat, self.reject_mode, self.res = "-1", "short", res
+
+    def check(self, text, entities, extra_urls=None):
+        return list(self.res.pop(0)) if self.res else []
+
+    def markup_urls(self, msg):
+        return []
+
+
+ok_ev = {"verdict": "buy", "reject": [], "warn": [], "facts": {"bin": 500, "spec": "MBP"}, "title": "t", "url": "u"}
+hid_ev = {"verdict": "no", "reject": ["маржа $10 < $100"], "warn": [], "facts": {"bin": 500, "spec": "MBP"}, "title": "t"}
+photo = {"message_id": 2, "chat": {"id": 1}, "photo": [{"file_id": "x"}]}
+txt = {"message_id": 1, "chat": {"id": 1}, "text": "lot https://ubf.link/x"}
+fb = FakeBuild([[hid_ev]])
+check("bare photo after hidden lot: skipped", (fb.build(txt), fb.build(photo)), ([], []))
+fb = FakeBuild([[ok_ev]])
+out1 = fb.build(txt); out2 = fb.build(photo)
+check("bare photo after shown lot: relayed", (len(out1), len(out2), out2[0][0] if out2 else None), (1, 1, "sendPhoto"))
+fb = FakeBuild([])
+check("bare photo with no lot before: skipped", fb.build(photo), [])
 print(f"FAILS {FAILS}")

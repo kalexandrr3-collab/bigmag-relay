@@ -1205,9 +1205,13 @@ class SellerCheck:
             if c and time.time() - c.get("t", 0) < SELLER_CACHE_DAYS * 86400:
                 return c
         if not self.token:
+            # eBay may answer the server with a captcha: then pause the page check for 6 h (never try to solve it)
+            if time.time() < getattr(self, "_blocked_until", 0):
+                raise ApiError("eBay feedback page: paused (captcha)")
             fb = parse_feedback_html(self._page(username))
             if fb is None:
-                raise ApiError("eBay feedback page: not recognised")
+                self._blocked_until = time.time() + 6 * 3600
+                raise ApiError("eBay feedback page: not recognised (captcha?) — paused for 6 h")
             return self._store(key, fb)
         u = html.escape(username)
         fb = parse_feedback_xml(self._call(
@@ -1926,6 +1930,15 @@ class Relay:
 
         results = self.check(text, ents, self.markup_urls(msg))
         self._last_results = list(results)
+        if is_photo and not results:
+            # owner, 17.12: uBuyFirst may send the photo as a separate message (no caption, no link) right after
+            # the lot text. Relay it only if that lot was shown; never post a bare photo for a hidden lot.
+            prev_t, prev_shown = getattr(self, "_last_lot", (0, False))
+            if not (prev_shown and time.time() - prev_t < 120):
+                log.info("message %s: photo without a listing link skipped (lot hidden or unknown)", msg.get("message_id"))
+                return []
+        elif results:
+            self._last_lot = (time.time(), False)
         if results and all(r["verdict"] == "dup" for r in results):
             return []
         results = [r for r in results if r["verdict"] != "dup"]
@@ -1950,6 +1963,8 @@ class Relay:
                 return [("sendMessage", {"chat_id": self.target_chat, "text": "\n".join(lines) + ("\n" + link if link else ""),
                                          "link_preview_options": {"is_disabled": True}})]
 
+        if results:
+            self._last_lot = (time.time(), True)
         prefix = (self.summary(results) + "\n━━━━━━━━━━\n") if results else ""
         body = prefix + (text or "")
         ents = shift_entities(ents, u16len(prefix))
