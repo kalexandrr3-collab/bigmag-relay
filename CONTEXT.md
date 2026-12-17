@@ -71,6 +71,8 @@ functional faults (keyboard, trackpad, ports…).
 - verdict `defect`, Unknown Part or locked → ❌. `unclear` → ✅ becomes ⚠️. AI unavailable → ✅ becomes ⚠️.
 - Seller says "mint" / "like new" (not negated, and no fair / poor / chips / "see photos for housing") →
   the AI does not judge cosmetics on the photos (only screenshots and screen cracks).
+- AI out of credit (HTTP 400 «credit balance») or invalid key (401) → one message to the channel; one more when the AI
+  works again (17.12).
 - AI resolves open questions: unlocked / spec_ok / parts_genuine / AS-IS / "read description".
 - AI checks that the photos show the listed model (camera count, camera block, notch / Dynamic Island,
   buttons, colours, About screenshot). Another model is NOT a reject: better model → note only; worse or

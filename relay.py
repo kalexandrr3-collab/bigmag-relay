@@ -1857,10 +1857,12 @@ class Relay:
                             ev["facts"]["ai"] = ("AI: відсотка батареї не знайдено ні в описі, ні на фото"
                                                  if ev["facts"].get("battery") is None and "battery_note" in ev["facts"]
                                                  else "AI: за фото не стан 5 — маржа для стану 4 не проходить")
+                        self.ai_alert(None)
                         log.info("item %s: AI %s in %.1fs (%s img): %s", iid, res.get("verdict"), time.time() - t1,
                                  res.get("_images"), (res.get("note") or "")[:100])
                     except Exception as e:  # noqa: BLE001
                         log.warning("item %s: AI failed: %s", iid, str(e)[:150])
+                        self.ai_alert(str(e))
                         ev["facts"]["ai"] = "AI: перевірка недоступна"
                         if ev["verdict"] == "buy":
                             ev["verdict"] = "check"
@@ -1875,6 +1877,31 @@ class Relay:
                 log.warning("check failed: %s", type(e).__name__)
                 results.append({"verdict": "na", "error": "помилка перевірки"})
         return results
+
+    AI_ALERTS = (("credit balance", "⚠️ AI: закінчився баланс Anthropic — поповніть (console.anthropic.com → Billing). "
+                                    "Поки що лоти йдуть без перевірки фото (⚠️ «AI недоступний»)."),
+                 ("HTTP 401", "⚠️ AI: ключ Anthropic недійсний (HTTP 401) — перевірте ANTHROPIC_API_KEY на сервері. "
+                              "Поки що лоти йдуть без перевірки фото."))
+
+    def ai_alert(self, err):
+        """Owner, 17.12: tell the channel once when the AI stops because of the balance / key; once again when it is back."""
+        if err is None:
+            if getattr(self, "_ai_down", None):
+                self._ai_down = None
+                self._notify("✅ AI знову працює — фото перевіряються.")
+            return
+        for needle, text in self.AI_ALERTS:
+            if needle in err and getattr(self, "_ai_down", None) != needle:
+                self._ai_down = needle
+                self._notify(text)
+
+    def _notify(self, text):
+        if not self.target_chat:
+            return
+        try:
+            self.call_retry("sendMessage", {"chat_id": self.target_chat, "text": text})
+        except Exception as e:  # noqa: BLE001
+            log.warning("alert not sent: %s", str(e)[:100])
 
     def summary(self, results):
         parts = []

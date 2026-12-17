@@ -146,4 +146,21 @@ check("header: paid shipping", hdr(ship=25.5), "✅ КУПУВАТИ · MBP · $
 check("header: free shipping", hdr(ship=0), "✅ КУПУВАТИ · MBP · $499.98")
 check("header: unknown shipping", hdr(), "✅ КУПУВАТИ · MBP · $499.98")
 check("no AI line in card", "AI:" in R.render({"verdict": "buy", "reject": [], "warn": [], "facts": dict(f0, ai="AI: ok")}), False)
+class FakeRelay(R.Relay):
+    def __init__(self):
+        self.target_chat, self.sent = "-1", []
+
+    def call_retry(self, method, params, attempts=5):
+        self.sent.append(params["text"])
+
+
+fr = FakeRelay()
+for _ in range(3):
+    fr.ai_alert("AI: HTTP 400 Your credit balance is too low to access the Anthropic API")
+fr.ai_alert("AI: network error: timeout")
+check("AI alert: credit balance sent once", (len(fr.sent), "баланс" in fr.sent[0]), (1, True))
+fr.ai_alert(None); fr.ai_alert(None)
+check("AI alert: back to normal sent once", (len(fr.sent), fr.sent[-1].startswith("✅ AI знову")), (2, True))
+fr2 = FakeRelay(); fr2.ai_alert(None)
+check("AI alert: nothing when AI never failed", fr2.sent, [])
 print(f"FAILS {FAILS}")
