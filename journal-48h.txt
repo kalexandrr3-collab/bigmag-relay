@@ -2986,3 +2986,5 @@
 2026-12-17T07:23:46+00:00 localhost python3[670467]: 2026-12-17 07:23:46,570 WARNING item 801052292968: AI failed: AI: HTTP 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.
 2026-12-17T07:23:46+00:00 localhost python3[670467]: 2026-12-17 07:23:46,570 INFO item 801052292968: no in 0.7s; reject=['маржа $63 < $100']; warn=['є сліди використання (стан 4)', 'доставка по США не врахована', 'AI недоступний — фото не перевірено']
 2026-12-17T07:23:46+00:00 localhost python3[670467]: 2026-12-17 07:23:46,570 INFO message 1940: margin / for-parts reject(s) hidden
+2026-12-17T07:46:46+00:00 localhost python3[670467]: 2026-12-17 07:46:46,601 INFO item 147733146642: no in 1.0s; reject=["вм'ятина / погнутий корпус: «le scratches, marks  or small dents. All functions  are tested an»", 'маржа $28 < $130 (із заміною батареї, бо батарея невідома; без заміни $111)']; warn=['є сліди використання (стан 4)', 'батарея невідома — заміну враховано']
+2026-12-17T07:46:46+00:00 localhost python3[670467]: 2026-12-17 07:46:46,601 INFO message 1941: margin / for-parts reject(s) hidden
