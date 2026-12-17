@@ -2966,3 +2966,7 @@
 2026-12-17T09:21:47+00:00 localhost python3[670467]: 2026-12-17 09:21:47,447 INFO message 1964: margin / for-parts reject(s) hidden
 2026-12-17T09:21:48+00:00 localhost python3[670467]: 2026-12-17 09:21:48,106 INFO item 147733230766: no in 0.4s; reject=['неоригінальна / замінена деталь: «bled by the 48MP Fusion camera. \n ***An Unknown Part message will appear if the display/ba»', 'маржа $106 < $130 (із заміною батареї, бо батарея невідома; без заміни $192)']; warn=['батарея невідома — заміну враховано']
 2026-12-17T09:21:48+00:00 localhost python3[670467]: 2026-12-17 09:21:48,107 INFO message 1965: margin / for-parts reject(s) hidden
+2026-12-17T10:21:47+00:00 localhost python3[670467]: 2026-12-17 10:21:47,263 INFO USD rate 45.39 (minfin)
+2026-12-17T10:21:49+00:00 localhost python3[670467]: 2026-12-17 10:21:49,036 WARNING item 801052751223: AI failed: AI: HTTP 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.
+2026-12-17T10:21:49+00:00 localhost python3[670467]: 2026-12-17 10:21:49,037 INFO item 801052751223: no in 1.8s; reject=['маржа $34 < $100 (із заміною батареї, бо батарея невідома; без заміни $63)']; warn=["розбіжність з пошуком: пам'ять (128)", 'батарея невідома — заміну враховано', 'AI недоступний — фото не перевірено']
+2026-12-17T10:21:49+00:00 localhost python3[670467]: 2026-12-17 10:21:49,037 INFO message 1966: margin / for-parts reject(s) hidden
