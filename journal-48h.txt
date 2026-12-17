@@ -2967,3 +2967,10 @@
 2026-12-17T10:41:47+00:00 localhost python3[670467]: 2026-12-17 10:41:47,105 INFO message 1967: margin / for-parts reject(s) hidden
 2026-12-17T11:04:47+00:00 localhost python3[670467]: 2026-12-17 11:04:47,196 INFO item 307339844651: no in 0.4s; reject=["вм'ятина / погнутий корпус: «the form of scratches, minor dents and/or black markings on the»", 'маржа $-20 < $70']; warn=['продавець просить читати опис', 'є сліди використання (стан 4)', 'батарея не вказана']
 2026-12-17T11:04:47+00:00 localhost python3[670467]: 2026-12-17 11:04:47,197 INFO message 1968: margin / for-parts reject(s) hidden
+2026-12-17T12:08:49+00:00 localhost python3[670467]: 2026-12-17 12:08:49,068 INFO USD rate 45.40 (minfin)
+2026-12-17T12:08:49+00:00 localhost python3[670467]: 2026-12-17 12:08:49,634 INFO item 257901854473: no in 0.6s; reject=['неоригінальна / замінена деталь: «erything else in the listing is free!)\n After-market/generic box, USB cable - all that you»']; warn=['продавець просить читати опис']
+2026-12-17T12:08:49+00:00 localhost python3[670467]: 2026-12-17 12:08:49,987 INFO relayed message 1969 via sendMessage
+2026-12-17T12:19:53+00:00 localhost python3[670467]: 2026-12-17 12:19:53,799 WARNING seller alexsh-72: feedback check failed: eBay feedback page: not recognised
+2026-12-17T12:19:54+00:00 localhost python3[670467]: 2026-12-17 12:19:54,185 WARNING item 900177067858: AI failed: AI: HTTP 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.
+2026-12-17T12:19:54+00:00 localhost python3[670467]: 2026-12-17 12:19:54,185 INFO item 900177067858: check in 2.3s; reject=[]; warn=['батарея невідома — заміну враховано', 'доставка по США не врахована', 'AI недоступний — фото не перевірено']
+2026-12-17T12:19:54+00:00 localhost python3[670467]: 2026-12-17 12:19:54,502 INFO relayed message 1970 via sendPhoto
