@@ -1,7 +1,3 @@
-2026-12-15T04:33:15+00:00 localhost python3[606606]: 2026-12-15 04:33:15,713 INFO USD rate 45.55 (minfin)
-2026-12-15T04:33:24+00:00 localhost python3[606606]: 2026-12-15 04:33:24,545 INFO item 860234879136: AI ok in 8.4s (9 img): Чітких сколів чи тріщин немає; на рамці дрібні цятки (схоже на пил), на екрані можлива легка подряпи
-2026-12-15T04:33:24+00:00 localhost python3[606606]: 2026-12-15 04:33:24,545 INFO item 860234879136: no in 8.8s; reject=['маржа $83 < $130 (із заміною батареї, бо батарея невідома; без заміни $167)']; warn=['опис шаблонний — стан не описано', 'батарея невідома — заміну враховано', 'доставка по США не врахована']
-2026-12-15T04:33:24+00:00 localhost python3[606606]: 2026-12-15 04:33:24,546 INFO message 1111: margin / for-parts reject(s) hidden
 2026-12-15T04:48:21+00:00 localhost python3[606606]: 2026-12-15 04:48:21,426 INFO item 257898864967: AI defect in 6.1s (7 img): Продавець зазначає заміну материнської плати та несправний Touch ID; корпус має звичайні сліди викор
 2026-12-15T04:48:21+00:00 localhost python3[606606]: 2026-12-15 04:48:21,428 INFO item 257898864967: no in 6.7s; reject=['AI: Материнську плату замінено; Сканер відбитка пальця (Touch ID) не працює']; warn=['є сліди використання (стан 4)', 'доставка по США не врахована']
 2026-12-15T04:48:21+00:00 localhost python3[606606]: 2026-12-15 04:48:21,709 INFO relayed message 1112 via sendMessage
@@ -2956,3 +2952,14 @@
 2026-12-17T04:28:29+00:00 localhost python3[670467]: 2026-12-17 04:28:29,447 WARNING item 168932371732: AI failed: AI: HTTP 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.
 2026-12-17T04:28:29+00:00 localhost python3[670467]: 2026-12-17 04:28:29,449 INFO item 168932371732: no in 0.8s; reject=['маржа $51 < $100']; warn=['доставка по США не врахована', 'AI недоступний — фото не перевірено']
 2026-12-17T04:28:29+00:00 localhost python3[670467]: 2026-12-17 04:28:29,449 INFO message 1915: margin / for-parts reject(s) hidden
+2026-12-17T04:35:27+00:00 localhost python3[670467]: 2026-12-17 04:35:27,691 WARNING seller steadiness2006: feedback check failed: eBay feedback page: not recognised
+2026-12-17T04:35:28+00:00 localhost python3[670467]: 2026-12-17 04:35:28,074 WARNING item 960321468976: AI failed: AI: HTTP 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.
+2026-12-17T04:35:28+00:00 localhost python3[670467]: 2026-12-17 04:35:28,074 INFO item 960321468976: check in 1.1s; reject=[]; warn=['опис шаблонний — стан не описано', 'AI недоступний — фото не перевірено']
+2026-12-17T04:35:28+00:00 localhost python3[670467]: 2026-12-17 04:35:28,368 INFO relayed message 1916 via sendPhoto
+2026-12-17T04:35:29+00:00 localhost python3[670467]: 2026-12-17 04:35:29,511 WARNING seller josephpappachia: feedback check failed: eBay feedback page: not recognised
+2026-12-17T04:35:29+00:00 localhost python3[670467]: 2026-12-17 04:35:29,839 WARNING item 327512253782: AI failed: AI: HTTP 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.
+2026-12-17T04:35:29+00:00 localhost python3[670467]: 2026-12-17 04:35:29,839 INFO item 327512253782: check in 1.2s; reject=[]; warn=['AI недоступний — фото не перевірено']
+2026-12-17T04:35:30+00:00 localhost python3[670467]: 2026-12-17 04:35:30,132 INFO relayed message 1917 via sendPhoto
+2026-12-17T04:44:27+00:00 localhost python3[670467]: 2026-12-17 04:44:27,972 WARNING item 366887498213: AI failed: AI: HTTP 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.
+2026-12-17T04:44:27+00:00 localhost python3[670467]: 2026-12-17 04:44:27,973 INFO item 366887498213: no in 0.8s; reject=['маржа $91 < $130']; warn=['доставка по США не врахована', 'AI недоступний — фото не перевірено']
+2026-12-17T04:44:27+00:00 localhost python3[670467]: 2026-12-17 04:44:27,973 INFO message 1918: margin / for-parts reject(s) hidden
