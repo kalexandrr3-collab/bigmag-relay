@@ -87,12 +87,13 @@ functional faults (keyboard, trackpad, ports…).
 - The general rating rule above stays. On top: feedback received **as seller** (Trading API GetFeedback,
   FeedbackReceivedAsSeller; account age from GetUser) when `EBAY_USER_TOKEN` is set; otherwise (default) the
   public feedback page ebay.com/fdbk/feedback_profile/<user>?filter=feedback_page:RECEIVED_AS_SELLER
-  (up to 200 rows via &limit=200, neutral ignored like eBay %, + «Member since»). Cached 7 days per seller.
+  (first page = 25 rows is enough (owner 17.12), neutral ignored like eBay %, + «Member since»). Cached 7 days per seller.
 - 3+ as seller, no negative/neutral in 12 months → ok. Old negative ok only with 20+ and 98%+.
 - 1–2 as seller → ⚠️ only if price ≤ $500, account ≥ 2 years, total rating ≥ 20; else hide.
 - 0 as seller → ⚠️ only if price ≤ $400, account ≥ 5 years, total rating ≥ 50; else hide.
 - MDM text rule also catches Apple Business Account/Manager, ABM, DEP enrolled, corporate/managed/supervised device (17.12).
-- Always hide: account < 6 months; price < 50% of the price the margin is based on (MacBook buyback, iPhone retail).
+- Always hide: account < 6 months. Price < 50% of the price the margin is based on (MacBook buyback, iPhone retail)
+  → ⚠️ «перевірити», never hidden (owner 17.12: may be a great deal).
 - API error → ⚠️ «відгуки продавця не перевірено», never a reject.
 - `SELLER_MODE=shadow` (default, first week): nothing hidden, card shows «Відгуки як продавець (тест) … → було б …»,
   daily stats count what would be hidden. `SELLER_MODE=on` to enforce, `off` to disable.

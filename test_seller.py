@@ -63,7 +63,8 @@ check("negative in 12 months", T(info(50, neg12=1, pct=98), 500, 300), "hide")
 check("old negative, 30 fb 98%+", T(info(30, neg_old=0 + 1, pct=98.5), 500, 300), "ok")
 check("old negative, 5 fb", T(info(5, neg_old=1, pct=80), 500, 300), "hide")
 check("young account", T(info(5, age=0.3), 300, 5), "hide")
-check("price < 50% of retail", T(info(50), 300, 500, sale=700), "hide")
+check("price < 50%: ⚠️, not hidden", T(info(50), 300, 500, sale=700), "warn")
+check("price < 50% + no seller fb: still hidden", T(info(0, age=1), 300, 500, sale=700), "hide")
 check("price normal vs retail", T(info(50), 500, 500, sale=700), "ok")
 
 

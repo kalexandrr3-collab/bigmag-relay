@@ -887,8 +887,8 @@ def render(ev):
             score = f.get("seller_score")
             if sfb and len(sfb) > 2:
                 n = sfb[2]
-                if n >= 200:  # the public page lists up to 200: exact split unknown
-                    fb = f"всього {score if score is not None else '?'} · як продавець 200+"
+                if n >= 25:  # owner, 17.12: the last 25 seller feedbacks are enough; exact split unknown
+                    fb = f"всього {score if score is not None else '?'} · як продавець 25+"
                 else:
                     buyer = max((score or 0) - n, 0) if score is not None else "?"
                     fb = f"як покупець {buyer} · як продавець {n}"
@@ -1070,7 +1070,17 @@ def parse_user_xml(xml):
 
 
 def seller_tier(info, price, total_score, sale=None, now=None):
-    """Owner's model, 16.12. Returns (action, note): action ok | warn | hide."""
+    """Owner's model, 16.12. Returns (action, note): action ok | warn | hide.
+    Owner, 17.12: a suspiciously low price is never hidden — it is ⚠️ (check it, may be a great deal)."""
+    action, note = _seller_tier(info, price, total_score, now)
+    if sale and price and price < 0.5 * sale:
+        note += "; ціна підозріло низька (менше половини ціни, від якої рахується маржа) — перевірити"
+        if action == "ok":
+            action = "warn"
+    return action, note
+
+
+def _seller_tier(info, price, total_score, now=None):
     now = now or time.time()
     reg = info.get("reg")
     age_y = (now - reg) / (365 * 86400) if reg else None
@@ -1078,8 +1088,6 @@ def seller_tier(info, price, total_score, sale=None, now=None):
     total_score = total_score or 0
     note = f"{n} відгук(ів) як продавець" + (f", негатив за 12 міс.: {neg12}" if neg12 else "") \
         + (f", акаунт {age_y:.1f} р." if age_y is not None else "")
-    if sale and price and price < 0.5 * sale:
-        return "hide", note + "; ціна підозріло низька (менше половини ціни, від якої рахується маржа)"
     if age_y is not None and age_y < 0.5:
         return "hide", note + "; акаунт молодший 6 міс."
     if neg12:
@@ -1140,7 +1148,7 @@ def parse_feedback_html(page):
 class SellerCheck:
     """With EBAY_USER_TOKEN: Trading API. Without it: the public feedback page (no key needed)."""
     URL = "https://api.ebay.com/ws/api.dll"
-    PAGE = "https://www.ebay.com/fdbk/feedback_profile/{}?filter=feedback_page%3ARECEIVED_AS_SELLER&limit=200"
+    PAGE = "https://www.ebay.com/fdbk/feedback_profile/{}?filter=feedback_page%3ARECEIVED_AS_SELLER"
 
     def __init__(self, token, mode="shadow", cache_path=None):
         self.token = token
