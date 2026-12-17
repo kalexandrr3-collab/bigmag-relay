@@ -1,12 +1,3 @@
-2026-12-15T14:28:29+00:00 localhost python3[615185]: 2026-12-15 14:28:29,564 INFO item 138009984353: no in 0.5s; reject=['тріщина / розбито: «setting the phone. There is a crack in 1 of the camera lenses, sh»', 'маржа $29 < $100 (із заміною батареї, бо батарея невідома; без заміни $60)']; warn=['батарея невідома — заміну враховано']
-2026-12-15T14:28:29+00:00 localhost python3[615185]: 2026-12-15 14:28:29,565 INFO message 1173: margin / for-parts reject(s) hidden
-2026-12-15T14:31:32+00:00 localhost python3[615185]: 2026-12-15 14:31:32,432 INFO item 117570040415: AI ok in 2.9s (4 img): Модель збігається: M1, 8 ГБ, 256 ГБ; батарея 87%, 529 циклів. Видимих дефектів на фото немає, торців
-2026-12-15T14:31:32+00:00 localhost python3[615185]: 2026-12-15 14:31:32,432 INFO item 117570040415: no in 3.4s; reject=['маржа $60 < $70']; warn=['батарея не вказана']
-2026-12-15T14:31:32+00:00 localhost python3[615185]: 2026-12-15 14:31:32,433 INFO message 1174: margin / for-parts reject(s) hidden
-2026-12-15T14:32:29+00:00 localhost python3[615185]: 2026-12-15 14:32:29,767 INFO item 287799953176: no in 0.4s; reject=["вм'ятина / погнутий корпус: «ar. The corners have cosmetic dents. All are pictured in the phot»", 'батарея невідома, а заміна для цієї моделі не робиться']; warn=['доставка по США не врахована']
-2026-12-15T14:32:30+00:00 localhost python3[615185]: 2026-12-15 14:32:30,075 INFO relayed message 1175 via sendMessage
-2026-12-15T14:33:29+00:00 localhost python3[615185]: 2026-12-15 14:33:29,274 INFO item 147730669435: no in 0.4s; reject=['функціональна несправність: «andoff. Please Note (Charging Port Issue): The Lightning charging port»', 'маржа $95 < $100 (із заміною батареї, бо батарея невідома; без заміни $119)']; warn=['батарея невідома — заміну враховано', 'доставка по США не врахована']
-2026-12-15T14:33:29+00:00 localhost python3[615185]: 2026-12-15 14:33:29,274 INFO message 1176: margin / for-parts reject(s) hidden
 2026-12-15T14:38:29+00:00 localhost python3[615185]: 2026-12-15 14:38:29,221 INFO item 366883712122: no in 0.4s; reject=['не працює / на запчастини: «------------  Parts & Repair: non-working, buy only if you can fix it.»']; warn=['продається AS-IS', 'є сліди використання (стан 4)', 'без зарядки', 'батарея не вказана', 'доставка по США не врахована']
 2026-12-15T14:38:29+00:00 localhost python3[615185]: 2026-12-15 14:38:29,221 INFO message 1177: margin / for-parts reject(s) hidden
 2026-12-15T14:40:33+00:00 localhost python3[615185]: 2026-12-15 14:40:33,956 INFO item 138010027373: AI defect in 4.1s (16 img): На рамці біля кнопок явні сколи фарби з оголеним металом, потрібна заміна корпусу.
@@ -3012,3 +3003,28 @@
 2026-12-17T14:19:49+00:00 localhost python3[681746]: 2026-12-17 14:19:49,879 INFO message 1988: margin / for-parts reject(s) hidden
 2026-12-17T14:19:50+00:00 localhost python3[681746]: 2026-12-17 14:19:50,478 WARNING no listing link found; entity types=[]; links=[]
 2026-12-17T14:19:50+00:00 localhost python3[681746]: 2026-12-17 14:19:50,786 INFO relayed message 1989 via sendPhoto
+2026-12-17T14:24:22+00:00 localhost systemd[1]: Stopping ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot)...
+2026-12-17T14:24:22+00:00 localhost systemd[1]: ebay-relay.service: Deactivated successfully.
+2026-12-17T14:24:22+00:00 localhost systemd[1]: Stopped ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot).
+2026-12-17T14:24:22+00:00 localhost systemd[1]: Started ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot).
+2026-12-17T14:24:22+00:00 localhost python3[682109]: 2026-12-17 14:24:22,479 INFO seller feedback check: mode=shadow, source=public page
+2026-12-17T14:24:22+00:00 localhost python3[682109]: 2026-12-17 14:24:22,727 INFO started v2 as @EbayCleanRelayBot; source=-1005637041920 target=-1005618256584; ebay api=on; ai=on; prices=297; reject_mode=short
+2026-12-17T14:28:53+00:00 localhost python3[682109]: 2026-12-17 14:28:53,310 INFO USD rate 45.35 (minfin)
+2026-12-17T14:28:56+00:00 localhost python3[682109]: 2026-12-17 14:28:56,342 INFO item 900177315864: no in 3.0s; reject=['не працює / на запчастини: «ry Health No Face ID  Face ID not working. Fully carrier unlocked and f»', 'тріщина / розбито: «protector on it with a small crack in the corner of the screen p»', 'Face ID не працює']; warn=['доставка по США не врахована']
+2026-12-17T14:28:56+00:00 localhost python3[682109]: 2026-12-17 14:28:56,342 INFO message 1990: margin / for-parts reject(s) hidden
+2026-12-17T14:32:51+00:00 localhost python3[682109]: 2026-12-17 14:32:51,297 INFO AI model: claude-sonnet-5-5
+2026-12-17T14:32:58+00:00 localhost python3[682109]: 2026-12-17 14:32:58,861 INFO item 267875090892: AI ok in 7.7s (7 img): Модель збігається з 16 Pro; на корпусі легкі потертості без явних сколів, на екрані кілька тонких по
+2026-12-17T14:32:58+00:00 localhost python3[682109]: 2026-12-17 14:32:58,861 INFO item 267875090892: check in 8.2s; reject=[]; warn=['заміна деталі (Apple?) — перевірити оригінальність']
+2026-12-17T14:32:59+00:00 localhost python3[682109]: 2026-12-17 14:32:59,234 INFO relayed message 1991 via sendPhoto
+2026-12-17T14:34:56+00:00 localhost python3[682109]: 2026-12-17 14:34:56,249 INFO item 257901995078: AI ok in 5.9s (6 img): Корпус і рамка чисті, без сколів і вм'ятин; на екрані, схоже, захисна плівка, подряпин не видно; бат
+2026-12-17T14:34:56+00:00 localhost python3[682109]: 2026-12-17 14:34:56,250 INFO item 257901995078: buy in 6.3s; reject=[]; warn=[]
+2026-12-17T14:34:56+00:00 localhost python3[682109]: 2026-12-17 14:34:56,552 INFO relayed message 1992 via sendPhoto
+2026-12-17T14:35:54+00:00 localhost python3[682109]: 2026-12-17 14:35:54,518 INFO item 267875092574: AI ok in 4.7s (3 img): Дефектів на фото не видно, але в назві 8GB RAM, а очікувалось 16GB, тож специфікація не збігається.
+2026-12-17T14:35:54+00:00 localhost python3[682109]: 2026-12-17 14:35:54,518 INFO item 267875092574: no in 5.1s; reject=['AI: специфікація не збігається з пошуком']; warn=['батарея не вказана']
+2026-12-17T14:35:54+00:00 localhost python3[682109]: 2026-12-17 14:35:54,824 INFO relayed message 1993 via sendMessage
+2026-12-17T14:37:17+00:00 localhost systemd[1]: Stopping ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot)...
+2026-12-17T14:37:17+00:00 localhost systemd[1]: ebay-relay.service: Deactivated successfully.
+2026-12-17T14:37:17+00:00 localhost systemd[1]: Stopped ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot).
+2026-12-17T14:37:17+00:00 localhost systemd[1]: Started ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot).
+2026-12-17T14:37:17+00:00 localhost python3[682248]: 2026-12-17 14:37:17,361 INFO seller feedback check: mode=shadow, source=Trading API
+2026-12-17T14:37:17+00:00 localhost python3[682248]: 2026-12-17 14:37:17,620 INFO started v2 as @EbayCleanRelayBot; source=-1005637041920 target=-1005618256584; ebay api=on; ai=on; prices=297; reject_mode=short
