@@ -1,10 +1,3 @@
-2026-12-15T18:44:31+00:00 localhost python3[615185]: 2026-12-15 18:44:31,405 INFO item 237250572103: no in 0.5s; reject=["вм'ятина / погнутий корпус: «neral wear, including scuffs, dents, scratches, and some easily v»", 'маржа $13 < $70']; warn=['є сліди використання (стан 4)']
-2026-12-15T18:44:31+00:00 localhost python3[615185]: 2026-12-15 18:44:31,405 INFO message 1293: margin / for-parts reject(s) hidden
-2026-12-15T18:44:32+00:00 localhost python3[615185]: 2026-12-15 18:44:32,746 INFO item 206771712617: no in 0.4s; reject=['маржа $54 < $100']; warn=["розбіжність з пошуком: пам'ять (128)"]
-2026-12-15T18:44:32+00:00 localhost python3[615185]: 2026-12-15 18:44:32,746 INFO message 1294: margin / for-parts reject(s) hidden
-2026-12-15T18:53:37+00:00 localhost python3[615185]: 2026-12-15 18:53:37,510 INFO item 407435772211: AI defect in 5.3s (14 img): На фото торця біля кута видно сколи анодування з оголеним алюмінієм, потрібна заміна корпусу; решта
-2026-12-15T18:53:37+00:00 localhost python3[615185]: 2026-12-15 18:53:37,510 INFO item 407435772211: no in 6.0s; reject=['маржа $68 < $100']; warn=['є сліди використання (стан 4)', 'без зарядки', 'доставка по США не врахована']
-2026-12-15T18:53:37+00:00 localhost python3[615185]: 2026-12-15 18:53:37,510 INFO message 1295: margin / for-parts reject(s) hidden
 2026-12-15T19:00:39+00:00 localhost python3[615185]: 2026-12-15 19:00:39,832 INFO item 267873418004: AI defect in 8.1s (6 img): Корпус і екран на фото чисті, але продавець сам визнає ремонт задньої камери з Unknown Part.
 2026-12-15T19:00:39+00:00 localhost python3[615185]: 2026-12-15 19:00:39,833 INFO item 267873418004: no in 8.7s; reject=['AI: Задня камера ремонтована, у налаштуваннях «Unknown Part» (за описом продавця); неоригінальна деталь / Unknown Part на фото']; warn=[]
 2026-12-15T19:00:40+00:00 localhost python3[615185]: 2026-12-15 19:00:40,293 INFO relayed message 1296 via sendMessage
@@ -3160,3 +3153,27 @@
 2026-12-17T18:39:03+00:00 localhost python3[684789]: 2026-12-17 18:39:03,045 INFO message 2095: margin / for-parts reject(s) hidden
 2026-12-17T18:39:51+00:00 localhost python3[684789]: 2026-12-17 18:39:51,451 INFO item 960323686921: no in 0.4s; reject=["вм'ятина / погнутий корпус: «ered on. Housing shows nicks, dings, and denting. Backing has som»", 'маржа 20% < 20% ($65) (із заміною батареї, бо батарея невідома; без заміни $93)']; warn=['є сліди використання (стан 4)', 'батарея невідома — заміну враховано']
 2026-12-17T18:39:51+00:00 localhost python3[684789]: 2026-12-17 18:39:51,451 INFO message 2096: margin / for-parts reject(s) hidden
+2026-12-17T18:40:54+00:00 localhost python3[684789]: 2026-12-17 18:40:54,567 INFO item 138014439760: AI ok in 2.9s (11 img): iPhone 14 128GB відповідає специфікації, батарея 77%, корпус чистий, на екрані захисне скло, замків
+2026-12-17T18:41:00+00:00 localhost python3[684789]: 2026-12-17 18:41:00,353 INFO item 138014439760: buy in 9.0s; reject=[]; warn=[]
+2026-12-17T18:41:00+00:00 localhost python3[684789]: 2026-12-17 18:41:00,816 INFO relayed message 2097 via sendPhoto
+2026-12-17T18:41:05+00:00 localhost python3[684789]: 2026-12-17 18:41:05,761 INFO item 237255087420: no in 0.4s; reject=['вже недоступний']; warn=['опис шаблонний — стан не описано', 'батарея невідома — заміну враховано']
+2026-12-17T18:41:05+00:00 localhost python3[684789]: 2026-12-17 18:41:05,762 INFO message 2098: margin / for-parts reject(s) hidden
+2026-12-17T18:43:08+00:00 localhost systemd[1]: Stopping ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot)...
+2026-12-17T18:43:08+00:00 localhost systemd[1]: ebay-relay.service: Deactivated successfully.
+2026-12-17T18:43:08+00:00 localhost systemd[1]: Stopped ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot).
+2026-12-17T18:43:08+00:00 localhost systemd[1]: ebay-relay.service: Consumed 1.190s CPU time.
+2026-12-17T18:43:08+00:00 localhost systemd[1]: Started ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot).
+2026-12-17T18:43:08+00:00 localhost python3[685019]: 2026-12-17 18:43:08,504 INFO seller feedback check: mode=shadow, source=Trading API
+2026-12-17T18:43:09+00:00 localhost python3[685019]: 2026-12-17 18:43:09,273 INFO started v2 as @EbayCleanRelayBot; source=-1005637041920 target=-1005618256584; ebay api=on; ai=on; prices=297; reject_mode=short
+2026-12-17T18:43:52+00:00 localhost python3[685019]: 2026-12-17 18:43:52,412 INFO USD rate 45.35 (minfin)
+2026-12-17T18:43:53+00:00 localhost python3[685019]: 2026-12-17 18:43:53,444 INFO AI model: claude-sonnet-5-5
+2026-12-17T18:44:05+00:00 localhost python3[685019]: 2026-12-17 18:44:05,883 INFO item 257902284780: AI ok in 12.6s (9 img): Корпус білий чистий, без сколів; на екрані ледь помітна дугоподібна лінія, ймовірно слід. Про iOS 27
+2026-12-17T18:44:05+00:00 localhost python3[685019]: 2026-12-17 18:44:05,884 INFO item 257902284780: no in 13.5s; reject=['батарея невідома, а заміна для цієї моделі не робиться', 'маржа 3% < 15% ($44)']; warn=['опис шаблонний — стан не описано', 'доставка по США не врахована']
+2026-12-17T18:44:05+00:00 localhost python3[685019]: 2026-12-17 18:44:05,884 INFO message 2099: margin / for-parts reject(s) hidden
+2026-12-17T18:44:13+00:00 localhost python3[685019]: 2026-12-17 18:44:13,322 INFO item 366888884421: AI ok in 6.4s (2 img): На фото чотири iPhone 14 Pro Max різних кольорів, чітких сколів чи тріщин немає; продавець згадує ле
+2026-12-17T18:44:13+00:00 localhost python3[685019]: 2026-12-17 18:44:13,322 INFO item 366888884421: no in 7.1s; reject=['маржа -11% < 20% ($-52) (із заміною батареї, бо батарея невідома; без заміни $-21)']; warn=['є сліди використання (стан 4)', "розбіжність з пошуком: пам'ять (128)", 'батарея невідома — заміну враховано']
+2026-12-17T18:44:13+00:00 localhost python3[685019]: 2026-12-17 18:44:13,322 INFO message 2100: margin / for-parts reject(s) hidden
+2026-12-17T18:45:56+00:00 localhost python3[685019]: 2026-12-17 18:45:56,327 INFO item 168933826178: no in 0.4s; reject=["вм'ятина / погнутий корпус: «ered on. Housing shows nicks, dings, denting, and chipping along»", 'сколи / відсутня фарба на корпусі — потрібна заміна корпусу: «ws nicks, dings, denting, and chipping along the edges of the glass. Backing has som»']; warn=['є сліди використання (стан 4)', 'батарея невідома — заміну враховано']
+2026-12-17T18:45:56+00:00 localhost python3[685019]: 2026-12-17 18:45:56,328 INFO message 2101: margin / for-parts reject(s) hidden
+2026-12-17T18:50:52+00:00 localhost python3[685019]: 2026-12-17 18:50:52,225 INFO item 920266298718: no in 0.4s; reject=["вм'ятина / погнутий корпус: «nd now sports a few scratches/dents in the aluminum as pictured i»", 'маржа 5% < 15% ($63)']; warn=['є сліди використання (стан 4)', 'доставка по США не врахована']
+2026-12-17T18:50:52+00:00 localhost python3[685019]: 2026-12-17 18:50:52,226 INFO message 2102: margin / for-parts reject(s) hidden
