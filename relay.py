@@ -89,6 +89,40 @@ def strip_header(text, entities):
     return rest, new_entities, True
 
 
+# owner, 17.12: below the separator keep only the eBay title, the seller's description and the link;
+# search name, price, BIN, seller, positive %, returns, "Found" time duplicate the card and are dropped
+UBF_DROP_RE = re.compile(r"^\s*(🔍|💰|🕒|🛒|👤|✅|↩️|↩|⭐|📦|🚚)")
+
+
+def slim_ubf(text, entities):
+    """Drop duplicate uBuyFirst lines, keeping Telegram entity offsets (UTF-16) valid."""
+    if not text:
+        return text, entities
+    lines = text.split("\n")
+    kept, spans, pos = [], [], 0          # spans: (old_start, old_end, new_start) of kept lines, UTF-16
+    new_pos = 0
+    for i, ln in enumerate(lines):
+        full = ln + ("\n" if i < len(lines) - 1 else "")
+        n = u16len(full)
+        if not UBF_DROP_RE.match(ln):
+            kept.append(full)
+            spans.append((pos, pos + u16len(ln), new_pos))
+            new_pos += n
+        pos += n
+    out_ents = []
+    for e in entities or []:
+        st = e["offset"]
+        for a, b, na in spans:
+            if a <= st < b:
+                e2 = dict(e)
+                e2["offset"] = na + (st - a)
+                e2["length"] = min(e["length"], b - st)
+                if e2["length"] > 0:
+                    out_ents.append(e2)
+                break
+    return "".join(kept).rstrip("\n"), out_ents
+
+
 def shift_entities(entities, by):
     out = []
     for e in entities or []:
@@ -888,7 +922,8 @@ def render(ev):
             score = f.get("seller_score")
             if sfb and len(sfb) > 2:
                 n = sfb[2]
-                if n >= 25:  # owner, 17.12: the last 25 seller feedbacks are enough; exact split unknown
+                exact = len(sfb) > 4 and sfb[4]  # Trading API gives the exact total
+                if n >= 25 and not exact:  # public page: one page of 25, exact split unknown
                     fb = f"всього {score if score is not None else '?'} · як продавець 25+"
                 else:
                     buyer = max((score or 0) - n, 0) if score is not None else "?"
@@ -1267,7 +1302,7 @@ class SellerCheck:
         mg, b = f.get("margin"), f.get("bin")
         ref = (mg[0] + b * 1.15) if (mg and b) else None
         action, note = seller_tier(info, b, sel.get("feedbackScore"), sale=ref)
-        f["seller_fb"] = (action, note, info["n"], note.split("; ", 1)[1] if "; " in note else "")
+        f["seller_fb"] = (action, note, info["n"], note.split("; ", 1)[1] if "; " in note else "", bool(self.token))
         if self.mode == "on":
             if action == "hide":
                 ev["reject"] = ev["reject"] + [f"{SELLER_CHECK_PREFIX}: {note}"]
@@ -1965,6 +2000,8 @@ class Relay:
 
         if results:
             self._last_lot = (time.time(), True)
+        if results:
+            text, ents = slim_ubf(text, ents)
         prefix = (self.summary(results) + "\n━━━━━━━━━━\n") if results else ""
         body = prefix + (text or "")
         ents = shift_entities(ents, u16len(prefix))

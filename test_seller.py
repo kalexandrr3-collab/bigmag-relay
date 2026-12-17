@@ -185,4 +185,16 @@ out1 = fb.build(txt); out2 = fb.build(photo)
 check("bare photo after shown lot: relayed", (len(out1), len(out2), out2[0][0] if out2 else None), (1, 1, "sendPhoto"))
 fb = FakeBuild([])
 check("bare photo with no lot before: skipped", fb.build(photo), [])
+ubf = ("🔍 iPhone 15 Pro max 256GB | C4 review\nApple iPhone 15 Pro Max 256GB Natural Unlocked (78% Battery)\n💰 $479.99\n"
+       "🔗 View on eBay\n🕒 Found: 2026-12-17 14:34\n🛒 Buy It Now: $479.99\n👤 webtradeinllc (99.9%)\n✅ 99.9% positive\n"
+       "📝 Excellent condition, 78% battery health.\n↩️ 30 days returns")
+i = ubf.index("View on eBay")
+ents = [{"type": "text_link", "offset": R.u16len(ubf[:i]), "length": 12, "url": "https://ubf.link/x"},
+        {"type": "bold", "offset": R.u16len(ubf[:ubf.index("💰")]), "length": 5}]
+st, se = R.slim_ubf(ubf, ents)
+check("slim: lines kept", st, "Apple iPhone 15 Pro Max 256GB Natural Unlocked (78% Battery)\n🔗 View on eBay\n"
+      "📝 Excellent condition, 78% battery health.")
+check("slim: link entity still on 'View on eBay'",
+      [(e["type"], st.encode("utf-16-le")[e["offset"] * 2:(e["offset"] + e["length"]) * 2].decode("utf-16-le")) for e in se],
+      [("text_link", "View on eBay")])
 print(f"FAILS {FAILS}")
