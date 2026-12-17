@@ -32,4 +32,8 @@ for n,item,exp in cases:
     print(("OK " if ok else "XX ")+n, ev["verdict"], "|", relay.render(ev).replace("\n"," / ")[:260])
 for t,a in [("Apple iPhone 16e 128GB","iPhone 16e 128GB | C4 review"),("iPhone 15 Pro Max 512GB","iPhone 15 Pro max 512GB | C4 review"),("Apple iPhone Air 256GB","iPhone Air 256GB | C4 review"),("iPhone 13 mini 128gb","iPhone 13 mini 128GB | C4 review")]:
     print(relay.iphone_model(t), relay.iphone_model(a), relay.iphone_threshold(relay.iphone_model(a)))
+# 17.12: 16 Pro and newer Pro → 15%, others 20%
+pm = [(m, relay.iphone_min_pct(m)) for m in ("15 pro max", "16", "16 pro", "16 pro max", "17 pro", "18 pro max", "air", "16e")]
+ok = pm == [("15 pro max", 20), ("16", 20), ("16 pro", 15), ("16 pro max", 15), ("17 pro", 15), ("18 pro max", 15), ("air", 20), ("16e", 20)]
+print(("OK " if ok else "XX ") + "min pct", pm); bad += not ok
 print("FAILS",bad)

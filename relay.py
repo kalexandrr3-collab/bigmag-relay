@@ -354,9 +354,15 @@ def seller_ok(score, pct):
 MIN_MARGIN_PCT = 20
 
 
-def pct_need(s4, s5):
-    """Dollar thresholds (grade 4, grade 5) = MIN_MARGIN_PCT % of the retail sale price."""
-    return (s4 * MIN_MARGIN_PCT / 100, s5 * MIN_MARGIN_PCT / 100)
+def pct_need(s4, s5, pct=MIN_MARGIN_PCT):
+    """Dollar thresholds (grade 4, grade 5) = pct % of the retail sale price; the pct itself is kept as [2]."""
+    return (s4 * pct / 100, s5 * pct / 100, pct)
+
+
+def iphone_min_pct(model):
+    """Owner, 17.12: iPhone 16 Pro / Pro Max and newer Pro models need 15%, everything else 20%."""
+    g = iphone_gen(model)
+    return 15 if (g and g >= 16 and model and "pro" in model) else MIN_MARGIN_PCT
 
 
 def need_at(need, grade5):
@@ -365,7 +371,7 @@ def need_at(need, grade5):
 
 def margin_reject(use, need, sale, grade5, extra=""):
     s = sale[1] if grade5 else sale[0]
-    return f"маржа {use / s * 100:.0f}% < {MIN_MARGIN_PCT}% (${int(use)})" + extra
+    return f"маржа {use / s * 100:.0f}% < {need[2]}% (${int(use)})" + extra
 
 
 def margin_threshold(cost):
@@ -712,7 +718,7 @@ def evaluate_iphone(item, alias, full, prices, rate, rej, warn, facts, bin_price
         p4, p5 = prices[key]
         cost = bin_price * 1.15 + (ship or 0) + batt_cost
         m4, m5 = p4 / rate - cost, p5 / rate - cost
-        need = pct_need(p4 / rate, p5 / rate)
+        need = pct_need(p4 / rate, p5 / rate, iphone_min_pct(model))
         facts["margin"] = (m4, m5, need)
         facts["sale"] = (p4 / rate, p5 / rate)
         g5 = facts.get("grade") == 5
@@ -961,9 +967,9 @@ def render(ev):
                 g5 = B0 + g5 + B1
             elif f.get("grade") == 4:
                 g4 = B0 + g4 + B1
-            lines.append(f"Маржа: {g4} / {g5}, поріг {MIN_MARGIN_PCT}%")
+            lines.append(f"Маржа: {g4} / {g5}, поріг {need[2] if isinstance(need, tuple) else MIN_MARGIN_PCT}%")
         else:
-            lines.append(f"Маржа: ${m4:.0f} (ст.4) / ${m5:.0f} (ст.5), поріг {MIN_MARGIN_PCT}%")
+            lines.append(f"Маржа: ${m4:.0f} (ст.4) / ${m5:.0f} (ст.5), поріг {need[2] if isinstance(need, tuple) else MIN_MARGIN_PCT}%")
     # owner, 17.12: the AI comment is not shown in the card (its findings still drive the verdict / notes)
     if f.get("price_note"):
         lines.append(f["price_note"])

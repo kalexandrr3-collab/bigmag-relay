@@ -29,7 +29,8 @@ ANTHROPIC_API_KEY. Never put secrets in the repo, logs or chat. The owner enters
 - Cost = BIN × 1.15 (15% shipping/fees) + US shipping (+ battery / glass replacement for iPhone). USD rate = Minfin "продаж", cached 1 h.
 - **Owner, 17.12: margin = RETAIL sale price ÷ rate − cost, for MacBook and iPhone. A lot passes only if the margin at the
   grade we determined is ≥ 20% of that retail price** (`MIN_MARGIN_PCT`). The old dollar thresholds and the MacBook
-  buyback-based decision are no longer used.
+  buyback-based decision are no longer used. Exception: iPhone 16 Pro / Pro Max and newer Pro models → 15%
+  (`iphone_min_pct`). uBuyFirst priceMax per search = 80% (85% for those Pro) of the grade-5 retail ÷ rate ÷ 1.15.
   MacBook retail = sheet columns «Ціна на продаж» (keys `retail|<key>` in `prices.json`); iPhone retail = tab
   «роздрібна ціна iPhone» (grade 4 / grade 5, eSIM column for 14+).
 - Card: «Маржа: $ (%) - 4/5 / $ (%) - 5/5, поріг 20%», the determined grade in bold.
