@@ -1,16 +1,3 @@
-2026-12-15T15:23:36+00:00 localhost python3[615185]: 2026-12-15 15:23:36,734 INFO item 287800077725: AI ok in 7.0s (13 img): MacBook Air 15" M3 8GB збігається зі специфікацією, корпус чистий, батарея 100%; Activation Lock Ena
-2026-12-15T15:23:36+00:00 localhost python3[615185]: 2026-12-15 15:23:36,735 INFO item 287800077725: buy in 7.4s; reject=[]; warn=[]
-2026-12-15T15:23:37+00:00 localhost python3[615185]: 2026-12-15 15:23:37,126 INFO relayed message 1186 via sendPhoto
-2026-12-15T15:24:29+00:00 localhost python3[615185]: 2026-12-15 15:24:29,823 INFO item 960315794164: no in 0.4s; reject=['маржа $67 < $100']; warn=[]
-2026-12-15T15:24:29+00:00 localhost python3[615185]: 2026-12-15 15:24:29,824 INFO message 1187: margin / for-parts reject(s) hidden
-2026-12-15T15:31:31+00:00 localhost python3[615185]: 2026-12-15 15:31:31,299 INFO item 206771444535: AI ok in 2.0s (4 img): Фото — стокові рендери iPhone 13 Pro Graphite, дефектів не видно; модель і специфікація збігаються з
-2026-12-15T15:31:31+00:00 localhost python3[615185]: 2026-12-15 15:31:31,301 INFO item 206771444535: no in 2.8s; reject=['маржа $56 < $100 (із заміною батареї, бо батарея невідома; без заміни $84)']; warn=['є сліди використання (стан 4)', 'батарея невідома — заміну враховано']
-2026-12-15T15:31:31+00:00 localhost python3[615185]: 2026-12-15 15:31:31,301 INFO message 1188: margin / for-parts reject(s) hidden
-2026-12-15T15:32:32+00:00 localhost python3[615185]: 2026-12-15 15:32:32,145 INFO item 237250253387: AI ok in 2.2s (4 img): На екрані на фото з вимкненим дисплеєм видно багато подряпин; корпус без сколів, модель iPhone 13 зб
-2026-12-15T15:32:32+00:00 localhost python3[615185]: 2026-12-15 15:32:32,147 INFO item 237250253387: no in 2.8s; reject=['маржа $78 < $100 (із заміною батареї, бо батарея невідома; без заміни $103)']; warn=['батарея невідома — заміну враховано']
-2026-12-15T15:32:32+00:00 localhost python3[615185]: 2026-12-15 15:32:32,147 INFO message 1189: margin / for-parts reject(s) hidden
-2026-12-15T15:33:29+00:00 localhost python3[615185]: 2026-12-15 15:33:29,770 INFO item 237250253906: no in 0.5s; reject=['вже недоступний', 'блокування / оператор: «owever it’s BLK listed. “Bad imei”»']; warn=['продавець просить читати опис', 'батарея невідома — заміну враховано', 'доставка по США не врахована']
-2026-12-15T15:33:30+00:00 localhost python3[615185]: 2026-12-15 15:33:30,093 INFO relayed message 1190 via sendMessage
 2026-12-15T15:47:30+00:00 localhost python3[615185]: 2026-12-15 15:47:30,779 INFO item 257899391289: no in 0.8s; reject=['неоригінальна / замінена деталь: «erything else in the listing is free!)\n After-market/generic box, USB cable - all that you»']; warn=['продавець просить читати опис', 'є сліди використання (стан 4)']
 2026-12-15T15:47:31+00:00 localhost python3[615185]: 2026-12-15 15:47:31,140 INFO relayed message 1191 via sendMessage
 2026-12-15T16:01:29+00:00 localhost python3[615185]: 2026-12-15 16:01:29,395 INFO item 407435508309: no in 0.5s; reject=['тріщина / розбито: «s 100% functional despite the Cracked Backdoor, does not impact fun»', 'проблема батареї: «ealth: Under 80% (may display service battery message) Apple iPhone 13 Pro»', 'маржа $59 < $100']; warn=['є сліди використання (стан 4)']
@@ -3023,3 +3010,11 @@
 2026-12-17T15:18:54+00:00 localhost python3[682248]: 2026-12-17 15:18:54,222 INFO item 366888591855: AI ok in 3.1s (12 img): MacBook Air M1 8/256 відповідає специфікації, Activation Lock вимкнено, батарея 100%, явних дефектів
 2026-12-17T15:18:54+00:00 localhost python3[682248]: 2026-12-17 15:18:54,224 INFO item 366888591855: no in 3.6s; reject=['маржа $31 < $70']; warn=['є сліди використання (стан 4)']
 2026-12-17T15:18:54+00:00 localhost python3[682248]: 2026-12-17 15:18:54,224 INFO message 2000: margin / for-parts reject(s) hidden
+2026-12-17T15:28:53+00:00 localhost python3[682248]: 2026-12-17 15:28:53,703 INFO item 206775477558: AI ok in 2.3s (8 img): Це стокові/рекламні зображення, реальний стан не видно; дефектів, блокувань чи невідповідності специ
+2026-12-17T15:28:53+00:00 localhost python3[682248]: 2026-12-17 15:28:53,704 INFO item 206775477558: no in 2.8s; reject=['маржа $60 < $110 (із заміною батареї, бо батарея невідома; без заміни $95)']; warn=['є сліди використання (стан 4)', 'батарея невідома — заміну враховано']
+2026-12-17T15:28:53+00:00 localhost python3[682248]: 2026-12-17 15:28:53,704 INFO message 2001: margin / for-parts reject(s) hidden
+2026-12-17T15:35:50+00:00 localhost python3[682248]: 2026-12-17 15:35:50,864 INFO item 407439872974: no in 1.1s; reject=['вода / рідина: «afe alignment  ☑ GPS & NFC  ☑ Water damage indicators  ☑ IMEI / ESN blacklist chec»', 'блокування / MDM / iCloud: «mage indicators  ☑ IMEI / ESN blacklist check  ☑ iCloud / FRP lock ch»', 'блокування / оператор: «indicators\n ☑ IMEI / ESN blacklist check\n ☑ iCloud / FRP lo»', 'маржа $-21 < $110 (із заміною батареї, бо батарея невідома; без заміни $13)']; warn=['є сліди використання (стан 4)', 'батарея невідома — заміну враховано']
+2026-12-17T15:35:50+00:00 localhost python3[682248]: 2026-12-17 15:35:50,865 INFO message 2002: margin / for-parts reject(s) hidden
+2026-12-17T15:36:59+00:00 localhost python3[682248]: 2026-12-17 15:36:59,201 INFO item 820493338274: AI ok in 6.4s (3 img): Екран чистий, на фото три камери та Dynamic Island, батарея 78%; продавець згадує подряпини на рамці
+2026-12-17T15:36:59+00:00 localhost python3[682248]: 2026-12-17 15:36:59,201 INFO item 820493338274: no in 6.7s; reject=['маржа $97 < $110']; warn=['є сліди використання (стан 4)', 'доставка по США не врахована']
+2026-12-17T15:36:59+00:00 localhost python3[682248]: 2026-12-17 15:36:59,201 INFO message 2003: margin / for-parts reject(s) hidden
