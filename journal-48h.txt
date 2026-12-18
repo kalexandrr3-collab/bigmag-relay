@@ -2876,3 +2876,12 @@
 2026-12-18T10:41:09+00:00 localhost python3[694682]: 2026-12-18 10:41:09,574 INFO item 801056577523: AI ok in 8.4s (9 img): Єдине реальне фото показує лише задні панелі без видимих дефектів, решта — стокові; лот мультиваріан
 2026-12-18T10:41:09+00:00 localhost python3[694682]: 2026-12-18 10:41:09,575 INFO item 801056577523: no in 11.3s; reject=['маржа 16% < 20% ($57) (із заміною батареї, бо батарея невідома; без заміни $86)']; warn=['продавець просить читати опис', "розбіжність з пошуком: пам'ять (128)", 'батарея невідома — заміну враховано']
 2026-12-18T10:41:09+00:00 localhost python3[694682]: 2026-12-18 10:41:09,575 INFO message 2402: margin / for-parts reject(s) hidden
+2026-12-18T10:55:56+00:00 localhost python3[694682]: 2026-12-18 10:55:56,126 INFO item 900179393978: no in 0.5s; reject=['маржа 13% < 20% ($97)']; warn=[]
+2026-12-18T10:55:56+00:00 localhost python3[694682]: 2026-12-18 10:55:56,128 INFO message 2403: margin / for-parts reject(s) hidden
+2026-12-18T10:57:01+00:00 localhost systemd[1]: Stopping ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot)...
+2026-12-18T10:57:01+00:00 localhost systemd[1]: ebay-relay.service: Deactivated successfully.
+2026-12-18T10:57:01+00:00 localhost systemd[1]: Stopped ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot).
+2026-12-18T10:57:01+00:00 localhost systemd[1]: ebay-relay.service: Consumed 4.427s CPU time, 18.3M memory peak, 0B memory swap peak.
+2026-12-18T10:57:01+00:00 localhost systemd[1]: Started ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot).
+2026-12-18T10:57:01+00:00 localhost python3[698058]: 2026-12-18 10:57:01,267 INFO seller feedback check: mode=on, source=Trading API
+2026-12-18T10:57:01+00:00 localhost python3[698058]: 2026-12-18 10:57:01,528 INFO started v2 as @EbayCleanRelayBot; source=-1005637041920 target=-1005618256584; ebay api=on; ai=on; prices=297; reject_mode=short
