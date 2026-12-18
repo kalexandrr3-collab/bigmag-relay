@@ -1131,7 +1131,7 @@ def parse_feedback_xml(xml, now=None):
     if ack not in ("Success", "Warning"):
         return None
     total = root.findtext("e:PaginationResult/e:TotalNumberOfEntries", default="", namespaces=ns)
-    pos = neg_recent = neg_old = 0
+    pos = neg_recent = neg_old = recent = 0
     for d in root.findall(".//e:FeedbackDetail", ns):
         ct = d.findtext("e:CommentType", default="", namespaces=ns)
         tm = d.findtext("e:CommentTime", default="", namespaces=ns)
@@ -1139,6 +1139,8 @@ def parse_feedback_xml(xml, now=None):
             ts = datetime.fromisoformat(tm.replace("Z", "+00:00")).timestamp()
         except ValueError:
             ts = now
+        if now - ts < 365 * 86400:
+            recent += 1
         if ct == "Positive":
             pos += 1
         elif ct == "Negative":  # neutral is ignored, as in eBay's own %
@@ -1150,7 +1152,7 @@ def parse_feedback_xml(xml, now=None):
     n = int(total) if total.isdigit() else seen
     rated = pos + neg_recent + neg_old
     return {"n": max(n, seen), "seen": seen, "neg12": neg_recent, "neg_old": neg_old,
-            "pct": (pos / rated * 100) if rated else None}
+            "pct": (pos / rated * 100) if rated else None, "recent": recent}
 
 
 def parse_user_xml(xml):
@@ -1191,6 +1193,8 @@ def _seller_tier(info, price, total_score, now=None):
     need = 100 if n < 20 else 98 if n < 200 else 95
     if pct < need - 1e-9:
         return "hide", note + f"; потрібно ≥ {need}% позитивних як продавець"
+    if info.get("recent") == 0:  # owner, 18.12: dormant seller (possible hijacked account) -> ⚠️, not hidden
+        return "warn", note + "; давно не продавав (жодного відгуку як продавець за 12 міс.) — перевірити"
     return "ok", note
 
 
@@ -1205,13 +1209,15 @@ def parse_feedback_html(page):
     """Public feedback profile page (filter RECEIVED_AS_SELLER) -> dict or None if the page is not recognised."""
     if "Feedback profile" not in page or "Received as seller" not in page:
         return None
-    pos = neg_recent = neg_old = seen = 0
+    pos = neg_recent = neg_old = seen = recent = 0
     for row in FB_ROW_RE.findall(page):
         t = FB_TYPE_RE.search(row)
         w = FB_WHEN_RE.search(row)
         if not t:
             continue
         seen += 1
+        if w and w.group(1) != "More than a year ago":
+            recent += 1
         if t.group(1) == "positive":
             pos += 1
         elif t.group(1) == "neutral":  # ignored, as in eBay's own %
@@ -1231,7 +1237,7 @@ def parse_feedback_html(page):
         except ValueError:
             reg = None
     return {"n": n, "seen": seen, "neg12": neg_recent, "neg_old": neg_old,
-            "pct": (pos / rated * 100) if rated else None, "reg": reg}
+            "pct": (pos / rated * 100) if rated else None, "reg": reg, "recent": recent}
 
 
 class SellerCheck:

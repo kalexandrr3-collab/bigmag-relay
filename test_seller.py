@@ -41,6 +41,10 @@ check("parse recent negative", (p["n"], p["neg12"]), (6, 1))
 p = R.parse_feedback_xml(fb_xml([("Positive", 100)] * 5 + [("Neutral", 100), ("Negative", 2 * Y)]), now=NOW)
 check("parse: neutral ignored, old negative", (p["n"], p["neg12"], p["neg_old"]), (7, 0, 1))
 check("parse empty", R.parse_feedback_xml(fb_xml([]), now=NOW)["n"], 0)
+p = R.parse_feedback_xml(fb_xml([("Positive", 3 * Y)] * 16 + [("Positive", 100)]), now=NOW)
+check("parse: recent (12 months) count", p["recent"], 1)
+p = R.parse_feedback_xml(fb_xml([("Positive", 3 * Y)] * 17), now=NOW)
+check("parse: no recent", p["recent"], 0)
 check("parse failure", R.parse_feedback_xml(fb_xml([], ack="Failure"), now=NOW), None)
 check("parse user age", round((NOW - R.parse_user_xml(user_xml(12))) / Y), 12)
 
@@ -128,6 +132,7 @@ def page(rows, since="Jan-05-13"):
 h = R.parse_feedback_html(page([row("positive", "More than a year ago")] * 9 + [row("positive", "Past year")] * 2))
 check("html: racant-like 11 positive", (h["n"], h["neg12"], h["neg_old"], round(h["pct"])), (11, 0, 0, 100))
 check("html: member since", R.datetime.fromtimestamp(h["reg"]).year, 2013)
+check("html: recent", h["recent"], 2)
 h = R.parse_feedback_html(page([]))
 check("html: kaynetty-like 0", h["n"], 0)
 h = R.parse_feedback_html(page([row("positive", "Past month")] * 4 + [row("negative", "Past 6 months"),
@@ -248,4 +253,9 @@ evm = {"verdict": "buy", "reject": [], "warn": [], "title": "t",
        "facts": {"bin": 499.98, "margin": (482, 548, (210, 223)), "buyback": (747, 813), "sale": (1053, 1117)}}
 evm = FakeInfo("", "shadow").apply(evm, {"seller": {"username": "x", "feedbackScore": 100}})
 check("MacBook $500 vs buyback $747: not 'cheap'", evm["facts"]["seller_fb"][0], "ok")
+# owner, 18.12: dormant seller (no seller feedback in 12 months) -> warn, never hidden for that alone
+check("dormant 30 as seller, 100%: warn", T(dict(info(30), recent=0), 500, 300), "warn")
+check("active 30 as seller: ok", T(dict(info(30), recent=3), 500, 300), "ok")
+check("dormant but 94%: still hidden", T(dict(info(17, neg_old=1, pct=94.1), recent=0), 550, 165), "hide")
+check("old cache without recent: ok", T(info(30), 500, 300), "ok")
 print(f"FAILS {FAILS}")

@@ -94,6 +94,8 @@ functional faults (keyboard, trackpad, ports…).
 - **Owner, 18.12 (enforced, `SELLER_MODE=on` by default): show a lot only if the seller has ≥ 5 feedbacks AS SELLER
   and the % positive among seller feedbacks (latest up to 200, neutral ignored) meets the tier:
   5–19 → 100%, 20–199 → ≥ 98%, 200+ → ≥ 95%; otherwise the lot is hidden.** Account age / tier rules of 16.12 removed.
+- Owner, 18.12: seller passed but has NO feedback as seller in the last 12 months (dormant account, possible takeover)
+  → ⚠️ «давно не продавав — перевірити», never hidden for that alone.
 - Card (17.12): price = one number with US shipping included; no returns, no AI comment line;
   grade = **bold** part of the margin line (4/5 or 5/5), no separate grade / «Used»; battery line only (with the
   replacement note); one line «Відгуки: як продавець N (P%) · як покупець M (Q%)»
