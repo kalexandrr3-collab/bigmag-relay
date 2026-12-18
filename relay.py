@@ -1180,13 +1180,17 @@ SELLER_MIN_FB = 5  # owner, 18.12
 
 
 def _seller_tier(info, price, total_score, now=None):
-    """Owner, 18.12: show only sellers with at least 5 feedbacks AS SELLER and no negative among them."""
+    """Owner, 18.12: at least 5 feedbacks AS SELLER; then the % of positive among seller feedbacks
+    (neutral ignored): 5-19 -> 100%, 20-199 -> >= 98%, 200+ -> >= 95%."""
     n, neg = info["n"], info["neg12"] + info["neg_old"]
-    note = f"{n} відгук(ів) як продавець" + (f", негативних: {neg}" if neg else "")
+    pct = info.get("pct")
+    pct = 100.0 if pct is None else pct
+    note = f"{n} відгук(ів) як продавець, {pct:.1f}% позитивних" + (f", негативних: {neg}" if neg else "")
     if n < SELLER_MIN_FB:
         return "hide", note + f"; менше {SELLER_MIN_FB} відгуків як продавець"
-    if neg:
-        return "hide", note + "; є негативні відгуки як продавець"
+    need = 100 if n < 20 else 98 if n < 200 else 95
+    if pct < need - 1e-9:
+        return "hide", note + f"; потрібно ≥ {need}% позитивних як продавець"
     return "ok", note
 
 
