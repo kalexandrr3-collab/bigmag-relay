@@ -1176,29 +1176,18 @@ def seller_tier(info, price, total_score, sale=None, now=None):
     return action, note
 
 
+SELLER_MIN_FB = 5  # owner, 18.12
+
+
 def _seller_tier(info, price, total_score, now=None):
-    now = now or time.time()
-    reg = info.get("reg")
-    age_y = (now - reg) / (365 * 86400) if reg else None
-    n, neg12, neg_old, pct = info["n"], info["neg12"], info["neg_old"], info.get("pct")
-    total_score = total_score or 0
-    note = f"{n} відгук(ів) як продавець" + (f", негатив за 12 міс.: {neg12}" if neg12 else "") \
-        + (f", акаунт {age_y:.1f} р." if age_y is not None else "")
-    if age_y is not None and age_y < 0.5:
-        return "hide", note + "; акаунт молодший 6 міс."
-    if neg12:
-        return "hide", note + "; є негатив як продавець за 12 міс."
-    if n >= 3:
-        if neg_old and not (n >= 20 and (pct or 0) >= 98):
-            return "hide", note + "; старий негатив при малій кількості відгуків"
-        return "ok", note
-    if n >= 1:
-        if price is not None and price <= 500 and age_y is not None and age_y >= 2 and total_score >= 20:
-            return "warn", note + "; мало відгуків як продавець"
-        return "hide", note + "; мало відгуків як продавець (умови для ⚠️ не виконані)"
-    if price is not None and price <= 400 and age_y is not None and age_y >= 5 and total_score >= 50:
-        return "warn", note + "; немає відгуків як продавець"
-    return "hide", note + "; немає відгуків як продавець"
+    """Owner, 18.12: show only sellers with at least 5 feedbacks AS SELLER and no negative among them."""
+    n, neg = info["n"], info["neg12"] + info["neg_old"]
+    note = f"{n} відгук(ів) як продавець" + (f", негативних: {neg}" if neg else "")
+    if n < SELLER_MIN_FB:
+        return "hide", note + f"; менше {SELLER_MIN_FB} відгуків як продавець"
+    if neg:
+        return "hide", note + "; є негативні відгуки як продавець"
+    return "ok", note
 
 
 FB_ROW_RE = re.compile(r"<tr data-feedback-id=.*?</tr>", re.S)
@@ -2224,7 +2213,7 @@ def main():
           ebay=ebay, prices=prices, rate=Rate(fallback), reject_mode=mode,
           ai=AI(os.environ.get("ANTHROPIC_API_KEY", "").strip(), os.environ.get("AI_MODEL", "").strip()))
     sdir = os.environ.get("STATE_DIRECTORY", "").split(":")[0]
-    smode = os.environ.get("SELLER_MODE", "shadow").strip().lower()
+    smode = os.environ.get("SELLER_MODE", "on").strip().lower()  # owner, 18.12: enforced
     SELLER_MODE_ON[0] = smode == "on"
     relay.seller = SellerCheck(os.environ.get("EBAY_USER_TOKEN", "").strip(), smode,
                                os.path.join(sdir, "sellers.json") if sdir else None)

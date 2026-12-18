@@ -52,17 +52,19 @@ def info(n, neg12=0, neg_old=0, age=10, pct=100):
 T = lambda *a, **k: R.seller_tier(*a, now=NOW, **k)[0]
 check("racant: 11 as seller", T(info(11), 600, 138), "ok")
 check("kaynetty: 0 as seller, $600", T(info(0, age=23), 600, 199), "hide")
-check("0 as seller, $350, old account, 199 total", T(info(0, age=23), 350, 199), "warn")
+check("0 as seller, old account: hidden (18.12)", T(info(0, age=23), 350, 199), "hide")
 check("0 as seller, $350, 30 total", T(info(0, age=23), 350, 30), "hide")
 check("0 as seller, $350, 3 y account", T(info(0, age=3), 350, 199), "hide")
-check("2 as seller, $450, 3 y, 40 total", T(info(2, age=3), 450, 40), "warn")
+check("2 as seller: hidden (18.12)", T(info(2, age=3), 450, 40), "hide")
 check("2 as seller, $650", T(info(2, age=3), 650, 40), "hide")
 check("2 as seller, unknown age", T({"n": 2, "neg12": 0, "neg_old": 0, "pct": 100, "reg": None}, 450, 40), "hide")
-check("3 as seller", T(info(3), 1500, 3), "ok")
+check("3 as seller: hidden (18.12)", T(info(3), 1500, 3), "hide")
+check("5 as seller, all positive: shown", T(info(5), 1500, 5), "ok")
+check("4 as seller: hidden", T(info(4), 500, 50), "hide")
 check("negative in 12 months", T(info(50, neg12=1, pct=98), 500, 300), "hide")
-check("old negative, 30 fb 98%+", T(info(30, neg_old=0 + 1, pct=98.5), 500, 300), "ok")
+check("old negative: hidden (18.12)", T(info(30, neg_old=0 + 1, pct=98.5), 500, 300), "hide")
 check("old negative, 5 fb", T(info(5, neg_old=1, pct=80), 500, 300), "hide")
-check("young account", T(info(5, age=0.3), 300, 5), "hide")
+check("5 positive, young account: shown (18.12)", T(info(5, age=0.3), 300, 5), "ok")
 check("price < 50%: ⚠️, not hidden", T(info(50), 300, 500, sale=700), "warn")
 check("price < 50% + no seller fb: still hidden", T(info(0, age=1), 300, 500, sale=700), "hide")
 check("price normal vs retail", T(info(50), 500, 500, sale=700), "ok")
@@ -94,7 +96,7 @@ txt = R.render(dict(e, facts=dict(e["facts"], condition="Used", grade=4, seller=
 txt = R.render(dict(e, facts=dict(e["facts"], condition="Used", grade=4, returns="так", seller_name="kaynetty",
                                   seller_score=199, seller_pct=100.0)))
 check("card: one seller line with both roles",
-      "Відгуки: як продавець 0 · як покупець 0 (тест: було б приховано — немає відгуків як продавець)" in txt
+      "Відгуки: як продавець 0 · як покупець 0" in txt
       and txt.count("Відгуки:") == 1 and "Повернення" not in txt and "kaynetty" not in txt, True)
 sc = Fake("on", fb_xml([]), 23)
 e = sc.apply(ev(), item)

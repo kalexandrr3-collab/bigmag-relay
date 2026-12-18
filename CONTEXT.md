@@ -91,23 +91,21 @@ functional faults (keyboard, trackpad, ports…).
   FeedbackReceivedAsSeller; account age from GetUser) when `EBAY_USER_TOKEN` is set; otherwise (default) the
   public feedback page ebay.com/fdbk/feedback_profile/<user>?filter=feedback_page:RECEIVED_AS_SELLER
   (first page = 25 rows is enough (owner 17.12), neutral ignored like eBay %, + «Member since»). Cached 7 days per seller.
-- 3+ as seller, no negative in 12 months → ok (neutral ignored). Old negative ok only with 20+ and 98%+.
-- 1–2 as seller → ⚠️ only if price ≤ $500, account ≥ 2 years, total rating ≥ 20; else hide.
-- 0 as seller → ⚠️ only if price ≤ $400, account ≥ 5 years, total rating ≥ 50; else hide.
+- **Owner, 18.12 (enforced, `SELLER_MODE=on` by default): show a lot only if the seller has ≥ 5 feedbacks AS SELLER
+  and none of them negative (neutral ignored); otherwise the lot is hidden.** Account age / tier rules of 16.12 removed.
 - Card (17.12): price = one number with US shipping included; no returns, no AI comment line;
   grade = **bold** part of the margin line (4/5 or 5/5), no separate grade / «Used»; battery line only (with the
   replacement note); one line «Відгуки: як продавець N (P%) · як покупець M (Q%)»
   without the seller name (buyer side via GetFeedback FeedbackReceivedAsBuyer). No «Примітки» on ✅ cards;
   ⚠️ cards keep «Ризики». Seller check also runs on lots the AI rescued to ✅/⚠️.
 - MDM text rule also catches Apple Business Account/Manager, ABM, DEP enrolled, corporate/managed/supervised device (17.12).
-- Always hide: account < 6 months. Price < 50% of the price the margin is based on (MacBook buyback, iPhone retail)
+- Price < 50% of the price the margin is based on (MacBook buyback, iPhone retail)
   → ⚠️ «перевірити», never hidden (owner 17.12: may be a great deal).
 - API error → ⚠️ «відгуки продавця не перевірено», never a reject. 17.12: eBay answers the server's page request with a
   captcha (307 → /splashui/captcha); the page check then pauses 6 h. Reliable source = Trading API with EBAY_USER_TOKEN.
 - Below the separator only «🔗 View on eBay» (direct eBay link) is kept (17.12).
 - uBuyFirst may send the photo as a separate message without a link: relayed only right after a shown lot (17.12).
-- `SELLER_MODE=shadow` (default, first week): nothing hidden, seller line ends with «(тест: ✅ / було б ⚠️ / було б приховано)»,
-  daily stats count what would be hidden. `SELLER_MODE=on` to enforce, `off` to disable.
+- `SELLER_MODE`: on (default since 18.12) | shadow (only marks «тест: …» in the card) | off.
 
 ## Safety rules
 - Never buy, bid or pay on eBay. Purchases are made by the owner.
