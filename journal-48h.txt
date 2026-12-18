@@ -1,23 +1,3 @@
-2026-12-16T23:31:28+00:00 localhost python3[668270]: 2026-12-16 23:31:28,884 WARNING seller usedharddrives: feedback check failed: eBay feedback page: not recognised
-2026-12-16T23:31:33+00:00 localhost python3[668270]: 2026-12-16 23:31:33,579 INFO item 287802310170: AI defect in 4.7s (16 img): Специфікація збігається, батарея 100%, але кришка має заломи у верхніх кутах — це деформація корпусу
-2026-12-16T23:31:33+00:00 localhost python3[668270]: 2026-12-16 23:31:33,580 INFO item 287802310170: no in 5.6s; reject=["AI: Вм'ятини/заломи на кришці у верхніх лівому та правому кутах (визнає продавець, видно на фото)"]; warn=['доставка по США не врахована']
-2026-12-16T23:31:33+00:00 localhost python3[668270]: 2026-12-16 23:31:33,855 INFO relayed message 1856 via sendMessage
-2026-12-16T23:31:37+00:00 localhost python3[668270]: 2026-12-16 23:31:37,142 INFO item 860239911752: AI ok in 2.5s (9 img): На екрані на фото під кутом видно багато подряпин; корпус зі слідами використання, сколів фарби нема
-2026-12-16T23:31:37+00:00 localhost python3[668270]: 2026-12-16 23:31:37,142 INFO item 860239911752: no in 3.0s; reject=['маржа $129 < $130']; warn=[]
-2026-12-16T23:31:37+00:00 localhost python3[668270]: 2026-12-16 23:31:37,142 INFO message 1857: margin / for-parts reject(s) hidden
-2026-12-16T23:33:25+00:00 localhost python3[668270]: 2026-12-16 23:33:25,946 INFO item 960320721621: no in 0.5s; reject=["вм'ятина / погнутий корпус: «n due to some deep scratches, dents and wear. All of the ports ar»", 'маржа $48 < $70']; warn=['є сліди використання (стан 4)']
-2026-12-16T23:33:25+00:00 localhost python3[668270]: 2026-12-16 23:33:25,948 INFO message 1858: margin / for-parts reject(s) hidden
-2026-12-16T23:34:26+00:00 localhost python3[668270]: 2026-12-16 23:34:26,434 WARNING seller wecellmobile: feedback check failed: eBay feedback page: not recognised
-2026-12-16T23:34:26+00:00 localhost python3[668270]: 2026-12-16 23:34:26,809 WARNING item 840226959862: AI failed: AI: HTTP 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.
-2026-12-16T23:34:26+00:00 localhost python3[668270]: 2026-12-16 23:34:26,809 INFO item 840226959862: check in 1.2s; reject=[]; warn=['AI недоступний — фото не перевірено']
-2026-12-16T23:34:27+00:00 localhost python3[668270]: 2026-12-16 23:34:27,101 INFO relayed message 1859 via sendPhoto
-2026-12-16T23:34:27+00:00 localhost python3[668270]: 2026-12-16 23:34:27,691 INFO item 128255431724: no in 0.4s; reject=['тріщина / розбито: «arrier worldwide and. Back is cracked. Screen has some light scratc»', 'неоригінальна / замінена деталь: «Battery health 97% (It shows unverified battery so it might be a replacement from the past»']; warn=['продавець просить читати опис']
-2026-12-16T23:34:27+00:00 localhost python3[668270]: 2026-12-16 23:34:27,977 INFO relayed message 1860 via sendMessage
-2026-12-16T23:35:26+00:00 localhost python3[668270]: 2026-12-16 23:35:26,550 WARNING item 960320724267: AI failed: AI: HTTP 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.
-2026-12-16T23:35:26+00:00 localhost python3[668270]: 2026-12-16 23:35:26,550 INFO item 960320724267: no in 0.7s; reject=['маржа $65 < $110']; warn=['є сліди використання (стан 4)', 'AI недоступний — фото не перевірено']
-2026-12-16T23:35:26+00:00 localhost python3[668270]: 2026-12-16 23:35:26,550 INFO message 1861: margin / for-parts reject(s) hidden
-2026-12-16T23:38:26+00:00 localhost python3[668270]: 2026-12-16 23:38:26,037 INFO item 880212897090: no in 0.4s; reject=["вм'ятина / погнутий корпус: «has a few tiny pin point size dings on the edges. See pictures. 🚨»", 'маржа $72 < $100']; warn=[]
-2026-12-16T23:38:26+00:00 localhost python3[668270]: 2026-12-16 23:38:26,037 INFO message 1862: margin / for-parts reject(s) hidden
 2026-12-16T23:42:26+00:00 localhost python3[668270]: 2026-12-16 23:42:26,428 WARNING item 227665318266: AI failed: AI: HTTP 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.
 2026-12-16T23:42:26+00:00 localhost python3[668270]: 2026-12-16 23:42:26,429 INFO item 227665318266: no in 0.8s; reject=['маржа $-21 < $130 (із заміною батареї, бо батарея невідома; без заміни $62)']; warn=['батарея невідома — заміну враховано', 'AI недоступний — фото не перевірено']
 2026-12-16T23:42:26+00:00 localhost python3[668270]: 2026-12-16 23:42:26,429 INFO message 1863: margin / for-parts reject(s) hidden
@@ -2323,3 +2303,18 @@
 2026-12-18T23:26:04+00:00 localhost python3[698058]: 2026-12-18 23:26:04,607 INFO item 198878012555: AI defect in 4.6s (10 img): Заднє скло сильно пошкоджене, рамка зі сколами фарби, відсутні датчик наближення й динамік, екран LC
 2026-12-18T23:26:04+00:00 localhost python3[698058]: 2026-12-18 23:26:04,608 INFO item 198878012555: no in 5.1s; reject=['маржа 44% / $137 < 25% і $150']; warn=['доставка по США не врахована']
 2026-12-18T23:26:04+00:00 localhost python3[698058]: 2026-12-18 23:26:04,608 INFO message 2534: margin / for-parts reject(s) hidden
+2026-12-18T23:28:08+00:00 localhost python3[698058]: 2026-12-18 23:28:08,357 INFO item 128258907361: no in 0.4s; reject=['тріщина / розбито: «Unlocked - 86% Battery - Read Broken back glass; everything works.»', 'дефект екрана: «Unlocked - 86% Battery - Read Broken back glass; everything works. iPhone 15»']; warn=[]
+2026-12-18T23:28:08+00:00 localhost python3[698058]: 2026-12-18 23:28:08,357 INFO message 2535: margin / for-parts reject(s) hidden
+2026-12-18T23:30:32+00:00 localhost python3[698058]: 2026-12-18 23:30:32,440 INFO item 138017014661: AI ok in 9.8s (11 img): iPhone 14 Pro збігається зі специфікацією; на рамці помітні потертості та подряпини, але чітких скол
+2026-12-18T23:30:32+00:00 localhost python3[698058]: 2026-12-18 23:30:32,441 INFO item 138017014661: no in 10.3s; reject=['маржа 31% / $144 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $175)']; warn=['опис шаблонний — стан не описано', 'батарея невідома — заміну враховано', 'доставка по США не врахована']
+2026-12-18T23:30:32+00:00 localhost python3[698058]: 2026-12-18 23:30:32,441 INFO message 2536: margin / for-parts reject(s) hidden
+2026-12-18T23:33:00+00:00 localhost python3[698058]: 2026-12-18 23:33:00,912 INFO item 128258918043: no in 0.5s; reject=['маржа 13% / $63 < 25% і $150']; warn=['доставка по США не врахована']
+2026-12-18T23:33:00+00:00 localhost python3[698058]: 2026-12-18 23:33:00,912 INFO message 2537: margin / for-parts reject(s) hidden
+2026-12-18T23:34:14+00:00 localhost python3[698058]: 2026-12-18 23:34:14,079 INFO item 860245605753: AI ok in 6.0s (11 img): MacBook Air M2 8/512 збігається зі специфікацією; на екрані й боковій грані дрібні подряпини, сколів
+2026-12-18T23:34:14+00:00 localhost python3[698058]: 2026-12-18 23:34:14,079 INFO item 860245605753: buy in 8.6s; reject=[]; warn=['є сліди використання (стан 4)']
+2026-12-18T23:34:14+00:00 localhost python3[698058]: 2026-12-18 23:34:14,359 INFO relayed message 2538 via sendPhoto
+2026-12-18T23:34:59+00:00 localhost python3[698058]: 2026-12-18 23:34:59,643 INFO item 327515166625: no in 0.4s; reject=['маржа 14% / $96 < 25% і $150']; warn=['є сліди використання (стан 4)']
+2026-12-18T23:34:59+00:00 localhost python3[698058]: 2026-12-18 23:34:59,643 INFO message 2539: margin / for-parts reject(s) hidden
+2026-12-18T23:40:08+00:00 localhost python3[698058]: 2026-12-18 23:40:08,121 INFO item 287805785773: AI ok in 7.7s (4 img): Задня панель вкрита численними потертостями й слідами, але чітких сколів чи тріщин не видно; екран п
+2026-12-18T23:40:08+00:00 localhost python3[698058]: 2026-12-18 23:40:08,121 INFO item 287805785773: no in 8.3s; reject=['маржа 22% / $79 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $107)']; warn=['опис шаблонний — стан не описано', 'батарея невідома — заміну враховано', 'доставка по США не врахована']
+2026-12-18T23:40:08+00:00 localhost python3[698058]: 2026-12-18 23:40:08,121 INFO message 2540: margin / for-parts reject(s) hidden
