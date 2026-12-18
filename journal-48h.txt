@@ -1,8 +1,3 @@
-2026-12-16T13:24:42+00:00 localhost python3[629956]: 2026-12-16 13:24:42,739 INFO item 257900507163: AI defect in 2.4s (1 img): На екрані чітко видно білі діагональні смуги — несправність дисплея; батарея 81% згідно з описом.
-2026-12-16T13:24:42+00:00 localhost python3[629956]: 2026-12-16 13:24:42,739 INFO item 257900507163: no in 2.9s; reject=['маржа $78 < $110 (із заміною батареї, бо батарея невідома; без заміни $113)']; warn=["розбіжність з пошуком: пам'ять (256)", 'батарея невідома — заміну враховано', 'доставка по США не врахована']
-2026-12-16T13:24:42+00:00 localhost python3[629956]: 2026-12-16 13:24:42,740 INFO message 1602: margin / for-parts reject(s) hidden
-2026-12-16T13:31:40+00:00 localhost python3[629956]: 2026-12-16 13:31:40,766 INFO item 257900514688: no in 0.7s; reject=['неоригінальна / замінена деталь: «erything else in the listing is free!)\n After-market/generic box, USB cable - all that you»', 'маржа $103 < $130']; warn=[]
-2026-12-16T13:31:40+00:00 localhost python3[629956]: 2026-12-16 13:31:40,766 INFO message 1603: margin / for-parts reject(s) hidden
 2026-12-16T13:40:40+00:00 localhost python3[629956]: 2026-12-16 13:40:40,578 INFO item 257900522803: no in 0.6s; reject=["вм'ятина / погнутий корпус: «oration and one tiny cosmetic dent   The bezel exhibits some pit»", 'неоригінальна / замінена деталь: «erything else in the listing is free!)\n After-market/generic box, USB cable - all that you»', 'маржа $115 < $130']; warn=['продавець просить читати опис']
 2026-12-16T13:40:40+00:00 localhost python3[629956]: 2026-12-16 13:40:40,580 INFO message 1604: margin / for-parts reject(s) hidden
 2026-12-16T13:42:23+00:00 localhost python3[629956]: Traceback (most recent call last):
@@ -2863,3 +2858,10 @@
 2026-12-18T10:57:01+00:00 localhost systemd[1]: Started ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot).
 2026-12-18T10:57:01+00:00 localhost python3[698058]: 2026-12-18 10:57:01,267 INFO seller feedback check: mode=on, source=Trading API
 2026-12-18T10:57:01+00:00 localhost python3[698058]: 2026-12-18 10:57:01,528 INFO started v2 as @EbayCleanRelayBot; source=-1005637041920 target=-1005618256584; ebay api=on; ai=on; prices=297; reject_mode=short
+2026-12-18T13:25:56+00:00 localhost python3[698058]: 2026-12-18 13:25:56,264 INFO USD rate 45.30 (minfin)
+2026-12-18T13:25:58+00:00 localhost python3[698058]: 2026-12-18 13:25:58,175 INFO AI model: claude-sonnet-5-5
+2026-12-18T13:26:01+00:00 localhost python3[698058]: 2026-12-18 13:26:01,616 INFO item 801057098496: AI unclear in 3.6s (7 img): Єдине реальне фото — три iPhone 14 разом, решта стокові; стан конкретного пристрою, екран і торці не
+2026-12-18T13:26:01+00:00 localhost python3[698058]: 2026-12-18 13:26:01,617 INFO item 801057098496: no in 5.3s; reject=['маржа 13% / $42 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $71)']; warn=["розбіжність з пошуком: пам'ять (128)", 'батарея невідома — заміну враховано']
+2026-12-18T13:26:01+00:00 localhost python3[698058]: 2026-12-18 13:26:01,618 INFO message 2404: margin / for-parts reject(s) hidden
+2026-12-18T13:34:02+00:00 localhost python3[698058]: 2026-12-18 13:34:02,498 INFO item 900179723561: no in 1.4s; reject=['неоригінальна / замінена деталь: «Pro Max 256GB Purple - Fully Unlocked. Screen replaced with High-res LED (not OLED) but wo»', 'маржа 13% / $72 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $103)']; warn=['батарея невідома — заміну враховано', 'доставка по США не врахована']
+2026-12-18T13:34:02+00:00 localhost python3[698058]: 2026-12-18 13:34:02,498 INFO message 2405: margin / for-parts reject(s) hidden
