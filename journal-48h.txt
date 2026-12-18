@@ -1,14 +1,3 @@
-2026-12-16T15:07:40+00:00 localhost python3[660338]: 2026-12-16 15:07:40,162 INFO item 860239030959: no in 0.4s; reject=['тріщина / розбито: «Unlocked   ***   Device has a cracked back with minor signs of use!»', 'блокування / MDM / iCloud: «***   Device is free of any activation locks!     *CLEAN ESN*   Listing i»', 'маржа $81 < $100']; warn=['продавець просить читати опис']
-2026-12-16T15:07:40+00:00 localhost python3[660338]: 2026-12-16 15:07:40,164 INFO message 1625: margin / for-parts reject(s) hidden
-2026-12-16T15:12:41+00:00 localhost python3[660338]: 2026-12-16 15:12:41,296 WARNING seller tcg_gala: feedback check failed: eBay feedback page: not recognised
-2026-12-16T15:12:48+00:00 localhost python3[660338]: 2026-12-16 15:12:48,313 INFO item 880211812161: AI ok in 7.0s (4 img): Корпус чистий без сколів; на екрані біля правого краю і лівого нижнього кута дрібні цятки, схоже на
-2026-12-16T15:12:48+00:00 localhost python3[660338]: 2026-12-16 15:12:48,314 INFO item 880211812161: no in 8.1s; reject=['маржа $99 < $100 (з заміною скла екрана)']; warn=[]
-2026-12-16T15:12:48+00:00 localhost python3[660338]: 2026-12-16 15:12:48,314 INFO message 1626: margin / for-parts reject(s) hidden
-2026-12-16T15:13:41+00:00 localhost python3[660338]: 2026-12-16 15:13:41,697 INFO item 960319513771: no in 0.6s; reject=['тріщина / розбито: «Unlocked   ***   Device has a cracked back with major signs of use!»']; warn=['продавець просить читати опис']
-2026-12-16T15:13:42+00:00 localhost python3[660338]: 2026-12-16 15:13:42,016 INFO relayed message 1627 via sendMessage
-2026-12-16T15:19:46+00:00 localhost python3[660338]: 2026-12-16 15:19:46,769 INFO item 900174893565: AI ok in 5.2s (9 img): iPhone 15 Pro 256GB, екран і скло чисті, на торцях лише дрібні потертості без явних сколів; батарея
-2026-12-16T15:19:46+00:00 localhost python3[660338]: 2026-12-16 15:19:46,769 INFO item 900174893565: no in 5.7s; reject=['маржа $64 < $110']; warn=['є сліди використання (стан 4)', 'доставка по США не врахована']
-2026-12-16T15:19:46+00:00 localhost python3[660338]: 2026-12-16 15:19:46,769 INFO message 1628: margin / for-parts reject(s) hidden
 2026-12-16T15:26:41+00:00 localhost python3[660338]: 2026-12-16 15:26:41,961 INFO item 840226112815: AI ok in 1.9s (6 img): Фото — стокові рендери, видимих дефектів немає; модель iPhone 16 Pro 1TB Black Titanium збігається з
 2026-12-16T15:26:41+00:00 localhost python3[660338]: 2026-12-16 15:26:41,962 INFO item 840226112815: no in 2.4s; reject=['маржа $73 < $130 (із заміною батареї, бо батарея невідома; без заміни $157)']; warn=['є сліди використання (стан 4)', 'батарея невідома — заміну враховано']
 2026-12-16T15:26:41+00:00 localhost python3[660338]: 2026-12-16 15:26:41,962 INFO message 1629: margin / for-parts reject(s) hidden
