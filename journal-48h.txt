@@ -1,13 +1,3 @@
-2026-12-16T09:03:39+00:00 localhost python3[629956]: 2026-12-16 09:03:39,806 INFO item 257900253490: no in 0.4s; reject=['неоригінальна / замінена деталь: «case with corner bumpers.\nAlso includes aftermarket charging cable and adapter.»', 'маржа $77 < $100']; warn=[]
-2026-12-16T09:03:39+00:00 localhost python3[629956]: 2026-12-16 09:03:39,808 INFO message 1579: margin / for-parts reject(s) hidden
-2026-12-16T09:04:44+00:00 localhost python3[629956]: 2026-12-16 09:04:44,075 INFO item 920261307312: AI ok in 3.1s (10 img): Корпус майже бездоганний, але на екрані багато дрібних подряпин; батарея 91%, модель відповідає 16 P
-2026-12-16T09:04:44+00:00 localhost python3[629956]: 2026-12-16 09:04:44,076 INFO item 920261307312: no in 3.5s; reject=['маржа $73 < $130 (із заміною батареї, бо батарея невідома; без заміни $159)']; warn=['батарея невідома — заміну враховано', 'доставка по США не врахована']
-2026-12-16T09:04:44+00:00 localhost python3[629956]: 2026-12-16 09:04:44,077 INFO message 1580: margin / for-parts reject(s) hidden
-2026-12-16T09:13:40+00:00 localhost python3[629956]: 2026-12-16 09:13:40,484 INFO item 168930689569: no in 0.4s; reject=['неоригінальна / замінена деталь: «hone 16 Pro Max 256GB Unlocked *Genuine Display Replaced* BH🔋🔋89%\n\nDescription\n iPhone 16 »', 'маржа $108 < $130']; warn=['продавець просить читати опис', 'є сліди використання (стан 4)']
-2026-12-16T09:13:40+00:00 localhost python3[629956]: 2026-12-16 09:13:40,485 INFO message 1581: margin / for-parts reject(s) hidden
-2026-12-16T09:15:48+00:00 localhost python3[629956]: 2026-12-16 09:15:48,888 INFO item 920261340201: AI ok in 8.8s (10 img): Mint зі слів продавця — косметику на фото не оцінено. Тріщин екрана не видно, батарея 90% (235 циклі
-2026-12-16T09:15:48+00:00 localhost python3[629956]: 2026-12-16 09:15:48,888 INFO item 920261340201: buy in 9.2s; reject=[]; warn=['доставка по США не врахована']
-2026-12-16T09:15:49+00:00 localhost python3[629956]: 2026-12-16 09:15:49,291 INFO relayed message 1582 via sendPhoto
 2026-12-16T09:25:40+00:00 localhost python3[629956]: 2026-12-16 09:25:40,462 INFO item 920261370778: no in 0.5s; reject=["вм'ятина / погнутий корпус: «and frame has some marks and dents. See pics for reference. Unlo»", 'маржа $-16 < $130 (із заміною батареї, бо батарея невідома; без заміни $69)']; warn=['є сліди використання (стан 4)', 'батарея невідома — заміну враховано', 'доставка по США не врахована']
 2026-12-16T09:25:40+00:00 localhost python3[629956]: 2026-12-16 09:25:40,463 INFO message 1583: margin / for-parts reject(s) hidden
 2026-12-16T09:36:40+00:00 localhost python3[629956]: 2026-12-16 09:36:40,685 INFO item 257900283037: no in 0.6s; reject=['сколи / відсутня фарба на корпусі — потрібна заміна корпусу: «nting on the top speaker, and chips along the edges. Cosmetic and display wear sh»', 'маржа $68 < $100 (із заміною батареї, бо батарея невідома; без заміни $93)']; warn=['є сліди використання (стан 4)', 'батарея невідома — заміну враховано']
@@ -2878,3 +2868,6 @@
 2026-12-18T09:01:07+00:00 localhost python3[694682]: 2026-12-18 09:01:07,511 INFO relayed message 2389 via sendPhoto
 2026-12-18T09:01:08+00:00 localhost python3[694682]: 2026-12-18 09:01:08,325 INFO item 801042864793: no in 0.6s; reject=['маржа 12% < 20% ($81)']; warn=[]
 2026-12-18T09:01:08+00:00 localhost python3[694682]: 2026-12-18 09:01:08,326 INFO message 2390: margin / for-parts reject(s) hidden
+2026-12-18T09:11:56+00:00 localhost python3[694682]: 2026-12-18 09:11:56,428 INFO USD rate 45.35 (minfin)
+2026-12-18T09:11:56+00:00 localhost python3[694682]: 2026-12-18 09:11:56,911 INFO item 128257804115: no in 0.5s; reject=['тріщина / розбито: «and fully functional. Back is cracked and screen has scratches. Can»', 'дефект екрана: «and fully functional. Back is cracked and screen has scratches. Can be refurbi»', 'маржа 18% < 20% ($80) (із заміною батареї, бо батарея невідома; без заміни $109)']; warn=['є сліди використання (стан 4)', 'батарея невідома — заміну враховано']
+2026-12-18T09:11:56+00:00 localhost python3[694682]: 2026-12-18 09:11:56,911 INFO message 2391: margin / for-parts reject(s) hidden
