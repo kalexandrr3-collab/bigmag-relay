@@ -1958,3 +1958,11 @@
 {"ts": 1797628858.365063, "id": "336948811859", "cat": "iphone", "v": "no", "price": 274.99, "ai": false, "margin": 111.42933664459167, "why": ["дефект за описом", "маржа"], "hidden": true, "sfb": null}
 {"ts": 1797628927.8707397, "id": "880218613036", "cat": "iphone", "v": "no", "price": 239.98, "ai": true, "margin": 81.41814348785874, "why": ["маржа"], "hidden": true, "sfb": null}
 {"ts": 1797629045.6110487, "id": "940178908679", "cat": "iphone", "v": "no", "price": 420.0, "ai": true, "margin": 145.9183222958058, "why": ["маржа"], "hidden": true, "sfb": null}
+{"ts": 1797629167.5572438, "id": "920270269809", "cat": "iphone", "v": "no", "price": 219.99, "ai": false, "margin": 65.51156622516561, "why": ["дефект за описом", "маржа"], "hidden": true, "sfb": null}
+{"ts": 1797629466.0052826, "id": "147735234043", "cat": "macbook", "v": "no", "price": 359.99, "ai": false, "margin": 159.74218432671086, "why": ["дефект за описом"], "hidden": true, "sfb": null}
+{"ts": 1797629587.394068, "id": "128258781813", "cat": "iphone", "v": "no", "price": 420.0, "ai": false, "margin": 66.44812362030916, "why": ["дефект за описом", "маржа"], "hidden": true, "sfb": null}
+{"ts": 1797629592.4132771, "id": "860245380217", "cat": "iphone", "v": "no", "price": 305.0, "ai": true, "margin": 114.81291390728478, "why": ["маржа"], "hidden": true, "sfb": null}
+{"ts": 1797629645.8457742, "id": "128258777335", "cat": "iphone", "v": "no", "price": 350.0, "ai": false, "margin": 74.10044150110383, "why": ["маржа"], "hidden": true, "sfb": null}
+{"ts": 1797629822.0447702, "id": "920270310794", "cat": "iphone", "v": "no", "price": 199.99, "ai": true, "margin": 62.0215, "why": ["маржа"], "hidden": true, "sfb": null}
+{"ts": 1797629878.9328957, "id": "920270306414", "cat": "iphone", "v": "no", "price": 539.99, "ai": false, "margin": 66.37249337748347, "why": ["дефект за описом", "маржа"], "hidden": true, "sfb": null}
+{"ts": 1797629941.6987069, "id": "198877878463", "cat": "iphone", "v": "no", "price": 499.99, "ai": false, "margin": 84.83489955849905, "why": ["маржа"], "hidden": true, "sfb": null}
