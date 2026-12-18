@@ -1,6 +1,3 @@
-2026-12-16T05:47:52+00:00 localhost python3[629956]: 2026-12-16 05:47:52,793 INFO item 840224916847: AI defect in 10.3s (9 img): На екрані чітко видно глибоку подряпину зі слідом на склі, корпус чистий, батарея 93%, без блокувань
-2026-12-16T05:47:52+00:00 localhost python3[629956]: 2026-12-16 05:47:52,794 INFO item 840224916847: no in 10.9s; reject=['батарея невідома, а заміна для цієї моделі не робиться']; warn=['доставка по США не врахована']
-2026-12-16T05:47:53+00:00 localhost python3[629956]: 2026-12-16 05:47:53,077 INFO relayed message 1534 via sendMessage
 2026-12-16T06:04:42+00:00 localhost python3[629956]: 2026-12-16 06:04:42,682 INFO item 920260806182: no in 0.7s; reject=['неоригінальна / замінена деталь: «t: Completed\n Please note: The original screen was professionally replaced with a third-pa»']; warn=['батарея невідома — заміну враховано', 'доставка по США не врахована']
 2026-12-16T06:04:42+00:00 localhost python3[629956]: 2026-12-16 06:04:42,985 INFO relayed message 1535 via sendMessage
 2026-12-16T06:20:40+00:00 localhost python3[629956]: 2026-12-16 06:20:40,450 INFO item 327510709601: no in 0.4s; reject=['тріщина / розбито: «Unlocked READ  the screen is cracked . please see photos. it works»']; warn=['батарея невідома — заміну враховано', 'доставка по США не врахована']
