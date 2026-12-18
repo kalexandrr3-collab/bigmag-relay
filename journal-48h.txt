@@ -1,17 +1,3 @@
-2026-12-16T22:41:28+00:00 localhost python3[668270]: 2026-12-16 22:41:28,526 INFO item 880212782266: AI ok in 2.8s (10 img): MacBook Air M1 8/256 відповідає специфікації, Activation Lock вимкнено, батарея 89%, чітких сколів ч
-2026-12-16T22:41:28+00:00 localhost python3[668270]: 2026-12-16 22:41:28,526 INFO item 880212782266: no in 3.4s; reject=['маржа $42 < $70']; warn=['доставка по США не врахована']
-2026-12-16T22:41:28+00:00 localhost python3[668270]: 2026-12-16 22:41:28,527 INFO message 1840: margin / for-parts reject(s) hidden
-2026-12-16T22:43:33+00:00 localhost python3[668270]: 2026-12-16 22:43:33,179 INFO item 860239815631: AI defect in 6.9s (10 img): На екрані справа вгорі видно діагональну лінію, схожу на тріщину; корпус чистий, батарея 74%, пристр
-2026-12-16T22:43:33+00:00 localhost python3[668270]: 2026-12-16 22:43:33,179 INFO item 860239815631: no in 8.2s; reject=['AI: Тонка діагональна тріщина/глибока лінія на склі екрана справа вгорі, видна на кількох скріншотах']; warn=[]
-2026-12-16T22:43:33+00:00 localhost python3[668270]: 2026-12-16 22:43:33,471 INFO relayed message 1841 via sendMessage
-2026-12-16T22:51:34+00:00 localhost python3[668270]: 2026-12-16 22:51:34,021 INFO item 407438336027: AI ok in 8.7s (9 img): Корпус і рамка чисті, без сколів і вм'ятин; задній блок камер трохи тьмяний на фото, але чіткого деф
-2026-12-16T22:51:34+00:00 localhost python3[668270]: 2026-12-16 22:51:34,022 INFO item 407438336027: buy in 9.1s; reject=[]; warn=[]
-2026-12-16T22:51:34+00:00 localhost python3[668270]: 2026-12-16 22:51:34,564 INFO relayed message 1842 via sendPhoto
-2026-12-16T22:53:30+00:00 localhost python3[668270]: 2026-12-16 22:53:30,343 INFO item 287802260209: AI ok in 1.7s (2 img): На фото iPhone 16 чорного кольору з вертикальним блоком камер; видимих дефектів корпусу чи екрана не
-2026-12-16T22:53:30+00:00 localhost python3[668270]: 2026-12-16 22:53:30,344 INFO item 287802260209: no in 2.4s; reject=['маржа $35 < $130 (із заміною батареї, бо батарея невідома; без заміни $103)']; warn=['батарея невідома — заміну враховано', 'доставка по США не врахована']
-2026-12-16T22:53:30+00:00 localhost python3[668270]: 2026-12-16 22:53:30,344 INFO message 1843: margin / for-parts reject(s) hidden
-2026-12-16T22:53:31+00:00 localhost python3[668270]: 2026-12-16 22:53:31,089 INFO item 880212794001: no in 0.5s; reject=['вже недоступний']; warn=['батарея не вказана']
-2026-12-16T22:53:31+00:00 localhost python3[668270]: 2026-12-16 22:53:31,378 INFO relayed message 1844 via sendMessage
 2026-12-16T23:00:28+00:00 localhost python3[668270]: 2026-12-16 23:00:28,493 INFO item 860239855489: no in 0.6s; reject=['тріщина / розбито: «h visible cosmetic wear and a crack on the bottom-right back glas»', "дефект екрана: «MTQQ3LL/A • U.S. Model A2848  CRACKED BACK GLASS  Featuring Apple's A17 Pro ch»"]; warn=['є сліди використання (стан 4)']
 2026-12-16T23:00:29+00:00 localhost python3[668270]: 2026-12-16 23:00:29,006 INFO relayed message 1845 via sendMessage
 2026-12-16T23:00:36+00:00 localhost python3[668270]: 2026-12-16 23:00:36,861 INFO item 168931846562: AI defect in 6.8s (16 img): На фото торців видно численні сколи покриття на нижній рамці, тому потрібна заміна корпусу; екран ма
@@ -2338,3 +2324,7 @@
 2026-12-18T22:36:59+00:00 localhost python3[698058]: 2026-12-18 22:36:59,028 INFO message 2522: margin / for-parts reject(s) hidden
 2026-12-18T22:40:59+00:00 localhost python3[698058]: 2026-12-18 22:40:59,646 INFO item 128258859595: no in 0.4s; reject=['тріщина / розбито: «excellent condition. Back is cracked.  Please refer to the photos»']; warn=['батарея невідома — заміну враховано']
 2026-12-18T22:40:59+00:00 localhost python3[698058]: 2026-12-18 22:40:59,648 INFO message 2523: margin / for-parts reject(s) hidden
+2026-12-18T22:47:59+00:00 localhost python3[698058]: 2026-12-18 22:47:59,377 INFO item 128258863180: no in 0.4s; reject=["вм'ятина / погнутий корпус: «n fair condition with scuffs, dents, scratches, and general wear,»"]; warn=['є сліди використання (стан 4)']
+2026-12-18T22:47:59+00:00 localhost python3[698058]: 2026-12-18 22:47:59,377 INFO message 2524: margin / for-parts reject(s) hidden
+2026-12-18T22:50:58+00:00 localhost python3[698058]: 2026-12-18 22:50:58,895 INFO item 407442731750: no in 0.5s; reject=['проблема батареї: «ealth: Under 80% (may display service battery message) Apple iPhone 14 Pro»', 'маржа 11% / $60 < 25% і $150']; warn=['є сліди використання (стан 4)']
+2026-12-18T22:50:58+00:00 localhost python3[698058]: 2026-12-18 22:50:58,897 INFO message 2525: margin / for-parts reject(s) hidden
