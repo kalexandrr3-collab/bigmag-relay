@@ -1979,3 +1979,11 @@
 {"ts": 1797631993.855255, "id": "840232417718", "cat": "iphone", "v": "no", "price": 455.0, "ai": true, "margin": 21.783112582781428, "why": ["маржа"], "hidden": true, "sfb": null}
 {"ts": 1797632278.6552918, "id": "336948901153", "cat": "macbook", "v": "no", "price": 899.97, "ai": false, "margin": 223.09189514348782, "why": ["маржа"], "hidden": true, "sfb": null}
 {"ts": 1797632399.0531452, "id": "336948903589", "cat": "macbook", "v": "no", "price": 899.97, "ai": false, "margin": 223.09189514348782, "why": ["маржа"], "hidden": true, "sfb": null}
+{"ts": 1797632879.2684233, "id": "237258150810", "cat": "iphone", "v": "no", "price": 459.99, "ai": false, "margin": 188.23004304635776, "why": ["дефект за описом"], "hidden": true, "sfb": null}
+{"ts": 1797632880.5010731, "id": "168936303621", "cat": "macbook", "v": "no", "price": 395.0, "ai": false, "margin": 163.63079470198687, "why": ["блокування / оператор", "на запчастини / не працює"], "hidden": true, "sfb": null}
+{"ts": 1797633358.6958847, "id": "257904307212", "cat": "iphone", "v": "no", "price": 419.95, "ai": false, "margin": 101.82571192052995, "why": ["маржа"], "hidden": true, "sfb": null}
+{"ts": 1797633366.8849487, "id": "257904306535", "cat": "macbook", "v": "check", "price": 639.0, "ai": true, "margin": 346.60695364238427, "why": [], "hidden": false, "sfb": "ok"}
+{"ts": 1797633376.755284, "id": "227668291796", "cat": "iphone", "v": "no", "price": 900.0, "ai": true, "margin": 212.01986754966902, "why": ["маржа"], "hidden": true, "sfb": null}
+{"ts": 1797633383.7224443, "id": "860245500986", "cat": "iphone", "v": "no", "price": 340.0, "ai": true, "margin": 114.29801324503325, "why": ["маржа"], "hidden": true, "sfb": null}
+{"ts": 1797633419.0286605, "id": "257904308350", "cat": "iphone", "v": "no", "price": 429.95, "ai": false, "margin": 55.005623620309166, "why": ["маржа"], "hidden": true, "sfb": null}
+{"ts": 1797633659.648553, "id": "128258859595", "cat": "iphone", "v": "no", "price": 235.0, "ai": false, "margin": 162.20033112582786, "why": ["дефект за описом"], "hidden": true, "sfb": null}
