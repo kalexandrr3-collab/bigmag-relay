@@ -1966,3 +1966,11 @@
 {"ts": 1797629822.0447702, "id": "920270310794", "cat": "iphone", "v": "no", "price": 199.99, "ai": true, "margin": 62.0215, "why": ["маржа"], "hidden": true, "sfb": null}
 {"ts": 1797629878.9328957, "id": "920270306414", "cat": "iphone", "v": "no", "price": 539.99, "ai": false, "margin": 66.37249337748347, "why": ["дефект за описом", "маржа"], "hidden": true, "sfb": null}
 {"ts": 1797629941.6987069, "id": "198877878463", "cat": "iphone", "v": "no", "price": 499.99, "ai": false, "margin": 84.83489955849905, "why": ["маржа"], "hidden": true, "sfb": null}
+{"ts": 1797630067.4260094, "id": "920270316088", "cat": "iphone", "v": "no", "price": 299.99, "ai": false, "margin": 112.58441390728478, "why": ["дефект за описом", "маржа", "на запчастини / не працює"], "hidden": true, "sfb": null}
+{"ts": 1797630253.1025894, "id": "920270319487", "cat": "iphone", "v": "no", "price": 299.99, "ai": true, "margin": 79.47183112582786, "why": ["маржа"], "hidden": true, "sfb": null}
+{"ts": 1797630258.3016334, "id": "257904241428", "cat": "iphone", "v": "no", "price": 285.0, "ai": false, "margin": 148.85044150110377, "why": ["дефект за описом", "маржа"], "hidden": true, "sfb": null}
+{"ts": 1797630423.3131316, "id": "407442660381", "cat": "macbook", "v": "buy", "price": 299.99, "ai": true, "margin": 339.11746026490067, "why": [], "hidden": false, "sfb": "ok"}
+{"ts": 1797630427.5747786, "id": "920270323509", "cat": "iphone", "v": "no", "price": 389.99, "ai": true, "margin": 92.96962362030916, "why": ["маржа"], "hidden": true, "sfb": null}
+{"ts": 1797630478.3689833, "id": "138016877692", "cat": "macbook", "v": "no", "price": 549.99, "ai": false, "margin": 426.8933984547464, "why": ["дефект за описом"], "hidden": true, "sfb": null}
+{"ts": 1797630661.080509, "id": "237258077453", "cat": "iphone", "v": "no", "price": 925.0, "ai": false, "margin": 183.26986754966902, "why": ["батарея", "дефект за описом", "маржа"], "hidden": true, "sfb": null}
+{"ts": 1797630847.2787225, "id": "237258082977", "cat": "iphone", "v": "no", "price": 165.0, "ai": true, "margin": 121.28752759381902, "why": ["маржа"], "hidden": true, "sfb": null}
