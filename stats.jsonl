@@ -1904,3 +1904,4 @@
 {"ts": 1797612357.7811306, "id": "168935861175", "cat": "iphone", "v": "no", "price": 225.0, "ai": false, "margin": 345.88576158940407, "why": ["вже продано / недоступний"], "hidden": true, "sfb": null}
 {"ts": 1797612422.7107768, "id": "168935863276", "cat": "iphone", "v": "check", "price": 275.0, "ai": true, "margin": 343.573399558499, "why": [], "hidden": false, "sfb": "warn"}
 {"ts": 1797612596.3614473, "id": "801057675418", "cat": "macbook", "v": "no", "price": 645.99, "ai": false, "margin": 250.26823289183244, "why": ["вже продано / недоступний"], "hidden": true, "sfb": null}
+{"ts": 1797612838.312736, "id": "900180085029", "cat": "macbook", "v": "no", "price": 375.0, "ai": false, "margin": 208.70584988962486, "why": ["продавець: відгуки як продавця"], "hidden": true, "sfb": "hide"}
