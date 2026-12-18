@@ -52,6 +52,6 @@ for t_ in MDM_FP:
 # 17.12: margin threshold = 20% of the retail price at the determined grade
 ev = relay.evaluate(C[1][2], C[1][1], P, R)
 m4, m5, need = ev["facts"]["margin"]
-ok = abs(need[0] - ev["facts"]["sale"][0] * 0.2) < 0.01 and "поріг 20%" in relay.render(ev); bad += not ok
+ok = abs(need[0] - max(ev["facts"]["sale"][0] * 0.25, 150)) < 0.01 and "поріг 25% і $150" in relay.render(ev); bad += not ok
 print("PCT-OK" if ok else "PCT-XX", [round(x) for x in need])
 print("FAILS", bad)

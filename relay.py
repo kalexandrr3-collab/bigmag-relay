@@ -351,18 +351,21 @@ def seller_ok(score, pct):
 
 
 # owner, 17.12: the margin threshold is a percent of the SALE (retail) price at the grade we determined
-MIN_MARGIN_PCT = 20
+MIN_MARGIN_PCT = 25   # owner, 18.12 (was 20; 16 Pro+ exception 15% removed)
+MIN_MARGIN_USD = 150  # owner, 18.12: and never less than $150
 
 
 def pct_need(s4, s5, pct=MIN_MARGIN_PCT):
     """Dollar thresholds (grade 4, grade 5) = pct % of the retail sale price; the pct itself is kept as [2]."""
-    return (s4 * pct / 100, s5 * pct / 100, pct)
+    return (max(s4 * pct / 100, MIN_MARGIN_USD), max(s5 * pct / 100, MIN_MARGIN_USD), pct)
 
 
 def iphone_min_pct(model):
-    """Owner, 17.12: iPhone 16 Pro / Pro Max and newer Pro models need 15%, everything else 20%."""
-    g = iphone_gen(model)
-    return 15 if (g and g >= 16 and model and "pro" in model) else MIN_MARGIN_PCT
+    """Owner, 18.12: 25% (and $150) for all; iPhone 16 Pro Max and newer Pro / Pro Max models: 20% (and $150)."""
+    g = iphone_gen(model) or 0
+    if model and (model == "16 pro max" or (g >= 17 and "pro" in model)):
+        return 20
+    return MIN_MARGIN_PCT
 
 
 def need_at(need, grade5):
@@ -371,7 +374,7 @@ def need_at(need, grade5):
 
 def margin_reject(use, need, sale, grade5, extra=""):
     s = sale[1] if grade5 else sale[0]
-    return f"маржа {use / s * 100:.0f}% < {need[2]}% (${int(use)})" + extra
+    return f"маржа {use / s * 100:.0f}% / ${int(use)} < {need[2]}% і ${MIN_MARGIN_USD}" + extra
 
 
 def margin_threshold(cost):
@@ -967,7 +970,7 @@ def render(ev):
                 g5 = B0 + g5 + B1
             elif f.get("grade") == 4:
                 g4 = B0 + g4 + B1
-            lines.append(f"Маржа: {g4} / {g5}, поріг {need[2] if isinstance(need, tuple) else MIN_MARGIN_PCT}%")
+            lines.append(f"Маржа: {g4} / {g5}, поріг {need[2] if isinstance(need, tuple) else MIN_MARGIN_PCT}% і ${MIN_MARGIN_USD}")
         else:
             lines.append(f"Маржа: ${m4:.0f} (ст.4) / ${m5:.0f} (ст.5), поріг {need[2] if isinstance(need, tuple) else MIN_MARGIN_PCT}%")
     # owner, 17.12: the AI comment is not shown in the card (its findings still drive the verdict / notes)

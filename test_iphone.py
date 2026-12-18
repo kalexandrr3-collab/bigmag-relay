@@ -7,18 +7,18 @@ def it(title, price, desc, net="Unlocked", storage="256 GB", model="Apple iPhone
             "localizedAspects":[{"name":"Model","value":model},{"name":"Storage Capacity","value":storage},{"name":"Network","value":net}]}
 A="iPhone 14 Pro 256GB | C4 review"
 cases=[
- ("good", it("Apple iPhone 14 Pro 256GB Unlocked Deep Purple",380,"Excellent condition, battery health 91%, all original parts, Face ID works. Fully tested."), "buy"),
- ("low batt", it("Apple iPhone 14 Pro 256GB Unlocked",300,"Works great. Battery health 82%."), "check"),
+ ("good", it("Apple iPhone 14 Pro 256GB Unlocked Deep Purple",250,"Excellent condition, battery health 91%, all original parts, Face ID works. Fully tested."), "buy"),
+ ("low batt", it("Apple iPhone 14 Pro 256GB Unlocked",220,"Works great. Battery health 82%."), "check"),
  ("86% pro", it("Apple iPhone 14 Pro 256GB Unlocked",300,"Like new, battery health 86%. All original."), "buy"),
  ("low batt kills margin", it("Apple iPhone 14 Pro 256GB Unlocked",355,"Battery health 80%. Minor scratches. Tested, works."), "no"),
- ("no batt", it("Apple iPhone 14 Pro 256GB Unlocked",300,"Works great, minor scratches. Tested."), "check"),
+ ("no batt", it("Apple iPhone 14 Pro 256GB Unlocked",220,"Works great, minor scratches. Tested."), "check"),
  ("verizon", it("Apple iPhone 14 Pro 256GB",380,"Battery 90%. Works.",net="Verizon"), "no"),
  ("locked text", it("Apple iPhone 14 Pro 256GB Unlocked",380,"Battery 90%. Carrier locked to AT&T."), "no"),
  ("unknown part", it("Apple iPhone 14 Pro 256GB Unlocked",380,"Battery 92%. Shows unknown part message for display."), "no"),
  ("screen replaced", it("Apple iPhone 14 Pro 256GB Unlocked",380,"Battery 92%. Screen was replaced last year."), "no"),
  ("apple repair", it("Apple iPhone 14 Pro 256GB Unlocked",300,"Battery 92%. Battery replaced by Apple store, genuine."), "check"),
  ("faceid", it("Apple iPhone 14 Pro 256GB Unlocked",380,"Battery 92%. Face ID not working."), "no"),
- ("no unknown", it("Apple iPhone 14 Pro 256GB Unlocked",380,"Like new. Battery 95%. No unknown parts, Face ID works perfectly. Never repaired."), "buy"),
+ ("no unknown", it("Apple iPhone 14 Pro 256GB Unlocked",250,"Like new. Battery 95%. No unknown parts, Face ID works perfectly. Never repaired."), "buy"),
  ("margin", it("Apple iPhone 14 Pro 256GB Unlocked",470,"Like new. Battery 95%."), "no"),
  ("blacklist", it("Apple iPhone 14 Pro 256GB Unlocked",300,"Battery 95%. IMEI is blacklisted, sold as is."), "no"),
 ]
@@ -34,6 +34,6 @@ for t,a in [("Apple iPhone 16e 128GB","iPhone 16e 128GB | C4 review"),("iPhone 1
     print(relay.iphone_model(t), relay.iphone_model(a), relay.iphone_threshold(relay.iphone_model(a)))
 # 17.12: 16 Pro and newer Pro → 15%, others 20%
 pm = [(m, relay.iphone_min_pct(m)) for m in ("15 pro max", "16", "16 pro", "16 pro max", "17 pro", "18 pro max", "air", "16e")]
-ok = pm == [("15 pro max", 20), ("16", 20), ("16 pro", 15), ("16 pro max", 15), ("17 pro", 15), ("18 pro max", 15), ("air", 20), ("16e", 20)]
+ok = pm == [("15 pro max", 25), ("16", 25), ("16 pro", 25), ("16 pro max", 20), ("17 pro", 20), ("18 pro max", 20), ("air", 25), ("16e", 25)]  # 18.12
 print(("OK " if ok else "XX ") + "min pct", pm); bad += not ok
 print("FAILS",bad)
