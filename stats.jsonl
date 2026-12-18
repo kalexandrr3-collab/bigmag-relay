@@ -1832,3 +1832,21 @@
 {"ts": 1797580798.754679, "id": "801056104413", "cat": "iphone", "v": "no", "price": 230.0, "ai": true, "margin": 72.65545755237042, "why": ["маржа"], "hidden": true, "sfb": null}
 {"ts": 1797580977.1715922, "id": "257903252902", "cat": "iphone", "v": "no", "price": 443.0, "ai": false, "margin": 72.46841234840133, "why": ["дефект за описом", "маржа", "на запчастини / не працює"], "hidden": true, "sfb": null}
 {"ts": 1797580977.9967208, "id": "257903252837", "cat": "iphone", "v": "no", "price": 384.0, "ai": false, "margin": 149.13869900771772, "why": ["дефект за описом", "на запчастини / не працює"], "hidden": true, "sfb": null}
+{"ts": 1797581132.5769815, "id": "377743848489", "cat": "iphone", "v": "no", "price": 590.0, "ai": true, "margin": 141.56615214994486, "why": ["дефект на фото / в описі (AI)"], "hidden": true, "sfb": "hide"}
+{"ts": 1797581156.3609169, "id": "377743851503", "cat": "iphone", "v": "no", "price": 433.0, "ai": false, "margin": 106.0191289966923, "why": ["дефект за описом", "маржа"], "hidden": true, "sfb": null}
+{"ts": 1797581167.4038932, "id": "377743850636", "cat": "iphone", "v": "no", "price": 440.0, "ai": true, "margin": 20.791620727673603, "why": ["маржа"], "hidden": true, "sfb": null}
+{"ts": 1797581173.880153, "id": "377743850375", "cat": "iphone", "v": "no", "price": 614.0, "ai": true, "margin": 63.24950385887553, "why": ["маржа"], "hidden": true, "sfb": null}
+{"ts": 1797581222.5609128, "id": "900179089872", "cat": "iphone", "v": "no", "price": 465.0, "ai": true, "margin": 55.98869900771774, "why": ["маржа"], "hidden": true, "sfb": null}
+{"ts": 1797581225.93214, "id": "377743853398", "cat": "iphone", "v": "no", "price": 750.0, "ai": true, "margin": -22.588202866593065, "why": ["маржа"], "hidden": true, "sfb": null}
+{"ts": 1797581230.1740491, "id": "377743852494", "cat": "iphone", "v": "no", "price": 531.0, "ai": true, "margin": 26.395203969129057, "why": ["маржа"], "hidden": true, "sfb": null}
+{"ts": 1797581286.3579834, "id": "407441231248", "cat": "iphone", "v": "no", "price": 710.0, "ai": true, "margin": 23.411797133406935, "why": ["маржа"], "hidden": true, "sfb": null}
+{"ts": 1797581293.6781807, "id": "377743855366", "cat": "iphone", "v": "no", "price": 446.0, "ai": true, "margin": 91.06912899669237, "why": ["маржа"], "hidden": true, "sfb": null}
+{"ts": 1797581299.5817814, "id": "407441230520", "cat": "iphone", "v": "no", "price": 531.0, "ai": true, "margin": 26.395203969129057, "why": ["маржа"], "hidden": true, "sfb": null}
+{"ts": 1797581299.9966435, "id": "128257733716", "cat": "iphone", "v": "no", "price": 349.95, "ai": false, "margin": 93.47811742006621, "why": ["дефект за описом", "маржа"], "hidden": true, "sfb": null}
+{"ts": 1797581300.4539292, "id": "377743848745", "cat": "iphone", "v": "no", "price": 568.0, "ai": false, "margin": 116.1495038588755, "why": ["дефект за описом", "маржа"], "hidden": true, "sfb": null}
+{"ts": 1797581335.7898996, "id": "900179094286", "cat": "iphone", "v": "no", "price": 455.0, "ai": false, "margin": 135.84592061742012, "why": ["дефект за описом", "маржа"], "hidden": true, "sfb": null}
+{"ts": 1797581345.1525776, "id": "377743855551", "cat": "iphone", "v": "buy", "price": 460.0, "ai": true, "margin": 152.1466372657111, "why": [], "hidden": false, "sfb": "hide"}
+{"ts": 1797581695.4380164, "id": "128257742104", "cat": "iphone", "v": "no", "price": 270.0, "ai": false, "margin": 154.54961411245864, "why": ["дефект за описом"], "hidden": true, "sfb": null}
+{"ts": 1797581875.3212621, "id": "147734507554", "cat": "iphone", "v": "no", "price": 564.99, "ai": false, "margin": -17.10343936052925, "why": ["дефект за описом", "маржа"], "hidden": true, "sfb": null}
+{"ts": 1797581876.3406854, "id": "147734507476", "cat": "iphone", "v": "no", "price": 566.99, "ai": false, "margin": 123.92621885336268, "why": ["дефект за описом", "маржа"], "hidden": true, "sfb": null}
+{"ts": 1797581877.2747262, "id": "147734507463", "cat": "iphone", "v": "no", "price": 529.99, "ai": false, "margin": 87.09363891951489, "why": ["дефект за описом", "маржа"], "hidden": true, "sfb": null}
