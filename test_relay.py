@@ -10,15 +10,15 @@ def it(title, price, desc, score, pct, proc, ram, ssd, scr, cond_desc="", cond="
                                  {"name": "SSD Capacity", "value": ssd}, {"name": "Screen Size", "value": scr}]}
 C = [
  ("1 screen line", "MacBook Pro 16 M1 Pro 2021 16GB 512GB | C4 review", it('MacBook Pro 16" 2021 M1 Pro 16GB RAM 512GB SSD Space Gray A2485 Screen Line',649,"",96,100,"Apple M1 Pro","16 GB","512 GB","16.2 in"), "no"),
- ("2 good no margin", "MacBook Pro 16 M1 Pro 2021 16GB 512GB | C4 review", it("2021 Apple MacBook Pro 16 A2485 MK1E3LL/A M1 Pro 16GB RAM 512GB SSD Silver",650,"FUNCTIONALITY: Tested, fully functional. The battery cycle count is 495 (82% max capacity). Shows light wear on keys, a few minor scratches on the chassis. Ships WITHOUT the charger.<br>COSMETIC CONDITION: Good.<br>FAIR: Shows significant signs of use (dents, cracks, etc.).<br>HEAVY WEAR: Excessive use: large cracks, broken and/or missing pieces.",57928,99.7,"Apple M1 Pro","16 GB","512 GB","16 in",cond_desc="DOES NOT INCLUDE THE CHARGER!"), "buy"),  # 17.12: 20% of retail
- ("3 fair m2pro", "MacBook Pro 16 M2 Pro 2023 16GB 512GB | C4 review", it('Apple MacBook Pro 16" (2023) M2 Pro 16GB RAM 512GB SSD Silver',810,"It is in fair shape. Some nicks and scratches found throughout. no charger included. battery health currently at ~89%",228,100,"Apple M2 Pro","16 GB","512 GB","16 in"), "buy"),  # 17.12: 20% of retail
- ("4 generic", "MacBook Air 13.6 M2 2022 8GB 256GB | C4 review", it("Apple MacBook Air 13.6” (2022) M2 Chip 8GB RAM 256GB SSD- Space Gray (A2681)",450,"The Apple MacBook Air 13.6\" (2022) with M2 Chip is a powerful and sleek laptop designed for performance. ** comes with clear cover in pictures** Please ask any questions before purchasing.",984,99.4,"Apple M2","8 GB","256 GB","13.6 in"), "check"),
+ ("2 good no margin", "MacBook Pro 16 M1 Pro 2021 16GB 512GB | C4 review", it("2021 Apple MacBook Pro 16 A2485 MK1E3LL/A M1 Pro 16GB RAM 512GB SSD Silver",650,"FUNCTIONALITY: Tested, fully functional. The battery cycle count is 495 (82% max capacity). Shows light wear on keys, a few minor scratches on the chassis. Ships WITHOUT the charger.<br>COSMETIC CONDITION: Good.<br>FAIR: Shows significant signs of use (dents, cracks, etc.).<br>HEAVY WEAR: Excessive use: large cracks, broken and/or missing pieces.",57928,99.7,"Apple M1 Pro","16 GB","512 GB","16 in",cond_desc="DOES NOT INCLUDE THE CHARGER!"), "no"),  # 18.12: battery replacement / charger in the cost
+ ("3 fair m2pro", "MacBook Pro 16 M2 Pro 2023 16GB 512GB | C4 review", it('Apple MacBook Pro 16" (2023) M2 Pro 16GB RAM 512GB SSD Silver',810,"It is in fair shape. Some nicks and scratches found throughout. no charger included. battery health currently at ~89%",228,100,"Apple M2 Pro","16 GB","512 GB","16 in"), "no"),  # 18.12: battery replacement / charger in the cost
+ ("4 generic", "MacBook Air 13.6 M2 2022 8GB 256GB | C4 review", it("Apple MacBook Air 13.6” (2022) M2 Chip 8GB RAM 256GB SSD- Space Gray (A2681)",450,"The Apple MacBook Air 13.6\" (2022) with M2 Chip is a powerful and sleek laptop designed for performance. ** comes with clear cover in pictures** Please ask any questions before purchasing.",984,99.4,"Apple M2","8 GB","256 GB","13.6 in"), "no"),  # 18.12: battery replacement / charger in the cost
  ("5 excellent", "MacBook Air 13.6 M2 2022 8GB 512GB | C4 review", it('Apple MacBook Air 13.6" M2 (2022) 8GB RAM 512GB SSD Silver Touch ID',475,"Excellent condition. No dents, dings or scratches. Comes with original box and accessories. Reformatted hard drive for fresh iOS startup",174,100,"Apple M2","8 GB","512 GB","13.6-inch",cond_desc="Excellent condition. No dents, dings or scratches."), "buy"),
  ("6 screen defect", "MacBook Air 13.6 M2 2022 8GB 256GB | C4 review", it("Apple MacBook Air 13” (M2)- 8GB RAM 256GB SSD- Midnight",390.99,"",11660,99.8,"Apple M2","8 GB","256 GB","13 in",cond_desc="* Has screen defect *see in video provided above*. Missing box, charger, a few minor chips around perimeter, dent on front lid and scratches on Apple logo. *Battery Health: 99%Cycle Count: 125"), "no"),
  ("7 damaged lcd", "MacBook Air 13.3 M1 2020 8GB 256GB | C4 review", it('Apple MacBook Air 13.3" M1 8GB 256GB SSD 2020 Gold macOS Sonoma',285,"Apple MacBook Air 13.3\" M1 8GB 256GB SSD 2020 Gold macOS Sonoma<br>- MacBook works great.<br>- Damaged LCD panel.",11,100,"Apple M1","8 GB","256 GB","13.3 in"), "no"),
- ("8 clean low margin", "MacBook Pro 16 M1 Pro 2021 16GB 1TB | C4 review", it("Apple MacBook Pro 16” M1 Pro 16GB RAM 1TB SSD A2485 BH83%",689.99,"The MacBook has no physical damage. Normal wear from use no damages. There's a some wear on the side. Battery health: 83%. Battery cycle count: 188. Physical damage: None. Functionality: No known issues. Screen, keyboard, speakers, and ports all work perfectly",1491,99.6,"Apple M1 Pro","16 GB","1 TB","16 in",ret=True), "buy"),  # 17.12: 20% of retail
- ("9 as-is low margin", "MacBook Pro 16 M1 Pro 2021 16GB 512GB | C4 review", it("Apple MacBook Pro Used A2485 | 16\", M1 Pro, 2021, 16GB, 512GB SSD | 84% Health",609,"Laptop is in standard working order. Any issues with failed components will be listed below. Laptop is sold AS-IS. Battery capacity is at 84% with 93 recharge cycles. NO CHARGER. Completely UNLOCKED",6285,99.8,"Apple M1 Pro","16 GB","512 GB","16.2",cond_desc="Please read the description for more details"), "check"),  # 17.12: 20% of retail
- ("10 generic", "MacBook Pro 16 M1 Pro 2021 16GB 1TB | C4 review", it("Apple MacBook Pro 16” M1 Pro 2021 A2485 10-Core 16GB RAM, 1TB SSD - Space Gray",650,"The Apple MacBook Pro 16” M1 Pro 2021 A2485 is a high-performance notebook featuring an Apple M1 Pro processor, 16GB RAM, and a 1TB SSD.",2157,98.1,"Apple M1 Pro","16 GB","1 TB","16 in",cond_desc="used",ret=True), "check"),  # 17.12: 20% of retail
+ ("8 clean low margin", "MacBook Pro 16 M1 Pro 2021 16GB 1TB | C4 review", it("Apple MacBook Pro 16” M1 Pro 16GB RAM 1TB SSD A2485 BH83%",689.99,"The MacBook has no physical damage. Normal wear from use no damages. There's a some wear on the side. Battery health: 83%. Battery cycle count: 188. Physical damage: None. Functionality: No known issues. Screen, keyboard, speakers, and ports all work perfectly",1491,99.6,"Apple M1 Pro","16 GB","1 TB","16 in",ret=True), "no"),  # 18.12: battery replacement / charger in the cost
+ ("9 as-is low margin", "MacBook Pro 16 M1 Pro 2021 16GB 512GB | C4 review", it("Apple MacBook Pro Used A2485 | 16\", M1 Pro, 2021, 16GB, 512GB SSD | 84% Health",609,"Laptop is in standard working order. Any issues with failed components will be listed below. Laptop is sold AS-IS. Battery capacity is at 84% with 93 recharge cycles. NO CHARGER. Completely UNLOCKED",6285,99.8,"Apple M1 Pro","16 GB","512 GB","16.2",cond_desc="Please read the description for more details"), "no"),  # 18.12: battery replacement / charger in the cost
+ ("10 generic", "MacBook Pro 16 M1 Pro 2021 16GB 1TB | C4 review", it("Apple MacBook Pro 16” M1 Pro 2021 A2485 10-Core 16GB RAM, 1TB SSD - Space Gray",650,"The Apple MacBook Pro 16” M1 Pro 2021 A2485 is a high-performance notebook featuring an Apple M1 Pro processor, 16GB RAM, and a 1TB SSD.",2157,98.1,"Apple M1 Pro","16 GB","1 TB","16 in",cond_desc="used",ret=True), "no"),  # 18.12: battery replacement / charger in the cost
 ]
 FP = ["No cracks, no dents, screen is perfect. Battery health 91%, 210 cycles. Tested, works great.",
       "MDM free. iCloud removed, Find My is off, activation lock: removed. Fully functional, battery 88%.",
@@ -54,4 +54,62 @@ ev = relay.evaluate(C[1][2], C[1][1], P, R)
 m4, m5, need = ev["facts"]["margin"]
 ok = abs(need[0] - max(ev["facts"]["sale"][0] * 0.25, 150)) < 0.01 and "поріг 25% і $150" in relay.render(ev); bad += not ok
 print("PCT-OK" if ok else "PCT-XX", [round(x) for x in need])
+# 18.12: MacBook battery replacement and charger tables (owner)
+def _chk(name, got, want):
+    ok = got == want
+    print(("OK " if ok else "XX ") + name, got)
+    return not ok
+SP = lambda fam, size, chip, year=None: {"fam": fam, "size": size, "chip": chip, "year": year}
+M = relay
+for name, got, want in [
+    ("batt air intel", M.mac_battery_uah(SP("air", 13, "i5 1.6", 2019)), 2800),
+    ("batt air m1", M.mac_battery_uah(SP("air", 13, "m1")), 3000),
+    ("batt air 15 m3", M.mac_battery_uah(SP("air", 15, "m3")), 3900),
+    ("batt air m4 = m3", M.mac_battery_uah(SP("air", 13, "m4")), 3900),
+    ("batt pro13 2017", M.mac_battery_uah(SP("pro", 13, "i5 2.3", 2017)), 3000),
+    ("batt pro13 2019", M.mac_battery_uah(SP("pro", 13, "i5 1.4", 2019)), 3200),
+    ("batt pro13 2020 intel", M.mac_battery_uah(SP("pro", 13, "i5 2.0", 2020)), 4000),
+    ("batt pro13 m1", M.mac_battery_uah(SP("pro", 13, "m1")), 4000),
+    ("batt pro13 m2 = m1", M.mac_battery_uah(SP("pro", 13, "m2")), 4000),
+    ("batt pro15 2019", M.mac_battery_uah(SP("pro", 15, "i9 2.3", 2019)), 3200),
+    ("batt pro16 2019", M.mac_battery_uah(SP("pro", 16, "i7 2.6", 2019)), 4000),
+    ("batt 14 m1 pro", M.mac_battery_uah(SP("pro", 14, "m1 pro")), 4500),
+    ("batt 16 m1 max", M.mac_battery_uah(SP("pro", 16, "m1 max")), 4500),
+    ("batt 16 m2 pro", M.mac_battery_uah(SP("pro", 16, "m2 pro")), 5000),
+    ("batt 14 m3", M.mac_battery_uah(SP("pro", 14, "m3")), 4500),
+    ("batt 14 m3 pro = m2 pro", M.mac_battery_uah(SP("pro", 14, "m3 pro")), 5000),
+    ("chg air m1", M.mac_charger_uah(SP("air", 13, "m1"))[0], 1750),
+    ("chg air m2", M.mac_charger_uah(SP("air", 15, "m2"))[0], 2600),
+    ("chg pro13 intel", M.mac_charger_uah(SP("pro", 13, "i5 1.4", 2019))[0], 1800),
+    ("chg pro13 m2", M.mac_charger_uah(SP("pro", 13, "m2"))[0], 1900),
+    ("chg pro14 m1 pro", M.mac_charger_uah(SP("pro", 14, "m1 pro"))[0], 2750),
+    ("chg pro14 m1 max", M.mac_charger_uah(SP("pro", 14, "m1 max"))[0], 3050),
+    ("chg pro15 intel", M.mac_charger_uah(SP("pro", 15, "i7 2.6", 2019))[0], 2050),
+    ("chg pro16 intel", M.mac_charger_uah(SP("pro", 16, "i9 2.3", 2019))[0], 2200),
+    ("chg pro16 m2 pro", M.mac_charger_uah(SP("pro", 16, "m2 pro"))[0], 3750),
+]:
+    bad += _chk(name, got, want)
+for t_, want in [("Ships WITHOUT the charger.", "no"), ("NO CHARGER", "no"), ("laptop only", "no"),
+                 ("Comes with original charger and box", "yes"), ("Includes 67W USB-C power adapter", "yes"),
+                 ("Charger is included.", "yes"), ("Comes with original box and accessories", "yes"),
+                 ("Charger not included", "no"), ("Battery health 90%", None)]:
+    bad += _chk("charger: " + t_, M.mac_charger_state(t_), want)
+def _x(pct, cyc, chip="m1 pro", prob=False, ch="yes"):
+    f = {}
+    v = M.mac_extras(SP("pro", 16, chip, 2019 if chip.startswith("i") else None), pct, cyc, prob, ch, 40.0, f)
+    return round(v), f.get("battery_note", "")[:14]
+for name, got, want in [
+    ("mac: 90% 200 cyc ok", _x(90, 200), (0, "")),
+    ("mac: 85% ok (AS)", _x(85, None), (0, "")),
+    ("mac: 84% AS repl", _x(84, None)[0], 112),
+    ("mac: 83% intel ok", _x(83, 300, "i7 2.6"), (0, "")),
+    ("mac: 82% intel repl", _x(82, 300, "i7 2.6")[0], 100),
+    ("mac: 500 cycles ok", _x(95, 500), (0, "")),
+    ("mac: 501 cycles repl", _x(95, 501)[0], 112),
+    ("mac: unknown repl", _x(None, None)[0], 112),
+    ("mac: service recommended", _x(95, 50, prob=True)[0], 112),
+    ("mac: no charger 140W", _x(90, 100, ch="no")[0], 94),
+    ("mac: charger not mentioned", _x(90, 100, ch=None)[0], 94),
+]:
+    bad += _chk(name, got, want)
 print("FAILS", bad)

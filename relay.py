@@ -736,6 +736,126 @@ def evaluate_iphone(item, alias, full, prices, rate, rej, warn, facts, bin_price
         warn.append("моделі немає в прайсі — маржу не пораховано")
 
 
+
+# ---------------------------------------------------------------------------
+# MacBook battery replacement and charger (owner, 18.12; prices UAH from the owner's tables)
+# ---------------------------------------------------------------------------
+MAC_BATT_CYCLES_MAX = 500  # more cycles -> replacement
+
+
+def mac_battery_min(spec):
+    """Below this health the battery needs replacement: Intel 83%, Apple Silicon 85%."""
+    return 83 if (spec.get("chip") or "").startswith("i") else 85
+
+
+def mac_battery_uah(spec):
+    """Battery replacement price, UAH, or None. Missing models take the nearest one (owner, 18.12):
+    Pro 13 M2 = M1, 14/16 M3 Pro/Max = M2 Pro, Air M4 = M3."""
+    fam, size, chip, year = spec.get("fam"), spec.get("size"), spec.get("chip") or "", spec.get("year")
+    if fam == "air":
+        if chip.startswith("i"):
+            return 2800
+        return 3000 if chip == "m1" else 3900
+    if fam != "pro":
+        return None
+    if chip.startswith("i"):
+        if not year:
+            return None
+        if size == 13:
+            return 3000 if year <= 2017 else 3200 if year <= 2019 else 4000
+        if size == 15:
+            return 3400 if year <= 2015 else 3200
+        if size == 16:
+            return 4000
+        return None
+    if size == 13:
+        return 4000
+    if size in (14, 16):
+        base = chip.split()[0]
+        if base == "m1":
+            return 4500
+        if base == "m2":
+            return 5000
+        if base == "m3":
+            return 4500 if chip == "m3" else 5000
+    return None
+
+
+def mac_charger_uah(spec):
+    """Original charger (block + cable) price, UAH, and its name, or (None, None)."""
+    fam, size, chip = spec.get("fam"), spec.get("size"), spec.get("chip") or ""
+    intel = chip.startswith("i")
+    if fam == "air":
+        if intel or chip == "m1":
+            return 1750, "30W + USB-C"
+        return 2600, "30W + MagSafe 3"
+    if fam != "pro":
+        return None, None
+    if intel:
+        return {13: (1800, "61W + USB-C"), 15: (2050, "87W + USB-C"), 16: (2200, "96W + USB-C")}.get(size, (None, None))
+    if size == 13:
+        return (1800, "61W + USB-C") if chip == "m1" else (1900, "67W + USB-C")
+    if size == 14:
+        return (3050, "96W + MagSafe 3") if "max" in chip else (2750, "67W + MagSafe 3")
+    if size == 16:
+        return 3750, "140W + MagSafe 3"
+    return None, None
+
+
+NO_CHARGER_RE = re.compile(r"\bno (power )?(charger|power adapter|power supply|charging (cable|brick|block))|"
+                           r"(charger|power adapter|power supply)s? (is |are )?not included|"
+                           r"without (the |a |an |any )?(charger|power adapter|power supply)|"
+                           r"does(n'?t| not) (come with|include) (the |a |an |any )?(charger|power adapter)|"
+                           r"\bnot include (the |a )?(charger|power adapter)|"
+                           r"\b(laptop|computer|macbook|unit|device|machine) only\b", re.IGNORECASE)
+CHARGER_RE = re.compile(r"\b(?:with|includes?|including|comes? with|included:?|\+|and|plus)\s+"
+                        r"(?:the |a |an |its |original |genuine |apple |oem |official )*"
+                        r"(?:\d{2,3}\s*w(?:att)?\s+)?(?:usb[- ]?c |magsafe ?\d? )?"
+                        r"(?:charger|power adapter|power supply|charging (?:cable|brick|block))|"
+                        r"(?:charger|power adapter|power supply)\b[^.\n]{0,25}\bincluded\b|"
+                        r"\b(?:with|includes?|including|comes? with)\s+(?:the |all |its |original |all original )*(?:box(?:,| and| &) )?"
+                        r"(?:original )?accessories|\baccessories (?:are )?included", re.IGNORECASE)
+
+
+def mac_charger_state(text):
+    """'no' (explicitly without a charger), 'yes' (explicitly included) or None (not mentioned)."""
+    for m in NO_CHARGER_RE.finditer(text or ""):
+        return "no"
+    for m in CHARGER_RE.finditer(text or ""):
+        if not negated(text, m.start()) and not re.search(r"\bnot\b", m.group(0), re.I):
+            return "yes"
+    return None
+
+
+def mac_extras(spec, pct, cyc, batt_problem, charger, rate, facts):
+    """Owner, 18.12: battery replacement and a missing charger are added to the MacBook cost. Returns USD."""
+    extra = 0.0
+    bmin = mac_battery_min(spec)
+    uah = mac_battery_uah(spec)
+    why = None
+    if batt_problem:
+        why = "проблема батареї (Service / не тримає заряд)"
+    elif pct is not None and pct < bmin:
+        why = f"батарея {pct}% < {bmin}%"
+    elif cyc is not None and cyc > MAC_BATT_CYCLES_MAX:
+        why = f"{cyc} циклів > {MAC_BATT_CYCLES_MAX}"
+    elif pct is None and cyc is None:
+        why = "батарея невідома"
+    if why:
+        if uah and rate:
+            extra += uah / rate
+            facts["battery_note"] = f"{why} → заміна {uah} грн (~${uah / rate:.0f}) врахована"
+        else:
+            facts["battery_note"] = f"{why} → ціни заміни для моделі немає, не враховано"
+    c_uah, c_name = mac_charger_uah(spec)
+    if charger != "yes" and c_uah and rate:
+        extra += c_uah / rate
+        what = "без зарядки" if charger == "no" else "зарядка не згадана"
+        facts["charger_note"] = f"{what} → {c_name}, {c_uah} грн (~${c_uah / rate:.0f}) враховано"
+        facts["charger_unknown"] = charger is None
+    return extra
+
+
 def evaluate(item, alias, prices, rate):
     """Return a dict with verdict, reasons, warnings and facts for one listing."""
     rej, warn, facts = [], [], {}
@@ -819,6 +939,12 @@ def evaluate(item, alias, prices, rate):
                    and not re.match(r"батарея \d+%$", w)]  # iPhone battery is handled by the replacement rule
         evaluate_iphone(item, alias, full, prices, rate, rej, warn, facts, bin_price, ship, pct)
         return _finish(rej, warn, facts, title, item)
+    # owner, 18.12: MacBook battery and charger go into the cost (no generic battery / charger warnings)
+    batt_problem = any(r.startswith("проблема батареї") for r in rej)
+    rej[:] = [r for r in rej if not r.startswith("проблема батареї")]
+    warn[:] = [w for w in warn if w not in ("батарея не вказана", "без зарядки")
+               and not re.match(r"(батарея \d+%|\d+ циклів)$", w)]
+    charger = mac_charger_state(full)
     s_alias = spec_from_alias(alias)
     s_item = spec_from_item(item)
     if s_alias and (s_alias.get("chip") or "").startswith("i"):
@@ -853,7 +979,8 @@ def evaluate(item, alias, prices, rate):
             key, floor_ram = lower_ram_price(prices, spec)
             facts["price_note"] = f"конфігурації немає в прайсі — ціна за {floor_ram}GB RAM (мінімум)"
         p5, p4 = prices[key]
-        cost = bin_price * 1.15 + (ship or 0)
+        extra = mac_extras(spec, pct, cyc, batt_problem, charger, rate, facts)
+        cost = bin_price * 1.15 + (ship or 0) + extra
         # owner, 17.12: margin = RETAIL price − cost; the lot passes if it is ≥ MIN_MARGIN_PCT % of the retail price
         r5, r4 = prices.get("retail|" + key, (p5, p4))
         m5, m4 = r5 / rate - cost, r4 / rate - cost
@@ -989,12 +1116,14 @@ def render(ev):
         batt.append(f["battery_note"])
     elif f.get("battery") is not None:
         batt.append(f"батарея {f['battery']}%")
-    if f.get("cycles") is not None:
+    if f.get("cycles") is not None and not f.get("battery_note", "").startswith(f"{f['cycles']} циклів"):
         batt.append(f"{f['cycles']} цикл.")
     if ev["verdict"] != "no":
         if batt:  # grade is bold in the margin line; here only the battery
             b0 = ", ".join(batt)
             lines.append(b0[0].upper() + b0[1:])
+        if f.get("charger_note"):  # owner, 18.12
+            lines.append(f["charger_note"][0].upper() + f["charger_note"][1:])
         if "seller_name" in f:
             lines.append(seller_line(f))
         else:
@@ -1422,10 +1551,12 @@ AI_SYSTEM = """Ти перевіряєш оголошення eBay з вжива
 - скріншоти з повідомленнями «Unknown Part», «Unable to verify … genuine Apple part», «Important Display/Camera Message», неоригінальні деталі;
 - «Important Battery Message» з текстом «battery's health is significantly degraded» — це НЕ дефект і НЕ неоригінальна деталь, а просто зношена оригінальна батарея: лише вкажи battery_pct (заміну рахує програма); дефектом є тільки «Unable to verify … genuine» / «Unknown Part»;
 - екрани блокування iCloud/Activation Lock, MDM / Remote Management; також згадки в описі «Apple Business Account / Apple Business Manager / ABM / DEP / enrolled / managed / supervised / corporate device» — це MDM (locked=true, verdict=defect);
-- відсоток здоров'я батареї: зі скріншота (Settings → Battery → Maximum Capacity) АБО з тексту опису (Battery Health / Battery Life / Maximum Capacity: NN%) — заповни battery_pct.
+- відсоток здоров'я батареї: зі скріншота (Settings → Battery → Maximum Capacity; на MacBook — System Settings → Battery → Battery Health / System Information → Power) АБО з тексту опису (Battery Health / Battery Life / Maximum Capacity: NN%) — заповни battery_pct; кількість циклів (Cycle Count) — battery_cycles;
+- MacBook: чи є на фото зарядний блок / кабель живлення — charger_in_photos.
 Ігноруй шкали станів продавця, політики повернення, загальні фрази. Мовчання продавця — не дефект.
 Відповідай ЛИШЕ JSON без пояснень:
 {"verdict":"ok|defect|unclear","defects":["лише знайдені дефекти, до 3 пунктів, кожен до 12 слів"],"battery_pct":число або null,
+"battery_cycles":число або null,"charger_in_photos":true якщо на фото видно зарядний блок або кабель живлення, false якщо ні (для iPhone null),
 "unknown_part":true/false,"locked":true/false,"grade":4 або 5 або null,
 "screen_scratches":"none|light|heavy" — подряпини на склі ЕКРАНА: heavy = багато подряпин або хоча б одна глибока, помітна на фото; light = поодинокі дрібні; none = не видно (для Mint — null),
 "screen_protector":true якщо на екрані наклеєне захисне скло / плівка (видно край, бульбашки, відклеєний кут, виріз), false якщо ні, null якщо не видно; подряпини на захисному склі теж записуй у screen_scratches,"note":"1 речення українською, до 20 слів",
@@ -1544,17 +1675,25 @@ class AI:
 
 def apply_ai(ev, res, item, alias, prices, rate):
     """Merge the AI result into an evaluation; may re-evaluate with a battery value seen on a screenshot."""
-    if res.get("battery_pct") and ev["facts"].get("battery") is None:
-        try:
-            pct = int(res["battery_pct"])
-            if 40 <= pct <= 100:
-                item = dict(item)
-                item["description"] = (item.get("description") or "") + f"<br>Battery health {pct}% (AI: зі скріншоту)"
-                ev2 = evaluate(item, alias, prices, rate)
-                ev2["item_id"] = ev.get("item_id")
-                ev = ev2
-        except (TypeError, ValueError):
-            pass
+    add = []
+    try:
+        if res.get("battery_pct") and ev["facts"].get("battery") is None and 40 <= int(res["battery_pct"]) <= 100:
+            add.append(f"Battery health {int(res['battery_pct'])}% (AI: зі скріншоту)")
+    except (TypeError, ValueError):
+        pass
+    try:  # owner, 18.12: MacBook cycle count from a screenshot
+        if res.get("battery_cycles") and ev["facts"].get("cycles") is None and 0 < int(res["battery_cycles"]) < 3000:
+            add.append(f"Cycle count {int(res['battery_cycles'])} cycles (AI: зі скріншоту)")
+    except (TypeError, ValueError):
+        pass
+    if res.get("charger_in_photos") is True and ev["facts"].get("charger_unknown"):
+        add.append("Charger included (AI: на фото)")
+    if add:
+        item = dict(item)
+        item["description"] = (item.get("description") or "") + "".join("<br>" + a for a in add)
+        ev2 = evaluate(item, alias, prices, rate)
+        ev2["item_id"] = ev.get("item_id")
+        ev = ev2
     defects = [d for d in (res.get("defects") or []) if d]
     if res.get("unknown_part"):
         defects.append("неоригінальна деталь / Unknown Part на фото")
@@ -1946,8 +2085,10 @@ class Relay:
                     ev = self.seller.apply(ev, item)
                 # iPhone with unknown battery rejected only because of the assumed replacement / margin:
                 # the AI may find the battery % on a screenshot and rescue it
+                # owner, 18.12: also a MacBook whose unknown battery / unmentioned charger was counted
                 rescuable = (ev["verdict"] == "no" and ev["facts"].get("battery") is None
-                             and "battery_note" in ev["facts"] or any(r.startswith("батарея невідома") for r in ev["reject"])) \
+                             and "battery_note" in ev["facts"] or any(r.startswith("батарея невідома") for r in ev["reject"])
+                             or bool(ev["facts"].get("charger_unknown"))) \
                     and ev["verdict"] == "no" and all(r.startswith(("маржа", "батарея невідома")) for r in ev["reject"])
                 mg = ev["facts"].get("margin")
                 grade_rescue = (ev["verdict"] == "no" and ev["facts"].get("grade") == 4 and mg and mg[2] is not None

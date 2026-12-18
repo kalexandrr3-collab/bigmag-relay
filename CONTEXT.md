@@ -35,6 +35,18 @@ ANTHROPIC_API_KEY. Never put secrets in the repo, logs or chat. The owner enters
   MacBook retail = sheet columns «Ціна на продаж» (keys `retail|<key>` in `prices.json`); iPhone retail = tab
   «роздрібна ціна iPhone» (grade 4 / grade 5, eSIM column for 14+).
 - Card: «Маржа: $ (%) - 4/5 / $ (%) - 5/5, поріг 25% і $150», the determined grade in bold.
+- **MacBook battery and charger (owner, 18.12) are added to the cost:**
+  - Battery OK only if cycles ≤ 500 AND health ≥ 83% (Intel) / ≥ 85% (Apple Silicon). Otherwise — more cycles,
+    lower health, Service Recommended / swollen / won't hold charge, or both values unknown — the replacement is
+    counted (`mac_battery_uah`). If only one value is known and it is OK → no replacement.
+    Prices UAH: Air Intel 2018–20 2800, Air M1 3000, Air 13/15 M2/M3 3900; Pro 13 2016–17 3000, 2018–19 3200,
+    2020 Intel 4000, Pro 13 M1 4000; Pro 15 2015 3400, 2016–19 3200; Pro 16 2019 4000; 14/16 M1 Pro/Max 4500,
+    14/16 M2 Pro/Max 5000, 14 M3 4500. Missing → nearest: Pro 13 M2 = 4000, 14/16 M3 Pro/Max = 5000, Air M4 = 3900.
+  - Charger: counted unless the listing says it is included («with charger», «charger included», «with box and
+    accessories»…) or the AI sees it on the photos. Prices UAH (`mac_charger_uah`): Air Intel/M1 30W USB-C 1750;
+    Air M2+ 30W MagSafe 3 2600; Pro 13 Intel/M1 61W 1800; Pro 13 M2 67W 1900; Pro 14 base 67W MagSafe 2750;
+    Pro 14 Max 96W MagSafe 3050; Pro 15 Intel 87W 2050; Pro 16 Intel 96W 2200; Pro 16 Apple Silicon 140W 3750.
+  - The AI also reads battery %, cycle count and charger-in-photos and can rescue a lot rejected only on margin.
 - Grade 5 only on explicit words (excellent, mint, like new…) or condition IDs 2010/1500/2000, or if the AI
   sees a clean grade-5 device on the photos and the margin passes only in grade 5.
 - If the configuration is not in `prices.json` but the same model with less RAM is, that price is used as a
