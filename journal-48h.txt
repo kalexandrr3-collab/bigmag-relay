@@ -1,18 +1,3 @@
-2026-12-17T14:10:01+00:00 localhost python3[681746]: 2026-12-17 14:10:01,122 WARNING seller mickal-2677: feedback check failed: eBay feedback page: not recognised
-2026-12-17T14:10:01+00:00 localhost python3[681746]: 2026-12-17 14:10:01,429 INFO AI model: claude-sonnet-5-5
-2026-12-17T14:10:03+00:00 localhost python3[681746]: 2026-12-17 14:10:03,984 INFO item 820493074568: AI ok in 2.9s (8 img): Чітких сколів чи тріщин не видно, корпус із легкими слідами використання; батарея 85%, без SIM-обмеж
-2026-12-17T14:10:03+00:00 localhost python3[681746]: 2026-12-17 14:10:03,984 INFO item 820493074568: buy in 3.7s; reject=[]; warn=['доставка по США не врахована']
-2026-12-17T14:10:04+00:00 localhost python3[681746]: 2026-12-17 14:10:04,281 INFO relayed message 1984 via sendPhoto
-2026-12-17T14:15:53+00:00 localhost python3[681746]: 2026-12-17 14:15:53,440 INFO item 257901978102: no in 0.4s; reject=['маржа $79 < $110']; warn=[]
-2026-12-17T14:15:53+00:00 localhost python3[681746]: 2026-12-17 14:15:53,440 INFO message 1985: margin / for-parts reject(s) hidden
-2026-12-17T14:18:49+00:00 localhost python3[681746]: 2026-12-17 14:18:49,822 INFO item 147733581381: no in 0.7s; reject=['маржа $-43 < $100']; warn=['є сліди використання (стан 4)', 'розбіжність з пошуком: SSD']
-2026-12-17T14:18:49+00:00 localhost python3[681746]: 2026-12-17 14:18:49,822 INFO message 1986: margin / for-parts reject(s) hidden
-2026-12-17T14:18:52+00:00 localhost python3[681746]: 2026-12-17 14:18:52,791 WARNING no listing link found; entity types=[]; links=[]
-2026-12-17T14:18:53+00:00 localhost python3[681746]: 2026-12-17 14:18:53,154 INFO relayed message 1987 via sendPhoto
-2026-12-17T14:19:49+00:00 localhost python3[681746]: 2026-12-17 14:19:49,878 INFO item 147733581873: no in 0.5s; reject=['маржа $-43 < $100']; warn=['є сліди використання (стан 4)', 'розбіжність з пошуком: SSD']
-2026-12-17T14:19:49+00:00 localhost python3[681746]: 2026-12-17 14:19:49,879 INFO message 1988: margin / for-parts reject(s) hidden
-2026-12-17T14:19:50+00:00 localhost python3[681746]: 2026-12-17 14:19:50,478 WARNING no listing link found; entity types=[]; links=[]
-2026-12-17T14:19:50+00:00 localhost python3[681746]: 2026-12-17 14:19:50,786 INFO relayed message 1989 via sendPhoto
 2026-12-17T14:24:22+00:00 localhost systemd[1]: Stopping ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot)...
 2026-12-17T14:24:22+00:00 localhost systemd[1]: ebay-relay.service: Deactivated successfully.
 2026-12-17T14:24:22+00:00 localhost systemd[1]: Stopped ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot).
@@ -2175,3 +2160,11 @@
 2026-12-19T14:01:14+00:00 localhost python3[714617]: 2026-12-19 14:01:14,198 INFO item 880220206954: AI unclear in 3.0s (3 img): Фото схожі на рекламні рендери Apple, а не реальні фото пристрою; стан виправдати неможливо.
 2026-12-19T14:01:14+00:00 localhost python3[714617]: 2026-12-19 14:01:14,199 INFO item 880220206954: no in 3.4s; reject=['маржа 9% / $73 < 20% і $150 (із заміною батареї, бо батарея невідома; без заміни $159)']; warn=['батарея невідома — заміну враховано']
 2026-12-19T14:01:14+00:00 localhost python3[714617]: 2026-12-19 14:01:14,199 INFO message 2629: margin / for-parts reject(s) hidden
+2026-12-19T14:11:12+00:00 localhost python3[714617]: 2026-12-19 14:11:12,519 INFO USD rate 45.34 (minfin)
+2026-12-19T14:11:13+00:00 localhost python3[714617]: 2026-12-19 14:11:13,053 INFO item 206779381757: no in 0.5s; reject=['маржа 13% / $66 < 25% і $150']; warn=['є сліди використання (стан 4)', 'доставка по США не врахована']
+2026-12-19T14:11:13+00:00 localhost python3[714617]: 2026-12-19 14:11:13,053 INFO message 2630: margin / for-parts reject(s) hidden
+2026-12-19T14:12:19+00:00 localhost python3[714617]: 2026-12-19 14:12:19,861 INFO item 198879281862: AI ok in 8.5s (11 img): Екран має багато подряпин, корпус із легкими слідами використання; сколів фарби чи тріщин не видно,
+2026-12-19T14:12:19+00:00 localhost python3[714617]: 2026-12-19 14:12:19,861 INFO item 198879281862: no in 8.9s; reject=['маржа 20% / $135 < 25% і $150']; warn=['є сліди використання (стан 4)', 'доставка по США не врахована']
+2026-12-19T14:12:19+00:00 localhost python3[714617]: 2026-12-19 14:12:19,861 INFO message 2631: margin / for-parts reject(s) hidden
+2026-12-19T14:20:12+00:00 localhost python3[714617]: 2026-12-19 14:20:12,790 INFO item 168937648565: no in 1.6s; reject=['продавець (відгуки як продавця): 8 відгук(ів) як продавець, 87.5% позитивних, негативних: 1; потрібно ≥ 100% позитивних як продавець']; warn=['батарея невідома — заміну враховано', 'доставка по США не врахована']
+2026-12-19T14:20:12+00:00 localhost python3[714617]: 2026-12-19 14:20:12,790 INFO message 2632: margin / for-parts reject(s) hidden
