@@ -2216,3 +2216,6 @@
 2026-12-19T09:14:18+00:00 localhost python3[714617]: 2026-12-19 09:14:18,890 INFO relayed message 2614 via sendPhoto
 2026-12-19T09:40:09+00:00 localhost python3[714617]: 2026-12-19 09:40:09,624 INFO item 307343167020: no in 0.6s; reject=['вже недоступний', 'блокування / MDM / iCloud: «and Mobile Device Management (MDM) status, ensuring it is compl»', 'маржа 12% / $142 < 25% і $150']; warn=['продавець просить читати опис', 'є сліди використання (стан 4)']
 2026-12-19T09:40:09+00:00 localhost python3[714617]: 2026-12-19 09:40:09,624 INFO message 2615: margin / for-parts reject(s) hidden
+2026-12-19T10:13:10+00:00 localhost python3[714617]: 2026-12-19 10:13:10,556 INFO USD rate 45.30 (minfin)
+2026-12-19T10:13:11+00:00 localhost python3[714617]: 2026-12-19 10:13:11,018 INFO item 227668887166: no in 0.5s; reject=["вм'ятина / погнутий корпус: «great only flaw is the little ding on the lower right corner of»", 'маржа 18% / $100 < 25% і $150']; warn=['доставка по США не врахована']
+2026-12-19T10:13:11+00:00 localhost python3[714617]: 2026-12-19 10:13:11,019 INFO message 2616: margin / for-parts reject(s) hidden
