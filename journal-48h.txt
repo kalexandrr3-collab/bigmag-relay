@@ -1,10 +1,3 @@
-2026-12-17T12:21:47+00:00 localhost python3[670467]: 2026-12-17 12:21:47,868 WARNING item 206775171979: AI failed: AI: HTTP 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.
-2026-12-17T12:21:47+00:00 localhost python3[670467]: 2026-12-17 12:21:47,869 INFO item 206775171979: no in 0.9s; reject=['маржа $116 < $130']; warn=['є сліди використання (стан 4)', 'AI недоступний — фото не перевірено']
-2026-12-17T12:21:47+00:00 localhost python3[670467]: 2026-12-17 12:21:47,869 INFO message 1971: margin / for-parts reject(s) hidden
-2026-12-17T12:34:47+00:00 localhost python3[670467]: 2026-12-17 12:34:47,296 WARNING seller alexsh-72: feedback check failed: eBay feedback page: not recognised
-2026-12-17T12:34:47+00:00 localhost python3[670467]: 2026-12-17 12:34:47,684 WARNING item 900177109870: AI failed: AI: HTTP 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.
-2026-12-17T12:34:47+00:00 localhost python3[670467]: 2026-12-17 12:34:47,685 INFO item 900177109870: check in 1.2s; reject=[]; warn=['батарея невідома — заміну враховано', 'доставка по США не врахована', 'AI недоступний — фото не перевірено']
-2026-12-17T12:34:47+00:00 localhost python3[670467]: 2026-12-17 12:34:47,984 INFO relayed message 1972 via sendPhoto
 2026-12-17T12:37:01+00:00 localhost python3[670467]: 2026-12-17 12:37:01,991 INFO item 377741252335: no in 0.4s; reject=['тріщина / розбито: «of what people ask  Screen is cracked»']; warn=['продається AS-IS', 'батарея невідома — заміну враховано']
 2026-12-17T12:37:02+00:00 localhost python3[670467]: 2026-12-17 12:37:02,321 INFO relayed message 1973 via sendMessage
 2026-12-17T12:43:47+00:00 localhost python3[670467]: 2026-12-17 12:43:47,492 WARNING item 377741270338: AI failed: AI: HTTP 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.
