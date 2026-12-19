@@ -1,14 +1,3 @@
-2026-12-17T04:35:27+00:00 localhost python3[670467]: 2026-12-17 04:35:27,691 WARNING seller steadiness2006: feedback check failed: eBay feedback page: not recognised
-2026-12-17T04:35:28+00:00 localhost python3[670467]: 2026-12-17 04:35:28,074 WARNING item 960321468976: AI failed: AI: HTTP 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.
-2026-12-17T04:35:28+00:00 localhost python3[670467]: 2026-12-17 04:35:28,074 INFO item 960321468976: check in 1.1s; reject=[]; warn=['опис шаблонний — стан не описано', 'AI недоступний — фото не перевірено']
-2026-12-17T04:35:28+00:00 localhost python3[670467]: 2026-12-17 04:35:28,368 INFO relayed message 1916 via sendPhoto
-2026-12-17T04:35:29+00:00 localhost python3[670467]: 2026-12-17 04:35:29,511 WARNING seller josephpappachia: feedback check failed: eBay feedback page: not recognised
-2026-12-17T04:35:29+00:00 localhost python3[670467]: 2026-12-17 04:35:29,839 WARNING item 327512253782: AI failed: AI: HTTP 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.
-2026-12-17T04:35:29+00:00 localhost python3[670467]: 2026-12-17 04:35:29,839 INFO item 327512253782: check in 1.2s; reject=[]; warn=['AI недоступний — фото не перевірено']
-2026-12-17T04:35:30+00:00 localhost python3[670467]: 2026-12-17 04:35:30,132 INFO relayed message 1917 via sendPhoto
-2026-12-17T04:44:27+00:00 localhost python3[670467]: 2026-12-17 04:44:27,972 WARNING item 366887498213: AI failed: AI: HTTP 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.
-2026-12-17T04:44:27+00:00 localhost python3[670467]: 2026-12-17 04:44:27,973 INFO item 366887498213: no in 0.8s; reject=['маржа $91 < $130']; warn=['доставка по США не врахована', 'AI недоступний — фото не перевірено']
-2026-12-17T04:44:27+00:00 localhost python3[670467]: 2026-12-17 04:44:27,973 INFO message 1918: margin / for-parts reject(s) hidden
 2026-12-17T05:06:28+00:00 localhost python3[670467]: 2026-12-17 05:06:28,628 INFO USD rate 45.39 (minfin)
 2026-12-17T05:06:29+00:00 localhost python3[670467]: 2026-12-17 05:06:29,130 INFO item 117571805268: no in 0.5s; reject=['тріщина / розбито: «ropped about 6 months ago and shattered the back I continued to use i»']; warn=['продавець просить читати опис', 'батарея невідома — заміну враховано', 'доставка по США не врахована']
 2026-12-17T05:06:29+00:00 localhost python3[670467]: 2026-12-17 05:06:29,427 INFO relayed message 1919 via sendMessage
@@ -2266,3 +2255,8 @@
 2026-12-19T04:25:10+00:00 localhost python3[708601]: 2026-12-19 04:25:10,539 INFO item 940179588319: AI ok in 6.3s (1 img): Скріншот About підтверджує iPhone 14 Pro 1 ТБ; дефектів не видно, корпус у чохлі, тому косметику не
 2026-12-19T04:25:10+00:00 localhost python3[708601]: 2026-12-19 04:25:10,539 INFO item 940179588319: no in 6.8s; reject=['маржа 8% / $43 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $73)']; warn=['є сліди використання (стан 4)', 'батарея невідома — заміну враховано', 'доставка по США не врахована']
 2026-12-19T04:25:10+00:00 localhost python3[708601]: 2026-12-19 04:25:10,540 INFO message 2581: margin / for-parts reject(s) hidden
+2026-12-19T04:40:04+00:00 localhost python3[708601]: 2026-12-19 04:40:04,988 INFO USD rate 45.30 (minfin)
+2026-12-19T04:40:05+00:00 localhost python3[708601]: 2026-12-19 04:40:05,345 INFO item 307342760457: no in 0.4s; reject=['проблема батареї: «ant Battery Message" (battery service recommended). Please review all photos, w»', 'неоригінальна / замінена деталь: «y use. Battery health 76% with the iOS "Important Battery Message" (battery service recomm»', 'маржа 8% / $41 < 25% і $150']; warn=['є сліди використання (стан 4)']
+2026-12-19T04:40:05+00:00 localhost python3[708601]: 2026-12-19 04:40:05,345 INFO message 2582: margin / for-parts reject(s) hidden
+2026-12-19T04:44:04+00:00 localhost python3[708601]: 2026-12-19 04:44:04,584 INFO item 900181147790: no in 0.5s; reject=['дефект екрана: «Dented corner. Device only.   Bad screen. Apple MacBook Pro 13-inch 20»', "вм'ятина / погнутий корпус: «ple M1 8GB 256GB SSD - Corner Dent Storage Capacity 256GB. Proce»", 'сколи / відсутня фарба на корпусі — потрібна заміна корпусу: «pe SSD. Manufacturer Apple. ✗ Chipped/Dented corner. Device only.   Bad screen. A»']; warn=['є сліди використання (стан 4)', 'батарея не вказана']
+2026-12-19T04:44:04+00:00 localhost python3[708601]: 2026-12-19 04:44:04,585 INFO message 2583: margin / for-parts reject(s) hidden
