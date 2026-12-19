@@ -1,11 +1,3 @@
-2026-12-17T06:56:28+00:00 localhost python3[670467]: 2026-12-17 06:56:28,382 WARNING seller kimickey77: feedback check failed: eBay feedback page: not recognised
-2026-12-17T06:56:28+00:00 localhost python3[670467]: 2026-12-17 06:56:28,775 WARNING item 327512345444: AI failed: AI: HTTP 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.
-2026-12-17T06:56:28+00:00 localhost python3[670467]: 2026-12-17 06:56:28,776 INFO item 327512345444: check in 1.1s; reject=[]; warn=['доставка по США не врахована', 'AI недоступний — фото не перевірено']
-2026-12-17T06:56:29+00:00 localhost python3[670467]: 2026-12-17 06:56:29,088 INFO relayed message 1934 via sendPhoto
-2026-12-17T07:00:40+00:00 localhost python3[670467]: 2026-12-17 07:00:40,625 INFO daily stats for 2026-12-16 sent
-2026-12-17T07:02:46+00:00 localhost python3[670467]: 2026-12-17 07:02:46,523 WARNING item 237253848594: AI failed: AI: HTTP 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.
-2026-12-17T07:02:46+00:00 localhost python3[670467]: 2026-12-17 07:02:46,525 INFO item 237253848594: no in 1.0s; reject=['батарея невідома, а заміна для цієї моделі не робиться']; warn=['опис шаблонний — стан не описано', 'доставка по США не врахована', 'AI недоступний — фото не перевірено']
-2026-12-17T07:02:46+00:00 localhost python3[670467]: 2026-12-17 07:02:46,829 INFO relayed message 1935 via sendMessage
 2026-12-17T07:07:47+00:00 localhost python3[670467]: 2026-12-17 07:07:47,154 WARNING item 900176434348: AI failed: AI: HTTP 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.
 2026-12-17T07:07:47+00:00 localhost python3[670467]: 2026-12-17 07:07:47,154 INFO item 900176434348: no in 1.0s; reject=['маржа $51 < $130 (із заміною батареї, бо батарея невідома; без заміни $135)']; warn=['батарея невідома — заміну враховано', 'AI недоступний — фото не перевірено']
 2026-12-17T07:07:47+00:00 localhost python3[670467]: 2026-12-17 07:07:47,154 INFO message 1936: margin / for-parts reject(s) hidden
@@ -2240,3 +2232,4 @@
 2026-12-19T06:31:07+00:00 localhost python3[708601]: 2026-12-19 06:31:07,253 INFO message 2591: margin / for-parts reject(s) hidden
 2026-12-19T06:36:07+00:00 localhost python3[708601]: 2026-12-19 06:36:07,682 INFO item 168937073765: no in 0.4s; reject=['неоригінальна / замінена деталь: «ails: 120Hz OLED replacement display; a display replacement message appears in Settings. D»', 'маржа 17% / $110 < 25% і $150']; warn=[]
 2026-12-19T06:36:07+00:00 localhost python3[708601]: 2026-12-19 06:36:07,682 INFO message 2592: margin / for-parts reject(s) hidden
+2026-12-19T07:00:26+00:00 localhost python3[708601]: 2026-12-19 07:00:26,481 INFO daily stats for 2026-12-18 sent
