@@ -1514,6 +1514,19 @@ class SellerCheck:
         return ev
 
 
+def content_key(item):
+    """Seller + normalised title + price: the same listing posted again under another item ID (owner, 19.12)."""
+    seller = ((item or {}).get("seller") or {}).get("username")
+    title = re.sub(r"\W+", " ", (item or {}).get("title") or "").strip().lower()
+    try:
+        price = round(float(item["price"]["value"]), 2)
+    except (KeyError, TypeError, ValueError):
+        price = None
+    if not seller or not title or price is None:
+        return None
+    return f"c|{seller.lower()}|{title}|{price}"
+
+
 def pick_variation(items, alias):
     """Choose the variation matching the search (storage/RAM), else the cheapest."""
     want = None
@@ -2079,6 +2092,14 @@ class Relay:
                 item = self.ebay.item(iid)
                 if "_variations" in item:
                     item = pick_variation(item["_variations"], alias)
+                # owner, 19.12: the same lot listed again under a new item ID (same seller, title and price) -> skip
+                ck = content_key(item)
+                if ck and ck in self.seen:
+                    log.info("item %s: same seller / title / price as a lot within 24h, skipped", iid)
+                    results.append({"verdict": "dup", "item_id": iid})
+                    continue
+                if ck:
+                    self.seen[ck] = now
                 ev = evaluate(item, alias, self.prices, rate)
                 ev["item_id"] = iid
                 if self.seller:

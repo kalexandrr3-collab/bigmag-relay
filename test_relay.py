@@ -112,4 +112,11 @@ for name, got, want in [
     ("mac: charger not mentioned", _x(90, 100, ch=None)[0], 94),
 ]:
     bad += _chk(name, got, want)
+# 19.12: same seller / title / price under another item ID = duplicate
+a = {"seller": {"username": "Bob"}, "title": "iPhone 17 Pro 256GB Orange!", "price": {"value": "800.00"}}
+b = {"seller": {"username": "bob"}, "title": "iPhone 17 Pro  256GB Orange", "price": {"value": "800"}}
+c = dict(b, price={"value": "790"})
+bad += _chk("dup key same", relay.content_key(a) == relay.content_key(b), True)
+bad += _chk("dup key other price", relay.content_key(a) == relay.content_key(c), False)
+bad += _chk("dup key no seller", relay.content_key({"title": "x", "price": {"value": "1"}}), None)
 print("FAILS", bad)
