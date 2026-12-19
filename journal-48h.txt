@@ -1,10 +1,3 @@
-2026-12-17T23:12:54+00:00 localhost python3[685818]: 2026-12-17 23:12:54,268 INFO item 128257167098: no in 0.6s; reject=['блокування / MDM / iCloud: «and only light signs of use. MDM Bypassed, Fully functional wi»', 'маржа 12% < 20% ($36) (із заміною батареї, бо батарея невідома; без заміни $60)']; warn=['продавець просить читати опис', 'є сліди використання (стан 4)', 'батарея невідома — заміну враховано', 'доставка по США не врахована']
-2026-12-17T23:12:54+00:00 localhost python3[685818]: 2026-12-17 23:12:54,269 INFO message 2247: margin / for-parts reject(s) hidden
-2026-12-17T23:13:57+00:00 localhost python3[685818]: 2026-12-17 23:13:57,148 INFO item 307340792538: AI ok in 2.3s (3 img): Корпус виглядить чистим без видимих сколів і вм'ятин; специфікація 2020 i5 2.0 16 ГБ збігається (512
-2026-12-17T23:13:57+00:00 localhost python3[685818]: 2026-12-17 23:13:57,148 INFO item 307340792538: buy in 4.3s; reject=[]; warn=['батарея не вказана']
-2026-12-17T23:13:57+00:00 localhost python3[685818]: 2026-12-17 23:13:57,442 INFO relayed message 2248 via sendPhoto
-2026-12-17T23:13:58+00:00 localhost python3[685818]: 2026-12-17 23:13:58,059 INFO item 336947048570: no in 0.4s; reject=['неоригінальна / замінена деталь: «Battery health is 79%. iOS displays an important battery message stating that the battery »', 'маржа 5% < 20% ($15)']; warn=['є сліди використання (стан 4)', 'доставка по США не врахована']
-2026-12-17T23:13:58+00:00 localhost python3[685818]: 2026-12-17 23:13:58,059 INFO message 2249: margin / for-parts reject(s) hidden
 2026-12-17T23:15:57+00:00 localhost python3[685818]: 2026-12-17 23:15:57,063 INFO item 840229761947: AI ok in 2.3s (6 img): iPhone 15 Pro Max 256GB, батарея 78%, без прив'язки до оператора; корпус чистий, сколів на фото торц
 2026-12-17T23:15:58+00:00 localhost python3[685818]: 2026-12-17 23:15:58,567 INFO item 840229761947: buy in 4.2s; reject=[]; warn=['доставка по США не врахована']
 2026-12-17T23:15:58+00:00 localhost python3[685818]: 2026-12-17 23:15:58,861 INFO relayed message 2250 via sendPhoto
