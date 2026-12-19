@@ -2214,3 +2214,5 @@
 2026-12-19T09:14:13+00:00 localhost python3[714617]: 2026-12-19 09:14:13,608 INFO item 940180006557: AI ok in 4.3s (16 img): M1 13" 8/256 відповідає специфікації, батарея 100%, зарядка є; корпус із дрібними слідами використан
 2026-12-19T09:14:18+00:00 localhost python3[714617]: 2026-12-19 09:14:18,595 INFO item 940180006557: buy in 9.8s; reject=[]; warn=['є сліди використання (стан 4)']
 2026-12-19T09:14:18+00:00 localhost python3[714617]: 2026-12-19 09:14:18,890 INFO relayed message 2614 via sendPhoto
+2026-12-19T09:40:09+00:00 localhost python3[714617]: 2026-12-19 09:40:09,624 INFO item 307343167020: no in 0.6s; reject=['вже недоступний', 'блокування / MDM / iCloud: «and Mobile Device Management (MDM) status, ensuring it is compl»', 'маржа 12% / $142 < 25% і $150']; warn=['продавець просить читати опис', 'є сліди використання (стан 4)']
+2026-12-19T09:40:09+00:00 localhost python3[714617]: 2026-12-19 09:40:09,624 INFO message 2615: margin / for-parts reject(s) hidden
