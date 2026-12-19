@@ -1,10 +1,3 @@
-2026-12-17T13:08:05+00:00 localhost python3[670467]: 2026-12-17 13:08:05,902 WARNING seller z786ffts: feedback check failed: eBay feedback page: not recognised
-2026-12-17T13:08:06+00:00 localhost python3[670467]: 2026-12-17 13:08:06,295 WARNING item 147733515445: AI failed: AI: HTTP 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.
-2026-12-17T13:08:06+00:00 localhost python3[670467]: 2026-12-17 13:08:06,296 INFO item 147733515445: check in 1.2s; reject=[]; warn=['опис шаблонний — стан не описано', 'доставка по США не врахована', 'AI недоступний — фото не перевірено']
-2026-12-17T13:08:06+00:00 localhost python3[670467]: 2026-12-17 13:08:06,681 INFO relayed message 1977 via sendPhoto
-2026-12-17T13:19:47+00:00 localhost python3[670467]: 2026-12-17 13:19:47,944 INFO USD rate 45.38 (minfin)
-2026-12-17T13:19:48+00:00 localhost python3[670467]: 2026-12-17 13:19:48,381 INFO item 257901920763: no in 0.4s; reject=['неоригінальна / замінена деталь: «erything else in the listing is free!)\n After-market/generic box, USB cable - all that you»', 'маржа $110 < $130']; warn=['продавець просить читати опис']
-2026-12-17T13:19:48+00:00 localhost python3[670467]: 2026-12-17 13:19:48,381 INFO message 1978: margin / for-parts reject(s) hidden
 2026-12-17T13:34:50+00:00 localhost python3[670467]: 2026-12-17 13:34:50,950 INFO item 960322909065: no in 0.6s; reject=['не працює / на запчастини: «ght side, and the charge port does not work perfectly well, you need to w»', 'тріщина / розбито: «ttery health: 85%. There is a crack on the screen on the right si»', 'функціональна несправність: «he right side, and the charge port does not work perfectly well, you need to w»']; warn=['продається AS-IS', 'доставка по США не врахована']
 2026-12-17T13:34:50+00:00 localhost python3[670467]: 2026-12-17 13:34:50,951 INFO message 1979: margin / for-parts reject(s) hidden
 2026-12-17T13:43:54+00:00 localhost python3[670467]: 2026-12-17 13:43:54,118 INFO item 900177244585: AI ok in 3.8s (12 img): iPhone 13 128GB збігається зі специфікацією, без сколів і вм'ятин, батарея 85%, розблокований, iClou
@@ -2209,3 +2202,5 @@
 2026-12-19T13:04:11+00:00 localhost python3[714617]: 2026-12-19 13:04:11,361 INFO USD rate 45.33 (minfin)
 2026-12-19T13:04:11+00:00 localhost python3[714617]: 2026-12-19 13:04:11,809 INFO item 920272508057: no in 0.4s; reject=['проблема батареї: «. All original parts. Battery Service recommended on settings due to low batter»', 'маржа 23% / $106 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $135)']; warn=['є сліди використання (стан 4)', 'батарея невідома — заміну враховано', 'доставка по США не врахована']
 2026-12-19T13:04:11+00:00 localhost python3[714617]: 2026-12-19 13:04:11,810 INFO message 2624: margin / for-parts reject(s) hidden
+2026-12-19T13:21:12+00:00 localhost python3[714617]: 2026-12-19 13:21:12,179 INFO item 287806882804: no in 0.4s; reject=['маржа 11% / $66 < 25% і $150']; warn=['є сліди використання (стан 4)']
+2026-12-19T13:21:12+00:00 localhost python3[714617]: 2026-12-19 13:21:12,180 INFO message 2625: margin / for-parts reject(s) hidden
