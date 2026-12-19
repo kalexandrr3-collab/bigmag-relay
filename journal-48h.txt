@@ -1,18 +1,3 @@
-2026-12-17T01:31:27+00:00 localhost python3[670467]: 2026-12-17 01:31:27,539 INFO USD rate 45.39 (minfin)
-2026-12-17T01:31:28+00:00 localhost python3[670467]: 2026-12-17 01:31:28,758 WARNING seller tech-ish_az: feedback check failed: eBay feedback page: not recognised
-2026-12-17T01:31:28+00:00 localhost python3[670467]: 2026-12-17 01:31:28,939 INFO AI model: claude-sonnet-5-5
-2026-12-17T01:31:29+00:00 localhost python3[670467]: 2026-12-17 01:31:29,326 WARNING item 377739837019: AI failed: AI: HTTP 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.
-2026-12-17T01:31:29+00:00 localhost python3[670467]: 2026-12-17 01:31:29,326 INFO item 377739837019: check in 1.8s; reject=[]; warn=['є сліди використання (стан 4)', 'без зарядки', 'батарея не вказана', 'AI недоступний — фото не перевірено']
-2026-12-17T01:31:29+00:00 localhost python3[670467]: 2026-12-17 01:31:29,639 INFO relayed message 1875 via sendPhoto
-2026-12-17T01:31:30+00:00 localhost python3[670467]: 2026-12-17 01:31:30,717 WARNING item 940174636088: AI failed: AI: HTTP 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.
-2026-12-17T01:31:30+00:00 localhost python3[670467]: 2026-12-17 01:31:30,717 INFO item 940174636088: no in 0.8s; reject=['маржа $68 < $110']; warn=['є сліди використання (стан 4)', 'AI недоступний — фото не перевірено']
-2026-12-17T01:31:30+00:00 localhost python3[670467]: 2026-12-17 01:31:30,717 INFO message 1876: margin / for-parts reject(s) hidden
-2026-12-17T01:32:26+00:00 localhost python3[670467]: 2026-12-17 01:32:26,826 WARNING seller thriftyjoe07: feedback check failed: eBay feedback page: not recognised
-2026-12-17T01:32:27+00:00 localhost python3[670467]: 2026-12-17 01:32:27,205 WARNING item 206774255268: AI failed: AI: HTTP 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.
-2026-12-17T01:32:27+00:00 localhost python3[670467]: 2026-12-17 01:32:27,205 INFO item 206774255268: check in 1.3s; reject=[]; warn=['батарея невідома — заміну враховано', 'доставка по США не врахована', 'AI недоступний — фото не перевірено']
-2026-12-17T01:32:27+00:00 localhost python3[670467]: 2026-12-17 01:32:27,504 INFO relayed message 1877 via sendPhoto
-2026-12-17T01:39:26+00:00 localhost python3[670467]: 2026-12-17 01:39:26,609 INFO item 880213154196: no in 0.4s; reject=['маржа $72 < $100']; warn=[]
-2026-12-17T01:39:26+00:00 localhost python3[670467]: 2026-12-17 01:39:26,611 INFO message 1878: margin / for-parts reject(s) hidden
 2026-12-17T01:46:27+00:00 localhost python3[670467]: 2026-12-17 01:46:27,192 WARNING seller fairfindresale: feedback check failed: eBay feedback page: not recognised
 2026-12-17T01:46:27+00:00 localhost python3[670467]: 2026-12-17 01:46:27,599 WARNING item 860240147453: AI failed: AI: HTTP 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.
 2026-12-17T01:46:27+00:00 localhost python3[670467]: 2026-12-17 01:46:27,599 INFO item 860240147453: check in 1.1s; reject=[]; warn=['доставка по США не врахована', 'AI недоступний — фото не перевірено']
@@ -2316,3 +2301,10 @@
 2026-12-19T01:13:30+00:00 localhost systemd[1]: Started ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot).
 2026-12-19T01:13:30+00:00 localhost python3[708601]: 2026-12-19 01:13:30,676 INFO seller feedback check: mode=on, source=Trading API
 2026-12-19T01:13:30+00:00 localhost python3[708601]: 2026-12-19 01:13:30,946 INFO started v2 as @EbayCleanRelayBot; source=-1005637041920 target=-1005618256584; ebay api=on; ai=on; prices=297; reject_mode=short
+2026-12-19T01:30:02+00:00 localhost python3[708601]: 2026-12-19 01:30:02,844 INFO USD rate 45.30 (minfin)
+2026-12-19T01:30:03+00:00 localhost python3[708601]: 2026-12-19 01:30:03,556 INFO item 128259065740: no in 0.7s; reject=['тріщина / розбито: «ng you need to replace is the cracked back. No cracks on the screen»', 'маржа 24% / $158 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $226)']; warn=['батарея невідома — заміну враховано']
+2026-12-19T01:30:03+00:00 localhost python3[708601]: 2026-12-19 01:30:03,556 INFO message 2551: margin / for-parts reject(s) hidden
+2026-12-19T01:33:01+00:00 localhost python3[708601]: 2026-12-19 01:33:01,637 INFO AI model: claude-sonnet-5-5
+2026-12-19T01:33:05+00:00 localhost python3[708601]: 2026-12-19 01:33:05,973 INFO item 336949162477: AI ok in 4.6s (15 img): Рожевий iPhone 16 Plus без видимих сколів, вм'ятин чи подряпин; екран і рамка чисті, розблокований.
+2026-12-19T01:33:05+00:00 localhost python3[708601]: 2026-12-19 01:33:05,973 INFO item 336949162477: no in 5.3s; reject=['маржа 11% / $73 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $157)']; warn=['батарея невідома — заміну враховано']
+2026-12-19T01:33:05+00:00 localhost python3[708601]: 2026-12-19 01:33:05,973 INFO message 2552: margin / for-parts reject(s) hidden
