@@ -2216,3 +2216,6 @@
 2026-12-19T09:00:11+00:00 localhost python3[714617]: 2026-12-19 09:00:11,986 INFO relayed message 2611 via sendPhoto
 2026-12-19T09:00:17+00:00 localhost python3[714617]: 2026-12-19 09:00:17,568 INFO item 801042864805: same seller / title / price as a lot within 24h, skipped
 2026-12-19T09:00:19+00:00 localhost python3[714617]: 2026-12-19 09:00:19,339 INFO item 801042864786: same seller / title / price as a lot within 24h, skipped
+2026-12-19T09:14:13+00:00 localhost python3[714617]: 2026-12-19 09:14:13,608 INFO item 940180006557: AI ok in 4.3s (16 img): M1 13" 8/256 відповідає специфікації, батарея 100%, зарядка є; корпус із дрібними слідами використан
+2026-12-19T09:14:18+00:00 localhost python3[714617]: 2026-12-19 09:14:18,595 INFO item 940180006557: buy in 9.8s; reject=[]; warn=['є сліди використання (стан 4)']
+2026-12-19T09:14:18+00:00 localhost python3[714617]: 2026-12-19 09:14:18,890 INFO relayed message 2614 via sendPhoto
