@@ -1,11 +1,3 @@
-2026-12-17T03:00:27+00:00 localhost python3[670467]: 2026-12-17 03:00:27,040 INFO item 920263791500: no in 0.6s; reject=['тріщина / розбито: «y functional with no issues * Cracked back glass (cosmetic damage)»', 'дефект екрана: «y functional with no issues * Cracked back glass (cosmetic damage) * Includes»']; warn=['доставка по США не врахована']
-2026-12-17T03:00:27+00:00 localhost python3[670467]: 2026-12-17 03:00:27,353 INFO relayed message 1898 via sendMessage
-2026-12-17T03:07:26+00:00 localhost python3[670467]: 2026-12-17 03:07:26,686 INFO item 820491286970: no in 0.4s; reject=['маржа $24 < $70']; warn=['батарея не вказана', 'доставка по США не врахована']
-2026-12-17T03:07:26+00:00 localhost python3[670467]: 2026-12-17 03:07:26,686 INFO message 1899: margin / for-parts reject(s) hidden
-2026-12-17T03:08:27+00:00 localhost python3[670467]: 2026-12-17 03:08:27,208 INFO item 168932243387: no in 0.5s; reject=['маржа $91 < $110']; warn=[]
-2026-12-17T03:08:27+00:00 localhost python3[670467]: 2026-12-17 03:08:27,208 INFO message 1900: margin / for-parts reject(s) hidden
-2026-12-17T03:13:26+00:00 localhost python3[670467]: 2026-12-17 03:13:26,653 INFO item 147732915694: no in 0.5s; reject=['проблема батареї: «GB Space Black Unlocked - 76% Battery Needs Service - Box Apple iPhone 14»', 'неоригінальна / замінена деталь: «ice: 76% maximum capacity. iOS shows an Important Battery Message that the battery health »', 'маржа $40 < $100']; warn=['продавець просить читати опис', 'є сліди використання (стан 4)']
-2026-12-17T03:13:26+00:00 localhost python3[670467]: 2026-12-17 03:13:26,654 INFO message 1901: margin / for-parts reject(s) hidden
 2026-12-17T03:21:27+00:00 localhost python3[670467]: 2026-12-17 03:21:27,149 WARNING item 267874732372: AI failed: AI: HTTP 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.
 2026-12-17T03:21:27+00:00 localhost python3[670467]: 2026-12-17 03:21:27,151 INFO item 267874732372: no in 0.8s; reject=['маржа $69 < $130 (із заміною батареї, бо батарея невідома; без заміни $138)']; warn=['батарея невідома — заміну враховано', 'доставка по США не врахована', 'AI недоступний — фото не перевірено']
 2026-12-17T03:21:27+00:00 localhost python3[670467]: 2026-12-17 03:21:27,151 INFO message 1902: margin / for-parts reject(s) hidden
@@ -2282,3 +2274,9 @@
 2026-12-19T02:54:02+00:00 localhost python3[708601]: 2026-12-19 02:54:02,711 INFO message 2565: margin / for-parts reject(s) hidden
 2026-12-19T02:59:08+00:00 localhost python3[708601]: 2026-12-19 02:59:08,249 INFO item 920271028608: no in 0.4s; reject=['маржа 23% / $103 < 25% і $150']; warn=['доставка по США не врахована']
 2026-12-19T02:59:08+00:00 localhost python3[708601]: 2026-12-19 02:59:08,250 INFO message 2566: margin / for-parts reject(s) hidden
+2026-12-19T03:02:17+00:00 localhost python3[708601]: 2026-12-19 03:02:17,653 INFO item 128259167271: no in 1.3s; reject=['продавець (відгуки як продавця): 1 відгук(ів) як продавець, 100.0% позитивних; менше 5 відгуків як продавець']; warn=['є сліди використання (стан 4)', 'батарея не вказана', 'опис шаблонний — стан не описано']
+2026-12-19T03:02:17+00:00 localhost python3[708601]: 2026-12-19 03:02:17,653 INFO message 2567: margin / for-parts reject(s) hidden
+2026-12-19T03:03:03+00:00 localhost python3[708601]: 2026-12-19 03:03:03,360 INFO item 227668531259: no in 0.5s; reject=['дефект екрана: «m a sticker that was removed. Screen issues are hard to show in photos, b»', "вм'ятина / погнутий корпус: «ips on the screen. There is a dent near the usb-c ports on the s»", 'проблема батареї: «ches and marks.  Battery says Service Recommended. Apple MacBook Air 2022 13" M»']; warn=['є сліди використання (стан 4)', 'батарея 61%', 'доставка по США не врахована']
+2026-12-19T03:03:03+00:00 localhost python3[708601]: 2026-12-19 03:03:03,361 INFO message 2568: margin / for-parts reject(s) hidden
+2026-12-19T03:10:13+00:00 localhost python3[708601]: 2026-12-19 03:10:13,724 INFO item 138017318136: no in 0.6s; reject=['маржа 23% / $194 < 25% і $150']; warn=[]
+2026-12-19T03:10:13+00:00 localhost python3[708601]: 2026-12-19 03:10:13,732 INFO message 2569: margin / for-parts reject(s) hidden
