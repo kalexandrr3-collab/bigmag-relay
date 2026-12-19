@@ -1,7 +1,3 @@
-2026-12-17T17:49:51+00:00 localhost python3[684393]: 2026-12-17 17:49:51,106 INFO item 407440058651: no in 0.4s; reject=['блокування / MDM / iCloud: «the previous motherboard was iCloud locked. The phone is now fully unloc»', 'маржа 3% < 20% ($20)']; warn=['продавець просить читати опис']
-2026-12-17T17:49:51+00:00 localhost python3[684393]: 2026-12-17 17:49:51,106 INFO message 2074: margin / for-parts reject(s) hidden
-2026-12-17T17:50:51+00:00 localhost python3[684393]: 2026-12-17 17:50:51,501 INFO item 366888818538: no in 0.4s; reject=['маржа 8% < 20% ($34)']; warn=['є сліди використання (стан 4)']
-2026-12-17T17:50:51+00:00 localhost python3[684393]: 2026-12-17 17:50:51,502 INFO message 2075: margin / for-parts reject(s) hidden
 2026-12-17T18:02:56+00:00 localhost python3[684393]: 2026-12-17 18:02:56,051 INFO item 327513151643: AI ok in 4.8s (1 img): На єдиному фото екран чистий, сколів не видно; продавець згадує легкий знос на краях, батарея 90%.
 2026-12-17T18:02:56+00:00 localhost python3[684393]: 2026-12-17 18:02:56,053 INFO item 327513151643: no in 5.2s; reject=['маржа 17% < 20% ($78)']; warn=['є сліди використання (стан 4)']
 2026-12-17T18:02:56+00:00 localhost python3[684393]: 2026-12-17 18:02:56,053 INFO message 2076: margin / for-parts reject(s) hidden
