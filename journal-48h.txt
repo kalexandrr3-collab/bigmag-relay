@@ -1,5 +1,3 @@
-2026-12-17T10:41:47+00:00 localhost python3[670467]: 2026-12-17 10:41:47,104 INFO item 860241171259: no in 0.5s; reject=['тріщина / розбито: «d). The back glass is heavily cracked and shattered, as shown in th»', 'маржа $71 < $100 (із заміною батареї, бо батарея невідома; без заміни $102)']; warn=['батарея невідома — заміну враховано', 'доставка по США не врахована']
-2026-12-17T10:41:47+00:00 localhost python3[670467]: 2026-12-17 10:41:47,105 INFO message 1967: margin / for-parts reject(s) hidden
 2026-12-17T11:04:47+00:00 localhost python3[670467]: 2026-12-17 11:04:47,196 INFO item 307339844651: no in 0.4s; reject=["вм'ятина / погнутий корпус: «the form of scratches, minor dents and/or black markings on the»", 'маржа $-20 < $70']; warn=['продавець просить читати опис', 'є сліди використання (стан 4)', 'батарея не вказана']
 2026-12-17T11:04:47+00:00 localhost python3[670467]: 2026-12-17 11:04:47,197 INFO message 1968: margin / for-parts reject(s) hidden
 2026-12-17T12:08:49+00:00 localhost python3[670467]: 2026-12-17 12:08:49,068 INFO USD rate 45.40 (minfin)
@@ -2215,3 +2213,9 @@
 2026-12-19T10:13:10+00:00 localhost python3[714617]: 2026-12-19 10:13:10,556 INFO USD rate 45.30 (minfin)
 2026-12-19T10:13:11+00:00 localhost python3[714617]: 2026-12-19 10:13:11,018 INFO item 227668887166: no in 0.5s; reject=["вм'ятина / погнутий корпус: «great only flaw is the little ding on the lower right corner of»", 'маржа 18% / $100 < 25% і $150']; warn=['доставка по США не врахована']
 2026-12-19T10:13:11+00:00 localhost python3[714617]: 2026-12-19 10:13:11,019 INFO message 2616: margin / for-parts reject(s) hidden
+2026-12-19T10:38:14+00:00 localhost python3[714617]: 2026-12-19 10:38:14,461 INFO item 801060248814: AI unclear in 4.1s (9 img): Фото здебільшого стокові рендери; реальне перше фото показує лише задню частину iPhone 13 без видими
+2026-12-19T10:38:14+00:00 localhost python3[714617]: 2026-12-19 10:38:14,461 INFO item 801060248814: no in 5.6s; reject=['маржа 7% / $26 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $50)']; warn=['батарея невідома — заміну враховано']
+2026-12-19T10:38:14+00:00 localhost python3[714617]: 2026-12-19 10:38:14,461 INFO message 2617: margin / for-parts reject(s) hidden
+2026-12-19T10:41:14+00:00 localhost python3[714617]: 2026-12-19 10:41:14,735 INFO item 801060257715: AI unclear in 3.8s (7 img): Лише одне реальне фото задньої панелі, решта — стокові рендери; пам'ять не визначена, торці й екран
+2026-12-19T10:41:14+00:00 localhost python3[714617]: 2026-12-19 10:41:14,735 INFO item 801060257715: no in 5.5s; reject=['маржа 7% / $26 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $50)']; warn=['батарея невідома — заміну враховано']
+2026-12-19T10:41:14+00:00 localhost python3[714617]: 2026-12-19 10:41:14,736 INFO message 2618: margin / for-parts reject(s) hidden
