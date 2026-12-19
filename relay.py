@@ -1958,8 +1958,8 @@ class Stats:
             lines.append("")
             lines.append(f"{names[cat]}: {len(rs)} → ✅ {len(ok)}, ⚠️ {sum(1 for r in rs if r['v'] == 'check')}, "
                          f"❌ {sum(1 for r in rs if r['v'] == 'no')}")
-            lines.append(f"  середня маржа: ✅ {avg(r['margin'] for r in ok)} · усіх із порахованою маржею "
-                         f"{avg(r['margin'] for r in rs)}")
+            if ok:  # owner, 19.12: only the average margin of the suitable (✅) lots
+                lines.append(f"  середня маржа ✅: {avg(r['margin'] for r in ok)}")
         why = {}
         for r in recs:
             if r["v"] == "no":
