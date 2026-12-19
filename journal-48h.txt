@@ -1,10 +1,3 @@
-2026-12-17T12:08:49+00:00 localhost python3[670467]: 2026-12-17 12:08:49,068 INFO USD rate 45.40 (minfin)
-2026-12-17T12:08:49+00:00 localhost python3[670467]: 2026-12-17 12:08:49,634 INFO item 257901854473: no in 0.6s; reject=['неоригінальна / замінена деталь: «erything else in the listing is free!)\n After-market/generic box, USB cable - all that you»']; warn=['продавець просить читати опис']
-2026-12-17T12:08:49+00:00 localhost python3[670467]: 2026-12-17 12:08:49,987 INFO relayed message 1969 via sendMessage
-2026-12-17T12:19:53+00:00 localhost python3[670467]: 2026-12-17 12:19:53,799 WARNING seller alexsh-72: feedback check failed: eBay feedback page: not recognised
-2026-12-17T12:19:54+00:00 localhost python3[670467]: 2026-12-17 12:19:54,185 WARNING item 900177067858: AI failed: AI: HTTP 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.
-2026-12-17T12:19:54+00:00 localhost python3[670467]: 2026-12-17 12:19:54,185 INFO item 900177067858: check in 2.3s; reject=[]; warn=['батарея невідома — заміну враховано', 'доставка по США не врахована', 'AI недоступний — фото не перевірено']
-2026-12-17T12:19:54+00:00 localhost python3[670467]: 2026-12-17 12:19:54,502 INFO relayed message 1970 via sendPhoto
 2026-12-17T12:21:47+00:00 localhost python3[670467]: 2026-12-17 12:21:47,868 WARNING item 206775171979: AI failed: AI: HTTP 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.
 2026-12-17T12:21:47+00:00 localhost python3[670467]: 2026-12-17 12:21:47,869 INFO item 206775171979: no in 0.9s; reject=['маржа $116 < $130']; warn=['є сліди використання (стан 4)', 'AI недоступний — фото не перевірено']
 2026-12-17T12:21:47+00:00 localhost python3[670467]: 2026-12-17 12:21:47,869 INFO message 1971: margin / for-parts reject(s) hidden
@@ -2228,3 +2221,6 @@
 2026-12-19T11:56:27+00:00 localhost python3[714617]: 2026-12-19 11:56:27,716 INFO item 407443775081: AI defect in 4.9s (6 img): На нижніх кутах рамки сколи фарби з оголеним металом, у куті задньої кришки тріщина; блок камер із н
 2026-12-19T11:56:27+00:00 localhost python3[714617]: 2026-12-19 11:56:27,717 INFO item 407443775081: no in 5.2s; reject=['батарея невідома, а заміна для цієї моделі не робиться']; warn=['є сліди використання (стан 4)', 'доставка по США не врахована']
 2026-12-19T11:56:27+00:00 localhost python3[714617]: 2026-12-19 11:56:27,718 INFO message 2622: margin / for-parts reject(s) hidden
+2026-12-19T12:14:14+00:00 localhost python3[714617]: 2026-12-19 12:14:14,113 INFO item 377747110817: AI ok in 3.5s (6 img): На фото та в About iPhone 14 (MPUA3LL/A), а не 15; дефектів не видно, пристрій розблокований.
+2026-12-19T12:14:14+00:00 localhost python3[714617]: 2026-12-19 12:14:14,114 INFO item 377747110817: no in 3.9s; reject=['маржа 17% / $77 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $112)']; warn=['батарея невідома — заміну враховано']
+2026-12-19T12:14:14+00:00 localhost python3[714617]: 2026-12-19 12:14:14,114 INFO message 2623: margin / for-parts reject(s) hidden
