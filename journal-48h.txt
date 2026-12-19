@@ -2224,3 +2224,5 @@
 2026-12-19T08:11:39+00:00 localhost python3[714617]: 2026-12-19 08:11:39,652 INFO message 2607: margin / for-parts reject(s) hidden
 2026-12-19T08:13:08+00:00 localhost python3[714617]: 2026-12-19 08:13:08,849 INFO item 900181464166: no in 0.5s; reject=["вм'ятина / погнутий корпус: «Scratches, scuffs, nicks and dents.    WebPage   Apple iPhone 16»", 'маржа 10% / $80 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $164)']; warn=['є сліди використання (стан 4)', 'батарея невідома — заміну враховано']
 2026-12-19T08:13:08+00:00 localhost python3[714617]: 2026-12-19 08:13:08,849 INFO message 2608: margin / for-parts reject(s) hidden
+2026-12-19T08:25:08+00:00 localhost python3[714617]: 2026-12-19 08:25:08,921 INFO item 900181480472: no in 0.4s; reject=['маржа 12% / $84 < 25% і $150']; warn=['доставка по США не врахована']
+2026-12-19T08:25:08+00:00 localhost python3[714617]: 2026-12-19 08:25:08,921 INFO message 2609: margin / for-parts reject(s) hidden
