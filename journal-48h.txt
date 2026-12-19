@@ -2256,3 +2256,6 @@
 2026-12-19T04:52:13+00:00 localhost python3[708601]: 2026-12-19 04:52:13,533 INFO message 2584: margin / for-parts reject(s) hidden
 2026-12-19T04:52:15+00:00 localhost python3[708601]: 2026-12-19 04:52:15,123 INFO item 880219354467: no in 0.5s; reject=['тріщина / розбито: «13 - 128 GB - Pink (Unlocked) Cracked Back glass but otherwise in w»', 'дефект екрана: «13 - 128 GB - Pink (Unlocked) Cracked Back glass but otherwise in working cond»', 'маржа 42% / $131 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $155)']; warn=['батарея невідома — заміну враховано', 'доставка по США не врахована']
 2026-12-19T04:52:15+00:00 localhost python3[708601]: 2026-12-19 04:52:15,123 INFO message 2585: margin / for-parts reject(s) hidden
+2026-12-19T05:21:09+00:00 localhost python3[708601]: 2026-12-19 05:21:09,176 INFO item 336949458705: AI ok in 4.0s (16 img): Рожевий iPhone 16 Plus без видимих дефектів, корпус як новий, розблокований, IMEI чистий, Find My ви
+2026-12-19T05:21:09+00:00 localhost python3[708601]: 2026-12-19 05:21:09,179 INFO item 336949458705: no in 4.4s; reject=['маржа 11% / $73 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $157)']; warn=['батарея невідома — заміну враховано']
+2026-12-19T05:21:09+00:00 localhost python3[708601]: 2026-12-19 05:21:09,180 INFO message 2586: margin / for-parts reject(s) hidden
