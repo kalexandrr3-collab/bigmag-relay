@@ -1,5 +1,3 @@
-2026-12-17T13:05:47+00:00 localhost python3[670467]: 2026-12-17 13:05:47,363 INFO item 198874903987: no in 0.4s; reject=['неоригінальна / замінена деталь: «erything else in the listing is free!)\n After-market/generic box, USB cable - all that you»']; warn=['є сліди використання (стан 4)']
-2026-12-17T13:05:47+00:00 localhost python3[670467]: 2026-12-17 13:05:47,802 INFO relayed message 1976 via sendMessage
 2026-12-17T13:08:05+00:00 localhost python3[670467]: 2026-12-17 13:08:05,902 WARNING seller z786ffts: feedback check failed: eBay feedback page: not recognised
 2026-12-17T13:08:06+00:00 localhost python3[670467]: 2026-12-17 13:08:06,295 WARNING item 147733515445: AI failed: AI: HTTP 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.
 2026-12-17T13:08:06+00:00 localhost python3[670467]: 2026-12-17 13:08:06,296 INFO item 147733515445: check in 1.2s; reject=[]; warn=['опис шаблонний — стан не описано', 'доставка по США не врахована', 'AI недоступний — фото не перевірено']
@@ -2208,3 +2206,6 @@
 2026-12-19T12:14:14+00:00 localhost python3[714617]: 2026-12-19 12:14:14,113 INFO item 377747110817: AI ok in 3.5s (6 img): На фото та в About iPhone 14 (MPUA3LL/A), а не 15; дефектів не видно, пристрій розблокований.
 2026-12-19T12:14:14+00:00 localhost python3[714617]: 2026-12-19 12:14:14,114 INFO item 377747110817: no in 3.9s; reject=['маржа 17% / $77 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $112)']; warn=['батарея невідома — заміну враховано']
 2026-12-19T12:14:14+00:00 localhost python3[714617]: 2026-12-19 12:14:14,114 INFO message 2623: margin / for-parts reject(s) hidden
+2026-12-19T13:04:11+00:00 localhost python3[714617]: 2026-12-19 13:04:11,361 INFO USD rate 45.33 (minfin)
+2026-12-19T13:04:11+00:00 localhost python3[714617]: 2026-12-19 13:04:11,809 INFO item 920272508057: no in 0.4s; reject=['проблема батареї: «. All original parts. Battery Service recommended on settings due to low batter»', 'маржа 23% / $106 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $135)']; warn=['є сліди використання (стан 4)', 'батарея невідома — заміну враховано', 'доставка по США не врахована']
+2026-12-19T13:04:11+00:00 localhost python3[714617]: 2026-12-19 13:04:11,810 INFO message 2624: margin / for-parts reject(s) hidden
