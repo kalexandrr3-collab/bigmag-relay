@@ -2146,3 +2146,11 @@
 {"ts": 1797709758.3225439, "id": "206779769168", "cat": "iphone", "v": "no", "price": 255.0, "ai": false, "margin": 96.99928303551735, "why": ["маржа"], "hidden": true, "sfb": null}
 {"ts": 1797709944.7828922, "id": "307343887110", "cat": "iphone", "v": "no", "price": 475.0, "ai": false, "margin": 156.08178910213985, "why": ["маржа"], "hidden": true, "sfb": null}
 {"ts": 1797710121.1546495, "id": "820502261739", "cat": "macbook", "v": "no", "price": 499.0, "ai": true, "margin": 202.45708140304453, "why": ["маржа"], "hidden": true, "sfb": null}
+{"ts": 1797710305.682094, "id": "407444464736", "cat": "iphone", "v": "no", "price": 285.0, "ai": true, "margin": 104.41412971542024, "why": ["маржа"], "hidden": true, "sfb": null}
+{"ts": 1797710544.9128382, "id": "880220816521", "cat": "iphone", "v": "no", "price": 310.0, "ai": false, "margin": 75.56881340979265, "why": ["дефект за описом", "маржа"], "hidden": true, "sfb": null}
+{"ts": 1797710597.4392247, "id": "206779789622", "cat": "iphone", "v": "no", "price": 252.0, "ai": false, "margin": 100.36321129245704, "why": ["маржа"], "hidden": true, "sfb": null}
+{"ts": 1797710660.0886843, "id": "920273791388", "cat": "macbook", "v": "no", "price": 399.99, "ai": true, "margin": 139.70272187913542, "why": ["маржа"], "hidden": true, "sfb": null}
+{"ts": 1797710850.5505183, "id": "860247936431", "cat": "macbook", "v": "buy", "price": 419.99, "ai": true, "margin": 182.86946206440223, "why": [], "hidden": false, "sfb": "ok"}
+{"ts": 1797710851.6469133, "id": "128260307335", "cat": "iphone", "v": "no", "price": 309.99, "ai": false, "margin": 121.89703153947943, "why": ["маржа"], "hidden": true, "sfb": null}
+{"ts": 1797710901.1752057, "id": "940181004409", "cat": "iphone", "v": "no", "price": 579.0, "ai": true, "margin": 183.06927657697395, "why": ["маржа"], "hidden": true, "sfb": null}
+{"ts": 1797710901.7816212, "id": "168937991803", "cat": "iphone", "v": "no", "price": 420.0, "ai": false, "margin": 101.25231583590647, "why": ["маржа"], "hidden": true, "sfb": null}
