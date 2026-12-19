@@ -1,9 +1,3 @@
-2026-12-17T02:46:28+00:00 localhost python3[670467]: 2026-12-17 02:46:28,728 INFO USD rate 45.39 (minfin)
-2026-12-17T02:46:30+00:00 localhost python3[670467]: 2026-12-17 02:46:30,633 WARNING item 801051652459: AI failed: AI: HTTP 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.
-2026-12-17T02:46:30+00:00 localhost python3[670467]: 2026-12-17 02:46:30,633 INFO item 801051652459: no in 1.9s; reject=['маржа $13 < $100 (із заміною батареї, бо батарея невідома; без заміни $37)']; warn=['батарея невідома — заміну враховано', 'AI недоступний — фото не перевірено']
-2026-12-17T02:46:30+00:00 localhost python3[670467]: 2026-12-17 02:46:30,634 INFO message 1896: margin / for-parts reject(s) hidden
-2026-12-17T02:49:27+00:00 localhost python3[670467]: 2026-12-17 02:49:27,016 INFO item 920263760760: no in 0.4s; reject=['тріщина / розбито: «y functional with no issues * Cracked back glass (cosmetic damage)»', 'дефект екрана: «y functional with no issues * Cracked back glass (cosmetic damage) * Includes»']; warn=['батарея невідома — заміну враховано', 'доставка по США не врахована']
-2026-12-17T02:49:27+00:00 localhost python3[670467]: 2026-12-17 02:49:27,305 INFO relayed message 1897 via sendMessage
 2026-12-17T03:00:27+00:00 localhost python3[670467]: 2026-12-17 03:00:27,040 INFO item 920263791500: no in 0.6s; reject=['тріщина / розбито: «y functional with no issues * Cracked back glass (cosmetic damage)»', 'дефект екрана: «y functional with no issues * Cracked back glass (cosmetic damage) * Includes»']; warn=['доставка по США не врахована']
 2026-12-17T03:00:27+00:00 localhost python3[670467]: 2026-12-17 03:00:27,353 INFO relayed message 1898 via sendMessage
 2026-12-17T03:07:26+00:00 localhost python3[670467]: 2026-12-17 03:07:26,686 INFO item 820491286970: no in 0.4s; reject=['маржа $24 < $70']; warn=['батарея не вказана', 'доставка по США не врахована']
@@ -2284,3 +2278,7 @@
 2026-12-19T02:31:06+00:00 localhost python3[708601]: 2026-12-19 02:31:06,727 INFO message 2563: margin / for-parts reject(s) hidden
 2026-12-19T02:40:07+00:00 localhost python3[708601]: 2026-12-19 02:40:07,765 INFO item 860245959562: no in 0.4s; reject=['тріщина / розбито: «king condition. Back glass is cracked, no other damage.»', 'маржа 11% / $66 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $101)']; warn=['батарея невідома — заміну враховано']
 2026-12-19T02:40:07+00:00 localhost python3[708601]: 2026-12-19 02:40:07,767 INFO message 2564: margin / for-parts reject(s) hidden
+2026-12-19T02:54:02+00:00 localhost python3[708601]: 2026-12-19 02:54:02,711 INFO item 147735575554: no in 0.4s; reject=['маржа 18% / $132 < 25% і $150']; warn=['є сліди використання (стан 4)']
+2026-12-19T02:54:02+00:00 localhost python3[708601]: 2026-12-19 02:54:02,711 INFO message 2565: margin / for-parts reject(s) hidden
+2026-12-19T02:59:08+00:00 localhost python3[708601]: 2026-12-19 02:59:08,249 INFO item 920271028608: no in 0.4s; reject=['маржа 23% / $103 < 25% і $150']; warn=['доставка по США не врахована']
+2026-12-19T02:59:08+00:00 localhost python3[708601]: 2026-12-19 02:59:08,250 INFO message 2566: margin / for-parts reject(s) hidden
