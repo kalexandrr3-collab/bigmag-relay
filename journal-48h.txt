@@ -1,6 +1,3 @@
-2026-12-18T14:39:02+00:00 localhost python3[698058]: 2026-12-18 14:39:02,713 INFO USD rate 45.30 (minfin)
-2026-12-18T14:39:03+00:00 localhost python3[698058]: 2026-12-18 14:39:03,149 INFO item 900179828692: no in 0.4s; reject=['маржа 15% / $130 < 25% і $150']; warn=['є сліди використання (стан 4)']
-2026-12-18T14:39:03+00:00 localhost python3[698058]: 2026-12-18 14:39:03,149 INFO message 2410: margin / for-parts reject(s) hidden
 2026-12-18T14:39:13+00:00 localhost python3[698058]: 2026-12-18 14:39:13,455 INFO item 237257196531: AI ok in 2.3s (3 img): Продається лише логічна плата MBP 14 M3 Pro 18/512 (820-02918-A), протестована; видимих пошкоджень н
 2026-12-18T14:39:13+00:00 localhost python3[698058]: 2026-12-18 14:39:13,455 INFO item 237257196531: buy in 10.0s; reject=[]; warn=['є сліди використання (стан 4)', 'батарея не вказана']
 2026-12-18T14:39:13+00:00 localhost python3[698058]: 2026-12-18 14:39:13,757 INFO relayed message 2411 via sendPhoto
@@ -1335,3 +1332,13 @@
 2026-12-20T14:11:19+00:00 localhost python3[724386]: 2026-12-20 14:11:19,664 INFO message 2809: margin / for-parts reject(s) hidden
 2026-12-20T14:14:19+00:00 localhost python3[724386]: 2026-12-20 14:14:19,742 INFO item 377749915868: no in 0.4s; reject=['тріщина / розбито: «tions operate. FRONT GLASS IS CRACKED (spider crack at the bottom-l»', 'дефект екрана: «the bottom-left corner), the display has two vertical white lines running top to bottom, a»']; warn=['продається AS-IS']
 2026-12-20T14:14:19+00:00 localhost python3[724386]: 2026-12-20 14:14:19,744 INFO message 2810: margin / for-parts reject(s) hidden
+2026-12-20T14:26:29+00:00 localhost python3[724386]: 2026-12-20 14:26:29,083 INFO item 377749933955: AI ok in 9.1s (16 img): iPhone 14 Pro 128GB, батарея 75% (Service), без прив'язки до оператора; на екрані багато подряпин, н
+2026-12-20T14:26:29+00:00 localhost python3[724386]: 2026-12-20 14:26:29,083 INFO item 377749933955: no in 9.6s; reject=['маржа 26% / $121 < 25% і $150']; warn=['продається AS-IS']
+2026-12-20T14:26:29+00:00 localhost python3[724386]: 2026-12-20 14:26:29,084 INFO message 2811: margin / for-parts reject(s) hidden
+2026-12-20T14:27:28+00:00 localhost python3[724386]: 2026-12-20 14:27:28,532 INFO item 377749935058: AI ok in 8.8s (16 img): iPhone 15 Pro 128GB збігається зі специфікацією; батарея зношена (79%, 1090 циклів), на рамці лише л
+2026-12-20T14:27:28+00:00 localhost python3[724386]: 2026-12-20 14:27:28,532 INFO item 377749935058: no in 9.2s; reject=['маржа 22% / $125 < 25% і $150']; warn=['продається AS-IS']
+2026-12-20T14:27:28+00:00 localhost python3[724386]: 2026-12-20 14:27:28,532 INFO message 2812: margin / for-parts reject(s) hidden
+2026-12-20T14:35:19+00:00 localhost python3[724386]: 2026-12-20 14:35:19,962 INFO item 377749953108: no in 0.5s; reject=['тріщина / розбито: «HINGS: (1) The front glass is cracked along the right edge of the s»', 'дефект екрана: «d along the right edge of the screen - a crack line runs down the right side (see»', "неоригінальна / замінена деталь: «ce at 76% maximum capacity with Apple's Important Battery Message (see photos) - the phone»"]; warn=['продається AS-IS']
+2026-12-20T14:35:19+00:00 localhost python3[724386]: 2026-12-20 14:35:19,963 INFO message 2813: margin / for-parts reject(s) hidden
+2026-12-20T14:35:29+00:00 localhost python3[724386]: 2026-12-20 14:35:29,898 INFO item 377749959169: no in 0.4s; reject=['тріщина / розбито: «(1) The front glass is spider-cracked at the top-left corner, with»', 'сколи / відсутня фарба на корпусі — потрібна заміна корпусу: «the screen and down the left edge, plus small chips at the bottom-left (see the p»', "неоригінальна / замінена деталь: «ce at 79% maximum capacity with Apple's Important Battery Message (see photos) - the phone»", 'маржа 31% / $144 < 25% і $150']; warn=['продається AS-IS']
+2026-12-20T14:35:29+00:00 localhost python3[724386]: 2026-12-20 14:35:29,900 INFO message 2814: margin / for-parts reject(s) hidden
