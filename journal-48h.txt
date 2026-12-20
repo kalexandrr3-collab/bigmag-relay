@@ -1,14 +1,3 @@
-2026-12-18T06:48:23+00:00 localhost python3[691209]: 2026-12-18 06:48:23,307 INFO item 206776697998: AI ok in 4.4s (16 img): Специфікація збігається, Activation Lock вимкнено; на нижній кришці подряпини, чітких сколів чи вм'я
-2026-12-18T06:48:23+00:00 localhost python3[691209]: 2026-12-18 06:48:23,307 INFO item 206776697998: buy in 10.5s; reject=[]; warn=['є сліди використання (стан 4)', 'без зарядки']
-2026-12-18T06:48:23+00:00 localhost python3[691209]: 2026-12-18 06:48:23,594 INFO relayed message 2355 via sendPhoto
-2026-12-18T06:50:02+00:00 localhost python3[691209]: 2026-12-18 06:50:02,423 INFO item 168934939099: AI defect in 3.2s (12 img): Екран неоригінальний (Unknown Part), у камері 3x чорна пляма; корпус із помітними слідами використан
-2026-12-18T06:50:02+00:00 localhost python3[691209]: 2026-12-18 06:50:02,424 INFO item 168934939099: no in 7.7s; reject=['AI: Display Unknown Part у Parts & Service History, повідомлення «Display Not Recognized»; Мала чорна пляма в задній камері (3x zoom), за описом продавця; неоригінальна деталь / Unknown Part на фото']; warn=[]
-2026-12-18T06:50:02+00:00 localhost python3[691209]: 2026-12-18 06:50:02,424 INFO message 2356: margin / for-parts reject(s) hidden
-2026-12-18T06:50:03+00:00 localhost python3[691209]: 2026-12-18 06:50:03,238 INFO item 168934938191: no in 0.6s; reject=['не працює / на запчастини: «aws: Tap to Wake is currently not working on iOS 27 due to an issue on»', 'сколи / відсутня фарба на корпусі — потрібна заміна корпусу: «ame has some of scratches and paint chips  • Screen: B+ — Minor signs o»', 'маржа 13% < 15% ($99)']; warn=['є сліди використання (стан 4)']
-2026-12-18T06:50:03+00:00 localhost python3[691209]: 2026-12-18 06:50:03,238 INFO message 2357: margin / for-parts reject(s) hidden
-2026-12-18T06:50:09+00:00 localhost python3[691209]: 2026-12-18 06:50:09,155 INFO item 168934937961: AI defect in 5.5s (10 img): На скріншоті Parts & Service дисплей, батарея й камера Unknown, а продавець визнає проблему із зумом
-2026-12-18T06:50:09+00:00 localhost python3[691209]: 2026-12-18 06:50:09,155 INFO item 168934937961: no in 5.9s; reject=['AI: Parts & Service: Display, Battery, Camera — Unknown (неоригінальні деталі); Заднього камеру працює лише зум 1x–5x (функціональний дефект); неоригінальна деталь / Unknown Part на фото']; warn=[]
-2026-12-18T06:50:09+00:00 localhost python3[691209]: 2026-12-18 06:50:09,156 INFO message 2358: margin / for-parts reject(s) hidden
 2026-12-18T06:50:57+00:00 localhost python3[691209]: 2026-12-18 06:50:57,561 INFO item 801055949109: AI ok in 2.4s (5 img): MacBook Air 13 M3 8GB, корпус як новий, батарея 100% при 3 циклах, дефектів не видно.
 2026-12-18T06:51:00+00:00 localhost python3[691209]: 2026-12-18 06:51:00,363 INFO item 801055949109: buy in 5.6s; reject=[]; warn=['доставка по США не врахована']
 2026-12-18T06:51:00+00:00 localhost python3[691209]: 2026-12-18 06:51:00,649 INFO relayed message 2359 via sendPhoto
