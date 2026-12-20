@@ -2263,3 +2263,6 @@
 {"ts": 1797774019.6952083, "id": "377749809680", "cat": "iphone", "v": "no", "price": 305.0, "ai": false, "margin": 65.97181778071922, "why": ["маржа"], "hidden": true, "sfb": null}
 {"ts": 1797775102.2739441, "id": "377749873755", "cat": "iphone", "v": "no", "price": 652.5, "ai": false, "margin": 153.8826660048535, "why": ["маржа"], "hidden": true, "sfb": null}
 {"ts": 1797775587.1111903, "id": "860249812797", "cat": "iphone", "v": "no", "price": 360.0, "ai": true, "margin": 95.37568938892576, "why": ["маржа"], "hidden": true, "sfb": null}
+{"ts": 1797775759.9157763, "id": "377749909773", "cat": "iphone", "v": "no", "price": 451.0, "ai": false, "margin": 131.91254136333555, "why": ["дефект за описом", "маржа"], "hidden": true, "sfb": null}
+{"ts": 1797775879.66417, "id": "880222792552", "cat": "iphone", "v": "no", "price": 245.0, "ai": false, "margin": 97.46906022501656, "why": ["маржа"], "hidden": true, "sfb": null}
+{"ts": 1797776059.7442327, "id": "377749915868", "cat": "iphone", "v": "no", "price": 335.5, "ai": false, "margin": 176.49575887932934, "why": ["дефект за описом"], "hidden": true, "sfb": null}
