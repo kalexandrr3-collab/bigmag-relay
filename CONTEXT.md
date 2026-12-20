@@ -16,6 +16,8 @@ Language with the owner: Ukrainian.
      (first 12 + last 4 if more) + description.
 3. Daily stats: every lot is appended to `/var/lib/ebay-relay/stats.jsonl`. At 09:00 Kyiv a summary for the
    previous day goes to the channel.
+   Owner, 19.12: daily summary shows only the average margin of ✅ lots. Every Monday at 09:00 Kyiv a weekly
+   summary (previous Monday–Sunday, same sections + «✅ по днях») goes to the channel too.
 4. Deploy: push to `main` → `bigmag-deploy.timer` (5 min) on the server pulls, compiles, runs
    `test_relay.py` + `test_iphone.py`, backs up, installs to `/opt/ebay-relay`, restarts, and rolls back if
    the service does not start. The log is in `status` → `status.txt`.

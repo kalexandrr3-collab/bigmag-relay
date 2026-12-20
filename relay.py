@@ -1883,11 +1883,13 @@ class Stats:
     def __init__(self, path, hour=9):
         self.path, self.hour = path, hour
         self.sent_for = None
-        try:
-            with open(path + ".sent", encoding="utf-8") as f:
-                self.sent_for = f.read().strip() or None
-        except OSError:
-            pass
+        self.week_sent_for = None
+        for attr, ext in (("sent_for", ".sent"), ("week_sent_for", ".week.sent")):
+            try:
+                with open(path + ext, encoding="utf-8") as f:
+                    setattr(self, attr, f.read().strip() or None)
+            except OSError:
+                pass
 
     def record(self, ev, hidden=False):
         if not self.path:
@@ -1920,9 +1922,25 @@ class Stats:
         except OSError:
             pass
 
-    def summary(self, day):
+    def week_due(self):
+        """Owner, 19.12: on Monday (from STATS_HOUR) a summary of the previous Monday–Sunday."""
+        now = datetime.now(KYIV)
+        if now.weekday() != 0 or now.hour < self.hour:
+            return None
+        monday = (now - timedelta(days=7)).date().isoformat()
+        return monday if self.week_sent_for != monday else None
+
+    def mark_week_sent(self, monday):
+        self.week_sent_for = monday
+        try:
+            with open(self.path + ".week.sent", "w", encoding="utf-8") as f:
+                f.write(monday)
+        except OSError:
+            pass
+
+    def summary(self, day, days=1):
         start = datetime.fromisoformat(day).replace(tzinfo=KYIV).timestamp()
-        end = start + 86400
+        end = start + 86400 * days
         recs, seen = [], set()
         try:
             with open(self.path, encoding="utf-8") as f:
@@ -1937,7 +1955,10 @@ class Stats:
         except OSError:
             pass
         d = datetime.fromisoformat(day)
-        lines = [f"📊 Статистика за {d:%d.%m.%Y} (Київ)"]
+        if days == 1:
+            lines = [f"📊 Статистика за {d:%d.%m.%Y} (Київ)"]
+        else:
+            lines = [f"📅 Підсумок тижня {d:%d.%m}–{d + timedelta(days=days - 1):%d.%m.%Y} (Київ)"]
         if not recs:
             return "\n".join(lines + ["Лотів не було або статистика ще не збиралася."])
         names = {"iphone": "iPhone", "macbook": "MacBook", "other": "Інше"}
@@ -1950,6 +1971,14 @@ class Stats:
         lines.append(f"Знайдено uBuyFirst і перевірено: {len(recs)}")
         lines.append(f"✅ підходять: {tot['buy']} · ⚠️ перевірити: {tot['check']} · ❌ ні: {tot['no']}"
                      + (f" · ⚪ без перевірки: {tot['na']}" if tot["na"] else ""))
+        if days > 1:  # weekly: suitable lots per day
+            wd = ("пн", "вт", "ср", "чт", "пт", "сб", "нд")
+            per = []
+            for i in range(days):
+                a, b = start + 86400 * i, start + 86400 * (i + 1)
+                n = sum(1 for r in recs if r["v"] == "buy" and a <= r.get("ts", 0) < b)
+                per.append(f"{wd[(d + timedelta(days=i)).weekday()]} {n}")
+            lines.append("✅ по днях: " + " · ".join(per))
         for cat in ("iphone", "macbook", "other"):
             rs = [r for r in recs if r["cat"] == cat and r["v"] != "na"]
             if not rs:
@@ -2344,6 +2373,15 @@ class Relay:
                     except ApiError as e:
                         log.error("daily stats not sent: %s", e)
                     self.stats.mark_sent(day)
+                week = self.stats.week_due()
+                if week:
+                    try:
+                        self.call_retry("sendMessage", {"chat_id": self.target_chat,
+                                                        "text": self.stats.summary(week, days=7)})
+                        log.info("weekly stats for %s sent", week)
+                    except ApiError as e:
+                        log.error("weekly stats not sent: %s", e)
+                    self.stats.mark_week_sent(week)
             for upd in updates:
                 offset = upd["update_id"] + 1
                 try:

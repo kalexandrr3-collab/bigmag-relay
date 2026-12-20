@@ -119,4 +119,22 @@ c = dict(b, price={"value": "790"})
 bad += _chk("dup key same", relay.content_key(a) == relay.content_key(b), True)
 bad += _chk("dup key other price", relay.content_key(a) == relay.content_key(c), False)
 bad += _chk("dup key no seller", relay.content_key({"title": "x", "price": {"value": "1"}}), None)
+# 19.12: weekly report = previous Monday–Sunday, ✅ per day
+import tempfile, os as _os
+from datetime import datetime as _dt
+_tmp = tempfile.mkdtemp(); _p = _os.path.join(_tmp, "stats.jsonl")
+with open(_p, "w") as _f:
+    for i, v in enumerate(["buy", "buy", "no", "check", "buy", "no", "buy"]):
+        ts = _dt(2026, 12, 14 + i, 12, 0, tzinfo=relay.KYIV).timestamp()
+        _f.write(json.dumps({"ts": ts, "id": str(i), "cat": "iphone", "v": v, "margin": 200 if v == "buy" else 50,
+                             "why": ["маржа"] if v == "no" else [], "hidden": v == "no", "sfb": None}) + "\n")
+_st = relay.Stats(_p)
+_w = _st.summary("2026-12-14", days=7)
+bad += _chk("week header", _w.splitlines()[0], "📅 Підсумок тижня 14.12–20.12.2026 (Київ)")
+bad += _chk("week per day", [l for l in _w.splitlines() if l.startswith("✅ по днях")],
+            ["✅ по днях: пн 1 · вт 1 · ср 0 · чт 0 · пт 1 · сб 0 · нд 1"])
+bad += _chk("week totals", "✅ підходять: 4 · ⚠️ перевірити: 1 · ❌ ні: 2" in _w, True)
+bad += _chk("week avg margin", "  середня маржа ✅: $200" in _w, True)
+_d = _st.summary("2026-12-15")
+bad += _chk("day still one day", ("✅ підходять: 1 · ⚠️ перевірити: 0 · ❌ ні: 0" in _d, "по днях" in _d), (True, False))
 print("FAILS", bad)
