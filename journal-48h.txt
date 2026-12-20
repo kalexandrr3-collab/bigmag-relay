@@ -1,5 +1,3 @@
-2026-12-18T16:04:56+00:00 localhost python3[698058]: 2026-12-18 16:04:56,330 INFO item 820497230465: no in 0.5s; reject=['тріщина / розбито: «ng around the frame and has 1 crack in screen that you can’t noti»', 'маржа 31% / $97 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $121)']; warn=['батарея невідома — заміну враховано', 'доставка по США не врахована']
-2026-12-18T16:04:56+00:00 localhost python3[698058]: 2026-12-18 16:04:56,330 INFO message 2425: margin / for-parts reject(s) hidden
 2026-12-18T16:14:05+00:00 localhost python3[698058]: 2026-12-18 16:14:05,223 INFO item 227667881605: no in 0.5s; reject=['дефект екрана: «m a sticker that was removed. Screen issues are hard to show in photos, b»', "вм'ятина / погнутий корпус: «ips on the screen. There is a dent near the usb-c ports on the s»", 'проблема батареї: «ches and marks.  Battery says Service Recommended. Apple MacBook Air 2022 13" M»']; warn=['є сліди використання (стан 4)', 'батарея 61%']
 2026-12-18T16:14:05+00:00 localhost python3[698058]: 2026-12-18 16:14:05,224 INFO message 2426: margin / for-parts reject(s) hidden
 2026-12-18T16:14:06+00:00 localhost python3[698058]: 2026-12-18 16:14:06,798 INFO item 227667881376: no in 0.4s; reject=['маржа 17% / $138 < 25% і $150']; warn=['є сліди використання (стан 4)', 'доставка по США не врахована']
@@ -1336,3 +1334,5 @@
 2026-12-20T15:51:29+00:00 localhost python3[724386]: 2026-12-20 15:51:29,599 INFO message 2827: margin / for-parts reject(s) hidden
 2026-12-20T15:53:22+00:00 localhost python3[724386]: 2026-12-20 15:53:22,118 INFO item 128261542830: no in 0.4s; reject=['тріщина / розбито: «. One camera lens is slightly cracked (see the close-up photo); the»', 'маржа 11% / $66 < 25% і $150']; warn=['доставка по США не врахована']
 2026-12-20T15:53:22+00:00 localhost python3[724386]: 2026-12-20 15:53:22,118 INFO message 2828: margin / for-parts reject(s) hidden
+2026-12-20T15:55:20+00:00 localhost python3[724386]: 2026-12-20 15:55:20,193 INFO item 128261544520: no in 0.4s; reject=['маржа 19% / $121 < 25% і $150']; warn=['доставка по США не врахована']
+2026-12-20T15:55:20+00:00 localhost python3[724386]: 2026-12-20 15:55:20,193 INFO message 2829: margin / for-parts reject(s) hidden
