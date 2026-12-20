@@ -1,8 +1,3 @@
-2026-12-18T18:05:58+00:00 localhost python3[698058]: 2026-12-18 18:05:58,853 INFO item 257903970242: no in 0.6s; reject=['вже недоступний', 'маржа 36% / $149 < 25% і $150']; warn=[]
-2026-12-18T18:05:58+00:00 localhost python3[698058]: 2026-12-18 18:05:58,863 INFO message 2455: margin / for-parts reject(s) hidden
-2026-12-18T18:06:04+00:00 localhost python3[698058]: 2026-12-18 18:06:04,176 INFO item 900180208769: AI ok in 3.9s (16 img): MacBook Air M2 16/256 відповідає специфікації, батарея 85%, Activation Lock вимкнено, лише легкі слі
-2026-12-18T18:06:04+00:00 localhost python3[698058]: 2026-12-18 18:06:04,176 INFO item 900180208769: no in 4.4s; reject=['маржа 24% / $211 < 25% і $150']; warn=[]
-2026-12-18T18:06:04+00:00 localhost python3[698058]: 2026-12-18 18:06:04,176 INFO message 2456: margin / for-parts reject(s) hidden
 2026-12-18T18:20:57+00:00 localhost python3[698058]: 2026-12-18 18:20:57,294 INFO item 900180227017: no in 0.5s; reject=['не працює / на запчастини: «nctional. It is listed under “For parts or not working” solely becaus»', 'тріщина / розбито: «assification for devices with cracked screens. Everything works as»', 'дефект екрана: «ng as-is due to the disclosed screen damage. $350 or best reasonable offe»', 'дефект екрана: «. The only known issue is the cracked front glass and screen protector. The cra»', 'неоригінальна / замінена деталь: «can continue using it as is or have the screen replaced if you prefer.\nActual photos are i»', 'маржа 10% / $51 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $82)']; warn=['продається AS-IS', 'продавець просить читати опис', 'батарея невідома — заміну враховано', 'доставка по США не врахована']
 2026-12-18T18:20:57+00:00 localhost python3[698058]: 2026-12-18 18:20:57,296 INFO message 2457: margin / for-parts reject(s) hidden
 2026-12-18T18:27:57+00:00 localhost python3[698058]: 2026-12-18 18:27:57,553 INFO item 336948551921: no in 0.5s; reject=['маржа 19% / $150 < 25% і $150']; warn=['є сліди використання (стан 4)']
@@ -1332,3 +1327,6 @@
 2026-12-20T17:55:30+00:00 localhost python3[724386]: 2026-12-20 17:55:30,943 INFO message 2853: margin / for-parts reject(s) hidden
 2026-12-20T17:55:31+00:00 localhost python3[724386]: 2026-12-20 17:55:31,580 INFO item 117575962401: no in 0.4s; reject=['маржа 14% / $96 < 25% і $150']; warn=[]
 2026-12-20T17:55:31+00:00 localhost python3[724386]: 2026-12-20 17:55:31,580 INFO message 2854: margin / for-parts reject(s) hidden
+2026-12-20T18:05:24+00:00 localhost python3[724386]: 2026-12-20 18:05:24,062 INFO item 257907575739: no in 0.4s; reject=['маржа 23% / $182 < 25% і $150']; warn=[]
+2026-12-20T18:05:24+00:00 localhost python3[724386]: 2026-12-20 18:05:24,064 INFO message 2855: margin / for-parts reject(s) hidden
+2026-12-20T18:09:23+00:00 localhost python3[724386]: 2026-12-20 18:09:23,440 INFO item 407446292008: same seller / title / price as a lot within 24h, skipped
