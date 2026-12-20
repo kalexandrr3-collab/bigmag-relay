@@ -1,8 +1,3 @@
-2026-12-18T19:27:58+00:00 localhost python3[698058]: 2026-12-18 19:27:58,581 INFO item 237257791669: no in 0.5s; reject=['проблема батареї: «le and working correctly. The battery needs to be serviced, meaning it ne»', 'маржа 16% / $107 < 25% і $150']; warn=['є сліди використання (стан 4)']
-2026-12-18T19:27:58+00:00 localhost python3[698058]: 2026-12-18 19:27:58,590 INFO message 2467: margin / for-parts reject(s) hidden
-2026-12-18T19:34:02+00:00 localhost python3[698058]: 2026-12-18 19:34:02,390 INFO item 257904080924: AI ok in 4.9s (1 img): На єдиному фото екран без видимих дефектів, телефон у чохлі, тому корпус не оцінити; Dynamic Island
-2026-12-18T19:34:02+00:00 localhost python3[698058]: 2026-12-18 19:34:02,391 INFO item 257904080924: no in 5.4s; reject=['маржа 14% / $77 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $108)']; warn=['батарея невідома — заміну враховано']
-2026-12-18T19:34:02+00:00 localhost python3[698058]: 2026-12-18 19:34:02,391 INFO message 2468: margin / for-parts reject(s) hidden
 2026-12-18T19:43:58+00:00 localhost python3[698058]: 2026-12-18 19:43:58,088 INFO item 377745506773: no in 0.8s; reject=['не працює / на запчастини: «Status: BROKEN / SOLD AS-IS FOR PARTS OR REPAIR (READ)  • Aftermark»', 'тріщина / розбито: «Black Unlocked (MQ0N3LL/A) — BROKEN / AFTERMARKET SCREEN & REAR C»', 'функціональна несправність: «ht raised edge feel).  • Rear Camera Issue: The rear camera shows black»', "неоригінальна / замінена деталь: «e Black Unlocked (MQ0N3LL/A) — BROKEN / AFTERMARKET SCREEN & REAR CAMERA — READ\n 📦 WHAT'S »"]; warn=['продається AS-IS', 'є сліди використання (стан 4)', 'доставка по США не врахована']
 2026-12-18T19:43:58+00:00 localhost python3[698058]: 2026-12-18 19:43:58,097 INFO message 2469: margin / for-parts reject(s) hidden
 2026-12-18T19:49:58+00:00 localhost python3[698058]: 2026-12-18 19:49:58,552 INFO USD rate 45.30 (minfin)
@@ -1313,3 +1308,6 @@
 2026-12-20T18:59:23+00:00 localhost python3[724386]: 2026-12-20 18:59:23,110 INFO item 117576027192: same seller / title / price as a lot within 24h, skipped
 2026-12-20T19:11:22+00:00 localhost python3[724386]: 2026-12-20 19:11:22,794 INFO item 257907663568: no in 0.4s; reject=['маржа 29% / $144 < 25% і $150']; warn=[]
 2026-12-20T19:11:22+00:00 localhost python3[724386]: 2026-12-20 19:11:22,795 INFO message 2860: margin / for-parts reject(s) hidden
+2026-12-20T19:36:34+00:00 localhost python3[724386]: 2026-12-20 19:36:34,123 INFO item 820505991245: AI defect in 10.3s (2 img): Корпус на єдиному фото чистий, але друге фото й опис ведуть на сторонній сайт з «знижкою 15%» — озна
+2026-12-20T19:36:34+00:00 localhost python3[724386]: 2026-12-20 19:36:34,124 INFO item 820505991245: no in 10.9s; reject=['батарея невідома, а заміна для цієї моделі не робиться']; warn=['продавець просить читати опис', 'опис шаблонний — стан не описано', 'доставка по США не врахована']
+2026-12-20T19:36:34+00:00 localhost python3[724386]: 2026-12-20 19:36:34,124 INFO message 2861: margin / for-parts reject(s) hidden
