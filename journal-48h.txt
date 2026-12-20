@@ -1391,3 +1391,4 @@
 2026-12-20T06:19:28+00:00 localhost python3[724386]: 2026-12-20 06:19:28,562 INFO item 287808090624: no in 0.5s; reject=['маржа 13% / $77 < 25% і $150']; warn=['є сліди використання (стан 4)']
 2026-12-20T06:19:28+00:00 localhost python3[724386]: 2026-12-20 06:19:28,577 INFO message 2784: margin / for-parts reject(s) hidden
 2026-12-20T07:00:31+00:00 localhost python3[724386]: 2026-12-20 07:00:31,839 INFO daily stats for 2026-12-19 sent
+2026-12-20T07:43:34+00:00 localhost python3[724386]: 2026-12-20 07:43:34,292 WARNING getUpdates: network error: [Errno 104] Connection reset by peer - retry in 5s
