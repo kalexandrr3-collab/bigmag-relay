@@ -1,10 +1,3 @@
-2026-12-18T22:47:59+00:00 localhost python3[698058]: 2026-12-18 22:47:59,377 INFO item 128258863180: no in 0.4s; reject=["вм'ятина / погнутий корпус: «n fair condition with scuffs, dents, scratches, and general wear,»"]; warn=['є сліди використання (стан 4)']
-2026-12-18T22:47:59+00:00 localhost python3[698058]: 2026-12-18 22:47:59,377 INFO message 2524: margin / for-parts reject(s) hidden
-2026-12-18T22:50:58+00:00 localhost python3[698058]: 2026-12-18 22:50:58,895 INFO item 407442731750: no in 0.5s; reject=['проблема батареї: «ealth: Under 80% (may display service battery message) Apple iPhone 14 Pro»', 'маржа 11% / $60 < 25% і $150']; warn=['є сліди використання (стан 4)']
-2026-12-18T22:50:58+00:00 localhost python3[698058]: 2026-12-18 22:50:58,897 INFO message 2525: margin / for-parts reject(s) hidden
-2026-12-18T23:00:00+00:00 localhost python3[698058]: 2026-12-18 23:00:00,837 INFO USD rate 45.30 (minfin)
-2026-12-18T23:00:01+00:00 localhost python3[698058]: 2026-12-18 23:00:01,226 INFO item 128258873444: no in 0.4s; reject=['тріщина / розбито: «ry - Read Back glass is fully cracked; everything works. iPhone 14»']; warn=[]
-2026-12-18T23:00:01+00:00 localhost python3[698058]: 2026-12-18 23:00:01,226 INFO message 2526: margin / for-parts reject(s) hidden
 2026-12-18T23:05:11+00:00 localhost python3[698058]: 2026-12-18 23:05:11,574 INFO item 327515126700: AI ok in 11.9s (7 img): На фото три iPhone Pro різних кольорів (продавець надішле випадковий); чітких сколів чи тріщин немає
 2026-12-18T23:05:11+00:00 localhost python3[698058]: 2026-12-18 23:05:11,574 INFO item 327515126700: no in 12.3s; reject=['маржа 22% / $138 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $173)']; warn=['продається AS-IS', 'батарея невідома — заміну враховано']
 2026-12-18T23:05:11+00:00 localhost python3[698058]: 2026-12-18 23:05:11,574 INFO message 2527: margin / for-parts reject(s) hidden
@@ -1276,3 +1269,8 @@
 2026-12-20T22:41:24+00:00 localhost python3[724386]: 2026-12-20 22:41:24,151 INFO item 820506493539: same seller / title / price as a lot within 24h, skipped
 2026-12-20T22:41:25+00:00 localhost python3[724386]: 2026-12-20 22:41:25,183 INFO item 820506493543: same seller / title / price as a lot within 24h, skipped
 2026-12-20T22:41:28+00:00 localhost python3[724386]: 2026-12-20 22:41:28,998 INFO item 820506493542: same seller / title / price as a lot within 24h, skipped
+2026-12-20T22:50:32+00:00 localhost python3[724386]: 2026-12-20 22:50:32,035 INFO item 920277124925: AI defect in 7.5s (10 img): На фото торця видно сколи фарби й потертості рамки з оголеним металом; екран без помітних пошкоджень
+2026-12-20T22:50:32+00:00 localhost python3[724386]: 2026-12-20 22:50:32,035 INFO item 920277124925: no in 7.9s; reject=['маржа 21% / $95 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $123)']; warn=['батарея невідома — заміну враховано']
+2026-12-20T22:50:32+00:00 localhost python3[724386]: 2026-12-20 22:50:32,036 INFO message 2901: margin / for-parts reject(s) hidden
+2026-12-20T22:59:24+00:00 localhost python3[724386]: 2026-12-20 22:59:24,167 INFO item 366895505893: no in 0.5s; reject=['тріщина / розбито: «* Factory Carrier Unlocked * Cracked Back Glass * Display, battery»', 'дефект екрана: «* Factory Carrier Unlocked * Cracked Back Glass * Display, battery, and logic»']; warn=['доставка по США не врахована']
+2026-12-20T22:59:24+00:00 localhost python3[724386]: 2026-12-20 22:59:24,168 INFO message 2902: margin / for-parts reject(s) hidden
