@@ -1,8 +1,3 @@
-2026-12-18T19:14:58+00:00 localhost python3[698058]: 2026-12-18 19:14:58,249 INFO item 840232148927: no in 0.4s; reject=["вм'ятина / погнутий корпус: «box included.  Small smudges, dings  Sticker residue  The buyer i»"]; warn=['без зарядки', 'батарея не вказана', 'доставка по США не врахована']
-2026-12-18T19:14:58+00:00 localhost python3[698058]: 2026-12-18 19:14:58,252 INFO message 2465: margin / for-parts reject(s) hidden
-2026-12-18T19:18:01+00:00 localhost python3[698058]: 2026-12-18 19:18:01,086 INFO item 860245120728: AI ok in 3.2s (11 img): MacBook Pro 16 M1 Pro 16GB збігається зі специфікацією; на корпусі лише сліди використання, сколів і
-2026-12-18T19:18:01+00:00 localhost python3[698058]: 2026-12-18 19:18:01,088 INFO item 860245120728: no in 3.7s; reject=['маржа 24% / $254 < 25% і $150']; warn=['є сліди використання (стан 4)']
-2026-12-18T19:18:01+00:00 localhost python3[698058]: 2026-12-18 19:18:01,088 INFO message 2466: margin / for-parts reject(s) hidden
 2026-12-18T19:27:58+00:00 localhost python3[698058]: 2026-12-18 19:27:58,581 INFO item 237257791669: no in 0.5s; reject=['проблема батареї: «le and working correctly. The battery needs to be serviced, meaning it ne»', 'маржа 16% / $107 < 25% і $150']; warn=['є сліди використання (стан 4)']
 2026-12-18T19:27:58+00:00 localhost python3[698058]: 2026-12-18 19:27:58,590 INFO message 2467: margin / for-parts reject(s) hidden
 2026-12-18T19:34:02+00:00 localhost python3[698058]: 2026-12-18 19:34:02,390 INFO item 257904080924: AI ok in 4.9s (1 img): На єдиному фото екран без видимих дефектів, телефон у чохлі, тому корпус не оцінити; Dynamic Island
@@ -1316,3 +1311,5 @@
 2026-12-20T18:48:25+00:00 localhost python3[724386]: 2026-12-20 18:48:25,994 INFO item 860250259302: no in 0.4s; reject=['маржа 6% / $29 < 25% і $150']; warn=['є сліди використання (стан 4)']
 2026-12-20T18:48:25+00:00 localhost python3[724386]: 2026-12-20 18:48:25,995 INFO message 2858: margin / for-parts reject(s) hidden
 2026-12-20T18:59:23+00:00 localhost python3[724386]: 2026-12-20 18:59:23,110 INFO item 117576027192: same seller / title / price as a lot within 24h, skipped
+2026-12-20T19:11:22+00:00 localhost python3[724386]: 2026-12-20 19:11:22,794 INFO item 257907663568: no in 0.4s; reject=['маржа 29% / $144 < 25% і $150']; warn=[]
+2026-12-20T19:11:22+00:00 localhost python3[724386]: 2026-12-20 19:11:22,795 INFO message 2860: margin / for-parts reject(s) hidden
