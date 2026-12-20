@@ -1,11 +1,3 @@
-2026-12-18T00:47:08+00:00 localhost python3[685818]: 2026-12-18 00:47:08,753 WARNING seller panewzman: feedback check failed: The read operation timed out
-2026-12-18T00:47:15+00:00 localhost python3[685818]: 2026-12-18 00:47:15,737 INFO item 327513583762: AI defect in 7.0s (2 img): На першому фото екран явно пошкоджений: тріщини, подряпини й сколотий кут, хоча в описі «very nice c
-2026-12-18T00:47:15+00:00 localhost python3[685818]: 2026-12-18 00:47:15,738 INFO item 327513583762: no in 22.4s; reject=['AI: Екран сильно пошкоджений: численні подряпини та тріщини по всій поверхні; Лівий верхній кут екрана/скла сколений або облізлий; Видні сліди пошкодження в нижньому правому куті екрана']; warn=['батарея невідома — заміну враховано']
-2026-12-18T00:47:15+00:00 localhost python3[685818]: 2026-12-18 00:47:15,738 INFO message 2291: margin / for-parts reject(s) hidden
-2026-12-18T00:59:55+00:00 localhost python3[685818]: 2026-12-18 00:59:55,554 INFO USD rate 45.35 (minfin)
-2026-12-18T00:59:59+00:00 localhost python3[685818]: 2026-12-18 00:59:59,960 INFO item 820494866818: AI ok in 2.3s (3 img): Видимих дефектів немає; на задній панелі лише плівка чи відблиски, батарея 88%, екран на фото вимкне
-2026-12-18T00:59:59+00:00 localhost python3[685818]: 2026-12-18 00:59:59,960 INFO item 820494866818: buy in 4.4s; reject=[]; warn=['є сліди використання (стан 4)']
-2026-12-18T01:00:00+00:00 localhost python3[685818]: 2026-12-18 01:00:00,247 INFO relayed message 2292 via sendPhoto
 2026-12-18T01:04:09+00:00 localhost python3[685818]: 2026-12-18 01:04:09,256 INFO item 880216468662: AI defect in 5.1s (7 img): Навколо камер і на верхній рамці видно сколи покриття, тому потрібна заміна корпусу; батарея 78%.
 2026-12-18T01:04:09+00:00 localhost python3[685818]: 2026-12-18 01:04:09,256 INFO item 880216468662: no in 5.6s; reject=['маржа 12% < 20% ($40)']; warn=['доставка по США не врахована']
 2026-12-18T01:04:09+00:00 localhost python3[685818]: 2026-12-18 01:04:09,256 INFO message 2293: margin / for-parts reject(s) hidden
@@ -1522,3 +1514,14 @@
 2026-12-20T00:26:28+00:00 localhost python3[723576]: 2026-12-20 00:26:28,750 INFO message 2750: margin / for-parts reject(s) hidden
 2026-12-20T00:34:23+00:00 localhost python3[723576]: 2026-12-20 00:34:23,158 INFO item 267877221301: no in 0.5s; reject=['дефект екрана: «in the frame   Has small hair line scratches in the screen     ++ We record all serial #»', "вм'ятина / погнутий корпус: «r condition heavy's nicks and dents in the frame   Has small hair»", 'маржа 14% / $89 < 25% і $150']; warn=['є сліди використання (стан 4)']
 2026-12-20T00:34:23+00:00 localhost python3[723576]: 2026-12-20 00:34:23,169 INFO message 2751: margin / for-parts reject(s) hidden
+2026-12-20T00:51:27+00:00 localhost python3[723576]: 2026-12-20 00:51:27,890 INFO USD rate 45.32 (minfin)
+2026-12-20T00:51:28+00:00 localhost python3[723576]: 2026-12-20 00:51:28,321 INFO item 407444798910: no in 0.4s; reject=['маржа 30% / $99 < 25% і $150']; warn=['є сліди використання (стан 4)', 'доставка по США не врахована']
+2026-12-20T00:51:28+00:00 localhost python3[723576]: 2026-12-20 00:51:28,323 INFO message 2752: margin / for-parts reject(s) hidden
+2026-12-20T00:51:28+00:00 localhost python3[723576]: 2026-12-20 00:51:28,964 INFO item 960331639062: no in 0.4s; reject=['маржа 17% / $135 < 25% і $150']; warn=[]
+2026-12-20T00:51:28+00:00 localhost python3[723576]: 2026-12-20 00:51:28,965 INFO message 2753: margin / for-parts reject(s) hidden
+2026-12-20T00:56:24+00:00 localhost python3[723576]: 2026-12-20 00:56:24,327 INFO item 336950895528: no in 0.4s; reject=['маржа 9% / $50 < 25% і $150']; warn=[]
+2026-12-20T00:56:24+00:00 localhost python3[723576]: 2026-12-20 00:56:24,327 INFO message 2754: margin / for-parts reject(s) hidden
+2026-12-20T00:57:24+00:00 localhost python3[723576]: 2026-12-20 00:57:24,702 INFO item 287807766829: no in 0.4s; reject=['неоригінальна / замінена деталь: «% and everything works as intended. The battery has been replaced as well as the display. »', 'маржа 17% / $138 < 25% і $150']; warn=[]
+2026-12-20T00:57:24+00:00 localhost python3[723576]: 2026-12-20 00:57:24,702 INFO message 2755: margin / for-parts reject(s) hidden
+2026-12-20T00:58:24+00:00 localhost python3[723576]: 2026-12-20 00:58:24,587 INFO item 336950897637: no in 0.4s; reject=['маржа 18% / $71 < 25% і $150']; warn=[]
+2026-12-20T00:58:24+00:00 localhost python3[723576]: 2026-12-20 00:58:24,587 INFO message 2756: margin / for-parts reject(s) hidden
