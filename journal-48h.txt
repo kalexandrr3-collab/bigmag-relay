@@ -1,12 +1,3 @@
-2026-12-18T22:17:26+00:00 localhost python3[698058]: 2026-12-18 22:17:26,376 WARNING getUpdates: network error: [Errno 104] Connection reset by peer - retry in 5s
-2026-12-18T22:17:58+00:00 localhost python3[698058]: 2026-12-18 22:17:58,654 INFO item 336948901153: no in 0.4s; reject=['маржа 18% / $223 < 25% і $150']; warn=['є сліди використання (стан 4)', 'без зарядки', 'розбіжність з пошуком: діагональ']
-2026-12-18T22:17:58+00:00 localhost python3[698058]: 2026-12-18 22:17:58,654 INFO message 2514: margin / for-parts reject(s) hidden
-2026-12-18T22:19:59+00:00 localhost python3[698058]: 2026-12-18 22:19:59,051 INFO item 336948903589: no in 0.6s; reject=['маржа 18% / $223 < 25% і $150']; warn=['є сліди використання (стан 4)', 'без зарядки', 'розбіжність з пошуком: діагональ']
-2026-12-18T22:19:59+00:00 localhost python3[698058]: 2026-12-18 22:19:59,053 INFO message 2515: margin / for-parts reject(s) hidden
-2026-12-18T22:27:59+00:00 localhost python3[698058]: 2026-12-18 22:27:59,266 INFO item 237258150810: no in 0.4s; reject=['неоригінальна / замінена деталь: «% Maximum Capacity \n Cycle Count: 336 \n AFTERMARKET LCD SCREEN and Visible scuffs and pain»']; warn=['продавець просить читати опис', 'є сліди використання (стан 4)', 'доставка по США не врахована']
-2026-12-18T22:27:59+00:00 localhost python3[698058]: 2026-12-18 22:27:59,268 INFO message 2516: margin / for-parts reject(s) hidden
-2026-12-18T22:28:00+00:00 localhost python3[698058]: 2026-12-18 22:28:00,500 INFO item 168936303621: no in 0.4s; reject=['не працює / на запчастини: «[шкала станів продавця]   P For parts / repair Not sold as a fully»', 'блокування / MDM / iCloud: «it. Overall functionality and Activation Lock / MDM status require verifica»']; warn=['батарея не вказана']
-2026-12-18T22:28:00+00:00 localhost python3[698058]: 2026-12-18 22:28:00,501 INFO message 2517: margin / for-parts reject(s) hidden
 2026-12-18T22:35:58+00:00 localhost python3[698058]: 2026-12-18 22:35:58,695 INFO item 257904307212: no in 0.4s; reject=['маржа 17% / $101 < 25% і $150']; warn=[]
 2026-12-18T22:35:58+00:00 localhost python3[698058]: 2026-12-18 22:35:58,695 INFO message 2518: margin / for-parts reject(s) hidden
 2026-12-18T22:36:06+00:00 localhost python3[698058]: 2026-12-18 22:36:06,880 INFO item 257904306535: AI unclear in 2.9s (2 img): Фото схожі на рекламні зображення Apple, а не реальний пристрій; видимих дефектів немає, але стан ко
@@ -1282,3 +1273,12 @@
 2026-12-20T22:01:27+00:00 localhost python3[724386]: 2026-12-20 22:01:27,663 INFO message 2890: margin / for-parts reject(s) hidden
 2026-12-20T22:10:24+00:00 localhost python3[724386]: 2026-12-20 22:10:24,948 INFO item 138020838166: no in 0.4s; reject=['маржа 18% / $81 < 25% і $150']; warn=['доставка по США не врахована']
 2026-12-20T22:10:24+00:00 localhost python3[724386]: 2026-12-20 22:10:24,948 INFO message 2891: margin / for-parts reject(s) hidden
+2026-12-20T22:15:31+00:00 localhost python3[724386]: 2026-12-20 22:15:31,946 INFO item 940183321346: AI ok in 4.0s (10 img): Корпус зі слідами використання, але без сколів; на скріншотах 8GB RAM замість очікуваних 16GB, батар
+2026-12-20T22:15:31+00:00 localhost python3[724386]: 2026-12-20 22:15:31,947 INFO item 940183321346: no in 8.3s; reject=['AI: специфікація не збігається з пошуком']; warn=['є сліди використання (стан 4)']
+2026-12-20T22:15:31+00:00 localhost python3[724386]: 2026-12-20 22:15:31,947 INFO message 2892: margin / for-parts reject(s) hidden
+2026-12-20T22:16:35+00:00 localhost python3[724386]: 2026-12-20 22:16:35,975 INFO item 920277033809: AI ok in 11.0s (4 img): Це iPhone 15 Pro. Сколів фарби на рамці не видно, але на екрані є численні подряпини, а на кутах і р
+2026-12-20T22:16:35+00:00 localhost python3[724386]: 2026-12-20 22:16:35,976 INFO item 920277033809: no in 11.6s; reject=['маржа 19% / $121 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $156)']; warn=['опис шаблонний — стан не описано', 'батарея невідома — заміну враховано', 'доставка по США не врахована']
+2026-12-20T22:16:35+00:00 localhost python3[724386]: 2026-12-20 22:16:35,976 INFO message 2893: margin / for-parts reject(s) hidden
+2026-12-20T22:25:24+00:00 localhost python3[724386]: 2026-12-20 22:25:24,895 INFO USD rate 45.32 (minfin)
+2026-12-20T22:25:25+00:00 localhost python3[724386]: 2026-12-20 22:25:25,553 INFO item 206781810646: no in 0.7s; reject=['маржа 14% / $114 < 25% і $150']; warn=[]
+2026-12-20T22:25:25+00:00 localhost python3[724386]: 2026-12-20 22:25:25,554 INFO message 2894: margin / for-parts reject(s) hidden
