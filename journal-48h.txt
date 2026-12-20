@@ -1,20 +1,3 @@
-2026-12-18T17:26:05+00:00 localhost python3[698058]: 2026-12-18 17:26:05,213 INFO item 860244893208: no in 0.5s; reject=['тріщина / розбито: «s December 26, 2026 * Screen: Cracked * Condition: Fully functional»', 'дефект екрана: «ng works normally despite the cracked screen. Please note: The screen is c»', 'маржа 19% / $203 < 20% і $150']; warn=['продається AS-IS', 'доставка по США не врахована']
-2026-12-18T17:26:05+00:00 localhost python3[698058]: 2026-12-18 17:26:05,213 INFO message 2445: margin / for-parts reject(s) hidden
-2026-12-18T17:31:14+00:00 localhost python3[698058]: 2026-12-18 17:31:14,255 INFO item 801057855336: AI ok in 9.0s (6 img): На екрані помітні подряпини, на рамці дрібні потертості без сколів фарби; модель збігається, пристрі
-2026-12-18T17:31:14+00:00 localhost python3[698058]: 2026-12-18 17:31:14,255 INFO item 801057855336: no in 9.4s; reject=['маржа 15% / $109 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $144)']; warn=["розбіжність з пошуком: пам'ять (256)", 'батарея невідома — заміну враховано']
-2026-12-18T17:31:14+00:00 localhost python3[698058]: 2026-12-18 17:31:14,255 INFO message 2446: margin / for-parts reject(s) hidden
-2026-12-18T17:31:21+00:00 localhost python3[698058]: 2026-12-18 17:31:21,045 INFO item 407442323458: AI defect in 6.0s (10 img): На верхньому торці рамки видно білі сколи покриття й подряпини, а екран має багато помітних подряпин
-2026-12-18T17:31:21+00:00 localhost python3[698058]: 2026-12-18 17:31:21,045 INFO item 407442323458: no in 6.6s; reject=['маржа 20% / $142 < 25% і $150']; warn=['є сліди використання (стан 4)']
-2026-12-18T17:31:21+00:00 localhost python3[698058]: 2026-12-18 17:31:21,045 INFO message 2447: margin / for-parts reject(s) hidden
-2026-12-18T17:40:04+00:00 localhost python3[698058]: 2026-12-18 17:40:04,569 INFO item 880218277970: AI ok in 2.6s (3 img): Одна дрібна подряпина на склі біля кута; корпус без сколів фарби, батарея 93%, модель збігається з i
-2026-12-18T17:40:04+00:00 localhost python3[698058]: 2026-12-18 17:40:04,570 INFO item 880218277970: buy in 8.2s; reject=[]; warn=[]
-2026-12-18T17:40:04+00:00 localhost python3[698058]: 2026-12-18 17:40:04,899 INFO relayed message 2448 via sendPhoto
-2026-12-18T17:40:08+00:00 localhost python3[698058]: 2026-12-18 17:40:08,130 INFO item 880218277956: AI ok in 2.6s (3 img): Одна тонка подряпина на склі біля кута, корпус без сколів; модель iPhone Air збігається, батарея 93%
-2026-12-18T17:40:08+00:00 localhost python3[698058]: 2026-12-18 17:40:08,130 INFO item 880218277956: buy in 3.0s; reject=[]; warn=[]
-2026-12-18T17:40:08+00:00 localhost python3[698058]: 2026-12-18 17:40:08,484 INFO relayed message 2449 via sendPhoto
-2026-12-18T17:40:11+00:00 localhost python3[698058]: 2026-12-18 17:40:11,129 INFO item 880218277926: AI ok in 2.3s (3 img): Одна дрібна подряпина на склі біля кута, сколів і вм'ятин не видно; модель збігається з iPhone Air.
-2026-12-18T17:40:11+00:00 localhost python3[698058]: 2026-12-18 17:40:11,130 INFO item 880218277926: buy in 2.6s; reject=[]; warn=[]
-2026-12-18T17:40:11+00:00 localhost python3[698058]: 2026-12-18 17:40:11,444 INFO relayed message 2450 via sendPhoto
 2026-12-18T17:44:03+00:00 localhost python3[698058]: 2026-12-18 17:44:03,920 INFO item 287805367701: no in 0.5s; reject=['не працює / на запчастини: «in the devices.   Items sold FOR PARTS/REPAIR are described to the b»', 'не вмикається / не завантажується: «ESET!   NO SIM RESTRICTIONS   NO POWER CORD INCLUDED, NO ADDITIONAL»', 'маржа 30% / $93 < 25% і $150']; warn=['є сліди використання (стан 4)']
 2026-12-18T17:44:03+00:00 localhost python3[698058]: 2026-12-18 17:44:03,920 INFO message 2451: margin / for-parts reject(s) hidden
 2026-12-18T17:44:57+00:00 localhost python3[698058]: 2026-12-18 17:44:57,380 INFO item 377745268580: no in 0.4s; reject=['сколи / відсутня фарба на корпусі — потрібна заміна корпусу: «y tasks. Phone has scuffs and a chip on the bottom right and bottom left and some dust or »', 'маржа 13% / $166 < 20% і $150']; warn=['є сліди використання (стан 4)', 'доставка по США не врахована']
@@ -1323,3 +1306,22 @@
 2026-12-20T17:23:31+00:00 localhost python3[724386]: 2026-12-20 17:23:31,980 INFO item 407446234291: AI defect in 8.6s (5 img): В описі прямо вказано розлиту каву та розкриття в Apple; також в оголошенні 512GB замість очікуваних
 2026-12-20T17:23:31+00:00 localhost python3[724386]: 2026-12-20 17:23:31,980 INFO item 407446234291: no in 9.2s; reject=['маржа 16% / $126 < 25% і $150']; warn=['розбіжність з пошуком: SSD']
 2026-12-20T17:23:31+00:00 localhost python3[724386]: 2026-12-20 17:23:31,981 INFO message 2841: margin / for-parts reject(s) hidden
+2026-12-20T17:26:24+00:00 localhost python3[724386]: 2026-12-20 17:26:24,980 INFO item 327517738728: AI ok in 3.2s (11 img): Корпус і екран без помітних дефектів, лише пил; 1 TB і Battery Health «Normal», відсоток не вказано.
+2026-12-20T17:26:24+00:00 localhost python3[724386]: 2026-12-20 17:26:24,980 INFO item 327517738728: no in 3.8s; reject=['маржа 18% / $148 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $184)']; warn=['опис шаблонний — стан не описано', 'батарея невідома — заміну враховано', 'доставка по США не врахована']
+2026-12-20T17:26:24+00:00 localhost python3[724386]: 2026-12-20 17:26:24,981 INFO message 2842: margin / for-parts reject(s) hidden
+2026-12-20T17:34:26+00:00 localhost python3[724386]: 2026-12-20 17:34:26,418 INFO item 267877779918: no in 0.5s; reject=['маржа 21% / $95 < 25% і $150']; warn=['є сліди використання (стан 4)']
+2026-12-20T17:34:26+00:00 localhost python3[724386]: 2026-12-20 17:34:26,419 INFO message 2843: margin / for-parts reject(s) hidden
+2026-12-20T17:35:21+00:00 localhost python3[724386]: 2026-12-20 17:35:21,533 INFO item 267877780768: no in 0.4s; reject=['сколи / відсутня фарба на корпусі — потрібна заміна корпусу: «mas.   • There are some minor paint chips and scratches on this device.»', 'маржа 15% / $60 < 25% і $150']; warn=['є сліди використання (стан 4)']
+2026-12-20T17:35:21+00:00 localhost python3[724386]: 2026-12-20 17:35:21,533 INFO message 2844: margin / for-parts reject(s) hidden
+2026-12-20T17:35:32+00:00 localhost python3[724386]: 2026-12-20 17:35:32,338 INFO item 880223210554: AI ok in 7.0s (9 img): Корпус рожевого iPhone 15 виглядає як новий, сколів і вм'ятин немає; екран чистий, на ньому, схоже,
+2026-12-20T17:35:33+00:00 localhost python3[724386]: 2026-12-20 17:35:33,719 INFO item 880223210554: no in 8.8s; reject=['продавець (відгуки як продавця): 2 відгук(ів) як продавець, 100.0% позитивних; менше 5 відгуків як продавець']; warn=['батарея невідома — заміну враховано']
+2026-12-20T17:35:33+00:00 localhost python3[724386]: 2026-12-20 17:35:33,720 INFO message 2845: margin / for-parts reject(s) hidden
+2026-12-20T17:36:23+00:00 localhost python3[724386]: 2026-12-20 17:36:23,958 INFO item 198881546250: no in 0.4s; reject=['тріщина / розбито: «m regular use). • Back Glass: Cracked — The rear white/cream glass»', 'дефект екрана: «lly before purchasing, as the cracked rear glass is clearly shown and sold as-»', 'маржа 30% / $138 < 25% і $150']; warn=['продається AS-IS', 'продавець просить читати опис', 'доставка по США не врахована']
+2026-12-20T17:36:23+00:00 localhost python3[724386]: 2026-12-20 17:36:23,959 INFO message 2846: margin / for-parts reject(s) hidden
+2026-12-20T17:38:30+00:00 localhost python3[724386]: 2026-12-20 17:38:30,542 INFO item 327517753166: AI ok in 7.0s (3 img): Дефектів не видно: корпус чистий, на екрані немає подряпин, модель і пам'ять збігаються зі скріншото
+2026-12-20T17:38:31+00:00 localhost python3[724386]: 2026-12-20 17:38:31,072 WARNING seller vinida: feedback check failed: eBay GetFeedback: not Success
+2026-12-20T17:38:31+00:00 localhost python3[724386]: 2026-12-20 17:38:31,073 INFO item 327517753166: check in 7.9s; reject=[]; warn=['відгуки продавця не перевірено']
+2026-12-20T17:38:31+00:00 localhost python3[724386]: 2026-12-20 17:38:31,372 INFO relayed message 2847 via sendPhoto
+2026-12-20T17:38:34+00:00 localhost python3[724386]: 2026-12-20 17:38:34,046 INFO item 840237126836: AI ok in 2.0s (11 img): MacBook Air M1 8/256 відповідає специфікації, батарея 100%, 67 циклів; корпус із легкими слідами вик
+2026-12-20T17:38:34+00:00 localhost python3[724386]: 2026-12-20 17:38:34,046 INFO item 840237126836: no in 2.4s; reject=['маржа 13% / $74 < 25% і $150']; warn=['є сліди використання (стан 4)']
+2026-12-20T17:38:34+00:00 localhost python3[724386]: 2026-12-20 17:38:34,046 INFO message 2848: margin / for-parts reject(s) hidden
