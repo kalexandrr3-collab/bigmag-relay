@@ -1,5 +1,3 @@
-2026-12-18T06:30:57+00:00 localhost python3[691209]: 2026-12-18 06:30:57,121 INFO item 880217051167: no in 0.4s; reject=['тріщина / розбито: «k (Unlocked) [Fair Condition] Cracks on the front screen and cosme»']; warn=['є сліди використання (стан 4)', 'батарея невідома — заміну враховано']
-2026-12-18T06:30:57+00:00 localhost python3[691209]: 2026-12-18 06:30:57,122 INFO message 2354: margin / for-parts reject(s) hidden
 2026-12-18T06:48:23+00:00 localhost python3[691209]: 2026-12-18 06:48:23,307 INFO item 206776697998: AI ok in 4.4s (16 img): Специфікація збігається, Activation Lock вимкнено; на нижній кришці подряпини, чітких сколів чи вм'я
 2026-12-18T06:48:23+00:00 localhost python3[691209]: 2026-12-18 06:48:23,307 INFO item 206776697998: buy in 10.5s; reject=[]; warn=['є сліди використання (стан 4)', 'без зарядки']
 2026-12-18T06:48:23+00:00 localhost python3[691209]: 2026-12-18 06:48:23,594 INFO relayed message 2355 via sendPhoto
