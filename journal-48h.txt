@@ -1,12 +1,3 @@
-2026-12-18T08:55:55+00:00 localhost python3[694682]: 2026-12-18 08:55:55,225 INFO item 880217350536: no in 0.4s; reject=['тріщина / розбито: «e Photos) ** ** Back Glass is cracked (See Photos) ** **Selling as»', "вм'ятина / погнутий корпус: «creen (See Photos) ** ** Some dings / damage on the side edge of»"]; warn=['продається AS-IS', 'доставка по США не врахована']
-2026-12-18T08:55:55+00:00 localhost python3[694682]: 2026-12-18 08:55:55,225 INFO message 2387: margin / for-parts reject(s) hidden
-2026-12-18T09:00:55+00:00 localhost python3[694682]: 2026-12-18 09:00:55,690 INFO item 128257792259: no in 0.7s; reject=['тріщина / розбито: «. Front glass has a hair line crack and scratches. Needs a new ba»']; warn=['батарея невідома — заміну враховано']
-2026-12-18T09:00:55+00:00 localhost python3[694682]: 2026-12-18 09:00:55,690 INFO message 2388: margin / for-parts reject(s) hidden
-2026-12-18T09:01:07+00:00 localhost python3[694682]: 2026-12-18 09:01:07,187 INFO item 801042864808: AI ok in 8.1s (4 img): Фото екрана немає. Задня кришка чиста, на титановій рамці дрібні потертості без сколів, батарея 100%
-2026-12-18T09:01:07+00:00 localhost python3[694682]: 2026-12-18 09:01:07,187 INFO item 801042864808: buy in 10.4s; reject=[]; warn=[]
-2026-12-18T09:01:07+00:00 localhost python3[694682]: 2026-12-18 09:01:07,511 INFO relayed message 2389 via sendPhoto
-2026-12-18T09:01:08+00:00 localhost python3[694682]: 2026-12-18 09:01:08,325 INFO item 801042864793: no in 0.6s; reject=['маржа 12% < 20% ($81)']; warn=[]
-2026-12-18T09:01:08+00:00 localhost python3[694682]: 2026-12-18 09:01:08,326 INFO message 2390: margin / for-parts reject(s) hidden
 2026-12-18T09:11:56+00:00 localhost python3[694682]: 2026-12-18 09:11:56,428 INFO USD rate 45.35 (minfin)
 2026-12-18T09:11:56+00:00 localhost python3[694682]: 2026-12-18 09:11:56,911 INFO item 128257804115: no in 0.5s; reject=['тріщина / розбито: «and fully functional. Back is cracked and screen has scratches. Can»', 'дефект екрана: «and fully functional. Back is cracked and screen has scratches. Can be refurbi»', 'маржа 18% < 20% ($80) (із заміною батареї, бо батарея невідома; без заміни $109)']; warn=['є сліди використання (стан 4)', 'батарея невідома — заміну враховано']
 2026-12-18T09:11:56+00:00 localhost python3[694682]: 2026-12-18 09:11:56,911 INFO message 2391: margin / for-parts reject(s) hidden
@@ -1359,3 +1350,6 @@
 2026-12-20T08:11:58+00:00 localhost python3[724386]: 2026-12-20 08:11:58,142 INFO message 2791: margin / for-parts reject(s) hidden
 2026-12-20T08:24:31+00:00 localhost python3[724386]: 2026-12-20 08:24:31,087 INFO item 860249184416: no in 0.5s; reject=['тріщина / розбито: «ting system. Despite having a cracked back in the bottom right corn»', 'маржа 24% / $192 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $276)']; warn=['опис шаблонний — стан не описано', 'батарея невідома — заміну враховано', 'доставка по США не врахована']
 2026-12-20T08:24:31+00:00 localhost python3[724386]: 2026-12-20 08:24:31,093 INFO message 2792: margin / for-parts reject(s) hidden
+2026-12-20T09:00:27+00:00 localhost python3[724386]: 2026-12-20 09:00:27,985 INFO item 801042864803: AI ok in 8.4s (6 img): Корпус і рамка без видимих сколів чи вм'ятин, екран чистий, на екрані блокування немає iCloud чи MDM
+2026-12-20T09:00:27+00:00 localhost python3[724386]: 2026-12-20 09:00:27,996 INFO item 801042864803: buy in 8.9s; reject=[]; warn=[]
+2026-12-20T09:00:28+00:00 localhost python3[724386]: 2026-12-20 09:00:28,348 INFO relayed message 2793 via sendPhoto
