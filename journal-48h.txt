@@ -1525,3 +1525,7 @@
 2026-12-20T01:13:36+00:00 localhost python3[724386]: 2026-12-20 01:13:36,983 INFO USD rate 45.32 (minfin)
 2026-12-20T01:13:37+00:00 localhost python3[724386]: 2026-12-20 01:13:37,642 INFO item 287807785336: no in 0.7s; reject=['не працює / на запчастини: «sed but for now the 3X camera does not work if you have any other questio»', 'функціональна несправність: «be revised but for now the 3X camera does not work if you have any other questio»', 'неоригінальна / замінена деталь: «as intended except for the cameras the cameras will be needing replaced, which will probab»']; warn=[]
 2026-12-20T01:13:37+00:00 localhost python3[724386]: 2026-12-20 01:13:37,642 INFO message 2759: margin / for-parts reject(s) hidden
+2026-12-20T01:29:25+00:00 localhost python3[724386]: 2026-12-20 01:29:25,499 INFO AI model: claude-sonnet-5-5
+2026-12-20T01:29:42+00:00 localhost python3[724386]: 2026-12-20 01:29:42,515 INFO item 900183140017: AI ok in 17.4s (9 img): Видимих сколів чи тріщин немає, лише легкі сліди на екрані й рамці; схоже, це iPhone 16 Pro (Desert
+2026-12-20T01:29:42+00:00 localhost python3[724386]: 2026-12-20 01:29:42,515 INFO item 900183140017: no in 17.9s; reject=['маржа 24% / $150 < 25% і $150']; warn=['доставка по США не врахована']
+2026-12-20T01:29:42+00:00 localhost python3[724386]: 2026-12-20 01:29:42,516 INFO message 2760: margin / for-parts reject(s) hidden
