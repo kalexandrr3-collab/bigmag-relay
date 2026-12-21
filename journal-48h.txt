@@ -1,12 +1,3 @@
-2026-12-19T19:03:16+00:00 localhost python3[714617]: 2026-12-19 19:03:16,463 INFO item 257905788165: no in 0.5s; reject=['маржа 12% / $96 < 25% і $150']; warn=['є сліди використання (стан 4)']
-2026-12-19T19:03:16+00:00 localhost python3[714617]: 2026-12-19 19:03:16,463 INFO message 2675: margin / for-parts reject(s) hidden
-2026-12-19T19:03:18+00:00 localhost python3[714617]: 2026-12-19 19:03:18,277 INFO item 327516375649: no in 0.4s; reject=['дефект екрана: «s expose bright aluminum. The screen has surface marks that are most noticeable when»', "вм'ятина / погнутий корпус: «everal edges and corners have dents and scuffs. Some corner scrap»"]; warn=['є сліди використання (стан 4)']
-2026-12-19T19:03:18+00:00 localhost python3[714617]: 2026-12-19 19:03:18,278 INFO message 2676: margin / for-parts reject(s) hidden
-2026-12-19T19:07:16+00:00 localhost python3[714617]: 2026-12-19 19:07:16,916 INFO item 801061607837: no in 0.5s; reject=['тріщина / розбито: «manufactured by Asurion Has a crack on screen SOMETIMES THE SCREE»']; warn=['батарея невідома — заміну враховано']
-2026-12-19T19:07:16+00:00 localhost python3[714617]: 2026-12-19 19:07:16,917 INFO message 2677: margin / for-parts reject(s) hidden
-2026-12-19T19:07:29+00:00 localhost python3[714617]: 2026-12-19 19:07:29,650 INFO item 377748062943: AI defect in 8.0s (14 img): На рамці біля кута видно чіткі сколи фарби з оголеним металом, потрібна заміна корпусу.
-2026-12-19T19:07:29+00:00 localhost python3[714617]: 2026-12-19 19:07:29,651 INFO item 377748062943: no in 8.4s; reject=['батарея невідома, а заміна для цієї моделі не робиться', 'маржа 18% / $186 < 20% і $150']; warn=['опис шаблонний — стан не описано', 'доставка по США не врахована']
-2026-12-19T19:07:29+00:00 localhost python3[714617]: 2026-12-19 19:07:29,651 INFO message 2678: margin / for-parts reject(s) hidden
 2026-12-19T19:23:21+00:00 localhost python3[714617]: 2026-12-19 19:23:21,118 INFO item 377748085375: AI ok in 4.2s (8 img): Видимих дефектів корпусу й екрана немає; фото відповідають Pro з трьома камерами, акумулятор і детал
 2026-12-19T19:23:21+00:00 localhost python3[714617]: 2026-12-19 19:23:21,118 INFO item 377748085375: no in 4.7s; reject=['батарея невідома, а заміна для цієї моделі не робиться']; warn=[]
 2026-12-19T19:23:21+00:00 localhost python3[714617]: 2026-12-19 19:23:21,118 INFO message 2679: margin / for-parts reject(s) hidden
@@ -1317,3 +1308,10 @@
 2026-12-21T18:58:47+00:00 localhost python3[724386]: 2026-12-21 18:58:47,816 INFO item 168941302001: no in 10.2s; reject=['батарея невідома, а заміна для цієї моделі не робиться', 'маржа 12% / $129 < 20% і $150']; warn=['опис шаблонний — стан не описано', 'доставка по США не врахована']
 2026-12-21T18:58:47+00:00 localhost python3[724386]: 2026-12-21 18:58:47,817 INFO message 3148: margin / for-parts reject(s) hidden
 2026-12-21T18:58:48+00:00 localhost python3[724386]: 2026-12-21 18:58:48,640 INFO item 257909302170: same seller / title / price as a lot within 24h, skipped
+2026-12-21T19:05:38+00:00 localhost python3[724386]: 2026-12-21 19:05:38,547 INFO item 128263373888: no in 0.8s; reject=['вже недоступний']; warn=['батарея невідома — заміну враховано', 'доставка по США не врахована']
+2026-12-21T19:05:38+00:00 localhost python3[724386]: 2026-12-21 19:05:38,547 INFO message 3150: margin / for-parts reject(s) hidden
+2026-12-21T19:09:37+00:00 localhost python3[724386]: 2026-12-21 19:09:37,863 INFO item 801069020498: no in 0.4s; reject=["вм'ятина / погнутий корпус: «tion, with scuffs, scratches, dings, and general wear. The front»", 'маржа 17% / $120 < 25% і $150']; warn=['є сліди використання (стан 4)']
+2026-12-21T19:09:37+00:00 localhost python3[724386]: 2026-12-21 19:09:37,863 INFO message 3151: margin / for-parts reject(s) hidden
+2026-12-21T19:14:55+00:00 localhost python3[724386]: 2026-12-21 19:14:55,164 INFO item 307346753004: AI ok in 10.7s (7 img): Корпус і екран без чітких дефектів; на екрані захисне скло, модель збігається з очікуваною, чітких с
+2026-12-21T19:14:56+00:00 localhost python3[724386]: 2026-12-21 19:14:56,624 INFO item 307346753004: no in 12.6s; reject=['продавець (відгуки як продавця): 0 відгук(ів) як продавець, 100.0% позитивних; менше 5 відгуків як продавець']; warn=['батарея невідома — заміну враховано', 'доставка по США не врахована']
+2026-12-21T19:14:56+00:00 localhost python3[724386]: 2026-12-21 19:14:56,625 INFO message 3152: margin / for-parts reject(s) hidden
