@@ -1,10 +1,3 @@
-2026-12-19T16:49:14+00:00 localhost python3[714617]: 2026-12-19 16:49:14,329 INFO item 820501764588: no in 0.6s; reject=['тріщина / розбито: «ears. The rear glass has been cracked for approximately 1.5 years,»', 'дефект екрана: «sed November 2023   - Heavily cracked rear glass, including around the camera»', 'маржа 23% / $144 < 25% і $150']; warn=['є сліди використання (стан 4)', 'доставка по США не врахована']
-2026-12-19T16:49:14+00:00 localhost python3[714617]: 2026-12-19 16:49:14,329 INFO message 2648: margin / for-parts reject(s) hidden
-2026-12-19T16:50:17+00:00 localhost python3[714617]: 2026-12-19 16:50:17,566 INFO item 920273020524: AI ok in 4.0s (8 img): Mint зі слів продавця — косметику на фото не оцінено. Видимих тріщин, блокувань чи скріншотів із нео
-2026-12-19T16:50:17+00:00 localhost python3[714617]: 2026-12-19 16:50:17,566 INFO item 920273020524: no in 4.5s; reject=['маржа 16% / $121 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $205)']; warn=['батарея невідома — заміну враховано', 'доставка по США не врахована']
-2026-12-19T16:50:17+00:00 localhost python3[714617]: 2026-12-19 16:50:17,566 INFO message 2649: margin / for-parts reject(s) hidden
-2026-12-19T16:53:16+00:00 localhost python3[714617]: 2026-12-19 16:53:16,103 INFO item 198879540129: no in 1.7s; reject=['продавець (відгуки як продавця): 0 відгук(ів) як продавець, 100.0% позитивних; менше 5 відгуків як продавець; ціна підозріло низька (менше половини ціни, від якої рахується маржа) — перевірити']; warn=['опис шаблонний — стан не описано', 'батарея невідома — заміну враховано', 'доставка по США не врахована']
-2026-12-19T16:53:16+00:00 localhost python3[714617]: 2026-12-19 16:53:16,103 INFO message 2650: margin / for-parts reject(s) hidden
 2026-12-19T17:00:14+00:00 localhost python3[714617]: 2026-12-19 17:00:14,369 INFO item 138018345388: same seller / title / price as a lot within 24h, skipped
 2026-12-19T17:04:21+00:00 localhost python3[714617]: 2026-12-19 17:04:21,871 INFO item 336950315411: no in 0.4s; reject=["вм'ятина / погнутий корпус: «LE SCRATCHES, SCUFFS, AND/ OR DENTS AS SHOWN IN PICTURES.   * I D»", 'проблема батареї: «ANYTHING UNDER 80% WILL SHOW SERVICE BATTERY. * THIS LISTING’S FOR A APPLE»', 'маржа 13% / $67 < 25% і $150']; warn=['продається AS-IS', 'є сліди використання (стан 4)']
 2026-12-19T17:04:21+00:00 localhost python3[714617]: 2026-12-19 17:04:21,871 INFO message 2652: margin / for-parts reject(s) hidden
@@ -1264,3 +1257,12 @@
 2026-12-21T16:34:32+00:00 localhost python3[724386]: 2026-12-21 16:34:32,088 INFO message 3098: margin / for-parts reject(s) hidden
 2026-12-21T16:34:36+00:00 localhost python3[724386]: 2026-12-21 16:34:36,383 WARNING no listing link found; entity types=[]; links=[]
 2026-12-21T16:34:36+00:00 localhost python3[724386]: 2026-12-21 16:34:36,384 INFO message 3099: photo without a listing link skipped (lot hidden or unknown)
+2026-12-21T16:51:42+00:00 localhost python3[724386]: 2026-12-21 16:51:42,747 INFO item 257909163721: same seller / title / price as a lot within 24h, skipped
+2026-12-21T16:51:48+00:00 localhost python3[724386]: 2026-12-21 16:51:48,886 INFO item 257909163428: same seller / title / price as a lot within 24h, skipped
+2026-12-21T16:53:33+00:00 localhost python3[724386]: 2026-12-21 16:53:33,470 INFO USD rate 45.28 (minfin)
+2026-12-21T16:53:44+00:00 localhost python3[724386]: 2026-12-21 16:53:44,156 INFO item 820509419322: AI ok in 8.2s (11 img): Екран у численних подряпинах і потертостях (видно на фото зблизька), корпус чистий без сколів; батар
+2026-12-21T16:53:44+00:00 localhost python3[724386]: 2026-12-21 16:53:44,156 INFO item 820509419322: no in 10.7s; reject=['маржа 16% / $138 < 20% і $150 (з заміною скла екрана)']; warn=['доставка по США не врахована']
+2026-12-21T16:53:44+00:00 localhost python3[724386]: 2026-12-21 16:53:44,156 INFO message 3102: margin / for-parts reject(s) hidden
+2026-12-21T16:57:43+00:00 localhost python3[724386]: 2026-12-21 16:57:43,817 INFO item 900187124446: AI ok in 4.2s (13 img): Це MacBook Air M3 8/256, що відповідає специфікації; сколів і вм'ятин не видно, Activation Lock вимк
+2026-12-21T16:57:43+00:00 localhost python3[724386]: 2026-12-21 16:57:43,817 INFO item 900187124446: no in 4.6s; reject=['маржа 24% / $215 < 25% і $150']; warn=['є сліди використання (стан 4)']
+2026-12-21T16:57:43+00:00 localhost python3[724386]: 2026-12-21 16:57:43,818 INFO message 3103: margin / for-parts reject(s) hidden
