@@ -1316,3 +1316,12 @@
 2026-12-21T23:04:43+00:00 localhost python3[724386]: 2026-12-21 23:04:43,295 INFO item 327519928908: AI ok in 3.6s (11 img): Корпус і екран без видимих дефектів, батарея 100% при 4 циклах, зарядка 30W з кабелем MagSafe в комп
 2026-12-21T23:04:43+00:00 localhost python3[724386]: 2026-12-21 23:04:43,296 INFO item 327519928908: no in 4.2s; reject=['маржа 5% / $45 < 25% і $150']; warn=[]
 2026-12-21T23:04:43+00:00 localhost python3[724386]: 2026-12-21 23:04:43,296 INFO message 3211: margin / for-parts reject(s) hidden
+2026-12-21T23:07:48+00:00 localhost python3[724386]: 2026-12-21 23:07:48,700 INFO item 840240172425: AI defect in 9.5s (10 img): Продавець прямо пише, що Wi-Fi, Bluetooth і hotspot не працюють, а Wi-Fi Address показує N/A, тому л
+2026-12-21T23:07:48+00:00 localhost python3[724386]: 2026-12-21 23:07:48,701 INFO item 840240172425: no in 9.9s; reject=['маржа 44% / $137 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $161)']; warn=['продається AS-IS', 'батарея невідома — заміну враховано', 'доставка по США не врахована']
+2026-12-21T23:07:48+00:00 localhost python3[724386]: 2026-12-21 23:07:48,701 INFO message 3212: margin / for-parts reject(s) hidden
+2026-12-21T23:16:41+00:00 localhost python3[724386]: 2026-12-21 23:16:41,136 INFO USD rate 45.27 (minfin)
+2026-12-21T23:16:45+00:00 localhost python3[724386]: 2026-12-21 23:16:45,160 INFO item 307346973241: AI ok in 3.6s (15 img): Iphone 16 Pro 256GB відповідає специфікації, Carrier Lock відсутній; видимих сколів чи тріщин немає,
+2026-12-21T23:16:45+00:00 localhost python3[724386]: 2026-12-21 23:16:45,160 INFO item 307346973241: no in 4.0s; reject=['маржа 10% / $78 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $162)']; warn=['батарея невідома — заміну враховано']
+2026-12-21T23:16:45+00:00 localhost python3[724386]: 2026-12-21 23:16:45,160 INFO message 3213: margin / for-parts reject(s) hidden
+2026-12-21T23:19:40+00:00 localhost python3[724386]: 2026-12-21 23:19:40,033 INFO item 366897524973: no in 0.4s; reject=['блокування / MDM / iCloud: «d  Activation Lock: Disabled  MDM enrollment: None reported  Co»', 'маржа 13% / $93 < 25% і $150']; warn=['доставка по США не врахована']
+2026-12-21T23:19:40+00:00 localhost python3[724386]: 2026-12-21 23:19:40,033 INFO message 3214: margin / for-parts reject(s) hidden
