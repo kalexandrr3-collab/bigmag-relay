@@ -1270,3 +1270,5 @@
 2026-12-21T16:13:39+00:00 localhost python3[724386]: 2026-12-21 16:13:39,249 INFO item 117576984555: AI ok in 6.9s (7 img): Дефектів не видно, специфікація збігається; на першому фото підключений кабель USB-C, але продавець
 2026-12-21T16:13:39+00:00 localhost python3[724386]: 2026-12-21 16:13:39,250 INFO item 117576984555: no in 7.4s; reject=['маржа 6% / $44 < 25% і $150']; warn=[]
 2026-12-21T16:13:39+00:00 localhost python3[724386]: 2026-12-21 16:13:39,250 INFO message 3096: margin / for-parts reject(s) hidden
+2026-12-21T16:15:32+00:00 localhost python3[724386]: 2026-12-21 16:15:32,814 INFO item 138022445223: no in 0.5s; reject=['функціональна несправність: «or issues. It connected to a WiFi network without problems, and audio played properly du»', 'маржа 13% / $82 < 25% і $150']; warn=['є сліди використання (стан 4)']
+2026-12-21T16:15:32+00:00 localhost python3[724386]: 2026-12-21 16:15:32,816 INFO message 3097: margin / for-parts reject(s) hidden
