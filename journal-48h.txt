@@ -1,15 +1,3 @@
-2026-12-19T22:38:28+00:00 localhost python3[714617]: 2026-12-19 22:38:28,547 INFO item 267877124339: AI defect in 6.6s (8 img): На крупному фото видно світлі сколи покриття корпусу, які продавець називає «nick»; зарядки на фото
-2026-12-19T22:38:28+00:00 localhost python3[714617]: 2026-12-19 22:38:28,548 INFO item 267877124339: no in 7.0s; reject=['маржа 15% / $87 < 25% і $150']; warn=['є сліди використання (стан 4)', 'доставка по США не врахована']
-2026-12-19T22:38:28+00:00 localhost python3[714617]: 2026-12-19 22:38:28,548 INFO message 2729: margin / for-parts reject(s) hidden
-2026-12-19T22:40:24+00:00 localhost python3[714617]: 2026-12-19 22:40:24,658 INFO item 940181228628: AI defect in 3.9s (6 img): Заднє скло сильно розбите, екран цілий і працює; потрібна заміна заднього скла.
-2026-12-19T22:40:24+00:00 localhost python3[714617]: 2026-12-19 22:40:24,659 INFO item 940181228628: no in 4.3s; reject=['маржа 35% / $108 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $132)']; warn=['батарея невідома — заміну враховано', 'доставка по США не врахована']
-2026-12-19T22:40:24+00:00 localhost python3[714617]: 2026-12-19 22:40:24,659 INFO message 2730: margin / for-parts reject(s) hidden
-2026-12-19T22:44:21+00:00 localhost python3[714617]: 2026-12-19 22:44:21,049 INFO item 840235216668: no in 0.4s; reject=['маржа 16% / $71 < 25% і $150']; warn=[]
-2026-12-19T22:44:21+00:00 localhost python3[714617]: 2026-12-19 22:44:21,049 INFO message 2731: margin / for-parts reject(s) hidden
-2026-12-19T22:47:20+00:00 localhost python3[714617]: 2026-12-19 22:47:20,723 INFO item 227669527994: no in 0.6s; reject=['тріщина / розбито: «s scratches and rear glass is cracked. Please review the real photo»', 'дефект екрана: «ding the screen scratches and cracked rear glass. Network Compatibility This d»']; warn=['є сліди використання (стан 4)']
-2026-12-19T22:47:20+00:00 localhost python3[714617]: 2026-12-19 22:47:20,725 INFO message 2732: margin / for-parts reject(s) hidden
-2026-12-19T22:48:20+00:00 localhost python3[714617]: 2026-12-19 22:48:20,721 INFO item 287807622310: no in 0.4s; reject=['неоригінальна / замінена деталь: «ng works as intended the screen and the cameras both have been replaced. The screen is an »', 'маржа 19% / $101 < 25% і $150']; warn=[]
-2026-12-19T22:48:20+00:00 localhost python3[714617]: 2026-12-19 22:48:20,721 INFO message 2733: margin / for-parts reject(s) hidden
 2026-12-19T22:51:21+00:00 localhost python3[714617]: 2026-12-19 22:51:21,348 INFO item 407444653680: no in 0.5s; reject=['маржа 10% / $55 < 25% і $150']; warn=['продається AS-IS']
 2026-12-19T22:51:21+00:00 localhost python3[714617]: 2026-12-19 22:51:21,349 INFO message 2734: margin / for-parts reject(s) hidden
 2026-12-19T22:52:22+00:00 localhost python3[714617]: 2026-12-19 22:52:22,033 INFO item 880221091729: no in 0.4s; reject=['дефект екрана: «ers, and buttons. However the display has vertical lines as pictured. I have no idea w»']; warn=[]
@@ -1324,3 +1312,6 @@
 2026-12-21T22:31:55+00:00 localhost python3[724386]: 2026-12-21 22:31:55,257 INFO message 3207: margin / for-parts reject(s) hidden
 2026-12-21T22:32:39+00:00 localhost python3[724386]: 2026-12-21 22:32:39,405 INFO item 128263573952: no in 0.4s; reject=['сколи / відсутня фарба на корпусі — потрібна заміна корпусу: «l. There are a few very small paint chips along the edges from normal u»', 'маржа 16% / $89 < 25% і $150']; warn=['є сліди використання (стан 4)', 'доставка по США не врахована']
 2026-12-21T22:32:39+00:00 localhost python3[724386]: 2026-12-21 22:32:39,405 INFO message 3208: margin / for-parts reject(s) hidden
+2026-12-21T22:36:53+00:00 localhost python3[724386]: 2026-12-21 22:36:53,955 INFO item 227672300841: AI defect in 8.4s (4 img): Біля Dynamic Island схожа на тріщину тонка лінія, її видно на двох фото. Корпус на вигляд чистий, ба
+2026-12-21T22:36:53+00:00 localhost python3[724386]: 2026-12-21 22:36:53,956 INFO item 227672300841: no in 8.9s; reject=['маржа 14% / $79 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $148)']; warn=['опис шаблонний — стан не описано', 'батарея невідома — заміну враховано']
+2026-12-21T22:36:53+00:00 localhost python3[724386]: 2026-12-21 22:36:53,956 INFO message 3209: margin / for-parts reject(s) hidden
