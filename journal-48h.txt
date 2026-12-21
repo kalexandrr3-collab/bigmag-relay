@@ -1,5 +1,3 @@
-2026-12-19T15:44:22+00:00 localhost python3[714617]: 2026-12-19 15:44:22,262 INFO item 880220388005: no in 0.5s; reject=['тріщина / розбито: «r experience. Note: screen is cracked on the corner. No other visib»', 'маржа 20% / $107 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $143)']; warn=['батарея невідома — заміну враховано']
-2026-12-19T15:44:22+00:00 localhost python3[714617]: 2026-12-19 15:44:22,264 INFO message 2642: margin / for-parts reject(s) hidden
 2026-12-19T15:59:16+00:00 localhost python3[714617]: 2026-12-19 15:59:16,925 INFO item 366893051585: AI ok in 3.8s (10 img): MacBook Pro 14" M1 Pro 16GB відповідає специфікації, батарея 95% і 52 цикли, видимих дефектів немає,
 2026-12-19T15:59:16+00:00 localhost python3[714617]: 2026-12-19 15:59:16,925 INFO item 366893051585: no in 4.4s; reject=['маржа 20% / $220 < 25% і $150']; warn=['є сліди використання (стан 4)']
 2026-12-19T15:59:16+00:00 localhost python3[714617]: 2026-12-19 15:59:16,925 INFO message 2643: margin / for-parts reject(s) hidden
@@ -1257,3 +1255,10 @@
 2026-12-21T15:38:31+00:00 localhost python3[724386]: 2026-12-21 15:38:31,662 INFO message 3086: margin / for-parts reject(s) hidden
 2026-12-21T15:40:31+00:00 localhost python3[724386]: 2026-12-21 15:40:31,863 INFO item 366896963600: no in 0.4s; reject=["вм'ятина / погнутий корпус: «ess Activated* DAMAGES: Minor dent on lid. Minor wear on keyboar»"]; warn=['є сліди використання (стан 4)', 'моделі немає в прайсі — маржу не пораховано']
 2026-12-21T15:40:31+00:00 localhost python3[724386]: 2026-12-21 15:40:31,865 INFO message 3087: margin / for-parts reject(s) hidden
+2026-12-21T15:48:31+00:00 localhost python3[724386]: 2026-12-21 15:48:31,683 INFO item 860253067329: no in 0.4s; reject=['маржа 27% / $89 < 25% і $150']; warn=['продавець просить читати опис']
+2026-12-21T15:48:31+00:00 localhost python3[724386]: 2026-12-21 15:48:31,684 INFO message 3088: margin / for-parts reject(s) hidden
+2026-12-21T15:52:37+00:00 localhost python3[724386]: 2026-12-21 15:52:37,898 INFO USD rate 45.28 (minfin)
+2026-12-21T15:52:38+00:00 localhost python3[724386]: 2026-12-21 15:52:38,304 INFO item 257909091843: no in 0.4s; reject=['маржа 14% / $96 < 25% і $150']; warn=['є сліди використання (стан 4)']
+2026-12-21T15:52:38+00:00 localhost python3[724386]: 2026-12-21 15:52:38,304 INFO message 3089: margin / for-parts reject(s) hidden
+2026-12-21T15:52:38+00:00 localhost python3[724386]: 2026-12-21 15:52:38,910 INFO item 960336983689: same seller / title / price as a lot within 24h, skipped
+2026-12-21T15:56:31+00:00 localhost python3[724386]: 2026-12-21 15:56:31,816 INFO item 801068573648: same seller / title / price as a lot within 24h, skipped
