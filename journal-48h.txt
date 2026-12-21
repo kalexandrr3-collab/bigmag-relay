@@ -1,5 +1,3 @@
-2026-12-19T02:40:07+00:00 localhost python3[708601]: 2026-12-19 02:40:07,765 INFO item 860245959562: no in 0.4s; reject=['тріщина / розбито: «king condition. Back glass is cracked, no other damage.»', 'маржа 11% / $66 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $101)']; warn=['батарея невідома — заміну враховано']
-2026-12-19T02:40:07+00:00 localhost python3[708601]: 2026-12-19 02:40:07,767 INFO message 2564: margin / for-parts reject(s) hidden
 2026-12-19T02:54:02+00:00 localhost python3[708601]: 2026-12-19 02:54:02,711 INFO item 147735575554: no in 0.4s; reject=['маржа 18% / $132 < 25% і $150']; warn=['є сліди використання (стан 4)']
 2026-12-19T02:54:02+00:00 localhost python3[708601]: 2026-12-19 02:54:02,711 INFO message 2565: margin / for-parts reject(s) hidden
 2026-12-19T02:59:08+00:00 localhost python3[708601]: 2026-12-19 02:59:08,249 INFO item 920271028608: no in 0.4s; reject=['маржа 23% / $103 < 25% і $150']; warn=['доставка по США не врахована']
@@ -1156,3 +1154,6 @@
 2026-12-21T02:17:35+00:00 localhost python3[724386]: 2026-12-21 02:17:35,637 INFO item 198882293979: AI defect in 9.6s (7 img): На макрофото блоку камер видно тріщину на лінзі та пошкоджені кільця; батарея 82%, 1171 цикл.
 2026-12-21T02:17:35+00:00 localhost python3[724386]: 2026-12-21 02:17:35,644 INFO item 198882293979: no in 10.1s; reject=['маржа 14% / $96 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $131)']; warn=['опис шаблонний — стан не описано', 'батарея невідома — заміну враховано', 'доставка по США не врахована']
 2026-12-21T02:17:35+00:00 localhost python3[724386]: 2026-12-21 02:17:35,644 INFO message 2941: margin / for-parts reject(s) hidden
+2026-12-21T02:44:27+00:00 localhost python3[724386]: 2026-12-21 02:44:27,501 INFO USD rate 45.30 (minfin)
+2026-12-21T02:44:28+00:00 localhost python3[724386]: 2026-12-21 02:44:28,017 INFO item 206782156281: no in 0.5s; reject=['неоригінальна / замінена деталь: «in excellent condition having had a new screen installed to replaced a scratched one.\nThis»']; warn=['батарея невідома — заміну враховано']
+2026-12-21T02:44:28+00:00 localhost python3[724386]: 2026-12-21 02:44:28,017 INFO message 2942: margin / for-parts reject(s) hidden
