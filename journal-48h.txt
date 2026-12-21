@@ -1139,3 +1139,8 @@
 2026-12-21T05:04:27+00:00 localhost python3[724386]: 2026-12-21 05:04:27,129 INFO USD rate 45.30 (minfin)
 2026-12-21T05:04:27+00:00 localhost python3[724386]: 2026-12-21 05:04:27,518 INFO item 206782360366: no in 0.4s; reject=['тріщина / розбито: «um (Unlocked) White titanium, cracked back glass, 78% battery, 1202»', 'дефект екрана: «um (Unlocked) White titanium, cracked back glass, 78% battery, 1202 cycles, 12»', 'маржа 21% / $125 < 25% і $150']; warn=['1202 циклів', 'доставка по США не врахована']
 2026-12-21T05:04:27+00:00 localhost python3[724386]: 2026-12-21 05:04:27,518 INFO message 2953: margin / for-parts reject(s) hidden
+2026-12-21T05:14:32+00:00 localhost python3[724386]: 2026-12-21 05:14:32,897 INFO item 198882568117: AI ok in 5.6s (3 img): Корпус чистий, без видимих дефектів; екран «Activate Mac» після скидання вимагає лише Wi-Fi, блокува
+2026-12-21T05:14:32+00:00 localhost python3[724386]: 2026-12-21 05:14:32,898 INFO item 198882568117: no in 6.0s; reject=['маржа 22% / $342 < 25% і $150']; warn=['доставка по США не врахована']
+2026-12-21T05:14:32+00:00 localhost python3[724386]: 2026-12-21 05:14:32,898 INFO message 2954: margin / for-parts reject(s) hidden
+2026-12-21T05:17:29+00:00 localhost python3[724386]: 2026-12-21 05:17:29,437 INFO item 960335377611: no in 0.3s; reject=['неоригінальна / замінена деталь: «king properly; there are no issues. The battery has been replaced, but the screen and the »', 'маржа 22% / $91 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $120)']; warn=['батарея невідома — заміну враховано', 'доставка по США не врахована']
+2026-12-21T05:17:29+00:00 localhost python3[724386]: 2026-12-21 05:17:29,438 INFO message 2955: margin / for-parts reject(s) hidden
