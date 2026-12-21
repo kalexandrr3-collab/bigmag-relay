@@ -1,7 +1,3 @@
-2026-12-19T22:51:21+00:00 localhost python3[714617]: 2026-12-19 22:51:21,348 INFO item 407444653680: no in 0.5s; reject=['маржа 10% / $55 < 25% і $150']; warn=['продається AS-IS']
-2026-12-19T22:51:21+00:00 localhost python3[714617]: 2026-12-19 22:51:21,349 INFO message 2734: margin / for-parts reject(s) hidden
-2026-12-19T22:52:22+00:00 localhost python3[714617]: 2026-12-19 22:52:22,033 INFO item 880221091729: no in 0.4s; reject=['дефект екрана: «ers, and buttons. However the display has vertical lines as pictured. I have no idea w»']; warn=[]
-2026-12-19T22:52:22+00:00 localhost python3[714617]: 2026-12-19 22:52:22,033 INFO message 2735: margin / for-parts reject(s) hidden
 2026-12-19T23:28:23+00:00 localhost python3[714617]: 2026-12-19 23:28:23,127 INFO USD rate 45.32 (minfin)
 2026-12-19T23:28:23+00:00 localhost python3[714617]: 2026-12-19 23:28:23,681 INFO item 287807664550: no in 0.6s; reject=['неоригінальна / замінена деталь: «rks as intended the display battery and camera have all been replaced. The battery and cam»', 'маржа 22% / $110 < 25% і $150']; warn=[]
 2026-12-19T23:28:23+00:00 localhost python3[714617]: 2026-12-19 23:28:23,681 INFO message 2736: margin / for-parts reject(s) hidden
@@ -1315,3 +1311,8 @@
 2026-12-21T22:36:53+00:00 localhost python3[724386]: 2026-12-21 22:36:53,955 INFO item 227672300841: AI defect in 8.4s (4 img): Біля Dynamic Island схожа на тріщину тонка лінія, її видно на двох фото. Корпус на вигляд чистий, ба
 2026-12-21T22:36:53+00:00 localhost python3[724386]: 2026-12-21 22:36:53,956 INFO item 227672300841: no in 8.9s; reject=['маржа 14% / $79 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $148)']; warn=['опис шаблонний — стан не описано', 'батарея невідома — заміну враховано']
 2026-12-21T22:36:53+00:00 localhost python3[724386]: 2026-12-21 22:36:53,956 INFO message 3209: margin / for-parts reject(s) hidden
+2026-12-21T22:52:39+00:00 localhost python3[724386]: 2026-12-21 22:52:39,550 INFO item 880226498498: no in 0.4s; reject=['вже недоступний', "вм'ятина / погнутий корпус: «se including scratches and/or dents The device will have an origi»", 'маржа 19% / $132 < 25% і $150']; warn=['є сліди використання (стан 4)']
+2026-12-21T22:52:39+00:00 localhost python3[724386]: 2026-12-21 22:52:39,552 INFO message 3210: margin / for-parts reject(s) hidden
+2026-12-21T23:04:43+00:00 localhost python3[724386]: 2026-12-21 23:04:43,295 INFO item 327519928908: AI ok in 3.6s (11 img): Корпус і екран без видимих дефектів, батарея 100% при 4 циклах, зарядка 30W з кабелем MagSafe в комп
+2026-12-21T23:04:43+00:00 localhost python3[724386]: 2026-12-21 23:04:43,296 INFO item 327519928908: no in 4.2s; reject=['маржа 5% / $45 < 25% і $150']; warn=[]
+2026-12-21T23:04:43+00:00 localhost python3[724386]: 2026-12-21 23:04:43,296 INFO message 3211: margin / for-parts reject(s) hidden
