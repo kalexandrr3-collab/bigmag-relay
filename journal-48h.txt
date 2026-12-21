@@ -1,9 +1,3 @@
-2026-12-19T00:41:10+00:00 localhost python3[698058]: 2026-12-19 00:41:10,690 INFO item 128259013744: AI ok in 9.7s (6 img): На фото схоже на iPhone 16 (камери вертикально), а не iPhone 17; продавець згадує подряпини на екран
-2026-12-19T00:41:10+00:00 localhost python3[698058]: 2026-12-19 00:41:10,695 INFO item 128259013744: no in 10.2s; reject=['батарея невідома, а заміна для цієї моделі не робиться', 'маржа 22% / $202 < 25% і $150']; warn=[]
-2026-12-19T00:41:10+00:00 localhost python3[698058]: 2026-12-19 00:41:10,695 INFO message 2549: margin / for-parts reject(s) hidden
-2026-12-19T00:45:18+00:00 localhost python3[698058]: 2026-12-19 00:45:18,468 INFO item 147735455457: AI defect in 8.2s (10 img): На екрані видно тріщини або розбите захисне скло, а на рамці є сліди зносу; продавець називає це лиш
-2026-12-19T00:45:18+00:00 localhost python3[698058]: 2026-12-19 00:45:18,469 INFO item 147735455457: no in 8.6s; reject=['маржа 18% / $82 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $111)']; warn=['є сліди використання (стан 4)', 'батарея невідома — заміну враховано', 'доставка по США не врахована']
-2026-12-19T00:45:18+00:00 localhost python3[698058]: 2026-12-19 00:45:18,470 INFO message 2550: margin / for-parts reject(s) hidden
 2026-12-19T01:12:09+00:00 localhost python3[698058]: 2026-12-19 01:12:09,214 WARNING getUpdates: Bad Gateway - retry in 5s
 2026-12-19T01:13:25+00:00 localhost python3[698058]: Traceback (most recent call last):
 2026-12-19T01:13:25+00:00 localhost python3[698058]:   File "/opt/ebay-relay/relay.py", line 2234, in <module>
@@ -1251,3 +1245,8 @@
 2026-12-21T00:24:36+00:00 localhost python3[724386]: 2026-12-21 00:24:36,369 INFO item 820506799200: AI ok in 10.3s (9 img): Корпус чистий, без сколів; на екрані біля лівого краю тонка дрібна риска, батарея не показана.
 2026-12-21T00:24:36+00:00 localhost python3[724386]: 2026-12-21 00:24:36,370 INFO item 820506799200: no in 10.9s; reject=['маржа 15% / $94 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $129)']; warn=['батарея невідома — заміну враховано', 'доставка по США не врахована']
 2026-12-21T00:24:36+00:00 localhost python3[724386]: 2026-12-21 00:24:36,370 INFO message 2916: margin / for-parts reject(s) hidden
+2026-12-21T00:39:26+00:00 localhost python3[724386]: 2026-12-21 00:39:26,527 INFO USD rate 45.31 (minfin)
+2026-12-21T00:39:27+00:00 localhost python3[724386]: 2026-12-21 00:39:27,019 INFO item 920277370723: no in 0.5s; reject=['тріщина / розбито: «The rear camera lens glass is cracked on two of the three lenses —»', 'дефект екрана: «nth warranty on function; the cracked lens glass is as-is as disclosed.»', 'маржа 14% / $160 < 20% і $150']; warn=['продається AS-IS', 'продавець просить читати опис']
+2026-12-21T00:39:27+00:00 localhost python3[724386]: 2026-12-21 00:39:27,020 INFO message 2917: margin / for-parts reject(s) hidden
+2026-12-21T00:43:25+00:00 localhost python3[724386]: 2026-12-21 00:43:25,334 INFO item 227671020375: no in 0.4s; reject=['маржа 19% / $97 < 25% і $150']; warn=['є сліди використання (стан 4)']
+2026-12-21T00:43:25+00:00 localhost python3[724386]: 2026-12-21 00:43:25,334 INFO message 2918: margin / for-parts reject(s) hidden
