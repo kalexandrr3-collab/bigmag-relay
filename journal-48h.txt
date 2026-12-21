@@ -1,11 +1,3 @@
-2026-12-19T02:54:02+00:00 localhost python3[708601]: 2026-12-19 02:54:02,711 INFO item 147735575554: no in 0.4s; reject=['маржа 18% / $132 < 25% і $150']; warn=['є сліди використання (стан 4)']
-2026-12-19T02:54:02+00:00 localhost python3[708601]: 2026-12-19 02:54:02,711 INFO message 2565: margin / for-parts reject(s) hidden
-2026-12-19T02:59:08+00:00 localhost python3[708601]: 2026-12-19 02:59:08,249 INFO item 920271028608: no in 0.4s; reject=['маржа 23% / $103 < 25% і $150']; warn=['доставка по США не врахована']
-2026-12-19T02:59:08+00:00 localhost python3[708601]: 2026-12-19 02:59:08,250 INFO message 2566: margin / for-parts reject(s) hidden
-2026-12-19T03:02:17+00:00 localhost python3[708601]: 2026-12-19 03:02:17,653 INFO item 128259167271: no in 1.3s; reject=['продавець (відгуки як продавця): 1 відгук(ів) як продавець, 100.0% позитивних; менше 5 відгуків як продавець']; warn=['є сліди використання (стан 4)', 'батарея не вказана', 'опис шаблонний — стан не описано']
-2026-12-19T03:02:17+00:00 localhost python3[708601]: 2026-12-19 03:02:17,653 INFO message 2567: margin / for-parts reject(s) hidden
-2026-12-19T03:03:03+00:00 localhost python3[708601]: 2026-12-19 03:03:03,360 INFO item 227668531259: no in 0.5s; reject=['дефект екрана: «m a sticker that was removed. Screen issues are hard to show in photos, b»', "вм'ятина / погнутий корпус: «ips on the screen. There is a dent near the usb-c ports on the s»", 'проблема батареї: «ches and marks.  Battery says Service Recommended. Apple MacBook Air 2022 13" M»']; warn=['є сліди використання (стан 4)', 'батарея 61%', 'доставка по США не врахована']
-2026-12-19T03:03:03+00:00 localhost python3[708601]: 2026-12-19 03:03:03,361 INFO message 2568: margin / for-parts reject(s) hidden
 2026-12-19T03:10:13+00:00 localhost python3[708601]: 2026-12-19 03:10:13,724 INFO item 138017318136: no in 0.6s; reject=['маржа 23% / $194 < 25% і $150']; warn=[]
 2026-12-19T03:10:13+00:00 localhost python3[708601]: 2026-12-19 03:10:13,732 INFO message 2569: margin / for-parts reject(s) hidden
 2026-12-19T03:21:11+00:00 localhost python3[708601]: 2026-12-19 03:21:11,919 INFO item 840233069561: AI ok in 8.7s (4 img): MacBook Air M1 16GB/512GB, батарея 96% при 172 циклах; на екрані лише дрібні сліди та відблиски, чіт
@@ -1157,3 +1149,5 @@
 2026-12-21T02:44:27+00:00 localhost python3[724386]: 2026-12-21 02:44:27,501 INFO USD rate 45.30 (minfin)
 2026-12-21T02:44:28+00:00 localhost python3[724386]: 2026-12-21 02:44:28,017 INFO item 206782156281: no in 0.5s; reject=['неоригінальна / замінена деталь: «in excellent condition having had a new screen installed to replaced a scratched one.\nThis»']; warn=['батарея невідома — заміну враховано']
 2026-12-21T02:44:28+00:00 localhost python3[724386]: 2026-12-21 02:44:28,017 INFO message 2942: margin / for-parts reject(s) hidden
+2026-12-21T02:50:27+00:00 localhost python3[724386]: 2026-12-21 02:50:27,496 INFO item 920277657638: no in 0.4s; reject=['маржа 17% / $157 < 25% і $150']; warn=['опис шаблонний — стан не описано', 'доставка по США не врахована']
+2026-12-21T02:50:27+00:00 localhost python3[724386]: 2026-12-21 02:50:27,496 INFO message 2943: margin / for-parts reject(s) hidden
