@@ -1,7 +1,3 @@
-2026-12-19T04:52:13+00:00 localhost python3[708601]: 2026-12-19 04:52:13,531 INFO item 227668618170: no in 0.4s; reject=['неоригінальна / замінена деталь: «r from regular use.\n84% battery health.\nScreen has been replaced as shown in photos.»', 'маржа 18% / $111 < 25% і $150']; warn=['продається AS-IS', 'є сліди використання (стан 4)', 'доставка по США не врахована']
-2026-12-19T04:52:13+00:00 localhost python3[708601]: 2026-12-19 04:52:13,533 INFO message 2584: margin / for-parts reject(s) hidden
-2026-12-19T04:52:15+00:00 localhost python3[708601]: 2026-12-19 04:52:15,123 INFO item 880219354467: no in 0.5s; reject=['тріщина / розбито: «13 - 128 GB - Pink (Unlocked) Cracked Back glass but otherwise in w»', 'дефект екрана: «13 - 128 GB - Pink (Unlocked) Cracked Back glass but otherwise in working cond»', 'маржа 42% / $131 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $155)']; warn=['батарея невідома — заміну враховано', 'доставка по США не врахована']
-2026-12-19T04:52:15+00:00 localhost python3[708601]: 2026-12-19 04:52:15,123 INFO message 2585: margin / for-parts reject(s) hidden
 2026-12-19T05:21:09+00:00 localhost python3[708601]: 2026-12-19 05:21:09,176 INFO item 336949458705: AI ok in 4.0s (16 img): Рожевий iPhone 16 Plus без видимих дефектів, корпус як новий, розблокований, IMEI чистий, Find My ви
 2026-12-19T05:21:09+00:00 localhost python3[708601]: 2026-12-19 05:21:09,179 INFO item 336949458705: no in 4.4s; reject=['маржа 11% / $73 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $157)']; warn=['батарея невідома — заміну враховано']
 2026-12-19T05:21:09+00:00 localhost python3[708601]: 2026-12-19 05:21:09,180 INFO message 2586: margin / for-parts reject(s) hidden
@@ -1140,3 +1136,6 @@
 2026-12-21T04:28:37+00:00 localhost python3[724386]: 2026-12-21 04:28:37,123 INFO message 2951: margin / for-parts reject(s) hidden
 2026-12-21T04:32:26+00:00 localhost python3[724386]: 2026-12-21 04:32:26,911 INFO item 801066850165: no in 0.4s; reject=['маржа 23% / $183 < 25% і $150']; warn=['доставка по США не врахована']
 2026-12-21T04:32:26+00:00 localhost python3[724386]: 2026-12-21 04:32:26,913 INFO message 2952: margin / for-parts reject(s) hidden
+2026-12-21T05:04:27+00:00 localhost python3[724386]: 2026-12-21 05:04:27,129 INFO USD rate 45.30 (minfin)
+2026-12-21T05:04:27+00:00 localhost python3[724386]: 2026-12-21 05:04:27,518 INFO item 206782360366: no in 0.4s; reject=['тріщина / розбито: «um (Unlocked) White titanium, cracked back glass, 78% battery, 1202»', 'дефект екрана: «um (Unlocked) White titanium, cracked back glass, 78% battery, 1202 cycles, 12»', 'маржа 21% / $125 < 25% і $150']; warn=['1202 циклів', 'доставка по США не врахована']
+2026-12-21T05:04:27+00:00 localhost python3[724386]: 2026-12-21 05:04:27,518 INFO message 2953: margin / for-parts reject(s) hidden
