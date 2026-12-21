@@ -1,5 +1,3 @@
-2026-12-19T11:47:10+00:00 localhost python3[714617]: 2026-12-19 11:47:10,605 INFO item 206779152877: no in 0.6s; reject=['неоригінальна / замінена деталь: «BOX NOT INCLUDED\nI WILL ALSO THROW IN A AFTER MARKET CHARGER IF YOU NEED IT LET ME KNOW (J»', 'маржа 19% / $105 < 25% і $150']; warn=[]
-2026-12-19T11:47:10+00:00 localhost python3[714617]: 2026-12-19 11:47:10,605 INFO message 2620: margin / for-parts reject(s) hidden
 2026-12-19T11:55:17+00:00 localhost python3[714617]: 2026-12-19 11:55:17,191 INFO item 206779158091: AI defect in 3.2s (13 img): Скріншот Display показує «Unknown Part» — екран неоригінальний; корпус має легкі сліди використання,
 2026-12-19T11:55:17+00:00 localhost python3[714617]: 2026-12-19 11:55:17,191 INFO item 206779158091: no in 7.4s; reject=['AI: Скріншот дисплея: «Unknown Part» — екран неоригінальний або не верифікується; неоригінальна деталь / Unknown Part на фото']; warn=['є сліди використання (стан 4)']
 2026-12-19T11:55:17+00:00 localhost python3[714617]: 2026-12-19 11:55:17,191 INFO message 2621: margin / for-parts reject(s) hidden
