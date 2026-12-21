@@ -1,6 +1,3 @@
-2026-12-19T23:28:23+00:00 localhost python3[714617]: 2026-12-19 23:28:23,127 INFO USD rate 45.32 (minfin)
-2026-12-19T23:28:23+00:00 localhost python3[714617]: 2026-12-19 23:28:23,681 INFO item 287807664550: no in 0.6s; reject=['неоригінальна / замінена деталь: «rks as intended the display battery and camera have all been replaced. The battery and cam»', 'маржа 22% / $110 < 25% і $150']; warn=[]
-2026-12-19T23:28:23+00:00 localhost python3[714617]: 2026-12-19 23:28:23,681 INFO message 2736: margin / for-parts reject(s) hidden
 2026-12-19T23:35:22+00:00 localhost python3[714617]: 2026-12-19 23:35:22,804 INFO item 327516648049: no in 0.4s; reject=['тріщина / розбито: «dition overall. Back glass is cracked and because of this, the came»']; warn=['продавець просить читати опис', 'є сліди використання (стан 4)', '1035 циклів']
 2026-12-19T23:35:22+00:00 localhost python3[714617]: 2026-12-19 23:35:22,806 INFO message 2737: margin / for-parts reject(s) hidden
 2026-12-19T23:37:05+00:00 localhost python3[714617]: Traceback (most recent call last):
@@ -1325,3 +1322,10 @@
 2026-12-21T23:16:45+00:00 localhost python3[724386]: 2026-12-21 23:16:45,160 INFO message 3213: margin / for-parts reject(s) hidden
 2026-12-21T23:19:40+00:00 localhost python3[724386]: 2026-12-21 23:19:40,033 INFO item 366897524973: no in 0.4s; reject=['блокування / MDM / iCloud: «d  Activation Lock: Disabled  MDM enrollment: None reported  Co»', 'маржа 13% / $93 < 25% і $150']; warn=['доставка по США не врахована']
 2026-12-21T23:19:40+00:00 localhost python3[724386]: 2026-12-21 23:19:40,033 INFO message 3214: margin / for-parts reject(s) hidden
+2026-12-21T23:24:45+00:00 localhost python3[724386]: 2026-12-21 23:24:45,728 INFO item 237265347149: no in 0.4s; reject=['маржа 21% / $70 < 25% і $150']; warn=['є сліди використання (стан 4)']
+2026-12-21T23:24:45+00:00 localhost python3[724386]: 2026-12-21 23:24:45,728 INFO message 3215: margin / for-parts reject(s) hidden
+2026-12-21T23:29:56+00:00 localhost python3[724386]: 2026-12-21 23:29:56,894 INFO item 940185769073: AI ok in 4.6s (13 img): Mint зі слів продавця — косметику на фото не оцінено. Тріщин екрана не видно, батарея 100% з опису,
+2026-12-21T23:29:56+00:00 localhost python3[724386]: 2026-12-21 23:29:56,896 INFO item 940185769073: no in 5.0s; reject=['маржа 19% / $240 < 25% і $150']; warn=['є сліди використання (стан 4)', 'доставка по США не врахована']
+2026-12-21T23:29:56+00:00 localhost python3[724386]: 2026-12-21 23:29:56,896 INFO message 3216: margin / for-parts reject(s) hidden
+2026-12-21T23:31:39+00:00 localhost python3[724386]: 2026-12-21 23:31:39,882 INFO item 840240194533: no in 0.5s; reject=['маржа 13% / $68 < 25% і $150']; warn=['доставка по США не врахована']
+2026-12-21T23:31:39+00:00 localhost python3[724386]: 2026-12-21 23:31:39,882 INFO message 3217: margin / for-parts reject(s) hidden
