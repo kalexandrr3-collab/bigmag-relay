@@ -1,14 +1,3 @@
-2026-12-19T20:35:19+00:00 localhost python3[714617]: 2026-12-19 20:35:19,741 INFO item 287807461623: no in 0.4s; reject=['маржа 19% / $89 < 25% і $150']; warn=[]
-2026-12-19T20:35:19+00:00 localhost python3[714617]: 2026-12-19 20:35:19,741 INFO message 2701: margin / for-parts reject(s) hidden
-2026-12-19T20:36:24+00:00 localhost python3[714617]: 2026-12-19 20:36:24,480 INFO item 198879813369: AI ok in 6.4s (3 img): Корпус і екран без видимих дефектів, зарядка в комплекті; екран «Activate Mac» — це звичайна активац
-2026-12-19T20:36:24+00:00 localhost python3[714617]: 2026-12-19 20:36:24,481 INFO item 198879813369: no in 6.9s; reject=['маржа 23% / $352 < 25% і $150']; warn=['доставка по США не врахована']
-2026-12-19T20:36:24+00:00 localhost python3[714617]: 2026-12-19 20:36:24,481 INFO message 2702: margin / for-parts reject(s) hidden
-2026-12-19T20:42:18+00:00 localhost python3[714617]: 2026-12-19 20:42:18,743 INFO item 377748212779: no in 0.7s; reject=['вже недоступний']; warn=['опис шаблонний — стан не описано', 'батарея невідома — заміну враховано', 'доставка по США не врахована']
-2026-12-19T20:42:18+00:00 localhost python3[714617]: 2026-12-19 20:42:18,744 INFO message 2703: margin / for-parts reject(s) hidden
-2026-12-19T20:44:18+00:00 localhost python3[714617]: 2026-12-19 20:44:18,513 INFO item 820502407113: no in 0.5s; reject=['функціональна несправність: «ion properly and sound great. Logic Board repaired by Apple.  ✓ We stand proud»']; warn=['є сліди використання (стан 4)']
-2026-12-19T20:44:18+00:00 localhost python3[714617]: 2026-12-19 20:44:18,513 INFO message 2704: margin / for-parts reject(s) hidden
-2026-12-19T20:45:19+00:00 localhost python3[714617]: 2026-12-19 20:45:19,330 INFO item 860247999640: no in 0.4s; reject=['неоригінальна / замінена деталь: «with 68% battery health. The screen and back glass have been replaced, and the display is »', 'маржа 23% / $125 < 25% і $150']; warn=[]
-2026-12-19T20:45:19+00:00 localhost python3[714617]: 2026-12-19 20:45:19,331 INFO message 2705: margin / for-parts reject(s) hidden
 2026-12-19T20:49:18+00:00 localhost python3[714617]: 2026-12-19 20:49:18,177 INFO item 237260403631: no in 0.4s; reject=['маржа 11% / $82 < 20% і $150']; warn=['є сліди використання (стан 4)']
 2026-12-19T20:49:18+00:00 localhost python3[714617]: 2026-12-19 20:49:18,178 INFO message 2706: margin / for-parts reject(s) hidden
 2026-12-19T20:56:23+00:00 localhost python3[714617]: 2026-12-19 20:56:23,867 INFO item 307343940759: AI ok in 3.8s (7 img): Видимих сколів чи тріщин немає; iPhone 14 Pro Deep Purple, екран працює, налаштування без блокувань,
@@ -1335,3 +1324,18 @@
 2026-12-21T20:31:43+00:00 localhost python3[724386]: 2026-12-21 20:31:43,627 INFO item 801069204642: AI ok in 4.8s (12 img): Модель збігається (M4, 16 ГБ); на корпусі й кришці помітні плями та сліди використання, сколів немає
 2026-12-21T20:31:43+00:00 localhost python3[724386]: 2026-12-21 20:31:43,627 INFO item 801069204642: no in 5.2s; reject=['маржа 16% / $206 < 25% і $150']; warn=[]
 2026-12-21T20:31:43+00:00 localhost python3[724386]: 2026-12-21 20:31:43,627 INFO message 3182: margin / for-parts reject(s) hidden
+2026-12-21T20:32:38+00:00 localhost python3[724386]: 2026-12-21 20:32:38,460 INFO item 168941411753: same seller / title / price as a lot within 24h, skipped
+2026-12-21T20:32:39+00:00 localhost python3[724386]: 2026-12-21 20:32:39,849 INFO item 128263449804: no in 0.4s; reject=['маржа 13% / $75 < 25% і $150']; warn=[]
+2026-12-21T20:32:39+00:00 localhost python3[724386]: 2026-12-21 20:32:39,850 INFO message 3184: margin / for-parts reject(s) hidden
+2026-12-21T20:36:56+00:00 localhost python3[724386]: 2026-12-21 20:36:56,400 INFO item 227672204693: no in 0.5s; reject=['маржа 12% / $85 < 25% і $150']; warn=[]
+2026-12-21T20:36:56+00:00 localhost python3[724386]: 2026-12-21 20:36:56,400 INFO message 3185: margin / for-parts reject(s) hidden
+2026-12-21T20:37:39+00:00 localhost python3[724386]: 2026-12-21 20:37:39,607 INFO item 128263454585: no in 0.4s; reject=['не вмикається / не завантажується: «ase see pictures. Laptop only no power cord»', 'маржа 10% / $102 < 25% і $150']; warn=['опис шаблонний — стан не описано', 'доставка по США не врахована']
+2026-12-21T20:37:39+00:00 localhost python3[724386]: 2026-12-21 20:37:39,608 INFO message 3186: margin / for-parts reject(s) hidden
+2026-12-21T20:38:38+00:00 localhost python3[724386]: 2026-12-21 20:38:38,938 INFO item 336954122399: no in 0.5s; reject=['дефект екрана: «h the Battery and screen, the screen is starting to get OLED bleed up around the Dynamic I»', 'неоригінальна / замінена деталь: «This is an iPhone 14 Pro 256gb, Both cameras have been replaced along with the Battery and»']; warn=['продавець просить читати опис', 'батарея невідома — заміну враховано', 'доставка по США не врахована']
+2026-12-21T20:38:38+00:00 localhost python3[724386]: 2026-12-21 20:38:38,939 INFO message 3187: margin / for-parts reject(s) hidden
+2026-12-21T20:39:38+00:00 localhost python3[724386]: 2026-12-21 20:39:38,486 INFO item 287810576940: no in 0.4s; reject=['маржа 14% / $62 < 25% і $150']; warn=['є сліди використання (стан 4)']
+2026-12-21T20:39:38+00:00 localhost python3[724386]: 2026-12-21 20:39:38,486 INFO message 3188: margin / for-parts reject(s) hidden
+2026-12-21T20:44:38+00:00 localhost python3[724386]: 2026-12-21 20:44:38,841 INFO item 840239946829: no in 0.5s; reject=['блокування / MDM / iCloud: «ean  General List Status: No  Blacklist Records: 0  The Apple iPhone»', 'блокування / оператор: «umber: 359572768013455 \n Blacklist Status: Clean\n General L»', 'маржа 12% / $128 < 20% і $150']; warn=[]
+2026-12-21T20:44:38+00:00 localhost python3[724386]: 2026-12-21 20:44:38,841 INFO message 3189: margin / for-parts reject(s) hidden
+2026-12-21T20:46:38+00:00 localhost python3[724386]: 2026-12-21 20:46:38,124 INFO item 237265088923: no in 0.4s; reject=['сколи / відсутня фарба на корпусі — потрібна заміна корпусу: «g light scratches, scuffs and worn finishes. (See photos) IT IS FULLY U»', 'маржа 10% / $55 < 25% і $150']; warn=['є сліди використання (стан 4)', 'розбіжність з пошуком: модель (14 pro)', 'доставка по США не врахована']
+2026-12-21T20:46:38+00:00 localhost python3[724386]: 2026-12-21 20:46:38,124 INFO message 3190: margin / for-parts reject(s) hidden
