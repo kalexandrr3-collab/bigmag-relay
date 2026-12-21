@@ -137,4 +137,16 @@ bad += _chk("week totals", "✅ підходять: 4 · ⚠️ перевіри
 bad += _chk("week avg margin", "  середня маржа ✅: $200" in _w, True)
 _d = _st.summary("2026-12-15")
 bad += _chk("day still one day", ("✅ підходять: 1 · ⚠️ перевірити: 0 · ❌ ні: 0" in _d, "по днях" in _d), (True, False))
+# 22.12: seller put the SSD size into «RAM Size» (256 GB) -> ignored, RAM from the search; AI About screenshot wins
+_a = "MacBook Pro 13 M2 2022 8GB 256GB | C4 review"
+_it = it("Apple MacBook Pro 13 M2 2022 256GB Space Gray", 440, "Works great. Battery 90%, 212 cycles. Comes with charger.",
+         475, 99.0, "Apple M2", "256 GB", "256 GB", "13.3 in")
+_e = relay.evaluate(_it, _a, P, R)
+bad += _chk("ram 256 in specifics ignored", (_e["facts"]["spec"], "price_note" in _e["facts"]), ("MBP 13 M2 8/256", False))
+_it2 = it("Apple MacBook Pro 13 M2 2022 256GB Space Gray", 440, "Works great. Battery 90%, 212 cycles. Comes with charger.",
+          475, 99.0, "Apple M2", "16 GB", "256 GB", "13.3 in")
+_e2 = relay.evaluate(_it2, _a, P, R)
+_e3 = relay.apply_ai(_e2, {"verdict": "ok", "ram_gb": 8}, _it2, _a, P, R)
+bad += _chk("AI About RAM 8 overrides 16", (_e2["facts"]["spec"], _e3["facts"]["spec"], bool(_e3["facts"].get("ram_note"))),
+            ("MBP 13 M2 16/256", "MBP 13 M2 8/256", True))
 print("FAILS", bad)

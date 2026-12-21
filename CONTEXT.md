@@ -51,6 +51,9 @@ ANTHROPIC_API_KEY. Never put secrets in the repo, logs or chat. The owner enters
   - The AI also reads battery %, cycle count and charger-in-photos and can rescue a lot rejected only on margin.
 - Grade 5 only on explicit words (excellent, mint, like new…) or condition IDs 2010/1500/2000, or if the AI
   sees a clean grade-5 device on the photos and the margin passes only in grade 5.
+- RAM (22.12): eBay «RAM Size» is used only if it is a real RAM size (8/16/18/24/32/36/48/64/96/128) — sellers often put
+  the SSD size there; otherwise RAM comes from the text / the search. The AI reads «Memory» on the About This Mac
+  screenshot (`ram_gb`); if it differs, the lot is re-evaluated with that RAM and the card says so.
 - If the configuration is not in `prices.json` but the same model with less RAM is, that price is used as a
   floor ("ціна за 8GB RAM — мінімум"). If the floor fails → ⚠️ "НЕМАЄ В ПРАЙСІ".
 - Owner, 17.12: **no ❌ lot is posted at all** (margin, defects, locks, seller…); all are still counted in the daily stats.

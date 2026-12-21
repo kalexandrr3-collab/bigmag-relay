@@ -509,7 +509,7 @@ def spec_from_item(item):
         year = year_of(asp.get("release year", "")) or year_of(title)
     ram = None
     m = re.search(r"(\d+)\s*GB", asp.get("ram size", ""), re.I)
-    if m:
+    if m and int(m.group(1)) in RAM_VALUES:  # owner, 22.12: sellers put the SSD size there (e.g. 256 GB) — ignore it
         ram = int(m.group(1))
     if ram is None:  # not in item specifics: try the listing title / seller notes
         ram = ram_from_text(f"{title}\n{item.get('conditionDescription') or ''}")
@@ -1103,6 +1103,8 @@ def render(ev):
     # owner, 17.12: the AI comment is not shown in the card (its findings still drive the verdict / notes)
     if f.get("price_note"):
         lines.append(f["price_note"])
+    if f.get("ram_note"):
+        lines.append(f["ram_note"])
     if f.get("battery_note") and ev["verdict"] == "no":  # otherwise it goes into the «Стан» line (owner, 17.12)
         lines.append(f["battery_note"])
     if f.get("glass_note"):
@@ -1576,6 +1578,7 @@ AI_SYSTEM = """Ти перевіряєш оголошення eBay з вжива
 "unlocked":true якщо з назви/опису/скріншота (напр. «Carrier Lock: No SIM restrictions») видно, що iPhone без прив'язки до оператора, false якщо видно прив'язку, null якщо не видно (для MacBook null),
 "photo_model":"яку модель видно на ФОТО (напр. «iPhone 15» / «iPhone 15 Pro» / «MacBook Air M2»), за зовнішніми ознаками: кількість камер, форма блоку камер, Dynamic Island / виріз, кнопки, кольори, корпус; або зі скріншота About; null якщо не видно",
 "model_match":false ЛИШЕ якщо на фото явно ІНША модель, ніж в очікуваній специфікації (напр. очікується 15 Pro з 3 камерами, а на фото 2 камери = iPhone 15); true якщо збігається; null якщо не можна визначити,
+"ram_gb":обсяг оперативної пам'яті MacBook (Memory) зі скріншота About This Mac, числом, або null (для iPhone null),
 "spec_ok":true якщо пристрій відповідає очікуваній специфікації (модель, пам'ять, RAM/процесор — з опису чи скріншотів About), false якщо видно іншу, null якщо не видно,
 "parts_genuine":true якщо на скріншоті Parts and Service History усі деталі Genuine Apple Part, false якщо Unknown Part, null якщо такого скріншота немає}
 grade — ТІЛЬКИ за станом КОРПУСУ (рамка, задня кришка, кути, кришка ноутбука), екран НЕ враховуй: 5 — корпус як новий, без помітних подряпин і потертостей; 4 — на корпусі є помітні сліди використання; null — якщо косметику не оцінював (Mint) або фото не дозволяють.
@@ -1701,11 +1704,29 @@ def apply_ai(ev, res, item, alias, prices, rate):
         pass
     if res.get("charger_in_photos") is True and ev["facts"].get("charger_unknown"):
         add.append("Charger included (AI: на фото)")
-    if add:
+    # owner, 22.12: MacBook RAM from the About This Mac screenshot beats the item specifics
+    ram_fix = None
+    try:
+        rg = int(res.get("ram_gb") or 0)
+        m_ram = re.match(r"MB[AP] .*? (\d+)/", ev["facts"].get("spec") or "")
+        if rg in RAM_VALUES and m_ram and int(m_ram.group(1)) != rg:
+            ram_fix = rg
+    except (TypeError, ValueError):
+        pass
+    if add or ram_fix:
         item = dict(item)
+        if ram_fix:
+            item["localizedAspects"] = [a for a in item.get("localizedAspects") or []
+                                        if (a.get("name") or "").lower() != "ram size"] + \
+                [{"name": "RAM Size", "value": f"{ram_fix} GB"}]
+            item["title"] = re.sub(r"\b\d{1,3}\s*GB\s*(?:of\s*)?(?:unified\s*)?(?:RAM|memory)\b", "", item.get("title") or "",
+                                   flags=re.I)
         item["description"] = (item.get("description") or "") + "".join("<br>" + a for a in add)
         ev2 = evaluate(item, alias, prices, rate)
         ev2["item_id"] = ev.get("item_id")
+        if ram_fix:
+            ev2["facts"]["ram_note"] = f"RAM {ram_fix}GB — зі скріншота About (у характеристиках eBay інше)"
+            ev2["warn"] = [w for w in ev2["warn"] if not w.startswith(("RAM не вказано", "розбіжність з пошуком: RAM"))]
         ev = ev2
     defects = [d for d in (res.get("defects") or []) if d]
     if res.get("unknown_part"):
