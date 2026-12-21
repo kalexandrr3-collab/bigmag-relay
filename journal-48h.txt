@@ -1,6 +1,3 @@
-2026-12-19T15:59:16+00:00 localhost python3[714617]: 2026-12-19 15:59:16,925 INFO item 366893051585: AI ok in 3.8s (10 img): MacBook Pro 14" M1 Pro 16GB відповідає специфікації, батарея 95% і 52 цикли, видимих дефектів немає,
-2026-12-19T15:59:16+00:00 localhost python3[714617]: 2026-12-19 15:59:16,925 INFO item 366893051585: no in 4.4s; reject=['маржа 20% / $220 < 25% і $150']; warn=['є сліди використання (стан 4)']
-2026-12-19T15:59:16+00:00 localhost python3[714617]: 2026-12-19 15:59:16,925 INFO message 2643: margin / for-parts reject(s) hidden
 2026-12-19T16:32:14+00:00 localhost python3[714617]: 2026-12-19 16:32:14,424 INFO USD rate 45.34 (minfin)
 2026-12-19T16:32:23+00:00 localhost python3[714617]: 2026-12-19 16:32:23,302 INFO item 138018324732: AI ok in 8.4s (13 img): Це iPhone 14 Pro 256GB без блокувань, батарея 75%; на рамці лише дрібні сліди використання, чітких с
 2026-12-19T16:32:23+00:00 localhost python3[714617]: 2026-12-19 16:32:23,303 INFO item 138018324732: no in 8.9s; reject=['маржа 28% / $142 < 25% і $150']; warn=[]
@@ -1262,3 +1259,14 @@
 2026-12-21T15:52:38+00:00 localhost python3[724386]: 2026-12-21 15:52:38,304 INFO message 3089: margin / for-parts reject(s) hidden
 2026-12-21T15:52:38+00:00 localhost python3[724386]: 2026-12-21 15:52:38,910 INFO item 960336983689: same seller / title / price as a lot within 24h, skipped
 2026-12-21T15:56:31+00:00 localhost python3[724386]: 2026-12-21 15:56:31,816 INFO item 801068573648: same seller / title / price as a lot within 24h, skipped
+2026-12-21T16:00:31+00:00 localhost python3[724386]: 2026-12-21 16:00:31,922 INFO item 801068583122: same seller / title / price as a lot within 24h, skipped
+2026-12-21T16:08:32+00:00 localhost python3[724386]: 2026-12-21 16:08:32,426 INFO item 138022439150: no in 0.7s; reject=['маржа 24% / $124 < 25% і $150']; warn=[]
+2026-12-21T16:08:32+00:00 localhost python3[724386]: 2026-12-21 16:08:32,427 INFO message 3093: margin / for-parts reject(s) hidden
+2026-12-21T16:11:34+00:00 localhost python3[724386]: 2026-12-21 16:11:34,361 INFO item 366897018813: AI defect in 2.4s (12 img): В описі «Apple Business Activated» — це MDM; також є помітні подряпини на кришці, зарядки немає.
+2026-12-21T16:11:34+00:00 localhost python3[724386]: 2026-12-21 16:11:34,363 INFO item 366897018813: no in 2.7s; reject=['маржа 19% / $218 < 25% і $150']; warn=['є сліди використання (стан 4)']
+2026-12-21T16:11:34+00:00 localhost python3[724386]: 2026-12-21 16:11:34,363 INFO message 3094: margin / for-parts reject(s) hidden
+2026-12-21T16:11:35+00:00 localhost python3[724386]: 2026-12-21 16:11:35,129 INFO item 407448269995: no in 0.5s; reject=["вм'ятина / погнутий корпус: «scratches, scuffs, and small dings throughout. The hinges are in»", 'маржа 13% / $104 < 25% і $150']; warn=['є сліди використання (стан 4)']
+2026-12-21T16:11:35+00:00 localhost python3[724386]: 2026-12-21 16:11:35,130 INFO message 3095: margin / for-parts reject(s) hidden
+2026-12-21T16:13:39+00:00 localhost python3[724386]: 2026-12-21 16:13:39,249 INFO item 117576984555: AI ok in 6.9s (7 img): Дефектів не видно, специфікація збігається; на першому фото підключений кабель USB-C, але продавець
+2026-12-21T16:13:39+00:00 localhost python3[724386]: 2026-12-21 16:13:39,250 INFO item 117576984555: no in 7.4s; reject=['маржа 6% / $44 < 25% і $150']; warn=[]
+2026-12-21T16:13:39+00:00 localhost python3[724386]: 2026-12-21 16:13:39,250 INFO message 3096: margin / for-parts reject(s) hidden
