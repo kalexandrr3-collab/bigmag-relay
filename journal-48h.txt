@@ -1,14 +1,3 @@
-2026-12-19T03:21:11+00:00 localhost python3[708601]: 2026-12-19 03:21:11,919 INFO item 840233069561: AI ok in 8.7s (4 img): MacBook Air M1 16GB/512GB, батарея 96% при 172 циклах; на екрані лише дрібні сліди та відблиски, чіт
-2026-12-19T03:21:11+00:00 localhost python3[708601]: 2026-12-19 03:21:11,919 INFO item 840233069561: no in 9.2s; reject=['маржа 21% / $156 < 25% і $150']; warn=[]
-2026-12-19T03:21:11+00:00 localhost python3[708601]: 2026-12-19 03:21:11,919 INFO message 2570: margin / for-parts reject(s) hidden
-2026-12-19T03:27:03+00:00 localhost python3[708601]: 2026-12-19 03:27:03,091 INFO item 407443079967: no in 0.5s; reject=['Face ID не працює']; warn=['є сліди використання (стан 4)', 'доставка по США не врахована']
-2026-12-19T03:27:03+00:00 localhost python3[708601]: 2026-12-19 03:27:03,093 INFO message 2571: margin / for-parts reject(s) hidden
-2026-12-19T03:30:03+00:00 localhost python3[708601]: 2026-12-19 03:30:03,923 INFO item 237258664968: no in 1.2s; reject=['сколи / відсутня фарба на корпусі — потрібна заміна корпусу: «, unit has keyboard marks and a chip on screen body has nicks and lite scuffs all»']; warn=['є сліди використання (стан 4)']
-2026-12-19T03:30:03+00:00 localhost python3[708601]: 2026-12-19 03:30:03,923 INFO message 2572: margin / for-parts reject(s) hidden
-2026-12-19T03:32:17+00:00 localhost python3[708601]: 2026-12-19 03:32:17,552 INFO USD rate 45.30 (minfin)
-2026-12-19T03:32:21+00:00 localhost python3[708601]: 2026-12-19 03:32:21,678 INFO item 287806095953: AI ok in 3.7s (3 img): На фото iPhone 15 з двома камерами, видимих сколів чи тріщин немає; екран налаштування працює, замкі
-2026-12-19T03:32:21+00:00 localhost python3[708601]: 2026-12-19 03:32:21,678 INFO item 287806095953: no in 4.1s; reject=['маржа 16% / $71 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $107)']; warn=['опис шаблонний — стан не описано', 'батарея невідома — заміну враховано', 'доставка по США не врахована']
-2026-12-19T03:32:21+00:00 localhost python3[708601]: 2026-12-19 03:32:21,678 INFO message 2573: margin / for-parts reject(s) hidden
 2026-12-19T03:38:04+00:00 localhost python3[708601]: 2026-12-19 03:38:04,370 INFO item 327515408252: no in 0.5s; reject=['маржа 16% / $111 < 25% і $150']; warn=[]
 2026-12-19T03:38:04+00:00 localhost python3[708601]: 2026-12-19 03:38:04,372 INFO message 2574: margin / for-parts reject(s) hidden
 2026-12-19T03:59:03+00:00 localhost python3[708601]: 2026-12-19 03:59:03,972 INFO item 147735624141: no in 0.6s; reject=['тріщина / розбито: «7.3  The Apple iPhone 13 with cracked screen but in working conditi»', 'дефект екрана: «7.3  The Apple iPhone 13 with cracked screen but in working condition. Bla»', 'маржа 39% / $120 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $144)']; warn=['батарея невідома — заміну враховано', 'доставка по США не врахована']
@@ -1153,3 +1142,9 @@
 2026-12-21T03:07:26+00:00 localhost python3[724386]: 2026-12-21 03:07:26,584 INFO message 2944: margin / for-parts reject(s) hidden
 2026-12-21T03:14:26+00:00 localhost python3[724386]: 2026-12-21 03:14:26,649 INFO item 940183786180: no in 0.4s; reject=['блокування / MDM / iCloud: «with top-notch performance.  MDM- mobile device management. Pl»', 'маржа 30% / $98 < 25% і $150']; warn=['продавець просить читати опис', 'доставка по США не врахована']
 2026-12-21T03:14:26+00:00 localhost python3[724386]: 2026-12-21 03:14:26,649 INFO message 2945: margin / for-parts reject(s) hidden
+2026-12-21T03:29:29+00:00 localhost python3[724386]: 2026-12-21 03:29:29,586 INFO item 147737899475: AI ok in 3.3s (9 img): Дефектів не видно: корпус чистий, екран без пошкоджень, M2/8 ГБ збігається зі специфікацією, зарядка
+2026-12-21T03:29:29+00:00 localhost python3[724386]: 2026-12-21 03:29:29,587 INFO item 147737899475: no in 3.7s; reject=['маржа -5% / $-37 < 25% і $150']; warn=['доставка по США не врахована']
+2026-12-21T03:29:29+00:00 localhost python3[724386]: 2026-12-21 03:29:29,587 INFO message 2946: margin / for-parts reject(s) hidden
+2026-12-21T03:31:44+00:00 localhost python3[724386]: 2026-12-21 03:31:44,461 INFO item 377751460124: AI ok in 3.5s (6 img): Видимих дефектів немає: лише дрібні сліди використання і залишки наклейки знизу; батарея 99%, 146 ци
+2026-12-21T03:31:44+00:00 localhost python3[724386]: 2026-12-21 03:31:44,461 INFO item 377751460124: no in 3.9s; reject=['маржа 10% / $75 < 25% і $150']; warn=['є сліди використання (стан 4)', 'доставка по США не врахована']
+2026-12-21T03:31:44+00:00 localhost python3[724386]: 2026-12-21 03:31:44,462 INFO message 2947: margin / for-parts reject(s) hidden
