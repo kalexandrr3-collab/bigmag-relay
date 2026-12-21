@@ -1,27 +1,3 @@
-2026-12-19T20:02:24+00:00 localhost python3[714617]: 2026-12-19 20:02:24,422 INFO USD rate 45.34 (minfin)
-2026-12-19T20:02:24+00:00 localhost python3[714617]: 2026-12-19 20:02:24,912 INFO item 880220816521: no in 0.5s; reject=['тріщина / розбито: «evidence of wear and tear and cracked back glass.  The battery life»', 'дефект екрана: «evidence of wear and tear and cracked back glass.  The battery life is at 60%»', 'маржа 16% / $75 < 25% і $150']; warn=['продавець просить читати опис', 'є сліди використання (стан 4)', 'доставка по США не врахована']
-2026-12-19T20:02:24+00:00 localhost python3[714617]: 2026-12-19 20:02:24,912 INFO message 2688: margin / for-parts reject(s) hidden
-2026-12-19T20:03:17+00:00 localhost python3[714617]: 2026-12-19 20:03:17,438 INFO item 206779789622: no in 0.4s; reject=['маржа 24% / $100 < 25% і $150']; warn=['є сліди використання (стан 4)', 'доставка по США не врахована']
-2026-12-19T20:03:17+00:00 localhost python3[714617]: 2026-12-19 20:03:17,439 INFO message 2689: margin / for-parts reject(s) hidden
-2026-12-19T20:04:20+00:00 localhost python3[714617]: 2026-12-19 20:04:20,088 INFO item 920273791388: AI defect in 2.5s (10 img): На макро-фото правого кута кришки чітко видно скол покриття з оголеним металом; заміна корпусу потрі
-2026-12-19T20:04:20+00:00 localhost python3[714617]: 2026-12-19 20:04:20,088 INFO item 920273791388: no in 2.9s; reject=['маржа 22% / $139 < 25% і $150']; warn=['є сліди використання (стан 4)']
-2026-12-19T20:04:20+00:00 localhost python3[714617]: 2026-12-19 20:04:20,088 INFO message 2690: margin / for-parts reject(s) hidden
-2026-12-19T20:07:30+00:00 localhost python3[714617]: 2026-12-19 20:07:30,548 INFO item 860247936431: AI ok in 7.5s (15 img): Серйозних дефектів не видно, є лише дрібні сліди використання біля кута та верхнього краю; M1 8/512
-2026-12-19T20:07:30+00:00 localhost python3[714617]: 2026-12-19 20:07:30,549 INFO item 860247936431: buy in 13.8s; reject=[]; warn=['є сліди використання (стан 4)']
-2026-12-19T20:07:30+00:00 localhost python3[714617]: 2026-12-19 20:07:30,890 INFO relayed message 2691 via sendPhoto
-2026-12-19T20:07:31+00:00 localhost python3[714617]: 2026-12-19 20:07:31,646 INFO item 128260307335: no in 0.5s; reject=['маржа 24% / $121 < 25% і $150']; warn=['доставка по США не врахована']
-2026-12-19T20:07:31+00:00 localhost python3[714617]: 2026-12-19 20:07:31,646 INFO message 2692: margin / for-parts reject(s) hidden
-2026-12-19T20:08:21+00:00 localhost python3[714617]: 2026-12-19 20:08:21,174 INFO item 940181004409: AI ok in 2.8s (8 img): Екран має багато дрібних подряпин, помітних при вимкненому екрані; корпус чистий, без вм'ятин і скол
-2026-12-19T20:08:21+00:00 localhost python3[714617]: 2026-12-19 20:08:21,175 INFO item 940181004409: no in 3.2s; reject=['маржа 22% / $183 < 25% і $150']; warn=['доставка по США не врахована']
-2026-12-19T20:08:21+00:00 localhost python3[714617]: 2026-12-19 20:08:21,175 INFO message 2693: margin / for-parts reject(s) hidden
-2026-12-19T20:08:21+00:00 localhost python3[714617]: 2026-12-19 20:08:21,781 INFO item 168937991803: no in 0.4s; reject=['маржа 17% / $101 < 25% і $150']; warn=['доставка по США не врахована']
-2026-12-19T20:08:21+00:00 localhost python3[714617]: 2026-12-19 20:08:21,781 INFO message 2694: margin / for-parts reject(s) hidden
-2026-12-19T20:11:18+00:00 localhost python3[714617]: 2026-12-19 20:11:18,285 INFO item 227669408360: same seller / title / price as a lot within 24h, skipped
-2026-12-19T20:12:22+00:00 localhost python3[714617]: 2026-12-19 20:12:22,747 INFO item 198879775783: AI ok in 3.8s (8 img): MacBook Air M2 8/256 Midnight у гарному стані, батарея 100%, 74 цикли, зарядка в комплекті, дефектів
-2026-12-19T20:12:22+00:00 localhost python3[714617]: 2026-12-19 20:12:22,747 INFO item 198879775783: no in 4.3s; reject=['маржа 15% / $125 < 25% і $150']; warn=['доставка по США не врахована']
-2026-12-19T20:12:22+00:00 localhost python3[714617]: 2026-12-19 20:12:22,747 INFO message 2696: margin / for-parts reject(s) hidden
-2026-12-19T20:13:17+00:00 localhost python3[714617]: 2026-12-19 20:13:17,281 INFO item 198879777736: no in 0.4s; reject=['вже недоступний', "вм'ятина / погнутий корпус: «se including scratches and/or dents The device will have an origi»", 'маржа 21% / $147 < 25% і $150']; warn=['є сліди використання (стан 4)']
-2026-12-19T20:13:17+00:00 localhost python3[714617]: 2026-12-19 20:13:17,281 INFO message 2697: margin / for-parts reject(s) hidden
 2026-12-19T20:22:20+00:00 localhost python3[714617]: 2026-12-19 20:22:20,093 INFO item 198879787525: AI ok in 2.2s (14 img): MacBook Air M2 8/256 відповідає специфікації, корпус чистий без сколів, батарея 93%, 160 циклів, Act
 2026-12-19T20:22:20+00:00 localhost python3[714617]: 2026-12-19 20:22:20,094 INFO item 198879787525: no in 2.8s; reject=['маржа 18% / $144 < 25% і $150']; warn=['є сліди використання (стан 4)']
 2026-12-19T20:22:20+00:00 localhost python3[714617]: 2026-12-19 20:22:20,094 INFO message 2698: margin / for-parts reject(s) hidden
@@ -1341,3 +1317,11 @@
 2026-12-21T19:55:49+00:00 localhost python3[724386]: 2026-12-21 19:55:49,215 INFO relayed message 3170 via sendPhoto
 2026-12-21T19:57:38+00:00 localhost python3[724386]: 2026-12-21 19:57:38,213 INFO item 366897291195: no in 0.4s; reject=['не вмикається / не завантажується: «NCLUDED  • MacBook Pro only • NO power adapter or cable. It charges»', 'маржа 13% / $140 < 25% і $150']; warn=['є сліди використання (стан 4)', 'доставка по США не врахована']
 2026-12-21T19:57:38+00:00 localhost python3[724386]: 2026-12-21 19:57:38,213 INFO message 3171: margin / for-parts reject(s) hidden
+2026-12-21T20:06:38+00:00 localhost python3[724386]: 2026-12-21 20:06:38,252 INFO item 840239897166: no in 0.5s; reject=['проблема батареї: «properly and sound great. The battery needs to be serviced, meaning it ne»', 'маржа 11% / $60 < 25% і $150']; warn=['є сліди використання (стан 4)']
+2026-12-21T20:06:38+00:00 localhost python3[724386]: 2026-12-21 20:06:38,253 INFO message 3172: margin / for-parts reject(s) hidden
+2026-12-21T20:08:38+00:00 localhost python3[724386]: 2026-12-21 20:08:38,782 INFO item 920280110182: no in 0.7s; reject=["вм'ятина / погнутий корпус: «wear overall and has a small dent on the bezel. Swipe or tap a»", 'маржа 27% / $104 < 25% і $150']; warn=['є сліди використання (стан 4)']
+2026-12-21T20:08:38+00:00 localhost python3[724386]: 2026-12-21 20:08:38,782 INFO message 3173: margin / for-parts reject(s) hidden
+2026-12-21T20:11:38+00:00 localhost python3[724386]: 2026-12-21 20:11:38,930 INFO item 920280119716: no in 0.6s; reject=['маржа 22% / $171 < 25% і $150']; warn=[]
+2026-12-21T20:11:38+00:00 localhost python3[724386]: 2026-12-21 20:11:38,930 INFO message 3174: margin / for-parts reject(s) hidden
+2026-12-21T20:16:38+00:00 localhost python3[724386]: 2026-12-21 20:16:38,394 INFO item 940185439047: no in 0.4s; reject=['маржа 10% / $107 < 25% і $150']; warn=['продається AS-IS', 'є сліди використання (стан 4)']
+2026-12-21T20:16:38+00:00 localhost python3[724386]: 2026-12-21 20:16:38,394 INFO message 3175: margin / for-parts reject(s) hidden
