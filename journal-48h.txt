@@ -1,9 +1,3 @@
-2026-12-20T18:05:24+00:00 localhost python3[724386]: 2026-12-20 18:05:24,062 INFO item 257907575739: no in 0.4s; reject=['маржа 23% / $182 < 25% і $150']; warn=[]
-2026-12-20T18:05:24+00:00 localhost python3[724386]: 2026-12-20 18:05:24,064 INFO message 2855: margin / for-parts reject(s) hidden
-2026-12-20T18:09:23+00:00 localhost python3[724386]: 2026-12-20 18:09:23,440 INFO item 407446292008: same seller / title / price as a lot within 24h, skipped
-2026-12-20T18:13:26+00:00 localhost python3[724386]: 2026-12-20 18:13:26,981 INFO item 801065092613: AI ok in 3.1s (6 img): Фото показують iPhone 13 у п'яти кольорах (шість пристроїв), більшість є стоковими рендерами; дефект
-2026-12-20T18:13:26+00:00 localhost python3[724386]: 2026-12-20 18:13:26,982 INFO item 801065092613: no in 4.3s; reject=['маржа 8% / $29 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $54)']; warn=['продавець просить читати опис', 'батарея невідома — заміну враховано']
-2026-12-20T18:13:26+00:00 localhost python3[724386]: 2026-12-20 18:13:26,982 INFO message 2857: margin / for-parts reject(s) hidden
 2026-12-20T18:48:25+00:00 localhost python3[724386]: 2026-12-20 18:48:25,590 INFO USD rate 45.31 (minfin)
 2026-12-20T18:48:25+00:00 localhost python3[724386]: 2026-12-20 18:48:25,994 INFO item 860250259302: no in 0.4s; reject=['маржа 6% / $29 < 25% і $150']; warn=['є сліди використання (стан 4)']
 2026-12-20T18:48:25+00:00 localhost python3[724386]: 2026-12-20 18:48:25,995 INFO message 2858: margin / for-parts reject(s) hidden
@@ -1282,3 +1276,13 @@
 2026-12-22T18:02:45+00:00 localhost python3[751338]: 2026-12-22 18:02:45,601 INFO item 366899174196: AI defect in 6.3s (10 img): Сліди клавіатури на екрані, подряпане дно, різні серійні номери; зарядки немає.
 2026-12-22T18:02:45+00:00 localhost python3[751338]: 2026-12-22 18:02:45,602 INFO item 366899174196: no in 7.0s; reject=['маржа 17% / $120 < 25% і $150']; warn=['є сліди використання (стан 4)']
 2026-12-22T18:02:45+00:00 localhost python3[751338]: 2026-12-22 18:02:45,602 INFO message 3354: margin / for-parts reject(s) hidden
+2026-12-22T18:04:39+00:00 localhost python3[751338]: 2026-12-22 18:04:39,623 INFO item 820513383714: no in 0.8s; reject=["вм'ятина / погнутий корпус: «n due to some deep scratches, dents and wear. All of the ports ar»"]; warn=['є сліди використання (стан 4)']
+2026-12-22T18:04:39+00:00 localhost python3[751338]: 2026-12-22 18:04:39,624 INFO message 3355: margin / for-parts reject(s) hidden
+2026-12-22T18:11:39+00:00 localhost python3[751338]: 2026-12-22 18:11:39,745 INFO item 820513418310: no in 0.5s; reject=['не працює / на запчастини: «era Issues  Condition: Used – For Parts or Not Working  Description:»', "тріщина / розбито: «ssues What's Included.   Back cracked and Camera issue Title: Apple»", 'функціональна несправність: «Included.   Back cracked and Camera issue Title: Apple iPhone 15 Plus 2»']; warn=['продається AS-IS', 'продавець просить читати опис']
+2026-12-22T18:11:39+00:00 localhost python3[751338]: 2026-12-22 18:11:39,747 INFO message 3356: margin / for-parts reject(s) hidden
+2026-12-22T18:12:59+00:00 localhost python3[751338]: 2026-12-22 18:12:59,676 INFO item 327521371655: AI defect in 5.7s (10 img): Корпус має чіткі сколи фарби, особливо на верхньому торці, тому потрібна заміна корпусу.
+2026-12-22T18:12:59+00:00 localhost python3[751338]: 2026-12-22 18:12:59,676 INFO item 327521371655: no in 12.7s; reject=['AI: Сколи фарби на верхньому торці біля камер, видно метал; Сколи покриття на кромці нижнього торця біля порту та кутів; Дрібні сколи фарби вздовж бокових країв задньої частини']; warn=['є сліди використання (стан 4)', 'доставка по США не врахована']
+2026-12-22T18:12:59+00:00 localhost python3[751338]: 2026-12-22 18:12:59,676 INFO message 3357: margin / for-parts reject(s) hidden
+2026-12-22T18:16:40+00:00 localhost python3[751338]: 2026-12-22 18:16:40,895 INFO USD rate 45.15 (minfin)
+2026-12-22T18:16:41+00:00 localhost python3[751338]: 2026-12-22 18:16:41,341 INFO item 860256609861: no in 0.4s; reject=['тріщина / розбито: «more of the camera lenses are cracked/damaged. Please view our clos»', "вм'ятина / погнутий корпус: «e scuffs, scratches, wear and dings along the corner, see photos.»"]; warn=['є сліди використання (стан 4)']
+2026-12-22T18:16:41+00:00 localhost python3[751338]: 2026-12-22 18:16:41,341 INFO message 3358: margin / for-parts reject(s) hidden
