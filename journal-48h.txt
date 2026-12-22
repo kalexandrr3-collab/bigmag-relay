@@ -1,7 +1,3 @@
-2026-12-20T14:45:19+00:00 localhost python3[724386]: 2026-12-20 14:45:19,864 INFO item 307344878406: no in 0.5s; reject=['маржа 15% / $83 < 25% і $150']; warn=[]
-2026-12-20T14:45:19+00:00 localhost python3[724386]: 2026-12-20 14:45:19,864 INFO message 2817: margin / for-parts reject(s) hidden
-2026-12-20T14:48:19+00:00 localhost python3[724386]: 2026-12-20 14:48:19,788 INFO item 377749997319: no in 0.4s; reject=["неоригінальна / замінена деталь: «rge cycles, and the phone shows Apple's Important Battery Message (see photos). Also note »", 'маржа 27% / $120 < 25% і $150']; warn=['продається AS-IS', 'є сліди використання (стан 4)']
-2026-12-20T14:48:19+00:00 localhost python3[724386]: 2026-12-20 14:48:19,788 INFO message 2818: margin / for-parts reject(s) hidden
 2026-12-20T15:07:20+00:00 localhost python3[724386]: 2026-12-20 15:07:20,673 INFO USD rate 45.32 (minfin)
 2026-12-20T15:07:29+00:00 localhost python3[724386]: 2026-12-20 15:07:29,060 INFO item 257907328912: AI ok in 8.0s (6 img): Корпус і торці чисті, без сколів фарби чи вм'ятин; батарея 72% з опису, екран із плівкою.
 2026-12-20T15:07:29+00:00 localhost python3[724386]: 2026-12-20 15:07:29,061 INFO item 257907328912: buy in 8.4s; reject=[]; warn=[]
