@@ -1,5 +1,3 @@
-2026-12-20T22:59:24+00:00 localhost python3[724386]: 2026-12-20 22:59:24,167 INFO item 366895505893: no in 0.5s; reject=['тріщина / розбито: «* Factory Carrier Unlocked * Cracked Back Glass * Display, battery»', 'дефект екрана: «* Factory Carrier Unlocked * Cracked Back Glass * Display, battery, and logic»']; warn=['доставка по США не врахована']
-2026-12-20T22:59:24+00:00 localhost python3[724386]: 2026-12-20 22:59:24,168 INFO message 2902: margin / for-parts reject(s) hidden
 2026-12-20T23:12:25+00:00 localhost python3[724386]: 2026-12-20 23:12:25,389 INFO item 366895536014: same seller / title / price as a lot within 24h, skipped
 2026-12-20T23:15:27+00:00 localhost python3[724386]: 2026-12-20 23:15:27,960 INFO item 840237638174: AI ok in 3.2s (11 img): Збігається з MBA 13 M1 8/256; батарея 94%, 121 цикл; видимих дефектів немає, зарядки немає.
 2026-12-20T23:15:27+00:00 localhost python3[724386]: 2026-12-20 23:15:27,960 INFO item 840237638174: no in 3.8s; reject=['маржа 14% / $77 < 25% і $150']; warn=['є сліди використання (стан 4)']
@@ -1431,3 +1429,10 @@
 2026-12-22T22:48:57+00:00 localhost python3[751338]: 2026-12-22 22:48:57,167 INFO message 3462: margin / for-parts reject(s) hidden
 2026-12-22T22:50:45+00:00 localhost python3[751338]: 2026-12-22 22:50:45,010 INFO item 377756806084: no in 0.6s; reject=['маржа 15% / $77 < 25% і $150']; warn=['є сліди використання (стан 4)', 'доставка по США не врахована']
 2026-12-22T22:50:45+00:00 localhost python3[751338]: 2026-12-22 22:50:45,010 INFO message 3463: margin / for-parts reject(s) hidden
+2026-12-22T23:02:44+00:00 localhost python3[751338]: 2026-12-22 23:02:44,895 INFO item 147740501157: no in 0.5s; reject=['неоригінальна / замінена деталь: «one is currently functional, but has an aftermarket LCD installed. This may affect the pro»', 'маржа 20% / $270 < 20% і $150']; warn=['продається AS-IS', 'є сліди використання (стан 4)']
+2026-12-22T23:02:44+00:00 localhost python3[751338]: 2026-12-22 23:02:44,900 INFO message 3464: margin / for-parts reject(s) hidden
+2026-12-22T23:05:45+00:00 localhost python3[751338]: 2026-12-22 23:05:45,390 INFO item 307348659592: no in 0.5s; reject=['дефект екрана: «, and may include white spots/LCD bleeding on the display.  Expect moder»', 'дефект екрана: «verity, and may include white spots/LCD bleeding on the display.  Expect moderate signs of»', "вм'ятина / погнутий корпус: «ear in the form of scratches, dents and/or black markings on the»", 'маржа 8% / $41 < 25% і $150']; warn=['продавець просить читати опис', 'є сліди використання (стан 4)']
+2026-12-22T23:05:45+00:00 localhost python3[751338]: 2026-12-22 23:05:45,390 INFO message 3465: margin / for-parts reject(s) hidden
+2026-12-22T23:05:50+00:00 localhost python3[751338]: 2026-12-22 23:05:50,045 INFO item 840242789295: AI defect in 2.9s (10 img): Кут корпусу побитий до металу, екран виглядає цілим, батарея 87%, зарядка є.
+2026-12-22T23:05:50+00:00 localhost python3[751338]: 2026-12-22 23:05:50,046 INFO item 840242789295: no in 3.3s; reject=['маржа 24% / $152 < 25% і $150']; warn=['є сліди використання (стан 4)']
+2026-12-22T23:05:50+00:00 localhost python3[751338]: 2026-12-22 23:05:50,046 INFO message 3466: margin / for-parts reject(s) hidden
