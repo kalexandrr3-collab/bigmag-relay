@@ -1,14 +1,3 @@
-2026-12-20T00:51:27+00:00 localhost python3[723576]: 2026-12-20 00:51:27,890 INFO USD rate 45.32 (minfin)
-2026-12-20T00:51:28+00:00 localhost python3[723576]: 2026-12-20 00:51:28,321 INFO item 407444798910: no in 0.4s; reject=['маржа 30% / $99 < 25% і $150']; warn=['є сліди використання (стан 4)', 'доставка по США не врахована']
-2026-12-20T00:51:28+00:00 localhost python3[723576]: 2026-12-20 00:51:28,323 INFO message 2752: margin / for-parts reject(s) hidden
-2026-12-20T00:51:28+00:00 localhost python3[723576]: 2026-12-20 00:51:28,964 INFO item 960331639062: no in 0.4s; reject=['маржа 17% / $135 < 25% і $150']; warn=[]
-2026-12-20T00:51:28+00:00 localhost python3[723576]: 2026-12-20 00:51:28,965 INFO message 2753: margin / for-parts reject(s) hidden
-2026-12-20T00:56:24+00:00 localhost python3[723576]: 2026-12-20 00:56:24,327 INFO item 336950895528: no in 0.4s; reject=['маржа 9% / $50 < 25% і $150']; warn=[]
-2026-12-20T00:56:24+00:00 localhost python3[723576]: 2026-12-20 00:56:24,327 INFO message 2754: margin / for-parts reject(s) hidden
-2026-12-20T00:57:24+00:00 localhost python3[723576]: 2026-12-20 00:57:24,702 INFO item 287807766829: no in 0.4s; reject=['неоригінальна / замінена деталь: «% and everything works as intended. The battery has been replaced as well as the display. »', 'маржа 17% / $138 < 25% і $150']; warn=[]
-2026-12-20T00:57:24+00:00 localhost python3[723576]: 2026-12-20 00:57:24,702 INFO message 2755: margin / for-parts reject(s) hidden
-2026-12-20T00:58:24+00:00 localhost python3[723576]: 2026-12-20 00:58:24,587 INFO item 336950897637: no in 0.4s; reject=['маржа 18% / $71 < 25% і $150']; warn=[]
-2026-12-20T00:58:24+00:00 localhost python3[723576]: 2026-12-20 00:58:24,587 INFO message 2756: margin / for-parts reject(s) hidden
 2026-12-20T01:08:24+00:00 localhost python3[723576]: 2026-12-20 01:08:24,583 INFO item 287807781708: no in 0.5s; reject=['неоригінальна / замінена деталь: «thing works as intended the battery and display have both been replaced with aftermarket p»', 'маржа 17% / $119 < 25% і $150']; warn=[]
 2026-12-20T01:08:24+00:00 localhost python3[723576]: 2026-12-20 01:08:24,587 INFO message 2757: margin / for-parts reject(s) hidden
 2026-12-20T01:11:27+00:00 localhost python3[723576]: 2026-12-20 01:11:27,737 INFO item 227669653149: AI ok in 3.4s (4 img): Дефектів не видно; 15 Pro 128GB збігається зі специфікацією, батарея 85%, 970 циклів, на фото білий
@@ -1248,3 +1237,8 @@
 2026-12-22T00:42:40+00:00 localhost python3[724386]: 2026-12-22 00:42:40,283 INFO message 3236: margin / for-parts reject(s) hidden
 2026-12-22T00:46:40+00:00 localhost python3[724386]: 2026-12-22 00:46:40,775 INFO item 206783863436: no in 0.5s; reject=['маржа 21% / $94 < 25% і $150']; warn=['є сліди використання (стан 4)']
 2026-12-22T00:46:40+00:00 localhost python3[724386]: 2026-12-22 00:46:40,775 INFO message 3237: margin / for-parts reject(s) hidden
+2026-12-22T00:51:58+00:00 localhost python3[724386]: 2026-12-22 00:51:58,080 INFO item 237265495258: AI defect in 12.4s (8 img): На макро-фото видно тріщини скла/рамки дисплея біля шарніра; корпус чистий, але на екрані «Activate
+2026-12-22T00:51:58+00:00 localhost python3[724386]: 2026-12-22 00:51:58,080 INFO item 237265495258: no in 12.8s; reject=['маржа 18% / $154 < 25% і $150']; warn=['опис шаблонний — стан не описано', 'доставка по США не врахована']
+2026-12-22T00:51:58+00:00 localhost python3[724386]: 2026-12-22 00:51:58,080 INFO message 3238: margin / for-parts reject(s) hidden
+2026-12-22T00:54:40+00:00 localhost python3[724386]: 2026-12-22 00:54:40,024 INFO item 128263711089: no in 0.4s; reject=['тріщина / розбито: «ar (deep scratches, dents, or cracks) but fully functional.   📦 Sh»', "вм'ятина / погнутий корпус: «osmetic wear (deep scratches, dents, or cracks) but fully functio»", 'маржа 12% / $165 < 25% і $150']; warn=['продавець просить читати опис', 'є сліди використання (стан 4)', 'доставка по США не врахована']
+2026-12-22T00:54:40+00:00 localhost python3[724386]: 2026-12-22 00:54:40,026 INFO message 3239: margin / for-parts reject(s) hidden
