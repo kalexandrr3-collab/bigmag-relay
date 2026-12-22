@@ -1286,3 +1286,8 @@
 2026-12-22T18:16:40+00:00 localhost python3[751338]: 2026-12-22 18:16:40,895 INFO USD rate 45.15 (minfin)
 2026-12-22T18:16:41+00:00 localhost python3[751338]: 2026-12-22 18:16:41,341 INFO item 860256609861: no in 0.4s; reject=['тріщина / розбито: «more of the camera lenses are cracked/damaged. Please view our clos»', "вм'ятина / погнутий корпус: «e scuffs, scratches, wear and dings along the corner, see photos.»"]; warn=['є сліди використання (стан 4)']
 2026-12-22T18:16:41+00:00 localhost python3[751338]: 2026-12-22 18:16:41,341 INFO message 3358: margin / for-parts reject(s) hidden
+2026-12-22T18:19:43+00:00 localhost python3[751338]: 2026-12-22 18:19:43,817 INFO item 880228517162: AI unclear in 2.8s (1 img): Лише стокове фото, реальний стан пристрою оцінити неможливо; продавець пише «great condition».
+2026-12-22T18:19:43+00:00 localhost python3[751338]: 2026-12-22 18:19:43,817 INFO item 880228517162: no in 3.2s; reject=['маржа 25% / $148 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $184)']; warn=['опис шаблонний — стан не описано', 'батарея невідома — заміну враховано', 'доставка по США не врахована']
+2026-12-22T18:19:43+00:00 localhost python3[751338]: 2026-12-22 18:19:43,818 INFO message 3359: margin / for-parts reject(s) hidden
+2026-12-22T18:33:40+00:00 localhost python3[751338]: 2026-12-22 18:33:40,964 INFO item 147740251363: no in 0.9s; reject=['неоригінальна / замінена деталь: «*SOLD AS-IS* Currently functional with aftermarket LCD screen installed. Phone is in fair»']; warn=['продається AS-IS', 'є сліди використання (стан 4)']
+2026-12-22T18:33:40+00:00 localhost python3[751338]: 2026-12-22 18:33:40,964 INFO message 3360: margin / for-parts reject(s) hidden
