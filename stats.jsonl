@@ -2673,3 +2673,11 @@
 {"ts": 1797919902.1496046, "id": "237266007820", "cat": "iphone", "v": "no", "price": 389.0, "ai": false, "margin": 135.85441988950282, "why": ["маржа"], "hidden": true, "sfb": null}
 {"ts": 1797920141.692106, "id": "840240915059", "cat": "macbook", "v": "no", "price": 594.0, "ai": false, "margin": 136.56850828729284, "why": ["маржа"], "hidden": true, "sfb": null}
 {"ts": 1797921407.6205506, "id": "860254928957", "cat": "macbook", "v": "no", "price": 549.99, "ai": true, "margin": 105.41205248618792, "why": ["маржа"], "hidden": true, "sfb": null}
+{"ts": 1797926256.9885828, "id": "267879178566", "cat": "iphone", "v": "no", "price": 170.0, "ai": true, "margin": 104.83149171270722, "why": ["маржа"], "hidden": true, "sfb": null}
+{"ts": 1797926612.0485036, "id": "267879179709", "cat": "iphone", "v": "no", "price": 476.0, "ai": false, "margin": 168.40110497237572, "why": ["дефект за описом", "маржа", "на запчастини / не працює"], "hidden": true, "sfb": null}
+{"ts": 1797926738.3189197, "id": "407449636375", "cat": "iphone", "v": "no", "price": 615.0, "ai": true, "margin": 136.72790055248618, "why": ["маржа"], "hidden": true, "sfb": null}
+{"ts": 1797926852.319684, "id": "900188708083", "cat": "iphone", "v": "no", "price": 656.0, "ai": false, "margin": 89.5779005524862, "why": ["дефект за описом", "маржа"], "hidden": true, "sfb": null}
+{"ts": 1797926853.651961, "id": "940186580263", "cat": "iphone", "v": "no", "price": 423.0, "ai": false, "margin": 118.8538674033149, "why": ["дефект за описом", "маржа"], "hidden": true, "sfb": null}
+{"ts": 1797926912.7882512, "id": "377754837532", "cat": "iphone", "v": "no", "price": 656.0, "ai": false, "margin": 89.5779005524862, "why": ["дефект за описом", "маржа"], "hidden": true, "sfb": null}
+{"ts": 1797926919.1062098, "id": "407449642837", "cat": "iphone", "v": "no", "price": 529.0, "ai": true, "margin": 118.50082872928192, "why": ["маржа"], "hidden": true, "sfb": null}
+{"ts": 1797926978.997009, "id": "900188710375", "cat": "iphone", "v": "no", "price": 541.0, "ai": true, "margin": 89.23121546961329, "why": ["маржа"], "hidden": true, "sfb": null}
