@@ -1388,3 +1388,15 @@
 2026-12-22T20:03:49+00:00 localhost python3[751338]: 2026-12-22 20:03:49,940 INFO relayed message 3405 via sendPhoto
 2026-12-22T20:04:41+00:00 localhost python3[751338]: 2026-12-22 20:04:41,612 INFO item 860256888010: no in 0.4s; reject=['маржа 28% / $90 < 25% і $150']; warn=['продавець просить читати опис']
 2026-12-22T20:04:41+00:00 localhost python3[751338]: 2026-12-22 20:04:41,612 INFO message 3406: margin / for-parts reject(s) hidden
+2026-12-22T20:07:42+00:00 localhost python3[751338]: 2026-12-22 20:07:42,021 INFO item 860256906257: no in 0.5s; reject=['маржа 15% / $95 < 25% і $150']; warn=['є сліди використання (стан 4)']
+2026-12-22T20:07:42+00:00 localhost python3[751338]: 2026-12-22 20:07:42,022 INFO message 3407: margin / for-parts reject(s) hidden
+2026-12-22T20:09:42+00:00 localhost python3[751338]: 2026-12-22 20:09:42,445 INFO item 336956035826: no in 0.6s; reject=['дефект екрана: «l around, top, bottom, edges, screen has marks, visible when screen is off e»', 'маржа 6% / $49 < 25% і $150']; warn=['є сліди використання (стан 4)']
+2026-12-22T20:09:42+00:00 localhost python3[751338]: 2026-12-22 20:09:42,447 INFO message 3408: margin / for-parts reject(s) hidden
+2026-12-22T20:13:41+00:00 localhost python3[751338]: 2026-12-22 20:13:41,858 INFO item 407450965573: no in 0.5s; reject=['маржа 16% / $120 < 25% і $150']; warn=['є сліди використання (стан 4)']
+2026-12-22T20:13:41+00:00 localhost python3[751338]: 2026-12-22 20:13:41,859 INFO message 3409: margin / for-parts reject(s) hidden
+2026-12-22T20:14:42+00:00 localhost python3[751338]: 2026-12-22 20:14:42,510 INFO item 820513830593: no in 0.4s; reject=["вм'ятина / погнутий корпус: «condition. See the very small dent on the corner and damage belo»", 'маржа 26% / $149 < 25% і $150']; warn=[]
+2026-12-22T20:14:42+00:00 localhost python3[751338]: 2026-12-22 20:14:42,510 INFO message 3410: margin / for-parts reject(s) hidden
+2026-12-22T20:17:43+00:00 localhost python3[751338]: 2026-12-22 20:17:43,866 INFO USD rate 45.15 (minfin)
+2026-12-22T20:17:44+00:00 localhost python3[751338]: 2026-12-22 20:17:44,279 INFO item 168943189028: no in 0.4s; reject=['неоригінальна / замінена деталь: «: New 120Hz OLED replacement display. A display replacement message appears in Settings. D»', 'маржа 20% / $169 < 20% і $150']; warn=[]
+2026-12-22T20:17:44+00:00 localhost python3[751338]: 2026-12-22 20:17:44,279 INFO message 3411: margin / for-parts reject(s) hidden
+2026-12-22T20:19:25+00:00 localhost python3[751338]: 2026-12-22 20:19:25,470 WARNING getUpdates: network error: [Errno 104] Connection reset by peer - retry in 5s
