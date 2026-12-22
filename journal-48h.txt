@@ -1,4 +1,3 @@
-2026-12-20T18:59:23+00:00 localhost python3[724386]: 2026-12-20 18:59:23,110 INFO item 117576027192: same seller / title / price as a lot within 24h, skipped
 2026-12-20T19:11:22+00:00 localhost python3[724386]: 2026-12-20 19:11:22,794 INFO item 257907663568: no in 0.4s; reject=['маржа 29% / $144 < 25% і $150']; warn=[]
 2026-12-20T19:11:22+00:00 localhost python3[724386]: 2026-12-20 19:11:22,795 INFO message 2860: margin / for-parts reject(s) hidden
 2026-12-20T19:36:34+00:00 localhost python3[724386]: 2026-12-20 19:36:34,123 INFO item 820505991245: AI defect in 10.3s (2 img): Корпус на єдиному фото чистий, але друге фото й опис ведуть на сторонній сайт з «знижкою 15%» — озна
@@ -1305,3 +1304,18 @@
 2026-12-22T18:39:42+00:00 localhost python3[751338]: 2026-12-22 18:39:42,773 INFO message 3366: margin / for-parts reject(s) hidden
 2026-12-22T18:40:40+00:00 localhost python3[751338]: 2026-12-22 18:40:40,274 INFO item 147740257050: no in 0.4s; reject=['неоригінальна / замінена деталь: «* Phone is currently functional with an aftermarket screen installed. Good condition with »', 'маржа 17% / $178 < 20% і $150']; warn=['продається AS-IS', 'є сліди використання (стан 4)']
 2026-12-22T18:40:40+00:00 localhost python3[751338]: 2026-12-22 18:40:40,275 INFO message 3367: margin / for-parts reject(s) hidden
+2026-12-22T18:49:43+00:00 localhost python3[751338]: 2026-12-22 18:49:43,849 INFO item 267879610651: AI ok in 3.2s (3 img): Помітних дефектів немає, на кришці дрібні сліди та бруд; стан батареї не показано.
+2026-12-22T18:49:43+00:00 localhost python3[751338]: 2026-12-22 18:49:43,849 INFO item 267879610651: no in 3.6s; reject=['маржа 16% / $90 < 25% і $150']; warn=[]
+2026-12-22T18:49:43+00:00 localhost python3[751338]: 2026-12-22 18:49:43,849 INFO message 3368: margin / for-parts reject(s) hidden
+2026-12-22T18:50:57+00:00 localhost python3[751338]: 2026-12-22 18:50:57,654 INFO item 407450845820: AI defect in 6.3s (10 img): Екран замінений на неоригінальний, корпус без видимих сколів, зарядки в комплекті немає.
+2026-12-22T18:50:57+00:00 localhost python3[751338]: 2026-12-22 18:50:57,656 INFO item 407450845820: no in 6.8s; reject=['маржа 26% / $147 < 25% і $150']; warn=['є сліди використання (стан 4)', 'доставка по США не врахована']
+2026-12-22T18:50:57+00:00 localhost python3[751338]: 2026-12-22 18:50:57,656 INFO message 3369: margin / for-parts reject(s) hidden
+2026-12-22T18:51:41+00:00 localhost python3[751338]: 2026-12-22 18:51:41,096 INFO item 366899232172: no in 0.4s; reject=["вм'ятина / погнутий корпус: «onality for all your needs.   Dents and scratching see photos of»", 'неоригінальна / замінена деталь: «tos of the exact item you will receive, aftermarket screen so be aware, true tone works \n »']; warn=['продавець просить читати опис']
+2026-12-22T18:51:41+00:00 localhost python3[751338]: 2026-12-22 18:51:41,097 INFO message 3370: margin / for-parts reject(s) hidden
+2026-12-22T18:55:40+00:00 localhost python3[751338]: 2026-12-22 18:55:40,813 INFO item 366899236419: same seller / title / price as a lot within 24h, skipped
+2026-12-22T18:55:49+00:00 localhost python3[751338]: 2026-12-22 18:55:49,911 INFO item 920283346060: AI defect in 7.4s (7 img): Екран помітно подряпаний, батарея 78%; корпус чистий, але колір на фото White Titanium, не Natural.
+2026-12-22T18:55:49+00:00 localhost python3[751338]: 2026-12-22 18:55:49,911 INFO item 920283346060: no in 7.8s; reject=['маржа 14% / $107 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $143)']; warn=['батарея невідома — заміну враховано', 'доставка по США не врахована']
+2026-12-22T18:55:49+00:00 localhost python3[751338]: 2026-12-22 18:55:49,912 INFO message 3372: margin / for-parts reject(s) hidden
+2026-12-22T19:00:48+00:00 localhost python3[751338]: 2026-12-22 19:00:48,233 INFO item 377756455131: AI defect in 6.7s (10 img): Можлива корпоративна прив'язка, плями на кришці, сліди на екрані, зарядного блока немає.
+2026-12-22T19:00:48+00:00 localhost python3[751338]: 2026-12-22 19:00:48,233 INFO item 377756455131: no in 7.2s; reject=['маржа 17% / $129 < 25% і $150']; warn=['є сліди використання (стан 4)']
+2026-12-22T19:00:48+00:00 localhost python3[751338]: 2026-12-22 19:00:48,233 INFO message 3373: margin / for-parts reject(s) hidden
