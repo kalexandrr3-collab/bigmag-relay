@@ -1,9 +1,3 @@
-2026-12-20T03:07:30+00:00 localhost python3[724386]: 2026-12-20 03:07:30,522 WARNING check failed: eBay getItem 860248650137: HTTP 404
-2026-12-20T03:07:30+00:00 localhost python3[724386]: 2026-12-20 03:07:30,857 INFO relayed message 2770 via sendPhoto
-2026-12-20T03:10:26+00:00 localhost python3[724386]: 2026-12-20 03:10:26,147 INFO item 237261007204: no in 0.4s; reject=['не працює / на запчастини: «re shown in picture. Touch ID does not work picture shows it failed we ra»', 'дефект екрана: «d keys are shiny from use and screen has  keyboard marks all this is cosmetic and does»', "вм'ятина / погнутий корпус: «in Pictures   Lid has 2 small dings   Touch ID does not work pict»", 'функціональна несправність: «speeds are shown in picture. Touch ID does not work picture shows it failed we ra»']; warn=['є сліди використання (стан 4)']
-2026-12-20T03:10:26+00:00 localhost python3[724386]: 2026-12-20 03:10:26,147 INFO message 2771: margin / for-parts reject(s) hidden
-2026-12-20T03:18:40+00:00 localhost python3[724386]: 2026-12-20 03:18:40,728 INFO item 138019221237: no in 0.6s; reject=["вм'ятина / погнутий корпус: «four small barely noticeable dents in it. They came from a hub t»"]; warn=['доставка по США не врахована']
-2026-12-20T03:18:40+00:00 localhost python3[724386]: 2026-12-20 03:18:40,728 INFO message 2772: margin / for-parts reject(s) hidden
 2026-12-20T03:27:26+00:00 localhost python3[724386]: 2026-12-20 03:27:26,339 INFO item 366893960031: no in 0.4s; reject=['тріщина / розбито: «1 percent . The back glass is cracked but doesn’t affect its usage»', 'маржа 15% / $70 < 25% і $150']; warn=['доставка по США не врахована']
 2026-12-20T03:27:26+00:00 localhost python3[724386]: 2026-12-20 03:27:26,341 INFO message 2773: margin / for-parts reject(s) hidden
 2026-12-20T03:30:31+00:00 localhost python3[724386]: 2026-12-20 03:30:31,227 INFO item 801062728821: AI unclear in 3.5s (7 img): Фото лише стокові рендери iPhone 14, реального пристрою не видно; стан «Fair» за описом, дефектів на
@@ -1262,3 +1256,6 @@
 2026-12-22T03:00:50+00:00 localhost python3[751338]: 2026-12-22 03:00:50,013 INFO item 960338407817: AI defect in 9.3s (6 img): Плями на білому екрані повторюються на різних фото; уточніть у продавця, чи це не плівка.
 2026-12-22T03:00:50+00:00 localhost python3[751338]: 2026-12-22 03:00:50,014 INFO item 960338407817: no in 9.7s; reject=['маржа 11% / $86 < 20% і $150 (із заміною батареї, бо батарея невідома; без заміни $172)']; warn=['опис шаблонний — стан не описано', 'батарея невідома — заміну враховано']
 2026-12-22T03:00:50+00:00 localhost python3[751338]: 2026-12-22 03:00:50,014 INFO message 3260: margin / for-parts reject(s) hidden
+2026-12-22T03:10:02+00:00 localhost python3[751338]: 2026-12-22 03:10:02,953 INFO item 307347184725: AI ok in 6.2s (13 img): Явних дефектів не видно, корпус має легкі сліди використання; зарядка не входить у комплект.
+2026-12-22T03:10:02+00:00 localhost python3[751338]: 2026-12-22 03:10:02,954 INFO item 307347184725: check in 9.2s; reject=[]; warn=['моделі немає в прайсі — маржу не пораховано']
+2026-12-22T03:10:03+00:00 localhost python3[751338]: 2026-12-22 03:10:03,244 INFO relayed message 3261 via sendPhoto
