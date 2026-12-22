@@ -1,10 +1,3 @@
-2026-12-20T17:23:22+00:00 localhost python3[724386]: 2026-12-20 17:23:22,814 INFO USD rate 45.32 (minfin)
-2026-12-20T17:23:31+00:00 localhost python3[724386]: 2026-12-20 17:23:31,980 INFO item 407446234291: AI defect in 8.6s (5 img): В описі прямо вказано розлиту каву та розкриття в Apple; також в оголошенні 512GB замість очікуваних
-2026-12-20T17:23:31+00:00 localhost python3[724386]: 2026-12-20 17:23:31,980 INFO item 407446234291: no in 9.2s; reject=['маржа 16% / $126 < 25% і $150']; warn=['розбіжність з пошуком: SSD']
-2026-12-20T17:23:31+00:00 localhost python3[724386]: 2026-12-20 17:23:31,981 INFO message 2841: margin / for-parts reject(s) hidden
-2026-12-20T17:26:24+00:00 localhost python3[724386]: 2026-12-20 17:26:24,980 INFO item 327517738728: AI ok in 3.2s (11 img): Корпус і екран без помітних дефектів, лише пил; 1 TB і Battery Health «Normal», відсоток не вказано.
-2026-12-20T17:26:24+00:00 localhost python3[724386]: 2026-12-20 17:26:24,980 INFO item 327517738728: no in 3.8s; reject=['маржа 18% / $148 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $184)']; warn=['опис шаблонний — стан не описано', 'батарея невідома — заміну враховано', 'доставка по США не врахована']
-2026-12-20T17:26:24+00:00 localhost python3[724386]: 2026-12-20 17:26:24,981 INFO message 2842: margin / for-parts reject(s) hidden
 2026-12-20T17:34:26+00:00 localhost python3[724386]: 2026-12-20 17:34:26,418 INFO item 267877779918: no in 0.5s; reject=['маржа 21% / $95 < 25% і $150']; warn=['є сліди використання (стан 4)']
 2026-12-20T17:34:26+00:00 localhost python3[724386]: 2026-12-20 17:34:26,419 INFO message 2843: margin / for-parts reject(s) hidden
 2026-12-20T17:35:21+00:00 localhost python3[724386]: 2026-12-20 17:35:21,533 INFO item 267877780768: no in 0.4s; reject=['сколи / відсутня фарба на корпусі — потрібна заміна корпусу: «mas.   • There are some minor paint chips and scratches on this device.»', 'маржа 15% / $60 < 25% і $150']; warn=['є сліди використання (стан 4)']
@@ -1305,3 +1298,6 @@
 2026-12-22T17:15:40+00:00 localhost python3[751338]: 2026-12-22 17:15:40,432 INFO message 3346: margin / for-parts reject(s) hidden
 2026-12-22T17:16:38+00:00 localhost python3[751338]: 2026-12-22 17:16:38,748 INFO item 307348217788: no in 0.4s; reject=['маржа 17% / $84 < 25% і $150']; warn=['є сліди використання (стан 4)']
 2026-12-22T17:16:38+00:00 localhost python3[751338]: 2026-12-22 17:16:38,749 INFO message 3347: margin / for-parts reject(s) hidden
+2026-12-22T17:18:43+00:00 localhost python3[751338]: 2026-12-22 17:18:43,013 INFO item 307348213002: same seller / title / price as a lot within 24h, skipped
+2026-12-22T17:20:38+00:00 localhost python3[751338]: 2026-12-22 17:20:38,476 INFO item 377756206062: no in 0.7s; reject=["вм'ятина / погнутий корпус: «Scratches, scuffs, nicks and dents.    WebPage   Apple iPhone 15»", 'маржа 14% / $114 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $150)']; warn=['є сліди використання (стан 4)', 'батарея невідома — заміну враховано']
+2026-12-22T17:20:38+00:00 localhost python3[751338]: 2026-12-22 17:20:38,476 INFO message 3349: margin / for-parts reject(s) hidden
