@@ -1,7 +1,3 @@
-2026-12-20T16:35:20+00:00 localhost python3[724386]: 2026-12-20 16:35:20,688 INFO item 407446123144: no in 0.5s; reject=['тріщина / розбито: «5 128GB Unlocked Smartphone – Cracked Back Glass Model: Apple iPhon»', 'дефект екрана: «5 128GB Unlocked Smartphone – Cracked Back Glass Model: Apple iPhone 15 COLOR»', 'маржа 22% / $100 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $135)']; warn=['батарея невідома — заміну враховано', 'доставка по США не врахована']
-2026-12-20T16:35:20+00:00 localhost python3[724386]: 2026-12-20 16:35:20,689 INFO message 2832: margin / for-parts reject(s) hidden
-2026-12-20T16:45:20+00:00 localhost python3[724386]: 2026-12-20 16:45:20,150 INFO item 257907457255: no in 0.4s; reject=['маржа 18% / $137 < 25% і $150']; warn=[]
-2026-12-20T16:45:20+00:00 localhost python3[724386]: 2026-12-20 16:45:20,150 INFO message 2833: margin / for-parts reject(s) hidden
 2026-12-20T16:48:24+00:00 localhost python3[724386]: 2026-12-20 16:48:24,970 INFO item 206781370500: AI ok in 4.0s (11 img): Екран має багато помітних подряпин (продавець це зазначив), корпус чистий без сколів; батарея 87%, 5
 2026-12-20T16:48:24+00:00 localhost python3[724386]: 2026-12-20 16:48:24,970 INFO item 206781370500: no in 4.4s; reject=['маржа 13% / $104 < 20% і $150']; warn=[]
 2026-12-20T16:48:24+00:00 localhost python3[724386]: 2026-12-20 16:48:24,972 INFO message 2834: margin / for-parts reject(s) hidden
@@ -1301,3 +1297,8 @@
 2026-12-22T16:30:41+00:00 localhost python3[751338]: 2026-12-22 16:30:41,473 INFO item 880228341589: AI ok in 3.9s (10 img): Лише дрібні подряпини й потертості корпусу; зарядка заявлена в описі, але на фото її немає.
 2026-12-22T16:30:47+00:00 localhost python3[751338]: 2026-12-22 16:30:47,035 INFO item 880228341589: buy in 9.9s; reject=[]; warn=['є сліди використання (стан 4)', 'доставка по США не врахована']
 2026-12-22T16:30:47+00:00 localhost python3[751338]: 2026-12-22 16:30:47,349 INFO relayed message 3335 via sendPhoto
+2026-12-22T16:39:43+00:00 localhost python3[751338]: 2026-12-22 16:39:43,720 INFO item 801072365316: AI ok in 5.3s (9 img): Багатоваріантний лот зі стоковими фото; на єдиному реальному фото задніх кришок явних дефектів немає
+2026-12-22T16:39:43+00:00 localhost python3[751338]: 2026-12-22 16:39:43,721 INFO item 801072365316: no in 6.9s; reject=['маржа 8% / $31 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $55)']; warn=['батарея невідома — заміну враховано']
+2026-12-22T16:39:43+00:00 localhost python3[751338]: 2026-12-22 16:39:43,721 INFO message 3336: margin / for-parts reject(s) hidden
+2026-12-22T16:40:37+00:00 localhost python3[751338]: 2026-12-22 16:40:37,857 INFO item 920283056307: no in 0.4s; reject=['не вмикається / не завантажується: «previous use may be present. No power adapter or charging cable inc»']; warn=[]
+2026-12-22T16:40:37+00:00 localhost python3[751338]: 2026-12-22 16:40:37,857 INFO message 3337: margin / for-parts reject(s) hidden
