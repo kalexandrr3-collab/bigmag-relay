@@ -1240,3 +1240,11 @@
 2026-12-22T00:33:40+00:00 localhost python3[724386]: 2026-12-22 00:33:40,406 INFO message 3232: margin / for-parts reject(s) hidden
 2026-12-22T00:34:40+00:00 localhost python3[724386]: 2026-12-22 00:34:40,283 INFO item 147739250555: no in 0.4s; reject=['неоригінальна / замінена деталь: «A3082 256GB Black Unlocked 98% Battery Aftermarket LCD\nApple iPhone 16 Plus A3082 256GB Bl»', 'маржа 23% / $169 < 25% і $150']; warn=[]
 2026-12-22T00:34:40+00:00 localhost python3[724386]: 2026-12-22 00:34:40,285 INFO message 3233: margin / for-parts reject(s) hidden
+2026-12-22T00:41:39+00:00 localhost python3[724386]: 2026-12-22 00:41:39,515 INFO item 147739256664: no in 0.6s; reject=['дефект екрана: «derate to deep scratches. The display has light keyboard stains and deep scratches. The ke»', 'дефект екрана: «eyboard impressions, or minor coating wear. Minor, isolated pixel discol»', "вм'ятина / погнутий корпус: «ve visible scratches, scuffs, dents, or finish discoloration. The»", 'сколи / відсутня фарба на корпусі — потрібна заміна корпусу: «ver has light scratches and a chipped corner. The bottom cover has moderat»', 'блокування / MDM / iCloud: «Corporate management release, MDM status, Apple ID and Find My»', 'маржа 17% / $178 < 25% і $150']; warn=['є сліди використання (стан 4)']
+2026-12-22T00:41:39+00:00 localhost python3[724386]: 2026-12-22 00:41:39,515 INFO message 3234: margin / for-parts reject(s) hidden
+2026-12-22T00:41:41+00:00 localhost python3[724386]: 2026-12-22 00:41:41,391 WARNING no listing link found; entity types=[]; links=[]
+2026-12-22T00:41:41+00:00 localhost python3[724386]: 2026-12-22 00:41:41,392 INFO message 3235: photo without a listing link skipped (lot hidden or unknown)
+2026-12-22T00:42:40+00:00 localhost python3[724386]: 2026-12-22 00:42:40,282 INFO item 138023203204: no in 0.4s; reject=['маржа 18% / $91 < 25% і $150']; warn=['доставка по США не врахована']
+2026-12-22T00:42:40+00:00 localhost python3[724386]: 2026-12-22 00:42:40,283 INFO message 3236: margin / for-parts reject(s) hidden
+2026-12-22T00:46:40+00:00 localhost python3[724386]: 2026-12-22 00:46:40,775 INFO item 206783863436: no in 0.5s; reject=['маржа 21% / $94 < 25% і $150']; warn=['є сліди використання (стан 4)']
+2026-12-22T00:46:40+00:00 localhost python3[724386]: 2026-12-22 00:46:40,775 INFO message 3237: margin / for-parts reject(s) hidden
