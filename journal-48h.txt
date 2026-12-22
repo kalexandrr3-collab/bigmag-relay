@@ -1,8 +1,3 @@
-2026-12-20T12:50:21+00:00 localhost python3[724386]: 2026-12-20 12:50:21,101 INFO USD rate 45.33 (minfin)
-2026-12-20T12:50:21+00:00 localhost python3[724386]: 2026-12-20 12:50:21,478 INFO item 377749707543: no in 0.4s; reject=['маржа 22% / $210 < 25% і $150']; warn=['продається AS-IS']
-2026-12-20T12:50:21+00:00 localhost python3[724386]: 2026-12-20 12:50:21,479 INFO message 2796: margin / for-parts reject(s) hidden
-2026-12-20T12:54:19+00:00 localhost python3[724386]: 2026-12-20 12:54:19,217 INFO item 377749721157: no in 0.4s; reject=['дефект екрана: «56GB Blue Titanium Unlocked - Scratched Screen - 83% Screen has visible scra»', 'маржа 14% / $95 < 25% і $150']; warn=['продається AS-IS']
-2026-12-20T12:54:19+00:00 localhost python3[724386]: 2026-12-20 12:54:19,219 INFO message 2797: margin / for-parts reject(s) hidden
 2026-12-20T13:04:19+00:00 localhost python3[724386]: 2026-12-20 13:04:19,476 INFO item 377749748275: no in 0.4s; reject=['маржа 12% / $84 < 25% і $150']; warn=['продається AS-IS']
 2026-12-20T13:04:19+00:00 localhost python3[724386]: 2026-12-20 13:04:19,478 INFO message 2798: margin / for-parts reject(s) hidden
 2026-12-20T13:04:28+00:00 localhost python3[724386]: 2026-12-20 13:04:28,887 INFO item 168939081539: AI ok in 7.9s (10 img): Видимих дефектів немає, корпус чистий, екран без подряпин; колір на фото місцями золотистий, зарядки
