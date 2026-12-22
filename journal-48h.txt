@@ -1358,3 +1358,11 @@
 2026-12-22T19:17:41+00:00 localhost python3[751338]: 2026-12-22 19:17:41,071 INFO message 3389: margin / for-parts reject(s) hidden
 2026-12-22T19:17:42+00:00 localhost python3[751338]: 2026-12-22 19:17:42,865 INFO item 880228606416: no in 0.4s; reject=['дефект екрана: «B Very Good condition - Clean screen, light body damage (see photos). Wiped & Tested»', 'маржа 12% / $126 < 25% і $150']; warn=['продається AS-IS']
 2026-12-22T19:17:42+00:00 localhost python3[751338]: 2026-12-22 19:17:42,866 INFO message 3390: margin / for-parts reject(s) hidden
+2026-12-22T19:20:41+00:00 localhost python3[751338]: 2026-12-22 19:20:41,831 INFO item 198885990301: no in 0.7s; reject=['маржа 15% / $86 < 25% і $150']; warn=[]
+2026-12-22T19:20:41+00:00 localhost python3[751338]: 2026-12-22 19:20:41,832 INFO message 3391: margin / for-parts reject(s) hidden
+2026-12-22T19:22:41+00:00 localhost python3[751338]: 2026-12-22 19:22:41,178 INFO item 336955972288: no in 0.4s; reject=['вже недоступний', 'дефект екрана: «r Condition | Gray | UNLOCKED LCD Black Spot. The IMEI/ESN is GOOD. This i»', 'дефект екрана: «re may be screen burns, white spots, other LCD marks, nonfunctional buttons»', 'блокування / MDM / iCloud: «show what carrier the device is locked to  If the device is unlocked»', 'маржа 33% / $138 < 25% і $150']; warn=['є сліди використання (стан 4)']
+2026-12-22T19:22:41+00:00 localhost python3[751338]: 2026-12-22 19:22:41,178 INFO message 3392: margin / for-parts reject(s) hidden
+2026-12-22T19:32:40+00:00 localhost python3[751338]: 2026-12-22 19:32:40,850 INFO item 117578480738: no in 0.5s; reject=["вм'ятина / погнутий корпус: «nd touchpad functional; small dent on the lid (cosmetic, no effe»"]; warn=['є сліди використання (стан 4)', 'RAM не вказано в характеристиках — взято з пошуку']
+2026-12-22T19:32:40+00:00 localhost python3[751338]: 2026-12-22 19:32:40,850 INFO message 3393: margin / for-parts reject(s) hidden
+2026-12-22T19:32:42+00:00 localhost python3[751338]: 2026-12-22 19:32:42,043 INFO item 840242458472: no in 0.4s; reject=['маржа 24% / $160 < 25% і $150']; warn=['розбіжність з пошуком: модель (16)', 'доставка по США не врахована']
+2026-12-22T19:32:42+00:00 localhost python3[751338]: 2026-12-22 19:32:42,044 INFO message 3394: margin / for-parts reject(s) hidden
