@@ -1442,3 +1442,6 @@
 2026-12-23T04:35:04+00:00 localhost python3[751338]: 2026-12-23 04:35:04,407 INFO message 3518: margin / for-parts reject(s) hidden
 2026-12-23T04:35:05+00:00 localhost python3[751338]: 2026-12-23 04:35:05,054 INFO item 206786120430: no in 0.4s; reject=['маржа 15% / $106 < 25% і $150']; warn=['продавець просить читати опис', 'доставка по США не врахована']
 2026-12-23T04:35:05+00:00 localhost python3[751338]: 2026-12-23 04:35:05,054 INFO message 3519: margin / for-parts reject(s) hidden
+2026-12-23T04:43:53+00:00 localhost python3[751338]: 2026-12-23 04:43:53,702 INFO item 327522168067: AI ok in 4.1s (3 img): Явних дефектів не видно: є відбитки, плями бруду та сліди використання; зарядки на фото немає.
+2026-12-23T04:43:53+00:00 localhost python3[751338]: 2026-12-23 04:43:53,704 INFO item 327522168067: no in 5.2s; reject=['маржа 24% / $193 < 25% і $150']; warn=[]
+2026-12-23T04:43:53+00:00 localhost python3[751338]: 2026-12-23 04:43:53,704 INFO message 3520: margin / for-parts reject(s) hidden
