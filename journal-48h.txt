@@ -1436,3 +1436,10 @@
 2026-12-22T23:52:46+00:00 localhost python3[751338]: 2026-12-22 23:52:46,569 INFO message 3479: margin / for-parts reject(s) hidden
 2026-12-23T00:03:46+00:00 localhost python3[751338]: 2026-12-23 00:03:46,549 INFO item 336956336049: no in 0.4s; reject=['маржа 9% / $52 < 25% і $150']; warn=[]
 2026-12-23T00:03:46+00:00 localhost python3[751338]: 2026-12-23 00:03:46,551 INFO message 3480: margin / for-parts reject(s) hidden
+2026-12-23T00:08:47+00:00 localhost python3[751338]: 2026-12-23 00:08:47,039 INFO item 336956342589: no in 0.6s; reject=['маржа 22% / $94 < 25% і $150']; warn=[]
+2026-12-23T00:08:47+00:00 localhost python3[751338]: 2026-12-23 00:08:47,041 INFO message 3481: margin / for-parts reject(s) hidden
+2026-12-23T00:10:51+00:00 localhost python3[751338]: 2026-12-23 00:10:51,364 INFO item 147740552415: AI defect in 4.3s (9 img): Неоригінальний екран, корпус як новий; колір на фото сріблястий, а в назві вказано Black.
+2026-12-23T00:10:51+00:00 localhost python3[751338]: 2026-12-23 00:10:51,365 INFO item 147740552415: no in 4.9s; reject=['батарея невідома, а заміна для цієї моделі не робиться', 'маржа 12% / $139 < 20% і $150']; warn=[]
+2026-12-23T00:10:51+00:00 localhost python3[751338]: 2026-12-23 00:10:51,365 INFO message 3482: margin / for-parts reject(s) hidden
+2026-12-23T00:11:46+00:00 localhost python3[751338]: 2026-12-23 00:11:46,467 INFO item 820514434744: no in 0.4s; reject=["вм'ятина / погнутий корпус: «me: Scuffs, nicks, scratches, dents and discoloration.  Battery 7»", 'блокування / MDM / iCloud: «ing out turns off Find My and Activation Lock.  We cross-reference the IMEI»', 'маржа 18% / $160 < 25% і $150']; warn=['є сліди використання (стан 4)']
+2026-12-23T00:11:46+00:00 localhost python3[751338]: 2026-12-23 00:11:46,467 INFO message 3483: margin / for-parts reject(s) hidden
