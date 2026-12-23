@@ -2989,3 +2989,11 @@
 {"ts": 1798045710.9755325, "id": "327523083182", "cat": "macbook", "v": "no", "price": 669.99, "ai": false, "margin": 158.3363337028826, "why": ["дефект за описом", "маржа"], "hidden": true, "sfb": null}
 {"ts": 1798045834.4958348, "id": "840244829853", "cat": "iphone", "v": "no", "price": 599.99, "ai": true, "margin": 1.4649589800443437, "why": ["маржа"], "hidden": true, "sfb": null}
 {"ts": 1798046014.5903263, "id": "198887720401", "cat": "iphone", "v": "no", "price": 652.69, "ai": true, "margin": 202.62157760532148, "why": ["маржа"], "hidden": true, "sfb": null}
+{"ts": 1798046369.7453852, "id": "840244844409", "cat": "iphone", "v": "no", "price": 539.99, "ai": false, "margin": 70.46495898004434, "why": ["дефект за описом", "маржа"], "hidden": true, "sfb": null}
+{"ts": 1798046433.3726778, "id": "128266793499", "cat": "macbook", "v": "buy", "price": 480.0, "ai": true, "margin": 228.2660753880266, "why": [], "hidden": false, "sfb": "ok"}
+{"ts": 1798046438.2597833, "id": "117579570357", "cat": "macbook", "v": "no", "price": 358.0, "ai": true, "margin": 125.77228381374721, "why": ["маржа"], "hidden": true, "sfb": null}
+{"ts": 1798046442.8799412, "id": "820517170296", "cat": "iphone", "v": "no", "price": 455.0, "ai": true, "margin": 84.06707317073165, "why": ["маржа"], "hidden": true, "sfb": null}
+{"ts": 1798046492.0412145, "id": "257912766167", "cat": "iphone", "v": "no", "price": 950.0, "ai": true, "margin": 248.74168514412418, "why": ["батарея", "маржа"], "hidden": true, "sfb": null}
+{"ts": 1798046800.2549708, "id": "880230976686", "cat": "macbook", "v": "no", "price": 399.99, "ai": true, "margin": 54.20218736141908, "why": ["маржа"], "hidden": true, "sfb": null}
+{"ts": 1798047038.6817937, "id": "267880537757", "cat": "iphone", "v": "no", "price": 639.0, "ai": false, "margin": 89.7619733924613, "why": ["маржа"], "hidden": true, "sfb": null}
+{"ts": 1798047040.3560758, "id": "860259693466", "cat": "iphone", "v": "no", "price": 399.0, "ai": false, "margin": 112.99035476718404, "why": ["дефект за описом", "маржа"], "hidden": true, "sfb": null}
