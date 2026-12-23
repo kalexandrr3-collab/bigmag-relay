@@ -1,7 +1,3 @@
-2026-12-21T15:38:31+00:00 localhost python3[724386]: 2026-12-21 15:38:31,661 INFO item 377752888633: no in 0.6s; reject=['вода / рідина: «sical damage, mishandling, or liquid/spill damage.  - If a return request is no»', "вм'ятина / погнутий корпус: «scratches along with a medium dent on the rear right side and a»", 'сколи / відсутня фарба на корпусі — потрібна заміна корпусу: «ncurred for dents, scratches, chips, bent corners etc.   - If the returned item»', 'маржа 17% / $106 < 25% і $150']; warn=['є сліди використання (стан 4)']
-2026-12-21T15:38:31+00:00 localhost python3[724386]: 2026-12-21 15:38:31,662 INFO message 3086: margin / for-parts reject(s) hidden
-2026-12-21T15:40:31+00:00 localhost python3[724386]: 2026-12-21 15:40:31,863 INFO item 366896963600: no in 0.4s; reject=["вм'ятина / погнутий корпус: «ess Activated* DAMAGES: Minor dent on lid. Minor wear on keyboar»"]; warn=['є сліди використання (стан 4)', 'моделі немає в прайсі — маржу не пораховано']
-2026-12-21T15:40:31+00:00 localhost python3[724386]: 2026-12-21 15:40:31,865 INFO message 3087: margin / for-parts reject(s) hidden
 2026-12-21T15:48:31+00:00 localhost python3[724386]: 2026-12-21 15:48:31,683 INFO item 860253067329: no in 0.4s; reject=['маржа 27% / $89 < 25% і $150']; warn=['продавець просить читати опис']
 2026-12-21T15:48:31+00:00 localhost python3[724386]: 2026-12-21 15:48:31,684 INFO message 3088: margin / for-parts reject(s) hidden
 2026-12-21T15:52:37+00:00 localhost python3[724386]: 2026-12-21 15:52:37,898 INFO USD rate 45.28 (minfin)
@@ -1417,3 +1413,11 @@
 2026-12-23T15:15:34+00:00 localhost python3[767967]: 2026-12-23 15:15:34,234 INFO item 206787039346: AI ok in 3.7s (7 img): Явних дефектів не видно; дрібні подряпини екрана за словами продавця, батарея зношена (77%).
 2026-12-23T15:15:34+00:00 localhost python3[767967]: 2026-12-23 15:15:34,235 INFO item 206787039346: buy in 6.0s; reject=[]; warn=[]
 2026-12-23T15:15:34+00:00 localhost python3[767967]: 2026-12-23 15:15:34,533 INFO relayed message 3570 via sendPhoto
+2026-12-23T15:33:28+00:00 localhost python3[767967]: 2026-12-23 15:33:28,777 INFO item 128266648970: no in 0.4s; reject=['тріщина / розбито: «ier worldwide. Front glass is cracked. Back glass was just replaced»', 'неоригінальна / замінена деталь: «rier worldwide. Front glass is cracked. Back glass was just replaced. Screen says unknown.»']; warn=['продається AS-IS', 'продавець просить читати опис', 'батарея невідома — заміну враховано']
+2026-12-23T15:33:28+00:00 localhost python3[767967]: 2026-12-23 15:33:28,779 INFO message 3571: margin / for-parts reject(s) hidden
+2026-12-23T15:45:33+00:00 localhost python3[767967]: 2026-12-23 15:45:33,337 INFO item 327522991563: AI defect in 3.5s (3 img): Несправна кнопка гучності; фото стокові, тому реальний косметичний стан невідомий.
+2026-12-23T15:45:33+00:00 localhost python3[767967]: 2026-12-23 15:45:33,341 INFO item 327522991563: no in 3.9s; reject=['маржа 20% / $65 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $94)']; warn=['продавець просить читати опис', 'є сліди використання (стан 4)', 'батарея невідома — заміну враховано']
+2026-12-23T15:45:33+00:00 localhost python3[767967]: 2026-12-23 15:45:33,343 INFO message 3572: margin / for-parts reject(s) hidden
+2026-12-23T15:45:41+00:00 localhost python3[767967]: 2026-12-23 15:45:41,680 INFO item 117579466991: AI ok in 7.5s (7 img): Дрібні сліди на бокових торцях біля портів і аудіороз'єму, явних сколів чи вм'ятин не видно.
+2026-12-23T15:45:41+00:00 localhost python3[767967]: 2026-12-23 15:45:41,681 INFO item 117579466991: no in 8.1s; reject=['маржа 23% / $134 < 25% і $150']; warn=['доставка по США не врахована']
+2026-12-23T15:45:41+00:00 localhost python3[767967]: 2026-12-23 15:45:41,681 INFO message 3573: margin / for-parts reject(s) hidden
