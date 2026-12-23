@@ -1,8 +1,3 @@
-2026-12-21T02:44:27+00:00 localhost python3[724386]: 2026-12-21 02:44:27,501 INFO USD rate 45.30 (minfin)
-2026-12-21T02:44:28+00:00 localhost python3[724386]: 2026-12-21 02:44:28,017 INFO item 206782156281: no in 0.5s; reject=['неоригінальна / замінена деталь: «in excellent condition having had a new screen installed to replaced a scratched one.\nThis»']; warn=['батарея невідома — заміну враховано']
-2026-12-21T02:44:28+00:00 localhost python3[724386]: 2026-12-21 02:44:28,017 INFO message 2942: margin / for-parts reject(s) hidden
-2026-12-21T02:50:27+00:00 localhost python3[724386]: 2026-12-21 02:50:27,496 INFO item 920277657638: no in 0.4s; reject=['маржа 17% / $157 < 25% і $150']; warn=['опис шаблонний — стан не описано', 'доставка по США не врахована']
-2026-12-21T02:50:27+00:00 localhost python3[724386]: 2026-12-21 02:50:27,496 INFO message 2943: margin / for-parts reject(s) hidden
 2026-12-21T03:07:26+00:00 localhost python3[724386]: 2026-12-21 03:07:26,584 INFO item 880224433605: no in 0.4s; reject=['неоригінальна / замінена деталь: «tly at 72%. The device displays Apple’s Important Battery Message indicating significantly»', 'маржа 21% / $118 < 25% і $150']; warn=['є сліди використання (стан 4)']
 2026-12-21T03:07:26+00:00 localhost python3[724386]: 2026-12-21 03:07:26,584 INFO message 2944: margin / for-parts reject(s) hidden
 2026-12-21T03:14:26+00:00 localhost python3[724386]: 2026-12-21 03:14:26,649 INFO item 940183786180: no in 0.4s; reject=['блокування / MDM / iCloud: «with top-notch performance.  MDM- mobile device management. Pl»', 'маржа 30% / $98 < 25% і $150']; warn=['продавець просить читати опис', 'доставка по США не врахована']
@@ -1431,3 +1426,7 @@
 2026-12-23T02:27:47+00:00 localhost python3[751338]: 2026-12-23 02:27:47,278 INFO message 3501: margin / for-parts reject(s) hidden
 2026-12-23T02:34:04+00:00 localhost python3[751338]: 2026-12-23 02:34:04,315 INFO item 940188409614: no in 0.4s; reject=['маржа 20% / $94 < 25% і $150']; warn=['доставка по США не врахована']
 2026-12-23T02:34:04+00:00 localhost python3[751338]: 2026-12-23 02:34:04,316 INFO message 3502: margin / for-parts reject(s) hidden
+2026-12-23T02:40:50+00:00 localhost python3[751338]: 2026-12-23 02:40:50,885 INFO item 206785998868: no in 0.8s; reject=['маржа 17% / $112 < 25% і $150']; warn=[]
+2026-12-23T02:40:50+00:00 localhost python3[751338]: 2026-12-23 02:40:50,885 INFO message 3503: margin / for-parts reject(s) hidden
+2026-12-23T02:43:48+00:00 localhost python3[751338]: 2026-12-23 02:43:48,864 INFO item 237268477498: no in 0.6s; reject=["вм'ятина / погнутий корпус: «in pictures,  Bottom lid has dings and scratches,  Keyboard does»"]; warn=['є сліди використання (стан 4)']
+2026-12-23T02:43:48+00:00 localhost python3[751338]: 2026-12-23 02:43:48,865 INFO message 3504: margin / for-parts reject(s) hidden
