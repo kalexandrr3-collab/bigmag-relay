@@ -1432,3 +1432,8 @@
 2026-12-23T03:46:53+00:00 localhost python3[751338]: 2026-12-23 03:46:53,720 INFO message 3510: margin / for-parts reject(s) hidden
 2026-12-23T03:52:56+00:00 localhost python3[751338]: 2026-12-23 03:52:56,261 INFO item 138025478590: no in 0.5s; reject=["вм'ятина / погнутий корпус: «lot of scratches and a small ding to the bottom of the screen.»"]; warn=['є сліди використання (стан 4)']
 2026-12-23T03:52:56+00:00 localhost python3[751338]: 2026-12-23 03:52:56,261 INFO message 3511: margin / for-parts reject(s) hidden
+2026-12-23T03:57:49+00:00 localhost python3[751338]: 2026-12-23 03:57:49,067 INFO item 820515038640: no in 0.5s; reject=['маржа 15% / $153 < 25% і $150']; warn=['доставка по США не врахована']
+2026-12-23T03:57:49+00:00 localhost python3[751338]: 2026-12-23 03:57:49,067 INFO message 3512: margin / for-parts reject(s) hidden
+2026-12-23T04:06:59+00:00 localhost python3[751338]: 2026-12-23 04:06:59,405 INFO USD rate 45.15 (minfin)
+2026-12-23T04:06:59+00:00 localhost python3[751338]: 2026-12-23 04:06:59,723 INFO item 801073967150: no in 0.3s; reject=['маржа 18% / $99 < 25% і $150']; warn=['доставка по США не врахована']
+2026-12-23T04:06:59+00:00 localhost python3[751338]: 2026-12-23 04:06:59,724 INFO message 3513: margin / for-parts reject(s) hidden
