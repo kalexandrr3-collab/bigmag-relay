@@ -1,12 +1,3 @@
-2026-12-21T23:19:40+00:00 localhost python3[724386]: 2026-12-21 23:19:40,033 INFO item 366897524973: no in 0.4s; reject=['блокування / MDM / iCloud: «d  Activation Lock: Disabled  MDM enrollment: None reported  Co»', 'маржа 13% / $93 < 25% і $150']; warn=['доставка по США не врахована']
-2026-12-21T23:19:40+00:00 localhost python3[724386]: 2026-12-21 23:19:40,033 INFO message 3214: margin / for-parts reject(s) hidden
-2026-12-21T23:24:45+00:00 localhost python3[724386]: 2026-12-21 23:24:45,728 INFO item 237265347149: no in 0.4s; reject=['маржа 21% / $70 < 25% і $150']; warn=['є сліди використання (стан 4)']
-2026-12-21T23:24:45+00:00 localhost python3[724386]: 2026-12-21 23:24:45,728 INFO message 3215: margin / for-parts reject(s) hidden
-2026-12-21T23:29:56+00:00 localhost python3[724386]: 2026-12-21 23:29:56,894 INFO item 940185769073: AI ok in 4.6s (13 img): Mint зі слів продавця — косметику на фото не оцінено. Тріщин екрана не видно, батарея 100% з опису,
-2026-12-21T23:29:56+00:00 localhost python3[724386]: 2026-12-21 23:29:56,896 INFO item 940185769073: no in 5.0s; reject=['маржа 19% / $240 < 25% і $150']; warn=['є сліди використання (стан 4)', 'доставка по США не врахована']
-2026-12-21T23:29:56+00:00 localhost python3[724386]: 2026-12-21 23:29:56,896 INFO message 3216: margin / for-parts reject(s) hidden
-2026-12-21T23:31:39+00:00 localhost python3[724386]: 2026-12-21 23:31:39,882 INFO item 840240194533: no in 0.5s; reject=['маржа 13% / $68 < 25% і $150']; warn=['доставка по США не врахована']
-2026-12-21T23:31:39+00:00 localhost python3[724386]: 2026-12-21 23:31:39,882 INFO message 3217: margin / for-parts reject(s) hidden
 2026-12-21T23:38:39+00:00 localhost python3[724386]: 2026-12-21 23:38:39,783 INFO item 147739202473: no in 0.5s; reject=['неоригінальна / замінена деталь: «*SOLD AS-IS* Currently functional with aftermarket LCD screen installed. Phone is in fair»', 'маржа 19% / $104 < 25% і $150']; warn=['продається AS-IS']
 2026-12-21T23:38:39+00:00 localhost python3[724386]: 2026-12-21 23:38:39,784 INFO message 3218: margin / for-parts reject(s) hidden
 2026-12-21T23:38:49+00:00 localhost python3[724386]: 2026-12-21 23:38:49,226 INFO item 198884171706: AI ok in 2.1s (14 img): Корпус і екран без видимих дефектів, батарея 100% при 19 циклах, Activation Lock вимкнено; на фото є
@@ -1668,3 +1659,16 @@
 2026-12-23T23:08:36+00:00 localhost python3[780477]: 2026-12-23 23:08:36,915 INFO message 3708: margin / for-parts reject(s) hidden
 2026-12-23T23:17:36+00:00 localhost python3[780477]: 2026-12-23 23:17:36,533 INFO item 206787618124: no in 0.4s; reject=['маржа 16% / $101 < 25% і $150']; warn=[]
 2026-12-23T23:17:36+00:00 localhost python3[780477]: 2026-12-23 23:17:36,534 INFO message 3709: margin / for-parts reject(s) hidden
+2026-12-23T23:22:42+00:00 localhost python3[780477]: 2026-12-23 23:22:42,822 INFO item 801076602527: AI defect in 6.6s (9 img): Екран сильно подряпаний, кути рамки побиті; продавець заявляє нове захисне скло, на фото його чітко
+2026-12-23T23:22:42+00:00 localhost python3[780477]: 2026-12-23 23:22:42,823 INFO item 801076602527: no in 7.1s; reject=['маржа 22% / $166 < 25% і $150']; warn=['є сліди використання (стан 4)']
+2026-12-23T23:22:42+00:00 localhost python3[780477]: 2026-12-23 23:22:42,823 INFO message 3710: margin / for-parts reject(s) hidden
+2026-12-23T23:24:40+00:00 localhost python3[780477]: 2026-12-23 23:24:40,405 INFO item 377759619186: AI defect in 4.1s (16 img): Скло без видимих тріщин, але рамка має явні вибоїни покриття, потрібна заміна корпусу.
+2026-12-23T23:24:40+00:00 localhost python3[780477]: 2026-12-23 23:24:40,405 INFO item 377759619186: no in 4.5s; reject=['маржа 14% / $108 < 20% і $150']; warn=['продається AS-IS', 'є сліди використання (стан 4)']
+2026-12-23T23:24:40+00:00 localhost python3[780477]: 2026-12-23 23:24:40,405 INFO message 3711: margin / for-parts reject(s) hidden
+2026-12-23T23:25:38+00:00 localhost python3[780477]: 2026-12-23 23:25:38,775 INFO item 128267108078: AI defect in 4.1s (11 img): Биті кути кришки, зарядки немає; колір фактично Silver, хоча в назві Space Gray.
+2026-12-23T23:25:38+00:00 localhost python3[780477]: 2026-12-23 23:25:38,775 INFO item 128267108078: no in 4.5s; reject=['маржа -1% / $-7 < 25% і $150']; warn=[]
+2026-12-23T23:25:38+00:00 localhost python3[780477]: 2026-12-23 23:25:38,775 INFO message 3712: margin / for-parts reject(s) hidden
+2026-12-23T23:31:35+00:00 localhost python3[780477]: 2026-12-23 23:31:35,371 INFO item 377759629466: no in 0.4s; reject=['неоригінальна / замінена деталь: «is in excellent working condition. The display has been replaced with a non-original scree»']; warn=['доставка по США не врахована']
+2026-12-23T23:31:35+00:00 localhost python3[780477]: 2026-12-23 23:31:35,371 INFO message 3713: margin / for-parts reject(s) hidden
+2026-12-23T23:32:34+00:00 localhost python3[780477]: 2026-12-23 23:32:34,723 INFO item 377759631243: no in 0.5s; reject=['маржа 15% / $102 < 25% і $150']; warn=['продається AS-IS']
+2026-12-23T23:32:34+00:00 localhost python3[780477]: 2026-12-23 23:32:34,725 INFO message 3714: margin / for-parts reject(s) hidden
