@@ -3070,3 +3070,11 @@
 {"ts": 1798060472.2075639, "id": "940190272682", "cat": "iphone", "v": "no", "price": 489.99, "ai": false, "margin": 99.26094567627501, "why": ["маржа"], "hidden": true, "sfb": null}
 {"ts": 1798060473.664833, "id": "336958003533", "cat": "iphone", "v": "no", "price": 294.99, "ai": false, "margin": 126.171699556541, "why": ["блокування / оператор", "дефект за описом", "маржа"], "hidden": true, "sfb": null}
 {"ts": 1798061252.3477952, "id": "920286886324", "cat": "iphone", "v": "no", "price": 299.99, "ai": false, "margin": 109.33522505543237, "why": ["дефект за описом", "маржа"], "hidden": true, "sfb": null}
+{"ts": 1798061614.8989608, "id": "940190302123", "cat": "iphone", "v": "no", "price": 339.99, "ai": false, "margin": 87.72546895787139, "why": ["маржа"], "hidden": true, "sfb": null}
+{"ts": 1798061616.3266778, "id": "940190297538", "cat": "iphone", "v": "no", "price": 639.99, "ai": false, "margin": 199.44387250554325, "why": ["дефект за описом"], "hidden": true, "sfb": null}
+{"ts": 1798061678.7801704, "id": "198888086863", "cat": "iphone", "v": "no", "price": 530.0, "ai": true, "margin": 104.24722838137473, "why": ["маржа"], "hidden": true, "sfb": null}
+{"ts": 1798061793.193619, "id": "138027006777", "cat": "macbook", "v": "no", "price": 774.99, "ai": false, "margin": 78.60628935698446, "why": ["на запчастини / не працює"], "hidden": true, "sfb": null}
+{"ts": 1798062216.7512994, "id": "257913117412", "cat": "iphone", "v": "no", "price": 789.99, "ai": false, "margin": 144.5048481152994, "why": ["маржа"], "hidden": true, "sfb": null}
+{"ts": 1798062273.0684512, "id": "940190310747", "cat": "iphone", "v": "no", "price": 378.99, "ai": false, "margin": 139.30562416851444, "why": ["маржа"], "hidden": true, "sfb": null}
+{"ts": 1798062396.230194, "id": "860260131153", "cat": "iphone", "v": "no", "price": 499.0, "ai": true, "margin": 88.89944567627504, "why": ["маржа"], "hidden": true, "sfb": null}
+{"ts": 1798062397.9399738, "id": "820517913622", "cat": "macbook", "v": "no", "price": 349.99, "ai": false, "margin": 262.4782405764967, "why": ["продавець: відгуки як продавця"], "hidden": true, "sfb": "hide"}
