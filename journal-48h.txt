@@ -1,12 +1,3 @@
-2026-12-21T16:51:42+00:00 localhost python3[724386]: 2026-12-21 16:51:42,747 INFO item 257909163721: same seller / title / price as a lot within 24h, skipped
-2026-12-21T16:51:48+00:00 localhost python3[724386]: 2026-12-21 16:51:48,886 INFO item 257909163428: same seller / title / price as a lot within 24h, skipped
-2026-12-21T16:53:33+00:00 localhost python3[724386]: 2026-12-21 16:53:33,470 INFO USD rate 45.28 (minfin)
-2026-12-21T16:53:44+00:00 localhost python3[724386]: 2026-12-21 16:53:44,156 INFO item 820509419322: AI ok in 8.2s (11 img): Екран у численних подряпинах і потертостях (видно на фото зблизька), корпус чистий без сколів; батар
-2026-12-21T16:53:44+00:00 localhost python3[724386]: 2026-12-21 16:53:44,156 INFO item 820509419322: no in 10.7s; reject=['маржа 16% / $138 < 20% і $150 (з заміною скла екрана)']; warn=['доставка по США не врахована']
-2026-12-21T16:53:44+00:00 localhost python3[724386]: 2026-12-21 16:53:44,156 INFO message 3102: margin / for-parts reject(s) hidden
-2026-12-21T16:57:43+00:00 localhost python3[724386]: 2026-12-21 16:57:43,817 INFO item 900187124446: AI ok in 4.2s (13 img): Це MacBook Air M3 8/256, що відповідає специфікації; сколів і вм'ятин не видно, Activation Lock вимк
-2026-12-21T16:57:43+00:00 localhost python3[724386]: 2026-12-21 16:57:43,817 INFO item 900187124446: no in 4.6s; reject=['маржа 24% / $215 < 25% і $150']; warn=['є сліди використання (стан 4)']
-2026-12-21T16:57:43+00:00 localhost python3[724386]: 2026-12-21 16:57:43,818 INFO message 3103: margin / for-parts reject(s) hidden
 2026-12-21T17:06:37+00:00 localhost python3[724386]: 2026-12-21 17:06:37,282 INFO item 880225940854: no in 0.8s; reject=['маржа 3% / $17 < 25% і $150']; warn=['є сліди використання (стан 4)']
 2026-12-21T17:06:37+00:00 localhost python3[724386]: 2026-12-21 17:06:37,285 INFO message 3104: margin / for-parts reject(s) hidden
 2026-12-21T17:07:44+00:00 localhost python3[724386]: 2026-12-21 17:07:44,978 INFO item 920279643646: AI ok in 3.3s (9 img): Фото торців і корпусу без сколів чи вм'ятин; скріншоти показують iPhone 17 Pro Max 1TB, батарея 100%
@@ -1461,3 +1452,5 @@
 2026-12-23T16:45:32+00:00 localhost python3[767967]: 2026-12-23 16:45:32,050 INFO item 801075834881: AI ok in 3.0s (13 img): Корпус і екран у відмінному стані, батарея 98%; у комплекті заявлено неоригінальну зарядку, але її н
 2026-12-23T16:45:32+00:00 localhost python3[767967]: 2026-12-23 16:45:32,050 INFO item 801075834881: no in 3.5s; reject=['маржа -8% / $-46 < 25% і $150']; warn=[]
 2026-12-23T16:45:32+00:00 localhost python3[767967]: 2026-12-23 16:45:32,050 INFO message 3597: margin / for-parts reject(s) hidden
+2026-12-23T16:55:29+00:00 localhost python3[767967]: 2026-12-23 16:55:29,139 INFO item 801075847653: no in 0.7s; reject=['маржа 13% / $87 < 25% і $150']; warn=['є сліди використання (стан 4)']
+2026-12-23T16:55:29+00:00 localhost python3[767967]: 2026-12-23 16:55:29,139 INFO message 3598: margin / for-parts reject(s) hidden
