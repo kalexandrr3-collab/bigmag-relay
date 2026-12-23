@@ -1427,3 +1427,7 @@
 2026-12-23T02:19:47+00:00 localhost python3[751338]: 2026-12-23 02:19:47,306 INFO message 3499: margin / for-parts reject(s) hidden
 2026-12-23T02:19:48+00:00 localhost python3[751338]: 2026-12-23 02:19:48,616 INFO item 377757148710: no in 0.4s; reject=['неоригінальна / замінена деталь: «r unlocked with 91% battery health. The display has been replaced with an aftermarket OLED»', 'маржа 19% / $162 < 20% і $150']; warn=[]
 2026-12-23T02:19:48+00:00 localhost python3[751338]: 2026-12-23 02:19:48,616 INFO message 3500: margin / for-parts reject(s) hidden
+2026-12-23T02:27:47+00:00 localhost python3[751338]: 2026-12-23 02:27:47,276 INFO item 377757160126: no in 0.5s; reject=['маржа 13% / $88 < 25% і $150']; warn=['заміна деталі (Apple?) — перевірити оригінальність']
+2026-12-23T02:27:47+00:00 localhost python3[751338]: 2026-12-23 02:27:47,278 INFO message 3501: margin / for-parts reject(s) hidden
+2026-12-23T02:34:04+00:00 localhost python3[751338]: 2026-12-23 02:34:04,315 INFO item 940188409614: no in 0.4s; reject=['маржа 20% / $94 < 25% і $150']; warn=['доставка по США не врахована']
+2026-12-23T02:34:04+00:00 localhost python3[751338]: 2026-12-23 02:34:04,316 INFO message 3502: margin / for-parts reject(s) hidden
