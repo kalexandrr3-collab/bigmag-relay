@@ -1,11 +1,3 @@
-2026-12-21T17:06:37+00:00 localhost python3[724386]: 2026-12-21 17:06:37,282 INFO item 880225940854: no in 0.8s; reject=['маржа 3% / $17 < 25% і $150']; warn=['є сліди використання (стан 4)']
-2026-12-21T17:06:37+00:00 localhost python3[724386]: 2026-12-21 17:06:37,285 INFO message 3104: margin / for-parts reject(s) hidden
-2026-12-21T17:07:44+00:00 localhost python3[724386]: 2026-12-21 17:07:44,978 INFO item 920279643646: AI ok in 3.3s (9 img): Фото торців і корпусу без сколів чи вм'ятин; скріншоти показують iPhone 17 Pro Max 1TB, батарея 100%
-2026-12-21T17:07:44+00:00 localhost python3[724386]: 2026-12-21 17:07:44,980 INFO item 920279643646: buy in 3.7s; reject=[]; warn=[]
-2026-12-21T17:07:45+00:00 localhost python3[724386]: 2026-12-21 17:07:45,330 INFO relayed message 3105 via sendPhoto
-2026-12-21T17:15:37+00:00 localhost python3[724386]: 2026-12-21 17:15:37,427 INFO item 257909192753: AI ok in 2.4s (0 img): Фото не надано, оцінка за описом: екран без подряпин, рамка з легкими потертостями, дисплей замінено
-2026-12-21T17:15:37+00:00 localhost python3[724386]: 2026-12-21 17:15:37,428 INFO item 257909192753: no in 2.9s; reject=['маржа 21% / $199 < 25% і $150']; warn=['продавець просить читати опис', 'є сліди використання (стан 4)', 'заміна деталі (Apple?) — перевірити оригінальність']
-2026-12-21T17:15:37+00:00 localhost python3[724386]: 2026-12-21 17:15:37,428 INFO message 3106: margin / for-parts reject(s) hidden
 2026-12-21T17:24:51+00:00 localhost python3[724386]: 2026-12-21 17:24:51,231 INFO item 168941186226: AI ok in 3.0s (16 img): Дефектів не видно; M1 Pro 16/1TB збігається зі специфікацією, батарея 89%, 180 циклів, на фото є каб
 2026-12-21T17:24:51+00:00 localhost python3[724386]: 2026-12-21 17:24:51,238 INFO item 168941186226: no in 3.5s; reject=['маржа 21% / $237 < 25% і $150']; warn=['продавець просить читати опис', 'є сліди використання (стан 4)']
 2026-12-21T17:24:51+00:00 localhost python3[724386]: 2026-12-21 17:24:51,239 INFO message 3107: margin / for-parts reject(s) hidden
@@ -1454,3 +1446,17 @@
 2026-12-23T16:45:32+00:00 localhost python3[767967]: 2026-12-23 16:45:32,050 INFO message 3597: margin / for-parts reject(s) hidden
 2026-12-23T16:55:29+00:00 localhost python3[767967]: 2026-12-23 16:55:29,139 INFO item 801075847653: no in 0.7s; reject=['маржа 13% / $87 < 25% і $150']; warn=['є сліди використання (стан 4)']
 2026-12-23T16:55:29+00:00 localhost python3[767967]: 2026-12-23 16:55:29,139 INFO message 3598: margin / for-parts reject(s) hidden
+2026-12-23T17:04:30+00:00 localhost python3[767967]: 2026-12-23 17:04:30,719 INFO USD rate 45.10 (minfin)
+2026-12-23T17:04:31+00:00 localhost python3[767967]: 2026-12-23 17:04:31,140 INFO item 227675067221: no in 0.4s; reject=['дефект екрана: «m a sticker that was removed. Screen issues are hard to show in photos, b»', "вм'ятина / погнутий корпус: «ips on the screen. There is a dent near the usb-c ports on the s»", 'маржа 17% / $136 < 25% і $150']; warn=['є сліди використання (стан 4)', 'доставка по США не врахована']
+2026-12-23T17:04:31+00:00 localhost python3[767967]: 2026-12-23 17:04:31,140 INFO message 3599: margin / for-parts reject(s) hidden
+2026-12-23T17:05:34+00:00 localhost python3[767967]: 2026-12-23 17:05:34,738 INFO item 138026618187: AI ok in 5.0s (14 img): Корпус чистий, на екрані дрібні сліди використання й пил, Activation Lock вимкнено, зарядки немає.
+2026-12-23T17:05:34+00:00 localhost python3[767967]: 2026-12-23 17:05:34,739 INFO item 138026618187: no in 5.8s; reject=['маржа 10% / $79 < 25% і $150']; warn=['є сліди використання (стан 4)']
+2026-12-23T17:05:34+00:00 localhost python3[767967]: 2026-12-23 17:05:34,739 INFO message 3600: margin / for-parts reject(s) hidden
+2026-12-23T17:08:30+00:00 localhost python3[767967]: 2026-12-23 17:08:30,973 INFO item 327523083182: no in 0.4s; reject=["вм'ятина / погнутий корпус: «scratches on the edges, light dings on the corners, and wear on t»", 'сколи / відсутня фарба на корпусі — потрібна заміна корпусу: «t and keyboard. There is also a chip on the edge of the trackpad (see photos).»', 'маржа 16% / $158 < 25% і $150']; warn=['є сліди використання (стан 4)']
+2026-12-23T17:08:30+00:00 localhost python3[767967]: 2026-12-23 17:08:30,975 INFO message 3601: margin / for-parts reject(s) hidden
+2026-12-23T17:10:34+00:00 localhost python3[767967]: 2026-12-23 17:10:34,493 INFO item 840244829853: AI defect in 4.9s (16 img): Заднє скло розбите, екран сильно подряпаний; батарея 90%, без прив'язки до оператора.
+2026-12-23T17:10:34+00:00 localhost python3[767967]: 2026-12-23 17:10:34,495 INFO item 840244829853: no in 5.3s; reject=['маржа 0% / $1 < 20% і $150 (із заміною батареї, бо батарея невідома; без заміни $87)']; warn=['є сліди використання (стан 4)', 'батарея невідома — заміну враховано']
+2026-12-23T17:10:34+00:00 localhost python3[767967]: 2026-12-23 17:10:34,495 INFO message 3602: margin / for-parts reject(s) hidden
+2026-12-23T17:13:34+00:00 localhost python3[767967]: 2026-12-23 17:13:34,588 INFO item 198887720401: AI unclear in 4.0s (0 img): Фото не отримано; за описом дисплей замінений Apple, на рамці легкі потертості.
+2026-12-23T17:13:34+00:00 localhost python3[767967]: 2026-12-23 17:13:34,590 INFO item 198887720401: no in 4.7s; reject=['маржа 21% / $202 < 25% і $150']; warn=['є сліди використання (стан 4)', 'заміна деталі (Apple?) — перевірити оригінальність']
+2026-12-23T17:13:34+00:00 localhost python3[767967]: 2026-12-23 17:13:34,590 INFO message 3603: margin / for-parts reject(s) hidden
