@@ -1,13 +1,3 @@
-2026-12-21T14:49:32+00:00 localhost python3[724386]: 2026-12-21 14:49:32,154 INFO USD rate 45.30 (minfin)
-2026-12-21T14:49:34+00:00 localhost python3[724386]: 2026-12-21 14:49:34,775 INFO item 860252867872: AI ok in 2.2s (4 img): Екран увімкнений і без видимих пошкоджень; на корпусі лише дрібні сліди використання, сколів фарби н
-2026-12-21T14:49:34+00:00 localhost python3[724386]: 2026-12-21 14:49:34,775 INFO item 860252867872: no in 2.6s; reject=['маржа 19% / $183 < 25% і $150']; warn=['доставка по США не врахована']
-2026-12-21T14:49:34+00:00 localhost python3[724386]: 2026-12-21 14:49:34,775 INFO message 3077: margin / for-parts reject(s) hidden
-2026-12-21T14:51:34+00:00 localhost python3[724386]: 2026-12-21 14:51:34,110 INFO item 801068379858: AI ok in 2.7s (13 img): Mint зі слів продавця — косметику на фото не оцінено. MacBook Air M1 8/256 відповідає специфікації,
-2026-12-21T14:51:34+00:00 localhost python3[724386]: 2026-12-21 14:51:34,110 INFO item 801068379858: no in 3.2s; reject=['маржа -1% / $-4 < 25% і $150']; warn=[]
-2026-12-21T14:51:34+00:00 localhost python3[724386]: 2026-12-21 14:51:34,110 INFO message 3078: margin / for-parts reject(s) hidden
-2026-12-21T14:58:34+00:00 localhost python3[724386]: 2026-12-21 14:58:34,370 INFO item 227671845563: AI defect in 2.8s (12 img): Рамка сильно пошкоджена сколами фарби, на екрані/захисному склі множинні подряпини; потрібна заміна
-2026-12-21T14:58:34+00:00 localhost python3[724386]: 2026-12-21 14:58:34,370 INFO item 227671845563: no in 3.4s; reject=['маржа 21% / $118 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $149)']; warn=['є сліди використання (стан 4)', 'батарея невідома — заміну враховано', 'доставка по США не врахована']
-2026-12-21T14:58:34+00:00 localhost python3[724386]: 2026-12-21 14:58:34,370 INFO message 3079: margin / for-parts reject(s) hidden
 2026-12-21T15:06:31+00:00 localhost python3[724386]: 2026-12-21 15:06:31,666 INFO item 336953698450: no in 0.6s; reject=['тріщина / розбито: «r Condition | Gray | UNLOCKED Cracked back panel. The IMEI/ESN is G»', 'дефект екрана: «peration.    Devices can have screen issues of all types or other minor i»', 'дефект екрана: «re may be screen burns, white spots, other LCD marks, nonfunctional buttons»', 'дефект екрана: «r Condition | Gray | UNLOCKED Cracked back panel. The IMEI/ESN is GOOD. This i»', 'блокування / MDM / iCloud: «show what carrier the device is locked to  If the device is unlocked»', 'маржа 23% / $164 < 25% і $150']; warn=['є сліди використання (стан 4)']
 2026-12-21T15:06:31+00:00 localhost python3[724386]: 2026-12-21 15:06:31,668 INFO message 3080: margin / for-parts reject(s) hidden
 2026-12-21T15:08:39+00:00 localhost python3[724386]: 2026-12-21 15:08:39,663 INFO item 227671854254: AI defect in 2.9s (3 img): На екрані видно численні глибокі подряпини, продавець сам описує екран і корпус як Poor (Grade F).
@@ -1419,3 +1409,8 @@
 2026-12-23T14:22:33+00:00 localhost python3[767967]: 2026-12-23 14:22:33,088 INFO message 3561: margin / for-parts reject(s) hidden
 2026-12-23T14:26:29+00:00 localhost python3[767967]: 2026-12-23 14:26:29,402 INFO item 920286017238: no in 0.4s; reject=['не вмикається / не завантажується: «es, scuffs or surface marks.  No power adapter or charging cable is»']; warn=['є сліди використання (стан 4)']
 2026-12-23T14:26:29+00:00 localhost python3[767967]: 2026-12-23 14:26:29,402 INFO message 3562: margin / for-parts reject(s) hidden
+2026-12-23T14:52:29+00:00 localhost python3[767967]: 2026-12-23 14:52:29,810 INFO item 257912570050: no in 0.9s; reject=['маржа 11% / $63 < 25% і $150']; warn=['доставка по США не врахована']
+2026-12-23T14:52:29+00:00 localhost python3[767967]: 2026-12-23 14:52:29,819 INFO message 3563: margin / for-parts reject(s) hidden
+2026-12-23T14:56:30+00:00 localhost python3[767967]: 2026-12-23 14:56:30,235 INFO USD rate 45.10 (minfin)
+2026-12-23T14:56:30+00:00 localhost python3[767967]: 2026-12-23 14:56:30,610 INFO item 237269822924: no in 0.4s; reject=['маржа 24% / $137 < 25% і $150']; warn=['доставка по США не врахована']
+2026-12-23T14:56:30+00:00 localhost python3[767967]: 2026-12-23 14:56:30,610 INFO message 3564: margin / for-parts reject(s) hidden
