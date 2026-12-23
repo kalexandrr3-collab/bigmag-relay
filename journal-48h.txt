@@ -1,7 +1,3 @@
-2026-12-21T04:28:37+00:00 localhost python3[724386]: 2026-12-21 04:28:37,123 INFO item 840238167262: no in 0.6s; reject=['дефект екрана: «nsistent with normal use. The display has a few subtle bright spots visible against a soli»', 'маржа 12% / $67 < 25% і $150']; warn=['є сліди використання (стан 4)']
-2026-12-21T04:28:37+00:00 localhost python3[724386]: 2026-12-21 04:28:37,123 INFO message 2951: margin / for-parts reject(s) hidden
-2026-12-21T04:32:26+00:00 localhost python3[724386]: 2026-12-21 04:32:26,911 INFO item 801066850165: no in 0.4s; reject=['маржа 23% / $183 < 25% і $150']; warn=['доставка по США не врахована']
-2026-12-21T04:32:26+00:00 localhost python3[724386]: 2026-12-21 04:32:26,913 INFO message 2952: margin / for-parts reject(s) hidden
 2026-12-21T05:04:27+00:00 localhost python3[724386]: 2026-12-21 05:04:27,129 INFO USD rate 45.30 (minfin)
 2026-12-21T05:04:27+00:00 localhost python3[724386]: 2026-12-21 05:04:27,518 INFO item 206782360366: no in 0.4s; reject=['тріщина / розбито: «um (Unlocked) White titanium, cracked back glass, 78% battery, 1202»', 'дефект екрана: «um (Unlocked) White titanium, cracked back glass, 78% battery, 1202 cycles, 12»', 'маржа 21% / $125 < 25% і $150']; warn=['1202 циклів', 'доставка по США не врахована']
 2026-12-21T05:04:27+00:00 localhost python3[724386]: 2026-12-21 05:04:27,518 INFO message 2953: margin / for-parts reject(s) hidden
@@ -1441,3 +1437,8 @@
 2026-12-23T04:20:48+00:00 localhost python3[751338]: 2026-12-23 04:20:48,512 INFO message 3515: margin / for-parts reject(s) hidden
 2026-12-23T04:21:48+00:00 localhost python3[751338]: 2026-12-23 04:21:48,244 INFO item 900191000607: same seller / title / price as a lot within 24h, skipped
 2026-12-23T04:22:48+00:00 localhost python3[751338]: 2026-12-23 04:22:48,982 INFO item 900191001429: same seller / title / price as a lot within 24h, skipped
+2026-12-23T04:35:04+00:00 localhost python3[751338]: 2026-12-23 04:35:04,406 INFO item 960342083223: AI ok in 8.7s (9 img): Чітких дефектів не видно, на рамці легкі потертості; в описі помилково вказано Pro Max.
+2026-12-23T04:35:04+00:00 localhost python3[751338]: 2026-12-23 04:35:04,407 INFO item 960342083223: no in 9.1s; reject=['маржа 16% / $91 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $126)']; warn=['опис шаблонний — стан не описано', 'розбіжність з пошуком: модель (15 pro max)', 'батарея невідома — заміну враховано', 'доставка по США не врахована']
+2026-12-23T04:35:04+00:00 localhost python3[751338]: 2026-12-23 04:35:04,407 INFO message 3518: margin / for-parts reject(s) hidden
+2026-12-23T04:35:05+00:00 localhost python3[751338]: 2026-12-23 04:35:05,054 INFO item 206786120430: no in 0.4s; reject=['маржа 15% / $106 < 25% і $150']; warn=['продавець просить читати опис', 'доставка по США не врахована']
+2026-12-23T04:35:05+00:00 localhost python3[751338]: 2026-12-23 04:35:05,054 INFO message 3519: margin / for-parts reject(s) hidden
