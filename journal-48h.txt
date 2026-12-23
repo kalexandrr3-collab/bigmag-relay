@@ -1442,3 +1442,5 @@
 2026-12-23T07:00:55+00:00 localhost python3[767967]: 2026-12-23 07:00:54,999 INFO message 3534: margin / for-parts reject(s) hidden
 2026-12-23T07:04:49+00:00 localhost python3[767967]: 2026-12-23 07:04:49,261 INFO item 880229854979: no in 0.4s; reject=["вм'ятина / погнутий корпус: «ht corner of the screen ** ** Dings and scuffs around the frame o»"]; warn=['продається AS-IS', 'є сліди використання (стан 4)', 'заміна деталі (Apple?) — перевірити оригінальність', 'доставка по США не врахована']
 2026-12-23T07:04:49+00:00 localhost python3[767967]: 2026-12-23 07:04:49,263 INFO message 3535: margin / for-parts reject(s) hidden
+2026-12-23T07:50:50+00:00 localhost python3[767967]: 2026-12-23 07:50:50,202 INFO item 920283703979: no in 0.7s; reject=['дефект екрана: «g normal operation,   pixels, screen scratches, discolorations or scuffs. Data has been wi»', 'маржа 22% / $142 < 25% і $150']; warn=['продавець просить читати опис']
+2026-12-23T07:50:50+00:00 localhost python3[767967]: 2026-12-23 07:50:50,202 INFO message 3536: margin / for-parts reject(s) hidden
