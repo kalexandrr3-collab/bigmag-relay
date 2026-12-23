@@ -1,5 +1,3 @@
-2026-12-21T08:52:42+00:00 localhost python3[724386]: 2026-12-21 08:52:42,343 INFO item 900186191763: no in 0.4s; reject=['сколи / відсутня фарба на корпусі — потрібна заміна корпусу: «atches on the screen and tiny paint chips around the sides and camera l»', 'маржа 19% / $108 < 25% і $150']; warn=['є сліди використання (стан 4)', 'доставка по США не врахована']
-2026-12-21T08:52:42+00:00 localhost python3[724386]: 2026-12-21 08:52:42,343 INFO message 3058: margin / for-parts reject(s) hidden
 2026-12-21T09:00:33+00:00 localhost python3[724386]: 2026-12-21 09:00:33,506 INFO item 801042864809: AI ok in 2.8s (4 img): На фото торців видно лише дрібні сліди використання, без сколів фарби чи вм'ятин; батарея 86%, прист
 2026-12-21T09:00:33+00:00 localhost python3[724386]: 2026-12-21 09:00:33,507 INFO item 801042864809: no in 3.4s; reject=['маржа 22% / $142 < 25% і $150']; warn=[]
 2026-12-21T09:00:33+00:00 localhost python3[724386]: 2026-12-21 09:00:33,507 INFO message 3059: margin / for-parts reject(s) hidden
