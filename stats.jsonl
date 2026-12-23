@@ -2879,3 +2879,6 @@
 {"ts": 1797986506.8388093, "id": "147740578169", "cat": "macbook", "v": "no", "price": 575.99, "ai": false, "margin": 222.54179431290117, "why": ["блокування / оператор"], "hidden": true, "sfb": null}
 {"ts": 1797986636.1562636, "id": "900190611279", "cat": "iphone", "v": "no", "price": 380.0, "ai": true, "margin": 224.4295198052667, "why": ["дефект на фото / в описі (AI)"], "hidden": true, "sfb": null}
 {"ts": 1797986690.4379406, "id": "801073465671", "cat": "macbook", "v": "no", "price": 790.0, "ai": true, "margin": 79.9357579110424, "why": ["маржа"], "hidden": true, "sfb": null}
+{"ts": 1797987346.7095294, "id": "138025252471", "cat": "iphone", "v": "no", "price": 269.99, "ai": false, "margin": 65.47963454304056, "why": ["дефект за описом", "маржа", "на запчастини / не працює"], "hidden": true, "sfb": null}
+{"ts": 1797988072.4579415, "id": "147740600583", "cat": "macbook", "v": "check", "price": 339.0, "ai": true, "margin": null, "why": [], "hidden": false, "sfb": "ok"}
+{"ts": 1797988130.9721594, "id": "920284158073", "cat": "iphone", "v": "no", "price": 499.99, "ai": true, "margin": 86.4410198052667, "why": ["маржа"], "hidden": true, "sfb": null}
