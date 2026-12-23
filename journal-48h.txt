@@ -1,40 +1,3 @@
-2026-12-21T06:43:26+00:00 localhost python3[724386]: 2026-12-21 06:43:26,900 INFO item 900186006283: no in 0.5s; reject=['вже недоступний']; warn=['моделі немає в прайсі — маржу не пораховано']
-2026-12-21T06:43:26+00:00 localhost python3[724386]: 2026-12-21 06:43:26,900 INFO message 3018: margin / for-parts reject(s) hidden
-2026-12-21T06:43:30+00:00 localhost python3[724386]: 2026-12-21 06:43:30,414 INFO item 900186006206: no in 0.6s; reject=['вже недоступний', 'дефект екрана: «r cosmetic imperfections. The screen could have faint wear marks. Tested by our team of ce»', 'маржа 13% / $125 < 25% і $150']; warn=['продається AS-IS', 'є сліди використання (стан 4)']
-2026-12-21T06:43:30+00:00 localhost python3[724386]: 2026-12-21 06:43:30,415 INFO message 3019: margin / for-parts reject(s) hidden
-2026-12-21T06:43:31+00:00 localhost python3[724386]: 2026-12-21 06:43:31,500 INFO item 900186006122: no in 0.4s; reject=['вже недоступний', 'дефект екрана: «r cosmetic imperfections. The screen could have faint wear marks. Tested by our team of ce»', 'маржа 10% / $72 < 25% і $150']; warn=['є сліди використання (стан 4)']
-2026-12-21T06:43:31+00:00 localhost python3[724386]: 2026-12-21 06:43:31,500 INFO message 3020: margin / for-parts reject(s) hidden
-2026-12-21T06:43:33+00:00 localhost python3[724386]: 2026-12-21 06:43:33,432 INFO item 900186006052: same seller / title / price as a lot within 24h, skipped
-2026-12-21T06:43:34+00:00 localhost python3[724386]: 2026-12-21 06:43:34,660 INFO item 900186005947: no in 0.5s; reject=['вже недоступний', 'дефект екрана: «r cosmetic imperfections. The screen could have faint wear marks. Tested by our team of ce»', 'маржа -3% / $-17 < 25% і $150']; warn=['є сліди використання (стан 4)']
-2026-12-21T06:43:34+00:00 localhost python3[724386]: 2026-12-21 06:43:34,660 INFO message 3022: margin / for-parts reject(s) hidden
-2026-12-21T06:43:35+00:00 localhost python3[724386]: 2026-12-21 06:43:35,867 INFO item 900186005659: no in 0.5s; reject=['вже недоступний', "вм'ятина / погнутий корпус: «arks and may have some slight dings or scuffs. Tested by our team»"]; warn=['є сліди використання (стан 4)', 'моделі немає в прайсі — маржу не пораховано']
-2026-12-21T06:43:35+00:00 localhost python3[724386]: 2026-12-21 06:43:35,867 INFO message 3023: margin / for-parts reject(s) hidden
-2026-12-21T06:43:37+00:00 localhost python3[724386]: 2026-12-21 06:43:37,033 INFO item 900186005632: same seller / title / price as a lot within 24h, skipped
-2026-12-21T06:43:38+00:00 localhost python3[724386]: 2026-12-21 06:43:38,299 INFO item 307345790094: same seller / title / price as a lot within 24h, skipped
-2026-12-21T06:43:40+00:00 localhost python3[724386]: 2026-12-21 06:43:40,246 INFO item 900186005459: no in 0.4s; reject=['вже недоступний', "вм'ятина / погнутий корпус: «arks and may have some slight dings or scuffs. Tested by our team»", 'маржа 5% / $51 < 25% і $150']; warn=['є сліди використання (стан 4)']
-2026-12-21T06:43:40+00:00 localhost python3[724386]: 2026-12-21 06:43:40,246 INFO message 3026: margin / for-parts reject(s) hidden
-2026-12-21T06:43:41+00:00 localhost python3[724386]: 2026-12-21 06:43:41,631 INFO item 307345789947: same seller / title / price as a lot within 24h, skipped
-2026-12-21T06:43:42+00:00 localhost python3[724386]: 2026-12-21 06:43:42,891 INFO item 900186005352: no in 0.4s; reject=['вже недоступний', 'дефект екрана: «r cosmetic imperfections. The screen could have faint wear marks. Tested by our team of ce»', 'маржа 6% / $31 < 25% і $150']; warn=['є сліди використання (стан 4)']
-2026-12-21T06:43:42+00:00 localhost python3[724386]: 2026-12-21 06:43:42,891 INFO message 3028: margin / for-parts reject(s) hidden
-2026-12-21T06:43:44+00:00 localhost python3[724386]: 2026-12-21 06:43:44,231 INFO item 307345789856: same seller / title / price as a lot within 24h, skipped
-2026-12-21T06:44:26+00:00 localhost python3[724386]: 2026-12-21 06:44:26,768 INFO item 307345791591: no in 0.4s; reject=['вже недоступний', "вм'ятина / погнутий корпус: «arks and may have some slight dings or scuffs. Tested by our team»", 'маржа 9% / $62 < 25% і $150']; warn=['є сліди використання (стан 4)']
-2026-12-21T06:44:26+00:00 localhost python3[724386]: 2026-12-21 06:44:26,771 INFO message 3030: margin / for-parts reject(s) hidden
-2026-12-21T06:44:30+00:00 localhost python3[724386]: 2026-12-21 06:44:30,048 INFO item 900186006657: same seller / title / price as a lot within 24h, skipped
-2026-12-21T06:44:31+00:00 localhost python3[724386]: 2026-12-21 06:44:31,321 INFO item 307345791592: no in 0.5s; reject=['вже недоступний', 'дефект екрана: «r cosmetic imperfections. The screen could have faint wear marks. Tested by our team of ce»', 'маржа 5% / $37 < 25% і $150']; warn=['є сліди використання (стан 4)']
-2026-12-21T06:44:31+00:00 localhost python3[724386]: 2026-12-21 06:44:31,321 INFO message 3032: margin / for-parts reject(s) hidden
-2026-12-21T06:44:32+00:00 localhost python3[724386]: 2026-12-21 06:44:32,471 INFO item 307345791590: same seller / title / price as a lot within 24h, skipped
-2026-12-21T06:44:33+00:00 localhost python3[724386]: 2026-12-21 06:44:33,754 INFO item 307345791537: no in 0.4s; reject=['вже недоступний', "вм'ятина / погнутий корпус: «arks and may have some slight dings or scuffs. Tested by our team»", 'маржа 12% / $120 < 25% і $150']; warn=['є сліди використання (стан 4)']
-2026-12-21T06:44:33+00:00 localhost python3[724386]: 2026-12-21 06:44:33,754 INFO message 3034: margin / for-parts reject(s) hidden
-2026-12-21T06:44:35+00:00 localhost python3[724386]: 2026-12-21 06:44:35,217 INFO item 307345791534: same seller / title / price as a lot within 24h, skipped
-2026-12-21T06:44:36+00:00 localhost python3[724386]: 2026-12-21 06:44:36,467 INFO item 900186006475: no in 0.5s; reject=['вже недоступний', "вм'ятина / погнутий корпус: «arks and may have some slight dings or scuffs. Tested by our team»", 'маржа 2% / $8 < 25% і $150']; warn=['є сліди використання (стан 4)']
-2026-12-21T06:44:36+00:00 localhost python3[724386]: 2026-12-21 06:44:36,467 INFO message 3036: margin / for-parts reject(s) hidden
-2026-12-21T06:44:41+00:00 localhost python3[724386]: 2026-12-21 06:44:41,065 INFO item 900186006464: no in 0.4s; reject=['вже недоступний', "вм'ятина / погнутий корпус: «arks and may have some slight dings or scuffs. Tested by our team»", 'маржа 10% / $97 < 25% і $150']; warn=['продається AS-IS', 'є сліди використання (стан 4)']
-2026-12-21T06:44:41+00:00 localhost python3[724386]: 2026-12-21 06:44:41,065 INFO message 3037: margin / for-parts reject(s) hidden
-2026-12-21T06:44:42+00:00 localhost python3[724386]: 2026-12-21 06:44:42,497 INFO item 307345791439: same seller / title / price as a lot within 24h, skipped
-2026-12-21T06:44:43+00:00 localhost python3[724386]: 2026-12-21 06:44:43,675 INFO item 900186006345: no in 0.4s; reject=['вже недоступний', 'дефект екрана: «r cosmetic imperfections. The screen could have faint wear marks. Tested by our team of ce»', 'маржа 13% / $95 < 25% і $150']; warn=['є сліди використання (стан 4)']
-2026-12-21T06:44:43+00:00 localhost python3[724386]: 2026-12-21 06:44:43,676 INFO message 3039: margin / for-parts reject(s) hidden
-2026-12-21T06:44:45+00:00 localhost python3[724386]: 2026-12-21 06:44:45,032 INFO item 900186006349: same seller / title / price as a lot within 24h, skipped
-2026-12-21T06:44:46+00:00 localhost python3[724386]: 2026-12-21 06:44:46,309 INFO item 307345791370: same seller / title / price as a lot within 24h, skipped
 2026-12-21T07:00:41+00:00 localhost python3[724386]: 2026-12-21 07:00:41,239 INFO daily stats for 2026-12-20 sent
 2026-12-21T08:05:33+00:00 localhost python3[724386]: 2026-12-21 08:05:33,197 INFO USD rate 45.32 (minfin)
 2026-12-21T08:05:36+00:00 localhost python3[724386]: 2026-12-21 08:05:36,587 INFO item 900186127500: AI defect in 2.8s (7 img): Рамка по периметру має множинні чітко видимі сколи фарби з оголеним металом — потрібна заміна корпус
@@ -1471,3 +1434,6 @@
 2026-12-23T06:38:55+00:00 localhost python3[767967]: 2026-12-23 06:38:55,749 INFO item 920284870177: AI defect in 6.1s (5 img): Колір Midnight, а не Silver, як у назві; на одному фото екран Activate Mac, перевірити активацію.
 2026-12-23T06:38:55+00:00 localhost python3[767967]: 2026-12-23 06:38:55,750 INFO item 920284870177: no in 6.6s; reject=['маржа 18% / $159 < 25% і $150']; warn=[]
 2026-12-23T06:38:55+00:00 localhost python3[767967]: 2026-12-23 06:38:55,750 INFO message 3532: margin / for-parts reject(s) hidden
+2026-12-23T06:56:50+00:00 localhost python3[767967]: 2026-12-23 06:56:50,947 INFO USD rate 45.15 (minfin)
+2026-12-23T06:56:51+00:00 localhost python3[767967]: 2026-12-23 06:56:51,421 INFO item 267880156327: no in 0.5s; reject=['проблема батареї: «IS 79%  NO BOX   IOS27  PART SERVICE BATTERY   EXCELLENT CONDITION, NO SCR»', 'маржа 13% / $92 < 25% і $150']; warn=[]
+2026-12-23T06:56:51+00:00 localhost python3[767967]: 2026-12-23 06:56:51,421 INFO message 3533: margin / for-parts reject(s) hidden
