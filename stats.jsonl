@@ -3149,3 +3149,12 @@
 {"ts": 1798092944.2192652, "id": "147742083742", "cat": "iphone", "v": "no", "price": 395.0, "ai": true, "margin": 68.80986696230605, "why": ["маржа"], "hidden": true, "sfb": null}
 {"ts": 1798095397.565297, "id": "128267575461", "cat": "iphone", "v": "no", "price": 479.95, "ai": false, "margin": 55.37457317073165, "why": ["батарея", "маржа"], "hidden": true, "sfb": null}
 {"ts": 1798098696.4682963, "id": "820519599791", "cat": "iphone", "v": "no", "price": 599.0, "ai": false, "margin": 242.19212860310427, "why": ["блокування / оператор"], "hidden": true, "sfb": null}
+{"ts": 1798099490.3902435, "id": "407453968673", "cat": "iphone", "v": "no", "price": 340.0, "ai": true, "margin": 61.10643015521066, "why": ["маржа"], "hidden": true, "sfb": null}
+{"ts": 1798099544.4986246, "id": "377760620361", "cat": "iphone", "v": "no", "price": 572.0, "ai": true, "margin": 115.81419068736147, "why": ["маржа"], "hidden": true, "sfb": null}
+{"ts": 1798099549.884326, "id": "407453969811", "cat": "iphone", "v": "no", "price": 705.0, "ai": true, "margin": 33.817627494456815, "why": ["маржа"], "hidden": true, "sfb": null}
+{"ts": 1798099557.7188032, "id": "377760619683", "cat": "iphone", "v": "no", "price": 541.0, "ai": true, "margin": 91.59722838137475, "why": ["маржа"], "hidden": true, "sfb": null}
+{"ts": 1798099603.0796802, "id": "377760621111", "cat": "iphone", "v": "no", "price": 529.0, "ai": true, "margin": 120.9182926829269, "why": ["маржа"], "hidden": true, "sfb": null}
+{"ts": 1798099610.1849928, "id": "407453970627", "cat": "iphone", "v": "no", "price": 615.0, "ai": true, "margin": 139.53492239467846, "why": ["маржа"], "hidden": true, "sfb": null}
+{"ts": 1798099610.6937404, "id": "940191277682", "cat": "iphone", "v": "no", "price": 399.0, "ai": false, "margin": 177.29190687361427, "why": ["дефект за описом", "маржа", "на запчастини / не працює"], "hidden": true, "sfb": null}
+{"ts": 1798099611.4309614, "id": "940191277994", "cat": "iphone", "v": "no", "price": 382.0, "ai": false, "margin": 245.62239467849224, "why": ["дефект за описом", "на запчастини / не працює"], "hidden": true, "sfb": null}
+{"ts": 1798099611.8853104, "id": "267881155542", "cat": "iphone", "v": "no", "price": 292.0, "ai": false, "margin": 85.26430155210647, "why": ["дефект за описом", "маржа", "на запчастини / не працює"], "hidden": true, "sfb": null}
