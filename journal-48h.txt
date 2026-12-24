@@ -1,10 +1,3 @@
-2026-12-22T04:20:41+00:00 localhost python3[751338]: 2026-12-22 04:20:41,988 INFO item 287811120044: no in 0.5s; reject=['маржа 15% / $70 < 25% і $150']; warn=['доставка по США не врахована']
-2026-12-22T04:20:41+00:00 localhost python3[751338]: 2026-12-22 04:20:41,989 INFO message 3267: margin / for-parts reject(s) hidden
-2026-12-22T04:21:45+00:00 localhost python3[751338]: 2026-12-22 04:21:45,377 INFO item 801070307091: AI unclear in 3.3s (6 img): Лише стокові фото, реальний стан невідомий; продавець заявляє Fair (6+/10).
-2026-12-22T04:21:45+00:00 localhost python3[751338]: 2026-12-22 04:21:45,377 INFO item 801070307091: no in 4.6s; reject=['маржа 14% / $45 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $73)']; warn=['є сліди використання (стан 4)', "розбіжність з пошуком: пам'ять (128)", 'батарея невідома — заміну враховано']
-2026-12-22T04:21:45+00:00 localhost python3[751338]: 2026-12-22 04:21:45,380 INFO message 3268: margin / for-parts reject(s) hidden
-2026-12-22T04:23:41+00:00 localhost python3[751338]: 2026-12-22 04:23:41,524 INFO item 267879063622: no in 0.5s; reject=["вм'ятина / погнутий корпус: «een updated. There is a small dent on the back near the camera w»", 'неоригінальна / замінена деталь: «s been recently replaced with a quality aftermarket OLED Battery health is good at 91%. Al»', 'маржа 13% / $122 < 25% і $150']; warn=['є сліди використання (стан 4)']
-2026-12-22T04:23:41+00:00 localhost python3[751338]: 2026-12-22 04:23:41,525 INFO message 3269: margin / for-parts reject(s) hidden
 2026-12-22T04:54:41+00:00 localhost python3[751338]: 2026-12-22 04:54:41,903 INFO USD rate 45.25 (minfin)
 2026-12-22T04:54:42+00:00 localhost python3[751338]: 2026-12-22 04:54:42,290 INFO item 920281294733: no in 0.4s; reject=['дефект екрана: «isplay replacement   • During screen replacement, a small spot of the outer black battery »', 'сколи / відсутня фарба на корпусі — потрібна заміна корпусу: «t of outer black battery wrap coating missing, covered neatly with amber Ka»', 'неоригінальна / замінена деталь: «0% battery health (149 cycles, Normal). Screen replaced with an iFixit Soft OLED display (»', 'маржа 17% / $222 < 20% і $150']; warn=['продавець просить читати опис', 'є сліди використання (стан 4)', 'доставка по США не врахована']
 2026-12-22T04:54:42+00:00 localhost python3[751338]: 2026-12-22 04:54:42,290 INFO message 3270: margin / for-parts reject(s) hidden
@@ -1640,3 +1633,7 @@
 2026-12-24T03:33:37+00:00 localhost python3[788724]: 2026-12-24 03:33:37,715 INFO message 3748: margin / for-parts reject(s) hidden
 2026-12-24T04:15:39+00:00 localhost python3[788724]: 2026-12-24 04:15:39,844 INFO item 880232045938: no in 0.5s; reject=['дефект екрана: «ect the LCD. There is a minor screen laminate damage, which is visible on lighter»']; warn=[]
 2026-12-24T04:15:39+00:00 localhost python3[788724]: 2026-12-24 04:15:39,845 INFO message 3749: margin / for-parts reject(s) hidden
+2026-12-24T04:32:38+00:00 localhost python3[788724]: 2026-12-24 04:32:38,164 INFO USD rate 45.10 (minfin)
+2026-12-24T04:32:41+00:00 localhost python3[788724]: 2026-12-24 04:32:41,912 INFO item 336958565584: AI unclear in 3.2s (4 img): Лише стокові рендери, фото реального пристрою немає, стан оцінити неможливо.
+2026-12-24T04:32:41+00:00 localhost python3[788724]: 2026-12-24 04:32:41,912 INFO item 336958565584: no in 3.7s; reject=['маржа 13% / $87 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $123)']; warn=['опис шаблонний — стан не описано', 'батарея невідома — заміну враховано']
+2026-12-24T04:32:41+00:00 localhost python3[788724]: 2026-12-24 04:32:41,912 INFO message 3750: margin / for-parts reject(s) hidden
