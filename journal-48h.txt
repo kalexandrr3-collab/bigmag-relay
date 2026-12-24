@@ -1659,3 +1659,5 @@
 2026-12-24T06:56:37+00:00 localhost python3[788724]: 2026-12-24 06:56:37,563 INFO item 128267575461: no in 0.5s; reject=['проблема батареї: «ealth: Under 80% (may display service battery message). Apple iPhone 15 Pro»', 'маржа 9% / $55 < 25% і $150']; warn=['є сліди використання (стан 4)']
 2026-12-24T06:56:37+00:00 localhost python3[788724]: 2026-12-24 06:56:37,564 INFO message 3765: margin / for-parts reject(s) hidden
 2026-12-24T07:00:49+00:00 localhost python3[788724]: 2026-12-24 07:00:49,165 INFO daily stats for 2026-12-23 sent
+2026-12-24T07:51:36+00:00 localhost python3[788724]: 2026-12-24 07:51:36,467 INFO item 820519599791: no in 0.5s; reject=['дефект екрана: «Carrier Unlocked. Clean IEMI. Screen has dark spot. The battery is about 97% cha»']; warn=['є сліди використання (стан 4)']
+2026-12-24T07:51:36+00:00 localhost python3[788724]: 2026-12-24 07:51:36,468 INFO message 3766: margin / for-parts reject(s) hidden
