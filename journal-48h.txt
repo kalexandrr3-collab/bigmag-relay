@@ -1,9 +1,3 @@
-2026-12-22T04:08:45+00:00 localhost python3[751338]: 2026-12-22 04:08:45,705 INFO item 138023462177: AI ok in 4.4s (3 img): Явних дефектів не видно, лише дрібні сліди використання на рамці; батарея 96%.
-2026-12-22T04:08:45+00:00 localhost python3[751338]: 2026-12-22 04:08:45,707 INFO item 138023462177: no in 4.8s; reject=['батарея невідома, а заміна для цієї моделі не робиться', 'маржа 17% / $243 < 20% і $150']; warn=['опис шаблонний — стан не описано', 'доставка по США не врахована']
-2026-12-22T04:08:45+00:00 localhost python3[751338]: 2026-12-22 04:08:45,707 INFO message 3265: margin / for-parts reject(s) hidden
-2026-12-22T04:17:51+00:00 localhost python3[751338]: 2026-12-22 04:17:51,917 INFO item 257910013014: AI ok in 5.0s (11 img): Батарея потребує сервісу, зарядки за словами продавця немає; в описі суперечність щодо SSD (512/256)
-2026-12-22T04:17:51+00:00 localhost python3[751338]: 2026-12-22 04:17:51,918 INFO item 257910013014: buy in 10.1s; reject=[]; warn=['доставка по США не врахована']
-2026-12-22T04:17:52+00:00 localhost python3[751338]: 2026-12-22 04:17:52,209 INFO relayed message 3266 via sendPhoto
 2026-12-22T04:20:41+00:00 localhost python3[751338]: 2026-12-22 04:20:41,988 INFO item 287811120044: no in 0.5s; reject=['маржа 15% / $70 < 25% і $150']; warn=['доставка по США не врахована']
 2026-12-22T04:20:41+00:00 localhost python3[751338]: 2026-12-22 04:20:41,989 INFO message 3267: margin / for-parts reject(s) hidden
 2026-12-22T04:21:45+00:00 localhost python3[751338]: 2026-12-22 04:21:45,377 INFO item 801070307091: AI unclear in 3.3s (6 img): Лише стокові фото, реальний стан невідомий; продавець заявляє Fair (6+/10).
@@ -1644,3 +1638,5 @@
 2026-12-24T03:31:01+00:00 localhost python3[788724]: 2026-12-24 03:31:01,002 INFO message 3747: margin / for-parts reject(s) hidden
 2026-12-24T03:33:37+00:00 localhost python3[788724]: 2026-12-24 03:33:37,713 INFO item 206787985139: no in 0.4s; reject=['тріщина / розбито: «GB - white (Unlocked)  Small crack on back right corner. Selling»', 'маржа 29% / $134 < 25% і $150']; warn=['продається AS-IS']
 2026-12-24T03:33:37+00:00 localhost python3[788724]: 2026-12-24 03:33:37,715 INFO message 3748: margin / for-parts reject(s) hidden
+2026-12-24T04:15:39+00:00 localhost python3[788724]: 2026-12-24 04:15:39,844 INFO item 880232045938: no in 0.5s; reject=['дефект екрана: «ect the LCD. There is a minor screen laminate damage, which is visible on lighter»']; warn=[]
+2026-12-24T04:15:39+00:00 localhost python3[788724]: 2026-12-24 04:15:39,845 INFO message 3749: margin / for-parts reject(s) hidden
