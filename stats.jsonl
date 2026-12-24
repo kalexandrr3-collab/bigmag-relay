@@ -3203,3 +3203,5 @@
 {"ts": 1798130047.6001992, "id": "307351441129", "cat": "macbook", "v": "no", "price": 679.95, "ai": false, "margin": 154.64286585365846, "why": ["маржа"], "hidden": true, "sfb": null}
 {"ts": 1798130390.650617, "id": "900194841154", "cat": "macbook", "v": "no", "price": 499.95, "ai": false, "margin": 405.9887638580931, "why": ["вже продано / недоступний", "дефект за описом"], "hidden": true, "sfb": null}
 {"ts": 1798130527.456064, "id": "307351453187", "cat": "macbook", "v": "no", "price": 849.95, "ai": false, "margin": 313.9100498891353, "why": ["дефект за описом", "маржа"], "hidden": true, "sfb": null}
+{"ts": 1798130929.8839135, "id": "880233379335", "cat": "macbook", "v": "no", "price": 339.0, "ai": false, "margin": 191.96818181818185, "why": ["дефект за описом"], "hidden": true, "sfb": null}
+{"ts": 1798131004.784794, "id": "820520963328", "cat": "macbook", "v": "no", "price": 599.99, "ai": true, "margin": 50.366267184035564, "why": ["маржа"], "hidden": true, "sfb": null}
