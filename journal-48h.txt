@@ -1,6 +1,3 @@
-2026-12-22T12:21:40+00:00 localhost python3[751338]: 2026-12-22 12:21:40,304 INFO item 168942611769: AI ok in 5.1s (10 img): Стан добрий, специфікація підтверджена, є зарядка; на куті кришки ледь помітна дрібна позначка.
-2026-12-22T12:21:40+00:00 localhost python3[751338]: 2026-12-22 12:21:40,305 INFO item 168942611769: no in 5.9s; reject=['маржа 1% / $7 < 25% і $150']; warn=[]
-2026-12-22T12:21:40+00:00 localhost python3[751338]: 2026-12-22 12:21:40,306 INFO message 3294: margin / for-parts reject(s) hidden
 2026-12-22T12:32:35+00:00 localhost python3[751338]: 2026-12-22 12:32:35,161 INFO USD rate 45.20 (minfin)
 2026-12-22T12:32:35+00:00 localhost python3[751338]: 2026-12-22 12:32:35,641 INFO item 307347917701: no in 0.5s; reject=["вм'ятина / погнутий корпус: «ING THROUGHOUT FROM USE. SOME DINGS ON THE EDGES. FACTORY RESET.»"]; warn=['є сліди використання (стан 4)', 'RAM не вказано в характеристиках — взято з пошуку', 'розбіжність з пошуком: SSD', 'моделі немає в прайсі — маржу не пораховано']
 2026-12-22T12:32:35+00:00 localhost python3[751338]: 2026-12-22 12:32:35,641 INFO message 3295: margin / for-parts reject(s) hidden
