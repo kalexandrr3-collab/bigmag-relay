@@ -1,6 +1,3 @@
-2026-12-22T12:32:35+00:00 localhost python3[751338]: 2026-12-22 12:32:35,161 INFO USD rate 45.20 (minfin)
-2026-12-22T12:32:35+00:00 localhost python3[751338]: 2026-12-22 12:32:35,641 INFO item 307347917701: no in 0.5s; reject=["вм'ятина / погнутий корпус: «ING THROUGHOUT FROM USE. SOME DINGS ON THE EDGES. FACTORY RESET.»"]; warn=['є сліди використання (стан 4)', 'RAM не вказано в характеристиках — взято з пошуку', 'розбіжність з пошуком: SSD', 'моделі немає в прайсі — маржу не пораховано']
-2026-12-22T12:32:35+00:00 localhost python3[751338]: 2026-12-22 12:32:35,641 INFO message 3295: margin / for-parts reject(s) hidden
 2026-12-22T13:25:47+00:00 localhost python3[751338]: 2026-12-22 13:25:47,166 INFO item 147740005616: AI ok in 4.8s (8 img): Явних дефектів корпусу не видно, але батарея швидко розряджається, тож імовірно потрібна заміна.
 2026-12-22T13:25:47+00:00 localhost python3[751338]: 2026-12-22 13:25:47,173 INFO item 147740005616: buy in 12.3s; reject=[]; warn=['батарея невідома — заміну враховано', 'доставка по США не врахована']
 2026-12-22T13:25:47+00:00 localhost python3[751338]: 2026-12-22 13:25:47,505 INFO relayed message 3296 via sendPhoto
@@ -1658,3 +1655,7 @@
 2026-12-24T11:07:48+00:00 localhost python3[788724]: 2026-12-24 11:07:48,252 INFO item 287814989408: same seller / title / price as a lot within 24h, skipped
 2026-12-24T11:11:47+00:00 localhost python3[788724]: 2026-12-24 11:11:47,644 INFO item 287815000061: no in 0.6s; reject=['маржа 23% / $88 < 25% і $150']; warn=[]
 2026-12-24T11:11:47+00:00 localhost python3[788724]: 2026-12-24 11:11:47,644 INFO message 3784: margin / for-parts reject(s) hidden
+2026-12-24T12:37:57+00:00 localhost python3[788724]: 2026-12-24 12:37:57,675 INFO USD rate 45.10 (minfin)
+2026-12-24T12:38:02+00:00 localhost python3[788724]: 2026-12-24 12:38:02,924 INFO item 377761069127: AI defect in 4.7s (16 img): Екран і заднє скло без тріщин, але рамка сильно зношена й потребує заміни корпусу.
+2026-12-24T12:38:02+00:00 localhost python3[788724]: 2026-12-24 12:38:02,924 INFO item 377761069127: no in 5.2s; reject=['маржа 15% / $117 < 20% і $150']; warn=['продається AS-IS', 'є сліди використання (стан 4)']
+2026-12-24T12:38:02+00:00 localhost python3[788724]: 2026-12-24 12:38:02,925 INFO message 3785: margin / for-parts reject(s) hidden
