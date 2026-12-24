@@ -1,7 +1,3 @@
-2026-12-22T17:45:42+00:00 localhost python3[751338]: 2026-12-22 17:45:42,107 INFO item 138024588443: no in 0.4s; reject=['маржа 19% / $131 < 25% і $150']; warn=['є сліди використання (стан 4)']
-2026-12-22T17:45:42+00:00 localhost python3[751338]: 2026-12-22 17:45:42,107 INFO message 3351: margin / for-parts reject(s) hidden
-2026-12-22T17:55:39+00:00 localhost python3[751338]: 2026-12-22 17:55:39,465 INFO item 920283217967: no in 0.5s; reject=["вм'ятина / погнутий корпус: «fair condition due to scuffs, dents, scratches, and general wear,»", 'маржа 13% / $76 < 25% і $150']; warn=['є сліди використання (стан 4)']
-2026-12-22T17:55:39+00:00 localhost python3[751338]: 2026-12-22 17:55:39,467 INFO message 3352: margin / for-parts reject(s) hidden
 2026-12-22T17:58:54+00:00 localhost python3[751338]: 2026-12-22 17:58:54,627 INFO item 407450780474: AI defect in 7.1s (16 img): Екран замінений на неоригінальний, на корпусі вм'ятина, сколи й подряпини, зарядки немає.
 2026-12-22T17:58:54+00:00 localhost python3[751338]: 2026-12-22 17:58:54,629 INFO item 407450780474: no in 7.6s; reject=['маржа 26% / $147 < 25% і $150']; warn=['є сліди використання (стан 4)', 'доставка по США не врахована']
 2026-12-22T17:58:54+00:00 localhost python3[751338]: 2026-12-22 17:58:54,629 INFO message 3353: margin / for-parts reject(s) hidden
@@ -1639,3 +1635,9 @@
 2026-12-24T17:14:50+00:00 localhost python3[788724]: 2026-12-24 17:14:50,618 INFO message 3832: margin / for-parts reject(s) hidden
 2026-12-24T17:40:51+00:00 localhost python3[788724]: 2026-12-24 17:40:51,229 INFO item 920289498285: no in 0.4s; reject=['маржа 16% / $121 < 25% і $150']; warn=['є сліди використання (стан 4)']
 2026-12-24T17:40:51+00:00 localhost python3[788724]: 2026-12-24 17:40:51,235 INFO message 3833: margin / for-parts reject(s) hidden
+2026-12-24T17:49:50+00:00 localhost python3[788724]: 2026-12-24 17:49:50,652 INFO item 147742679725: no in 0.4s; reject=['неоригінальна / замінена деталь: «EM LCD*\n*SOLD AS-IS* Functional with an aftermarket LCD screen installed. Other issues may»']; warn=['продається AS-IS', 'є сліди використання (стан 4)']
+2026-12-24T17:49:50+00:00 localhost python3[788724]: 2026-12-24 17:49:50,654 INFO message 3834: margin / for-parts reject(s) hidden
+2026-12-24T17:52:51+00:00 localhost python3[788724]: 2026-12-24 17:52:51,190 INFO item 168946667870: no in 0.5s; reject=['тріщина / розбито: «function, but the housing is cracked/damaged. The bezel is in fair»', "вм'ятина / погнутий корпус: «fair condition due to scuffs, dents, scratches and wear. Some of»"]; warn=['є сліди використання (стан 4)']
+2026-12-24T17:52:51+00:00 localhost python3[788724]: 2026-12-24 17:52:51,190 INFO message 3835: margin / for-parts reject(s) hidden
+2026-12-24T17:56:51+00:00 localhost python3[788724]: 2026-12-24 17:56:51,802 INFO item 147742682180: no in 0.4s; reject=['маржа 20% / $103 < 25% і $150']; warn=['продається AS-IS', 'є сліди використання (стан 4)']
+2026-12-24T17:56:51+00:00 localhost python3[788724]: 2026-12-24 17:56:51,802 INFO message 3836: margin / for-parts reject(s) hidden
