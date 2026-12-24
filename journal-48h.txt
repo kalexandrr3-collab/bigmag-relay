@@ -1656,3 +1656,5 @@
 2026-12-24T05:37:46+00:00 localhost python3[788724]: 2026-12-24 05:37:46,321 INFO item 287814674822: same seller / title / price as a lot within 24h, skipped
 2026-12-24T05:41:48+00:00 localhost python3[788724]: 2026-12-24 05:41:48,254 INFO item 801077536527: no in 0.3s; reject=['тріщина / розбито: «o Max, good condition besides broken glass on camera lens. Battery»', 'дефект екрана: «o Max, good condition besides broken glass on camera lens. Battery healt»', 'маржа 16% / $110 < 25% і $150']; warn=['доставка по США не врахована']
 2026-12-24T05:41:48+00:00 localhost python3[788724]: 2026-12-24 05:41:48,254 INFO message 3760: margin / for-parts reject(s) hidden
+2026-12-24T05:57:40+00:00 localhost python3[788724]: 2026-12-24 05:57:40,347 INFO item 267881062496: no in 0.5s; reject=['дефект екрана: «es you will see a small black spot on the up corner of the screen that is the only imperfe»', 'маржа 11% / $77 < 25% і $150']; warn=[]
+2026-12-24T05:57:40+00:00 localhost python3[788724]: 2026-12-24 05:57:40,347 INFO message 3761: margin / for-parts reject(s) hidden
