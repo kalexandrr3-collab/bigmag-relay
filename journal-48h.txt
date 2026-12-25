@@ -1,7 +1,3 @@
-2026-12-23T14:22:33+00:00 localhost python3[767967]: 2026-12-23 14:22:33,088 INFO item 147741349663: no in 0.4s; reject=['блокування / MDM / iCloud: «obal Shipping program. If you bypass that and decide to use a 3rd»']; warn=['є сліди використання (стан 4)']
-2026-12-23T14:22:33+00:00 localhost python3[767967]: 2026-12-23 14:22:33,088 INFO message 3561: margin / for-parts reject(s) hidden
-2026-12-23T14:26:29+00:00 localhost python3[767967]: 2026-12-23 14:26:29,402 INFO item 920286017238: no in 0.4s; reject=['не вмикається / не завантажується: «es, scuffs or surface marks.  No power adapter or charging cable is»']; warn=['є сліди використання (стан 4)']
-2026-12-23T14:26:29+00:00 localhost python3[767967]: 2026-12-23 14:26:29,402 INFO message 3562: margin / for-parts reject(s) hidden
 2026-12-23T14:52:29+00:00 localhost python3[767967]: 2026-12-23 14:52:29,810 INFO item 257912570050: no in 0.9s; reject=['маржа 11% / $63 < 25% і $150']; warn=['доставка по США не врахована']
 2026-12-23T14:52:29+00:00 localhost python3[767967]: 2026-12-23 14:52:29,819 INFO message 3563: margin / for-parts reject(s) hidden
 2026-12-23T14:56:30+00:00 localhost python3[767967]: 2026-12-23 14:56:30,235 INFO USD rate 45.10 (minfin)
