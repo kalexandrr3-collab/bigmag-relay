@@ -1,14 +1,3 @@
-2026-12-23T16:13:40+00:00 localhost python3[767967]: 2026-12-23 16:13:40,814 INFO item 267880488234: AI ok in 8.8s (7 img): Явних сколів чи тріщин не видно, є легке зношення рамки та пил; стан батареї не вказаний.
-2026-12-23T16:13:40+00:00 localhost python3[767967]: 2026-12-23 16:13:40,815 INFO item 267880488234: no in 9.3s; reject=['маржа 5% / $46 < 20% і $150 (із заміною батареї, бо батарея невідома; без заміни $133)']; warn=['є сліди використання (стан 4)', 'батарея невідома — заміну враховано', 'доставка по США не врахована']
-2026-12-23T16:13:40+00:00 localhost python3[767967]: 2026-12-23 16:13:40,815 INFO message 3583: margin / for-parts reject(s) hidden
-2026-12-23T16:18:37+00:00 localhost python3[767967]: 2026-12-23 16:18:37,164 INFO item 860259527636: no in 0.4s; reject=['неоригінальна / замінена деталь: «ood condition. it does have a soft oled after market screen. and an oem but carrier 97% ba»', 'маржа 18% / $114 < 25% і $150']; warn=['доставка по США не врахована']
-2026-12-23T16:18:37+00:00 localhost python3[767967]: 2026-12-23 16:18:37,165 INFO message 3584: margin / for-parts reject(s) hidden
-2026-12-23T16:19:36+00:00 localhost python3[767967]: 2026-12-23 16:19:36,537 INFO item 920286259212: AI ok in 4.0s (5 img): Явних дефектів не видно, але це MacBook Air M1, а не Pro; зарядки немає.
-2026-12-23T16:19:36+00:00 localhost python3[767967]: 2026-12-23 16:19:36,538 INFO item 920286259212: check in 8.2s; reject=[]; warn=['є сліди використання (стан 4)', 'моделі немає в прайсі — маржу не пораховано', 'на фото інша модель (MacBook Air M1) — перевірити']
-2026-12-23T16:19:36+00:00 localhost python3[767967]: 2026-12-23 16:19:36,850 INFO relayed message 3585 via sendPhoto
-2026-12-23T16:19:43+00:00 localhost python3[767967]: 2026-12-23 16:19:43,986 INFO item 940189786621: AI defect in 6.5s (8 img): Екран без видимих пошкоджень, але є сліди на рамці біля камер і задньому склі.
-2026-12-23T16:19:43+00:00 localhost python3[767967]: 2026-12-23 16:19:43,987 INFO item 940189786621: no in 6.9s; reject=['маржа 14% / $108 < 20% і $150']; warn=[]
-2026-12-23T16:19:43+00:00 localhost python3[767967]: 2026-12-23 16:19:43,987 INFO message 3586: margin / for-parts reject(s) hidden
 2026-12-23T16:29:33+00:00 localhost python3[767967]: 2026-12-23 16:29:33,388 INFO item 227675011629: AI defect in 4.1s (15 img): Робочий, батарея 95%, із зарядкою, але на корпусі є сколи покриття; коробка неоригінальна.
 2026-12-23T16:29:33+00:00 localhost python3[767967]: 2026-12-23 16:29:33,388 INFO item 227675011629: no in 4.7s; reject=['маржа 20% / $174 < 25% і $150']; warn=['є сліди використання (стан 4)']
 2026-12-23T16:29:33+00:00 localhost python3[767967]: 2026-12-23 16:29:33,388 INFO message 3587: margin / for-parts reject(s) hidden
@@ -1394,3 +1383,8 @@
 2026-12-25T16:05:15+00:00 localhost python3[804887]: 2026-12-25 16:05:15,309 INFO USD rate 45.15 (minfin)
 2026-12-25T16:05:16+00:00 localhost python3[804887]: 2026-12-25 16:05:16,395 INFO item 257916344225: no in 1.1s; reject=['неоригінальна / замінена деталь: «using exhibits some pitting \n Note: The display was replaced (with a used part). All funct»', 'маржа 21% / $164 < 25% і $150']; warn=[]
 2026-12-25T16:05:16+00:00 localhost python3[804887]: 2026-12-25 16:05:16,396 INFO message 3960: margin / for-parts reject(s) hidden
+2026-12-25T16:16:19+00:00 localhost python3[804887]: 2026-12-25 16:16:19,176 INFO item 336961389566: AI ok in 3.7s (8 img): Видимих дефектів немає, лише сліди бруду на клавішах; без зарядки, екран увімкненим не показано.
+2026-12-25T16:16:19+00:00 localhost python3[804887]: 2026-12-25 16:16:19,176 INFO item 336961389566: no in 4.2s; reject=['маржа 13% / $102 < 25% і $150']; warn=['доставка по США не врахована']
+2026-12-25T16:16:19+00:00 localhost python3[804887]: 2026-12-25 16:16:19,176 INFO message 3961: margin / for-parts reject(s) hidden
+2026-12-25T16:24:30+00:00 localhost python3[804887]: 2026-12-25 16:24:30,492 INFO item 267882216467: no in 0.5s; reject=["вм'ятина / погнутий корпус: «intermittently. Front corner dent pictured. Starts to macOS lan»"]; warn=['є сліди використання (стан 4)', 'доставка по США не врахована']
+2026-12-25T16:24:30+00:00 localhost python3[804887]: 2026-12-25 16:24:30,492 INFO message 3962: margin / for-parts reject(s) hidden
