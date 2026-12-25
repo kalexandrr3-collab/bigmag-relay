@@ -1,18 +1,3 @@
-2026-12-23T18:15:35+00:00 localhost python3[767967]: 2026-12-23 18:15:35,854 INFO item 168944835386: AI defect in 6.1s (2 img): Не купувати й не переходити за посиланням: це схема виманювання грошей поза захистом eBay.
-2026-12-23T18:15:35+00:00 localhost python3[767967]: 2026-12-23 18:15:35,854 INFO item 168944835386: no in 6.5s; reject=['батарея невідома, а заміна для цієї моделі не робиться']; warn=['продавець просить читати опис', 'опис шаблонний — стан не описано']
-2026-12-23T18:15:35+00:00 localhost python3[767967]: 2026-12-23 18:15:35,855 INFO message 3623: margin / for-parts reject(s) hidden
-2026-12-23T18:17:29+00:00 localhost python3[767967]: 2026-12-23 18:17:29,550 INFO item 820517351954: no in 0.5s; reject=['проблема батареї: «ns. Battery health is 76% and service battery is recommended. Charger is no»', 'маржа 29% / $131 < 25% і $150']; warn=['є сліди використання (стан 4)']
-2026-12-23T18:17:29+00:00 localhost python3[767967]: 2026-12-23 18:17:29,552 INFO message 3624: margin / for-parts reject(s) hidden
-2026-12-23T18:22:29+00:00 localhost python3[767967]: 2026-12-23 18:22:29,797 INFO item 327523192858: no in 0.5s; reject=["тріщина / розбито: «tem. Warranty covering:    or broken (i.e. it doesn't function pro»", 'маржа 4% / $28 < 25% і $150']; warn=['є сліди використання (стан 4)']
-2026-12-23T18:22:29+00:00 localhost python3[767967]: 2026-12-23 18:22:29,799 INFO message 3625: margin / for-parts reject(s) hidden
-2026-12-23T18:24:34+00:00 localhost python3[767967]: 2026-12-23 18:24:34,159 INFO item 128266846270: AI ok in 4.2s (12 img): Корпус чистий без помітних сколів, продавець згадує лише легкі сліди на екрані; зарядка є.
-2026-12-23T18:24:34+00:00 localhost python3[767967]: 2026-12-23 18:24:34,160 INFO item 128266846270: no in 4.7s; reject=['маржа 9% / $77 < 25% і $150']; warn=['є сліди використання (стан 4)']
-2026-12-23T18:24:34+00:00 localhost python3[767967]: 2026-12-23 18:24:34,160 INFO message 3626: margin / for-parts reject(s) hidden
-2026-12-23T18:24:34+00:00 localhost python3[767967]: 2026-12-23 18:24:34,928 INFO item 128266846113: no in 0.5s; reject=["вм'ятина / погнутий корпус: «ratching on the screen, heavy dings around the frame, and dings a»", 'маржа 26% / $139 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $175)']; warn=['є сліди використання (стан 4)', 'батарея невідома — заміну враховано']
-2026-12-23T18:24:34+00:00 localhost python3[767967]: 2026-12-23 18:24:34,929 INFO message 3627: margin / for-parts reject(s) hidden
-2026-12-23T18:27:33+00:00 localhost python3[767967]: 2026-12-23 18:27:33,773 INFO item 138026790021: AI ok in 3.6s (10 img): Видимих дефектів немає, серійний номер збігається з коробкою; здоров'я батареї не показане.
-2026-12-23T18:27:33+00:00 localhost python3[767967]: 2026-12-23 18:27:33,773 INFO item 138026790021: no in 4.1s; reject=['маржа 25% / $105 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $134)']; warn=['опис шаблонний — стан не описано', 'батарея невідома — заміну враховано']
-2026-12-23T18:27:33+00:00 localhost python3[767967]: 2026-12-23 18:27:33,774 INFO message 3628: margin / for-parts reject(s) hidden
 2026-12-23T18:30:29+00:00 localhost python3[767967]: 2026-12-23 18:30:29,882 INFO item 267880589237: no in 0.5s; reject=['маржа 13% / $87 < 25% і $150']; warn=[]
 2026-12-23T18:30:29+00:00 localhost python3[767967]: 2026-12-23 18:30:29,884 INFO message 3629: margin / for-parts reject(s) hidden
 2026-12-23T18:40:36+00:00 localhost python3[767967]: 2026-12-23 18:40:36,179 INFO item 377759220894: no in 0.7s; reject=["вм'ятина / погнутий корпус: «e scuffs, scratches, wear and dings along the corner, see photos.»", 'проблема батареї: «properly and sound great. The battery needs to be serviced. This means th»', 'неоригінальна / замінена деталь: «eds to be serviced. This means that the battery needs to be replaced. The phone charges an»']; warn=['є сліди використання (стан 4)']
@@ -1321,3 +1306,11 @@
 2026-12-25T17:52:35+00:00 localhost python3[804887]: 2026-12-25 17:52:35,256 INFO message 3973: margin / for-parts reject(s) hidden
 2026-12-25T18:06:18+00:00 localhost python3[804887]: 2026-12-25 18:06:18,057 INFO item 900197376486: no in 0.7s; reject=['маржа 12% / $87 < 25% і $150']; warn=[]
 2026-12-25T18:06:18+00:00 localhost python3[804887]: 2026-12-25 18:06:18,058 INFO message 3974: margin / for-parts reject(s) hidden
+2026-12-25T18:14:22+00:00 localhost python3[804887]: 2026-12-25 18:14:22,860 INFO USD rate 45.15 (minfin)
+2026-12-25T18:14:23+00:00 localhost python3[804887]: 2026-12-25 18:14:23,249 INFO item 407456624824: no in 0.4s; reject=['неоригінальна / замінена деталь: «e\n Casing has wear as shown in photos \n Back glass needs replaced as shown in photos \n Ful»']; warn=['є сліди використання (стан 4)', "розбіжність з пошуком: пам'ять (256)", 'батарея невідома — заміну враховано', 'доставка по США не врахована']
+2026-12-25T18:14:23+00:00 localhost python3[804887]: 2026-12-25 18:14:23,249 INFO message 3975: margin / for-parts reject(s) hidden
+2026-12-25T18:26:17+00:00 localhost python3[804887]: 2026-12-25 18:26:17,222 INFO item 900197396923: no in 0.5s; reject=['маржа 16% / $110 < 25% і $150']; warn=[]
+2026-12-25T18:26:17+00:00 localhost python3[804887]: 2026-12-25 18:26:17,224 INFO message 3976: margin / for-parts reject(s) hidden
+2026-12-25T18:27:27+00:00 localhost python3[804887]: 2026-12-25 18:27:27,594 INFO item 407456634766: AI defect in 8.7s (9 img): Рамка має видимі сколи фарби, на екрані поодинокі дрібні подряпини, батарея 88%.
+2026-12-25T18:27:27+00:00 localhost python3[804887]: 2026-12-25 18:27:27,594 INFO item 407456634766: no in 9.1s; reject=['маржа 1% / $9 < 20% і $150 (із заміною батареї, бо батарея невідома; без заміни $96)']; warn=['опис шаблонний — стан не описано', 'батарея невідома — заміну враховано', 'доставка по США не врахована']
+2026-12-25T18:27:27+00:00 localhost python3[804887]: 2026-12-25 18:27:27,595 INFO message 3977: margin / for-parts reject(s) hidden
