@@ -3334,3 +3334,4 @@
 {"ts": 1798214716.3961422, "id": "257916344225", "cat": "iphone", "v": "no", "price": 549.69, "ai": false, "margin": 164.97720874861568, "why": ["дефект за описом", "маржа"], "hidden": true, "sfb": null}
 {"ts": 1798215379.1770499, "id": "336961389566", "cat": "macbook", "v": "no", "price": 479.0, "ai": true, "margin": 102.30614617940205, "why": ["маржа"], "hidden": true, "sfb": null}
 {"ts": 1798215870.4932063, "id": "267882216467", "cat": "macbook", "v": "no", "price": 325.0, "ai": false, "margin": 228.46483942414181, "why": ["дефект за описом"], "hidden": true, "sfb": null}
+{"ts": 1798216467.9493349, "id": "147743829854", "cat": "iphone", "v": "no", "price": 475.0, "ai": true, "margin": 115.76550387596899, "why": ["маржа"], "hidden": true, "sfb": null}

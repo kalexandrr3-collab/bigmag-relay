@@ -1,25 +1,3 @@
-2026-12-23T16:29:33+00:00 localhost python3[767967]: 2026-12-23 16:29:33,388 INFO item 227675011629: AI defect in 4.1s (15 img): Робочий, батарея 95%, із зарядкою, але на корпусі є сколи покриття; коробка неоригінальна.
-2026-12-23T16:29:33+00:00 localhost python3[767967]: 2026-12-23 16:29:33,388 INFO item 227675011629: no in 4.7s; reject=['маржа 20% / $174 < 25% і $150']; warn=['є сліди використання (стан 4)']
-2026-12-23T16:29:33+00:00 localhost python3[767967]: 2026-12-23 16:29:33,388 INFO message 3587: margin / for-parts reject(s) hidden
-2026-12-23T16:34:39+00:00 localhost python3[767967]: 2026-12-23 16:34:39,237 INFO item 900192379654: AI defect in 4.2s (5 img): Екран сильно подряпаний, кути рамки побиті; батарея 87%, без прив'язки до оператора.
-2026-12-23T16:34:39+00:00 localhost python3[767967]: 2026-12-23 16:34:39,238 INFO item 900192379654: no in 4.5s; reject=['маржа 30% / $148 < 25% і $150']; warn=['є сліди використання (стан 4)', 'доставка по США не врахована']
-2026-12-23T16:34:39+00:00 localhost python3[767967]: 2026-12-23 16:34:39,238 INFO message 3588: margin / for-parts reject(s) hidden
-2026-12-23T16:34:40+00:00 localhost python3[767967]: 2026-12-23 16:34:40,681 WARNING seller element076: feedback check failed: eBay GetFeedback: not Success
-2026-12-23T16:34:48+00:00 localhost python3[767967]: 2026-12-23 16:34:48,135 INFO item 117579518649: AI ok in 7.5s (11 img): Корпус як новий, колір Space Gray, а не Silver; M2 перевірте за серійником або About.
-2026-12-23T16:34:48+00:00 localhost python3[767967]: 2026-12-23 16:34:48,664 WARNING seller element076: feedback check failed: eBay GetFeedback: not Success
-2026-12-23T16:34:48+00:00 localhost python3[767967]: 2026-12-23 16:34:48,665 INFO item 117579518649: check in 9.2s; reject=[]; warn=['доставка по США не врахована', 'відгуки продавця не перевірено']
-2026-12-23T16:34:48+00:00 localhost python3[767967]: 2026-12-23 16:34:48,990 INFO relayed message 3589 via sendPhoto
-2026-12-23T16:37:34+00:00 localhost python3[767967]: 2026-12-23 16:37:34,762 INFO item 237270025175: AI ok in 5.6s (5 img): Видимих дефектів немає, батарея 76%; колір Deep Purple, хоча в назві Black.
-2026-12-23T16:37:34+00:00 localhost python3[767967]: 2026-12-23 16:37:34,763 INFO item 237270025175: no in 6.0s; reject=['маржа 20% / $128 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $159)']; warn=['батарея невідома — заміну враховано', 'доставка по США не врахована']
-2026-12-23T16:37:34+00:00 localhost python3[767967]: 2026-12-23 16:37:34,763 INFO message 3590: margin / for-parts reject(s) hidden
-2026-12-23T16:38:29+00:00 localhost python3[767967]: 2026-12-23 16:38:29,316 INFO item 840244775191: no in 0.5s; reject=['дефект екрана: «ghly and it functions great . Screen has the one black spot on the side. It does not impa»', 'дефект екрана: «locked) Works Great BUT BLACK SPOT ON SCREEN (A516)  iCloud is NOT locked»']; warn=['є сліди використання (стан 4)', 'батарея невідома — заміну враховано']
-2026-12-23T16:38:29+00:00 localhost python3[767967]: 2026-12-23 16:38:29,316 INFO message 3591: margin / for-parts reject(s) hidden
-2026-12-23T16:39:32+00:00 localhost python3[767967]: 2026-12-23 16:39:32,707 INFO item 287813869748: AI ok in 3.5s (8 img): Видимих дефектів немає, є коробка; зарядки на фото немає, стан батареї не показаний.
-2026-12-23T16:39:32+00:00 localhost python3[767967]: 2026-12-23 16:39:32,708 INFO item 287813869748: no in 3.9s; reject=['маржа 16% / $168 < 25% і $150']; warn=['опис шаблонний — стан не описано', 'доставка по США не врахована']
-2026-12-23T16:39:32+00:00 localhost python3[767967]: 2026-12-23 16:39:32,708 INFO message 3592: margin / for-parts reject(s) hidden
-2026-12-23T16:40:41+00:00 localhost python3[767967]: 2026-12-23 16:40:41,510 INFO item 900192394980: AI defect in 8.2s (7 img): Батарея 90%, у Parts & Service позначена як Used (оригінальна вживана); є сколи рамки й подряпини ек
-2026-12-23T16:40:41+00:00 localhost python3[767967]: 2026-12-23 16:40:41,510 INFO item 900192394980: no in 13.0s; reject=['AI: Дрібні сколи фарби до металу на рамці: боки та низ; Помітні подряпини на склі екрана у верхній частині']; warn=['доставка по США не врахована']
-2026-12-23T16:40:41+00:00 localhost python3[767967]: 2026-12-23 16:40:41,510 INFO message 3593: margin / for-parts reject(s) hidden
 2026-12-23T16:43:41+00:00 localhost python3[767967]: 2026-12-23 16:43:41,443 INFO item 840244780395: AI defect in 8.0s (4 img): Потрібна заміна корпусу; головний екран з iOS 17 викликає сумнів, тож перевірте модель у продавця.
 2026-12-23T16:43:41+00:00 localhost python3[767967]: 2026-12-23 16:43:41,444 INFO item 840244780395: no in 8.6s; reject=['маржа 9% / $85 < 20% і $150 (із заміною батареї, бо батарея невідома; без заміни $172)']; warn=['є сліди використання (стан 4)', 'батарея невідома — заміну враховано']
 2026-12-23T16:43:41+00:00 localhost python3[767967]: 2026-12-23 16:43:41,444 INFO message 3594: margin / for-parts reject(s) hidden
@@ -1388,3 +1366,6 @@
 2026-12-25T16:16:19+00:00 localhost python3[804887]: 2026-12-25 16:16:19,176 INFO message 3961: margin / for-parts reject(s) hidden
 2026-12-25T16:24:30+00:00 localhost python3[804887]: 2026-12-25 16:24:30,492 INFO item 267882216467: no in 0.5s; reject=["вм'ятина / погнутий корпус: «intermittently. Front corner dent pictured. Starts to macOS lan»"]; warn=['є сліди використання (стан 4)', 'доставка по США не врахована']
 2026-12-25T16:24:30+00:00 localhost python3[804887]: 2026-12-25 16:24:30,492 INFO message 3962: margin / for-parts reject(s) hidden
+2026-12-25T16:34:27+00:00 localhost python3[804887]: 2026-12-25 16:34:27,947 INFO item 147743829854: AI defect in 5.8s (5 img): Екран помітно подряпаний, задня кришка чиста; торці окремо не сфотографовані.
+2026-12-25T16:34:27+00:00 localhost python3[804887]: 2026-12-25 16:34:27,949 INFO item 147743829854: no in 6.3s; reject=['маржа 17% / $115 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $151)']; warn=['батарея невідома — заміну враховано']
+2026-12-25T16:34:27+00:00 localhost python3[804887]: 2026-12-25 16:34:27,949 INFO message 3963: margin / for-parts reject(s) hidden
