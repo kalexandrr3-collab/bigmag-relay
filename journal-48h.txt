@@ -1,5 +1,3 @@
-2026-12-23T09:59:46+00:00 localhost python3[767967]: 2026-12-23 09:59:46,161 INFO item 267880270050: no in 0.7s; reject=['проблема батареї: «IS 79%  NO BOX   IOS27  PART SERVICE BATTERY   EXCELLENT CONDITION, NO SCR»', 'маржа 12% / $80 < 25% і $150']; warn=[]
-2026-12-23T09:59:46+00:00 localhost python3[767967]: 2026-12-23 09:59:46,170 INFO message 3549: margin / for-parts reject(s) hidden
 2026-12-23T10:24:29+00:00 localhost python3[767967]: 2026-12-23 10:24:29,552 INFO USD rate 45.14 (minfin)
 2026-12-23T10:24:38+00:00 localhost python3[767967]: 2026-12-23 10:24:38,939 INFO item 377758018833: AI ok in 3.3s (2 img): Видимих дефектів немає, батарея 79%, торці окремо не сфотографовані.
 2026-12-23T10:24:38+00:00 localhost python3[767967]: 2026-12-23 10:24:38,940 INFO item 377758018833: buy in 9.4s; reject=[]; warn=[]
