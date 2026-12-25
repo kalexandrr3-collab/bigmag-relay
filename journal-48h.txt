@@ -1471,3 +1471,10 @@
 2026-12-25T05:57:11+00:00 localhost python3[801360]: 2026-12-25 05:57:11,204 INFO item 920290994849: AI ok in 6.9s (14 img): Явних дефектів немає, лише дрібні сліди на краях; колір на фото Space Gray, а не Silver.
 2026-12-25T05:57:11+00:00 localhost python3[801360]: 2026-12-25 05:57:11,204 INFO item 920290994849: no in 7.3s; reject=['маржа 7% / $48 < 25% і $150']; warn=['опис шаблонний — стан не описано', 'доставка по США не врахована']
 2026-12-25T05:57:11+00:00 localhost python3[801360]: 2026-12-25 05:57:11,204 INFO message 3944: margin / for-parts reject(s) hidden
+2026-12-25T06:29:41+00:00 localhost systemd[1]: Stopping ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot)...
+2026-12-25T06:29:41+00:00 localhost systemd[1]: ebay-relay.service: Deactivated successfully.
+2026-12-25T06:29:41+00:00 localhost systemd[1]: Stopped ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot).
+2026-12-25T06:29:41+00:00 localhost systemd[1]: ebay-relay.service: Consumed 4.904s CPU time, 25.1M memory peak, 0B memory swap peak.
+2026-12-25T06:29:41+00:00 localhost systemd[1]: Started ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot).
+2026-12-25T06:29:43+00:00 localhost python3[804887]: 2026-12-25 06:29:43,895 INFO seller feedback check: mode=on, source=Trading API
+2026-12-25T06:29:44+00:00 localhost python3[804887]: 2026-12-25 06:29:44,207 INFO started v2 as @EbayCleanRelayBot; source=-1005637041920 target=-1005618256584; ebay api=on; ai=on; prices=297; reject_mode=short
