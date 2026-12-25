@@ -1,10 +1,3 @@
-2026-12-23T00:08:47+00:00 localhost python3[751338]: 2026-12-23 00:08:47,039 INFO item 336956342589: no in 0.6s; reject=['маржа 22% / $94 < 25% і $150']; warn=[]
-2026-12-23T00:08:47+00:00 localhost python3[751338]: 2026-12-23 00:08:47,041 INFO message 3481: margin / for-parts reject(s) hidden
-2026-12-23T00:10:51+00:00 localhost python3[751338]: 2026-12-23 00:10:51,364 INFO item 147740552415: AI defect in 4.3s (9 img): Неоригінальний екран, корпус як новий; колір на фото сріблястий, а в назві вказано Black.
-2026-12-23T00:10:51+00:00 localhost python3[751338]: 2026-12-23 00:10:51,365 INFO item 147740552415: no in 4.9s; reject=['батарея невідома, а заміна для цієї моделі не робиться', 'маржа 12% / $139 < 20% і $150']; warn=[]
-2026-12-23T00:10:51+00:00 localhost python3[751338]: 2026-12-23 00:10:51,365 INFO message 3482: margin / for-parts reject(s) hidden
-2026-12-23T00:11:46+00:00 localhost python3[751338]: 2026-12-23 00:11:46,467 INFO item 820514434744: no in 0.4s; reject=["вм'ятина / погнутий корпус: «me: Scuffs, nicks, scratches, dents and discoloration.  Battery 7»", 'блокування / MDM / iCloud: «ing out turns off Find My and Activation Lock.  We cross-reference the IMEI»', 'маржа 18% / $160 < 25% і $150']; warn=['є сліди використання (стан 4)']
-2026-12-23T00:11:46+00:00 localhost python3[751338]: 2026-12-23 00:11:46,467 INFO message 3483: margin / for-parts reject(s) hidden
 2026-12-23T00:33:47+00:00 localhost python3[751338]: 2026-12-23 00:33:47,686 INFO USD rate 45.19 (minfin)
 2026-12-23T00:33:48+00:00 localhost python3[751338]: 2026-12-23 00:33:48,185 INFO item 128265551976: no in 0.5s; reject=["вм'ятина / погнутий корпус: «gns of use, including scuffs, dents, and scratches.   Functionali»"]; warn=['є сліди використання (стан 4)']
 2026-12-23T00:33:48+00:00 localhost python3[751338]: 2026-12-23 00:33:48,186 INFO message 3484: margin / for-parts reject(s) hidden
@@ -1510,3 +1503,6 @@
 2026-12-24T23:52:57+00:00 localhost python3[788724]: 2026-12-24 23:52:57,693 INFO message 3911: margin / for-parts reject(s) hidden
 2026-12-25T00:00:58+00:00 localhost python3[788724]: 2026-12-25 00:00:58,023 INFO item 920289972768: no in 0.5s; reject=['блокування / MDM / iCloud: «sure Standard(Apple Erasure). MDM Status(Unlocked). Battery Hea»', 'маржа 8% / $54 < 25% і $150']; warn=['продавець просить читати опис', 'є сліди використання (стан 4)', 'розбіжність з пошуком: процесор, SSD']
 2026-12-25T00:00:58+00:00 localhost python3[788724]: 2026-12-25 00:00:58,024 INFO message 3912: margin / for-parts reject(s) hidden
+2026-12-25T00:18:03+00:00 localhost python3[788724]: 2026-12-25 00:18:03,599 INFO item 128268690762: AI defect in 5.1s (7 img): Потрібна заміна корпусу через збиті кути; продавець сильно занизив кількість циклів батареї.
+2026-12-25T00:18:03+00:00 localhost python3[788724]: 2026-12-25 00:18:03,599 INFO item 128268690762: no in 5.4s; reject=['маржа 22% / $137 < 25% і $150']; warn=[]
+2026-12-25T00:18:03+00:00 localhost python3[788724]: 2026-12-25 00:18:03,599 INFO message 3913: margin / for-parts reject(s) hidden
