@@ -1,19 +1,3 @@
-2026-12-23T15:45:33+00:00 localhost python3[767967]: 2026-12-23 15:45:33,337 INFO item 327522991563: AI defect in 3.5s (3 img): Несправна кнопка гучності; фото стокові, тому реальний косметичний стан невідомий.
-2026-12-23T15:45:33+00:00 localhost python3[767967]: 2026-12-23 15:45:33,341 INFO item 327522991563: no in 3.9s; reject=['маржа 20% / $65 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $94)']; warn=['продавець просить читати опис', 'є сліди використання (стан 4)', 'батарея невідома — заміну враховано']
-2026-12-23T15:45:33+00:00 localhost python3[767967]: 2026-12-23 15:45:33,343 INFO message 3572: margin / for-parts reject(s) hidden
-2026-12-23T15:45:41+00:00 localhost python3[767967]: 2026-12-23 15:45:41,680 INFO item 117579466991: AI ok in 7.5s (7 img): Дрібні сліди на бокових торцях біля портів і аудіороз'єму, явних сколів чи вм'ятин не видно.
-2026-12-23T15:45:41+00:00 localhost python3[767967]: 2026-12-23 15:45:41,681 INFO item 117579466991: no in 8.1s; reject=['маржа 23% / $134 < 25% і $150']; warn=['доставка по США не врахована']
-2026-12-23T15:45:41+00:00 localhost python3[767967]: 2026-12-23 15:45:41,681 INFO message 3573: margin / for-parts reject(s) hidden
-2026-12-23T15:51:37+00:00 localhost python3[767967]: 2026-12-23 15:51:37,743 INFO item 117579470783: no in 0.5s; reject=["вм'ятина / погнутий корпус: «p and 89% battery health. Big dent on bottom, see photos   Speci»"]; warn=['продавець просить читати опис', 'доставка по США не врахована']
-2026-12-23T15:51:37+00:00 localhost python3[767967]: 2026-12-23 15:51:37,745 INFO message 3574: margin / for-parts reject(s) hidden
-2026-12-23T15:53:39+00:00 localhost python3[767967]: 2026-12-23 15:53:39,243 INFO item 840244682765: no in 0.4s; reject=['блокування / MDM / iCloud: «6GB *** SILVER *** Grade A ===MDM Enrolled MDM enrolled and byp»', 'маржа 14% / $160 < 25% і $150']; warn=[]
-2026-12-23T15:53:39+00:00 localhost python3[767967]: 2026-12-23 15:53:39,243 INFO message 3575: margin / for-parts reject(s) hidden
-2026-12-23T15:54:28+00:00 localhost python3[767967]: 2026-12-23 15:54:28,776 INFO item 168944668659: no in 0.5s; reject=['маржа 19% / $89 < 25% і $150']; warn=['є сліди використання (стан 4)']
-2026-12-23T15:54:28+00:00 localhost python3[767967]: 2026-12-23 15:54:28,776 INFO message 3576: margin / for-parts reject(s) hidden
-2026-12-23T15:56:32+00:00 localhost python3[767967]: 2026-12-23 15:56:32,920 INFO USD rate 45.10 (minfin)
-2026-12-23T15:56:33+00:00 localhost python3[767967]: 2026-12-23 15:56:33,480 INFO item 840244686142: same seller / title / price as a lot within 24h, skipped
-2026-12-23T15:57:29+00:00 localhost python3[767967]: 2026-12-23 15:57:29,150 INFO item 840244688205: no in 0.7s; reject=['блокування / MDM / iCloud: «GB RAM 256GB SSD GRADE A BLUE MDM LOCK MDM active and bypassed.»', 'маржа 16% / $209 < 25% і $150']; warn=[]
-2026-12-23T15:57:29+00:00 localhost python3[767967]: 2026-12-23 15:57:29,150 INFO message 3578: margin / for-parts reject(s) hidden
 2026-12-23T15:57:40+00:00 localhost python3[767967]: 2026-12-23 15:57:40,660 INFO item 117579474072: AI ok in 4.5s (7 img): Серйозних дефектів не видно, є дрібні потертості на торці біля роз'єму навушників; зарядки немає.
 2026-12-23T15:57:40+00:00 localhost python3[767967]: 2026-12-23 15:57:40,660 INFO item 117579474072: buy in 10.7s; reject=[]; warn=['доставка по США не врахована']
 2026-12-23T15:57:40+00:00 localhost python3[767967]: 2026-12-23 15:57:40,987 INFO relayed message 3579 via sendPhoto
