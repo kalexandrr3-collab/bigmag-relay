@@ -1,17 +1,3 @@
-2026-12-23T17:30:38+00:00 localhost python3[767967]: 2026-12-23 17:30:38,680 INFO item 267880537757: no in 0.4s; reject=['маржа 10% / $89 < 25% і $150']; warn=['доставка по США не врахована']
-2026-12-23T17:30:38+00:00 localhost python3[767967]: 2026-12-23 17:30:38,681 INFO message 3610: margin / for-parts reject(s) hidden
-2026-12-23T17:30:40+00:00 localhost python3[767967]: 2026-12-23 17:30:40,355 INFO item 860259693466: no in 0.4s; reject=['неоригінальна / замінена деталь: «h is at 84%, as shown in the pictures. (Screen has been replaced and also rear glass) refu»', 'маржа 19% / $112 < 25% і $150']; warn=['доставка по США не врахована']
-2026-12-23T17:30:40+00:00 localhost python3[767967]: 2026-12-23 17:30:40,356 INFO message 3611: margin / for-parts reject(s) hidden
-2026-12-23T17:32:35+00:00 localhost python3[767967]: 2026-12-23 17:32:35,409 INFO item 920286418755: AI ok in 4.2s (13 img): Стан добрий, корпус майже без слідів; продавець згадує дрібні потертості екрана, на фото кабель MagS
-2026-12-23T17:32:35+00:00 localhost python3[767967]: 2026-12-23 17:32:35,410 INFO item 920286418755: no in 4.9s; reject=['маржа 8% / $79 < 25% і $150']; warn=['є сліди використання (стан 4)']
-2026-12-23T17:32:35+00:00 localhost python3[767967]: 2026-12-23 17:32:35,410 INFO message 3612: margin / for-parts reject(s) hidden
-2026-12-23T17:38:35+00:00 localhost python3[767967]: 2026-12-23 17:38:35,632 INFO item 366901122307: AI ok in 6.4s (13 img): Дрібні подряпини екрана та сліди використання на корпусі; колір на фото сріблястий, а не Space Gray.
-2026-12-23T17:38:35+00:00 localhost python3[767967]: 2026-12-23 17:38:35,632 INFO item 366901122307: no in 6.8s; reject=['маржа 9% / $65 < 25% і $150']; warn=['є сліди використання (стан 4)']
-2026-12-23T17:38:35+00:00 localhost python3[767967]: 2026-12-23 17:38:35,633 INFO message 3613: margin / for-parts reject(s) hidden
-2026-12-23T17:42:28+00:00 localhost python3[767967]: 2026-12-23 17:42:28,836 INFO item 940189930879: no in 0.4s; reject=['дефект екрана: «B - Phantom Black - Demo Unit(BAD LCD)   Welcome to north american»', "вм'ятина / погнутий корпус: «gns of wear (scratches/scuffs/dents). Device powers on and is ful»", 'неоригінальна / замінена деталь: «0) *Battery Message*\nDevice has had its battery replaced and now displays an important bat»', 'маржа 45% / $139 < 25% і $150']; warn=['є сліди використання (стан 4)']
-2026-12-23T17:42:28+00:00 localhost python3[767967]: 2026-12-23 17:42:28,837 INFO message 3614: margin / for-parts reject(s) hidden
-2026-12-23T17:42:29+00:00 localhost python3[767967]: 2026-12-23 17:42:29,670 WARNING no listing link found; entity types=[]; links=[]
-2026-12-23T17:42:29+00:00 localhost python3[767967]: 2026-12-23 17:42:29,670 INFO message 3615: photo without a listing link skipped (lot hidden or unknown)
 2026-12-23T17:43:41+00:00 localhost python3[767967]: 2026-12-23 17:43:41,276 INFO item 327523137376: AI defect in 7.4s (6 img): Це звичайний iPhone 15, а не 15 Pro, і прив'язаний до AT&T всупереч назві.
 2026-12-23T17:43:41+00:00 localhost python3[767967]: 2026-12-23 17:43:41,277 INFO item 327523137376: no in 12.2s; reject=['AI: Дрібні світлі сколи покриття на бічних гранях рамки']; warn=['доставка по США не врахована']
 2026-12-23T17:43:41+00:00 localhost python3[767967]: 2026-12-23 17:43:41,277 INFO message 3616: margin / for-parts reject(s) hidden
@@ -1343,3 +1329,9 @@
 2026-12-25T17:25:45+00:00 localhost python3[804887]: 2026-12-25 17:25:45,917 INFO item 206790858512: no in 5.1s; reject=['маржа 17% / $174 < 20% і $150']; warn=['є сліди використання (стан 4)']
 2026-12-25T17:25:45+00:00 localhost python3[804887]: 2026-12-25 17:25:45,917 INFO message 3968: margin / for-parts reject(s) hidden
 2026-12-25T17:26:00+00:00 localhost python3[804887]: 2026-12-25 17:26:00,593 INFO item 206790858512: duplicate within 24h, skipped
+2026-12-25T17:34:21+00:00 localhost python3[804887]: 2026-12-25 17:34:21,328 INFO item 227677810579: AI ok in 5.0s (2 img): Видимих дефектів немає; рамка на фото спереду виглядає світлою, варто уточнити, чи це той самий теле
+2026-12-25T17:34:21+00:00 localhost python3[804887]: 2026-12-25 17:34:21,329 INFO item 227677810579: no in 5.4s; reject=['маржа 10% / $66 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $135)']; warn=['опис шаблонний — стан не описано', 'батарея невідома — заміну враховано', 'доставка по США не врахована']
+2026-12-25T17:34:21+00:00 localhost python3[804887]: 2026-12-25 17:34:21,329 INFO message 3970: margin / for-parts reject(s) hidden
+2026-12-25T17:34:27+00:00 localhost python3[804887]: 2026-12-25 17:34:27,256 INFO item 407456591812: AI ok in 5.3s (6 img): Лише дрібна позначка на кришці праворуч від логотипа; батарея не перевірена, зарядки немає.
+2026-12-25T17:34:27+00:00 localhost python3[804887]: 2026-12-25 17:34:27,256 INFO item 407456591812: no in 5.7s; reject=['маржа 10% / $78 < 25% і $150']; warn=['доставка по США не врахована']
+2026-12-25T17:34:27+00:00 localhost python3[804887]: 2026-12-25 17:34:27,256 INFO message 3971: margin / for-parts reject(s) hidden
