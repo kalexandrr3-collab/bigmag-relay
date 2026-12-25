@@ -1,11 +1,3 @@
-2026-12-23T22:36:37+00:00 localhost python3[780477]: 2026-12-23 22:36:37,147 INFO item 227675434526: no in 0.5s; reject=["вм'ятина / погнутий корпус: «ir condition, showing scuffs, dents, scratches, and general wear,»", 'маржа 12% / $71 < 25% і $150']; warn=['є сліди використання (стан 4)']
-2026-12-23T22:36:37+00:00 localhost python3[780477]: 2026-12-23 22:36:37,148 INFO message 3703: margin / for-parts reject(s) hidden
-2026-12-23T22:36:53+00:00 localhost python3[780477]: 2026-12-23 22:36:53,404 INFO item 801076512048: AI ok in 4.6s (10 img): Чітких дефектів не видно, батарея 96%, 41 цикл; продавець згадує незначні потертості екрана.
-2026-12-23T22:36:53+00:00 localhost python3[780477]: 2026-12-23 22:36:53,404 INFO item 801076512048: no in 5.0s; reject=['маржа 17% / $100 < 25% і $150']; warn=['є сліди використання (стан 4)']
-2026-12-23T22:36:53+00:00 localhost python3[780477]: 2026-12-23 22:36:53,405 INFO message 3704: margin / for-parts reject(s) hidden
-2026-12-23T22:37:37+00:00 localhost python3[780477]: 2026-12-23 22:37:37,788 INFO item 128267070332: AI ok in 3.7s (12 img): Видимих дефектів немає; продавець згадує дрібні потертості екрана, є зарядка й коробка.
-2026-12-23T22:37:37+00:00 localhost python3[780477]: 2026-12-23 22:37:37,788 INFO item 128267070332: buy in 4.1s; reject=[]; warn=[]
-2026-12-23T22:37:38+00:00 localhost python3[780477]: 2026-12-23 22:37:38,079 INFO relayed message 3705 via sendPhoto
 2026-12-23T22:50:34+00:00 localhost python3[780477]: 2026-12-23 22:50:34,511 INFO item 900192981923: no in 0.8s; reject=['дефект екрана: «dition and Working Except the LCD is damaged - Showing normal wear - Batte»', "вм'ятина / погнутий корпус: «he left palm rest has a small dent. The LCD display has been dam»"]; warn=['є сліди використання (стан 4)', 'моделі немає в прайсі — маржу не пораховано', 'доставка по США не врахована']
 2026-12-23T22:50:34+00:00 localhost python3[780477]: 2026-12-23 22:50:34,511 INFO message 3706: margin / for-parts reject(s) hidden
 2026-12-23T22:56:41+00:00 localhost python3[780477]: 2026-12-23 22:56:41,146 INFO item 940190398191: AI ok in 2.7s (4 img): Видимих дефектів немає; зарядки на фото немає, стан батареї не вказано.
