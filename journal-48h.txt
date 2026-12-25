@@ -1,8 +1,3 @@
-2026-12-23T22:50:34+00:00 localhost python3[780477]: 2026-12-23 22:50:34,511 INFO item 900192981923: no in 0.8s; reject=['дефект екрана: «dition and Working Except the LCD is damaged - Showing normal wear - Batte»', "вм'ятина / погнутий корпус: «he left palm rest has a small dent. The LCD display has been dam»"]; warn=['є сліди використання (стан 4)', 'моделі немає в прайсі — маржу не пораховано', 'доставка по США не врахована']
-2026-12-23T22:50:34+00:00 localhost python3[780477]: 2026-12-23 22:50:34,511 INFO message 3706: margin / for-parts reject(s) hidden
-2026-12-23T22:56:41+00:00 localhost python3[780477]: 2026-12-23 22:56:41,146 INFO item 940190398191: AI ok in 2.7s (4 img): Видимих дефектів немає; зарядки на фото немає, стан батареї не вказано.
-2026-12-23T22:56:41+00:00 localhost python3[780477]: 2026-12-23 22:56:41,146 INFO item 940190398191: no in 3.1s; reject=['маржа 12% / $108 < 25% і $150']; warn=['доставка по США не врахована']
-2026-12-23T22:56:41+00:00 localhost python3[780477]: 2026-12-23 22:56:41,146 INFO message 3707: margin / for-parts reject(s) hidden
 2026-12-23T23:08:36+00:00 localhost python3[780477]: 2026-12-23 23:08:36,493 INFO USD rate 45.10 (minfin)
 2026-12-23T23:08:36+00:00 localhost python3[780477]: 2026-12-23 23:08:36,915 INFO item 377759604358: no in 0.4s; reject=['вже недоступний']; warn=['опис шаблонний — стан не описано', 'батарея невідома — заміну враховано', 'доставка по США не врахована']
 2026-12-23T23:08:36+00:00 localhost python3[780477]: 2026-12-23 23:08:36,915 INFO message 3708: margin / for-parts reject(s) hidden
