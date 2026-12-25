@@ -1,5 +1,3 @@
-2026-12-23T22:30:33+00:00 localhost python3[780477]: 2026-12-23 22:30:33,917 INFO item 900192957497: no in 0.4s; reject=['маржа 19% / $143 < 25% і $150']; warn=[]
-2026-12-23T22:30:33+00:00 localhost python3[780477]: 2026-12-23 22:30:33,919 INFO message 3702: margin / for-parts reject(s) hidden
 2026-12-23T22:36:37+00:00 localhost python3[780477]: 2026-12-23 22:36:37,147 INFO item 227675434526: no in 0.5s; reject=["вм'ятина / погнутий корпус: «ir condition, showing scuffs, dents, scratches, and general wear,»", 'маржа 12% / $71 < 25% і $150']; warn=['є сліди використання (стан 4)']
 2026-12-23T22:36:37+00:00 localhost python3[780477]: 2026-12-23 22:36:37,148 INFO message 3703: margin / for-parts reject(s) hidden
 2026-12-23T22:36:53+00:00 localhost python3[780477]: 2026-12-23 22:36:53,404 INFO item 801076512048: AI ok in 4.6s (10 img): Чітких дефектів не видно, батарея 96%, 41 цикл; продавець згадує незначні потертості екрана.
