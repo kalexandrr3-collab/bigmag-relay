@@ -1,7 +1,3 @@
-2026-12-23T18:30:29+00:00 localhost python3[767967]: 2026-12-23 18:30:29,882 INFO item 267880589237: no in 0.5s; reject=['маржа 13% / $87 < 25% і $150']; warn=[]
-2026-12-23T18:30:29+00:00 localhost python3[767967]: 2026-12-23 18:30:29,884 INFO message 3629: margin / for-parts reject(s) hidden
-2026-12-23T18:40:36+00:00 localhost python3[767967]: 2026-12-23 18:40:36,179 INFO item 377759220894: no in 0.7s; reject=["вм'ятина / погнутий корпус: «e scuffs, scratches, wear and dings along the corner, see photos.»", 'проблема батареї: «properly and sound great. The battery needs to be serviced. This means th»', 'неоригінальна / замінена деталь: «eds to be serviced. This means that the battery needs to be replaced. The phone charges an»']; warn=['є сліди використання (стан 4)']
-2026-12-23T18:40:36+00:00 localhost python3[767967]: 2026-12-23 18:40:36,181 INFO message 3630: margin / for-parts reject(s) hidden
 2026-12-23T18:44:04+00:00 localhost python3[767967]: Traceback (most recent call last):
 2026-12-23T18:44:04+00:00 localhost python3[767967]:   File "/opt/ebay-relay/relay.py", line 2402, in <module>
 2026-12-23T18:44:04+00:00 localhost python3[767967]:     main()
@@ -1314,3 +1310,12 @@
 2026-12-25T18:27:27+00:00 localhost python3[804887]: 2026-12-25 18:27:27,594 INFO item 407456634766: AI defect in 8.7s (9 img): Рамка має видимі сколи фарби, на екрані поодинокі дрібні подряпини, батарея 88%.
 2026-12-25T18:27:27+00:00 localhost python3[804887]: 2026-12-25 18:27:27,594 INFO item 407456634766: no in 9.1s; reject=['маржа 1% / $9 < 20% і $150 (із заміною батареї, бо батарея невідома; без заміни $96)']; warn=['опис шаблонний — стан не описано', 'батарея невідома — заміну враховано', 'доставка по США не врахована']
 2026-12-25T18:27:27+00:00 localhost python3[804887]: 2026-12-25 18:27:27,595 INFO message 3977: margin / for-parts reject(s) hidden
+2026-12-25T18:33:22+00:00 localhost python3[804887]: 2026-12-25 18:33:22,281 INFO item 138030746809: AI ok in 3.4s (4 img): Явних дефектів не видно; є легкі потертості рамки та заявлена мікроподряпина на екрані.
+2026-12-25T18:33:22+00:00 localhost python3[804887]: 2026-12-25 18:33:22,282 INFO item 138030746809: no in 3.8s; reject=['маржа 30% / $147 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $176)']; warn=['батарея невідома — заміну враховано']
+2026-12-25T18:33:22+00:00 localhost python3[804887]: 2026-12-25 18:33:22,282 INFO message 3978: margin / for-parts reject(s) hidden
+2026-12-25T18:33:23+00:00 localhost python3[804887]: 2026-12-25 18:33:23,090 INFO item 900197407844: no in 0.6s; reject=['маржа 24% / $108 < 25% і $150']; warn=[]
+2026-12-25T18:33:23+00:00 localhost python3[804887]: 2026-12-25 18:33:23,091 INFO message 3979: margin / for-parts reject(s) hidden
+2026-12-25T18:33:23+00:00 localhost python3[804887]: 2026-12-25 18:33:23,520 INFO item 940194453919: no in 0.4s; reject=['блокування / MDM / iCloud: «ud lock Factory reset iPhone. Blacklisted IMEI»', 'блокування / оператор: «ck Factory reset iPhone. Blacklisted IMEI»', 'батарея невідома, а заміна для цієї моделі не робиться', 'маржа 12% / $165 < 20% і $150']; warn=['продавець просить читати опис', 'опис шаблонний — стан не описано', 'доставка по США не врахована']
+2026-12-25T18:33:23+00:00 localhost python3[804887]: 2026-12-25 18:33:23,522 INFO message 3980: margin / for-parts reject(s) hidden
+2026-12-25T18:34:19+00:00 localhost python3[804887]: 2026-12-25 18:34:19,320 INFO item 900197420103: no in 0.4s; reject=["вм'ятина / погнутий корпус: «Rated Condition 9/10 rated.  Dings around edges, screen is very»", 'маржа 30% / $148 < 25% і $150']; warn=[]
+2026-12-25T18:34:19+00:00 localhost python3[804887]: 2026-12-25 18:34:19,321 INFO message 3981: margin / for-parts reject(s) hidden
