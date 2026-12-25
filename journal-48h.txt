@@ -1,15 +1,3 @@
-2026-12-23T16:43:41+00:00 localhost python3[767967]: 2026-12-23 16:43:41,443 INFO item 840244780395: AI defect in 8.0s (4 img): Потрібна заміна корпусу; головний екран з iOS 17 викликає сумнів, тож перевірте модель у продавця.
-2026-12-23T16:43:41+00:00 localhost python3[767967]: 2026-12-23 16:43:41,444 INFO item 840244780395: no in 8.6s; reject=['маржа 9% / $85 < 20% і $150 (із заміною батареї, бо батарея невідома; без заміни $172)']; warn=['є сліди використання (стан 4)', 'батарея невідома — заміну враховано']
-2026-12-23T16:43:41+00:00 localhost python3[767967]: 2026-12-23 16:43:41,444 INFO message 3594: margin / for-parts reject(s) hidden
-2026-12-23T16:43:42+00:00 localhost python3[767967]: 2026-12-23 16:43:42,069 INFO item 327523056836: no in 0.4s; reject=['дефект екрана: «initely seen better days. The screen is damaged but still works. The phone it»']; warn=['батарея невідома — заміну враховано', 'доставка по США не врахована']
-2026-12-23T16:43:42+00:00 localhost python3[767967]: 2026-12-23 16:43:42,069 INFO message 3595: margin / for-parts reject(s) hidden
-2026-12-23T16:44:29+00:00 localhost python3[767967]: 2026-12-23 16:44:29,286 INFO item 117579529390: no in 0.4s; reject=['дефект екрана: «A few light scratches on the screen and small marks on the frame, see photos. All»']; warn=['є сліди використання (стан 4)']
-2026-12-23T16:44:29+00:00 localhost python3[767967]: 2026-12-23 16:44:29,286 INFO message 3596: margin / for-parts reject(s) hidden
-2026-12-23T16:45:32+00:00 localhost python3[767967]: 2026-12-23 16:45:32,050 INFO item 801075834881: AI ok in 3.0s (13 img): Корпус і екран у відмінному стані, батарея 98%; у комплекті заявлено неоригінальну зарядку, але її н
-2026-12-23T16:45:32+00:00 localhost python3[767967]: 2026-12-23 16:45:32,050 INFO item 801075834881: no in 3.5s; reject=['маржа -8% / $-46 < 25% і $150']; warn=[]
-2026-12-23T16:45:32+00:00 localhost python3[767967]: 2026-12-23 16:45:32,050 INFO message 3597: margin / for-parts reject(s) hidden
-2026-12-23T16:55:29+00:00 localhost python3[767967]: 2026-12-23 16:55:29,139 INFO item 801075847653: no in 0.7s; reject=['маржа 13% / $87 < 25% і $150']; warn=['є сліди використання (стан 4)']
-2026-12-23T16:55:29+00:00 localhost python3[767967]: 2026-12-23 16:55:29,139 INFO message 3598: margin / for-parts reject(s) hidden
 2026-12-23T17:04:30+00:00 localhost python3[767967]: 2026-12-23 17:04:30,719 INFO USD rate 45.10 (minfin)
 2026-12-23T17:04:31+00:00 localhost python3[767967]: 2026-12-23 17:04:31,140 INFO item 227675067221: no in 0.4s; reject=['дефект екрана: «m a sticker that was removed. Screen issues are hard to show in photos, b»', "вм'ятина / погнутий корпус: «ips on the screen. There is a dent near the usb-c ports on the s»", 'маржа 17% / $136 < 25% і $150']; warn=['є сліди використання (стан 4)', 'доставка по США не врахована']
 2026-12-23T17:04:31+00:00 localhost python3[767967]: 2026-12-23 17:04:31,140 INFO message 3599: margin / for-parts reject(s) hidden
