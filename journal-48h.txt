@@ -1,5 +1,3 @@
-2026-12-23T07:50:50+00:00 localhost python3[767967]: 2026-12-23 07:50:50,202 INFO item 920283703979: no in 0.7s; reject=['дефект екрана: «g normal operation,   pixels, screen scratches, discolorations or scuffs. Data has been wi»', 'маржа 22% / $142 < 25% і $150']; warn=['продавець просить читати опис']
-2026-12-23T07:50:50+00:00 localhost python3[767967]: 2026-12-23 07:50:50,202 INFO message 3536: margin / for-parts reject(s) hidden
 2026-12-23T08:02:55+00:00 localhost python3[767967]: 2026-12-23 08:02:55,358 INFO USD rate 45.15 (minfin)
 2026-12-23T08:02:55+00:00 localhost python3[767967]: 2026-12-23 08:02:55,775 INFO item 940188940877: no in 0.4s; reject=['не працює / на запчастини: «for the FaceID scanner, which does not work. The phone can still be secur»', "неоригінальна / замінена деталь: «n GSM 7650513\nPLEASE READ: This phone's screen has been replaced with a high quality after»", 'Face ID не працює']; warn=['продавець просить читати опис', 'батарея невідома — заміну враховано']
 2026-12-23T08:02:55+00:00 localhost python3[767967]: 2026-12-23 08:02:55,777 INFO message 3537: margin / for-parts reject(s) hidden
