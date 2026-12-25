@@ -1,5 +1,3 @@
-2026-12-23T00:55:46+00:00 localhost python3[751338]: 2026-12-23 00:55:46,707 INFO item 138025252471: no in 0.4s; reject=['не працює / на запчастини: «attempted to be replaced and does not work... buyer is aware camera does»', 'неоригінальна / замінена деталь: «martphone Camera issuse\n\nit appears the camera was attempted to be replaced and does not w»', 'маржа 16% / $65 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $94)']; warn=['батарея невідома — заміну враховано', 'доставка по США не врахована']
-2026-12-23T00:55:46+00:00 localhost python3[751338]: 2026-12-23 00:55:46,709 INFO message 3490: margin / for-parts reject(s) hidden
 2026-12-23T01:07:52+00:00 localhost python3[751338]: 2026-12-23 01:07:52,454 INFO item 147740600583: AI ok in 3.8s (13 img): Корпус і екран без помітних дефектів, Activation Lock вимкнений, батарея 92%, зарядка в комплекті.
 2026-12-23T01:07:52+00:00 localhost python3[751338]: 2026-12-23 01:07:52,455 INFO item 147740600583: check in 5.8s; reject=[]; warn=['моделі немає в прайсі — маржу не пораховано']
 2026-12-23T01:07:52+00:00 localhost python3[751338]: 2026-12-23 01:07:52,753 INFO relayed message 3491 via sendPhoto
@@ -1493,3 +1491,6 @@
 2026-12-25T00:42:00+00:00 localhost python3[788724]: 2026-12-25 00:42:00,780 INFO USD rate 45.13 (minfin)
 2026-12-25T00:42:01+00:00 localhost python3[788724]: 2026-12-25 00:42:01,159 INFO item 287815709327: no in 0.4s; reject=['маржа 13% / $93 < 25% і $150']; warn=['доставка по США не врахована']
 2026-12-25T00:42:01+00:00 localhost python3[788724]: 2026-12-25 00:42:01,160 INFO message 3914: margin / for-parts reject(s) hidden
+2026-12-25T00:56:04+00:00 localhost python3[788724]: 2026-12-25 00:56:04,559 INFO item 801080328734: AI ok in 3.3s (13 img): Стан майже як новий, батарея 98%; в описі згадано неоригінальний кабель USB-C, на фото його немає.
+2026-12-25T00:56:04+00:00 localhost python3[788724]: 2026-12-25 00:56:04,562 INFO item 801080328734: buy in 5.4s; reject=[]; warn=['доставка по США не врахована']
+2026-12-25T00:56:04+00:00 localhost python3[788724]: 2026-12-25 00:56:04,927 INFO relayed message 3915 via sendPhoto
