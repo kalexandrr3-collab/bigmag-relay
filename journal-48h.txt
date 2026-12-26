@@ -1,10 +1,3 @@
-2026-12-24T17:09:53+00:00 localhost python3[788724]: 2026-12-24 17:09:53,742 INFO item 860262526923: same seller / title / price as a lot within 24h, skipped
-2026-12-24T17:09:54+00:00 localhost python3[788724]: 2026-12-24 17:09:54,881 INFO item 960347317176: no in 0.4s; reject=['маржа 22% / $175 < 25% і $150']; warn=['доставка по США не врахована']
-2026-12-24T17:09:54+00:00 localhost python3[788724]: 2026-12-24 17:09:54,881 INFO message 3830: margin / for-parts reject(s) hidden
-2026-12-24T17:09:56+00:00 localhost python3[788724]: 2026-12-24 17:09:56,981 INFO item 801079393994: no in 0.4s; reject=["вм'ятина / погнутий корпус: «unctional, with some cosmetic dings on the aluminum surface—but t»", 'маржа -8% / $-67 < 25% і $150']; warn=[]
-2026-12-24T17:09:56+00:00 localhost python3[788724]: 2026-12-24 17:09:56,981 INFO message 3831: margin / for-parts reject(s) hidden
-2026-12-24T17:14:50+00:00 localhost python3[788724]: 2026-12-24 17:14:50,618 INFO item 138028666322: no in 0.5s; reject=['маржа 17% / $107 < 25% і $150']; warn=['є сліди використання (стан 4)']
-2026-12-24T17:14:50+00:00 localhost python3[788724]: 2026-12-24 17:14:50,618 INFO message 3832: margin / for-parts reject(s) hidden
 2026-12-24T17:40:51+00:00 localhost python3[788724]: 2026-12-24 17:40:51,229 INFO item 920289498285: no in 0.4s; reject=['маржа 16% / $121 < 25% і $150']; warn=['є сліди використання (стан 4)']
 2026-12-24T17:40:51+00:00 localhost python3[788724]: 2026-12-24 17:40:51,235 INFO message 3833: margin / for-parts reject(s) hidden
 2026-12-24T17:49:50+00:00 localhost python3[788724]: 2026-12-24 17:49:50,652 INFO item 147742679725: no in 0.4s; reject=['неоригінальна / замінена деталь: «EM LCD*\n*SOLD AS-IS* Functional with an aftermarket LCD screen installed. Other issues may»']; warn=['продається AS-IS', 'є сліди використання (стан 4)']
@@ -987,3 +980,5 @@
 2026-12-26T17:05:05+00:00 localhost python3[827653]: 2026-12-26 17:05:05,566 INFO item 366906178658: AI ok in 3.9s (13 img): Корпус без видимих сколів, батарея 100%, у комплекті лише кабель без блока.
 2026-12-26T17:05:05+00:00 localhost python3[827653]: 2026-12-26 17:05:05,566 INFO item 366906178658: no in 4.3s; reject=['маржа 9% / $75 < 25% і $150']; warn=['є сліди використання (стан 4)']
 2026-12-26T17:05:05+00:00 localhost python3[827653]: 2026-12-26 17:05:05,567 INFO message 4112: margin / for-parts reject(s) hidden
+2026-12-26T17:23:00+00:00 localhost python3[827653]: 2026-12-26 17:23:00,348 INFO item 327527675655: no in 0.6s; reject=["вм'ятина / погнутий корпус: «cond photo). There is a small dent on the bottom and some other»", 'маржа 19% / $171 < 25% і $150']; warn=['є сліди використання (стан 4)']
+2026-12-26T17:23:00+00:00 localhost python3[827653]: 2026-12-26 17:23:00,350 INFO message 4113: margin / for-parts reject(s) hidden
