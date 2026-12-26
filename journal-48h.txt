@@ -1,6 +1,3 @@
-2026-12-24T13:48:49+00:00 localhost python3[788724]: 2026-12-24 13:48:49,088 INFO USD rate 45.10 (minfin)
-2026-12-24T13:48:53+00:00 localhost python3[788724]: 2026-12-24 13:48:53,269 INFO item 267881351957: no in 4.2s; reject=['продавець (відгуки як продавця): 151 відгук(ів) як продавець, 95.3% позитивних, негативних: 7; потрібно ≥ 98% позитивних як продавець']; warn=[]
-2026-12-24T13:48:53+00:00 localhost python3[788724]: 2026-12-24 13:48:53,269 INFO message 3789: margin / for-parts reject(s) hidden
 2026-12-24T13:55:52+00:00 localhost python3[788724]: 2026-12-24 13:55:52,218 INFO item 801078867249: no in 1.6s; reject=['вже недоступний', 'маржа 7% / $28 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $52)']; warn=['батарея невідома — заміну враховано']
 2026-12-24T13:55:52+00:00 localhost python3[788724]: 2026-12-24 13:55:52,218 INFO message 3790: margin / for-parts reject(s) hidden
 2026-12-24T14:18:48+00:00 localhost python3[788724]: 2026-12-24 14:18:48,819 INFO item 940191876774: no in 0.4s; reject=['маржа 14% / $126 < 20% і $150']; warn=['доставка по США не врахована']
@@ -994,3 +991,6 @@
 2026-12-26T13:35:10+00:00 localhost systemd[1]: Started ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot).
 2026-12-26T13:35:10+00:00 localhost python3[827653]: 2026-12-26 13:35:10,592 INFO seller feedback check: mode=on, source=Trading API
 2026-12-26T13:35:10+00:00 localhost python3[827653]: 2026-12-26 13:35:10,856 INFO started v2 as @EbayCleanRelayBot; source=-1005637041920 target=-1005618256584; ebay api=on; ai=on; prices=297; reject_mode=short
+2026-12-26T13:51:21+00:00 localhost python3[827653]: 2026-12-26 13:51:21,940 INFO USD rate 45.19 (minfin)
+2026-12-26T13:51:25+00:00 localhost python3[827653]: 2026-12-26 13:51:25,507 INFO item 960353279331: no in 3.6s; reject=['продавець (відгуки як продавця): 27 відгук(ів) як продавець, 96.3% позитивних, негативних: 1; потрібно ≥ 98% позитивних як продавець']; warn=[]
+2026-12-26T13:51:25+00:00 localhost python3[827653]: 2026-12-26 13:51:25,507 INFO message 4078: margin / for-parts reject(s) hidden
