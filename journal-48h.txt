@@ -1,7 +1,3 @@
-2026-12-24T06:56:37+00:00 localhost python3[788724]: 2026-12-24 06:56:37,080 INFO USD rate 45.10 (minfin)
-2026-12-24T06:56:37+00:00 localhost python3[788724]: 2026-12-24 06:56:37,563 INFO item 128267575461: no in 0.5s; reject=['проблема батареї: «ealth: Under 80% (may display service battery message). Apple iPhone 15 Pro»', 'маржа 9% / $55 < 25% і $150']; warn=['є сліди використання (стан 4)']
-2026-12-24T06:56:37+00:00 localhost python3[788724]: 2026-12-24 06:56:37,564 INFO message 3765: margin / for-parts reject(s) hidden
-2026-12-24T07:00:49+00:00 localhost python3[788724]: 2026-12-24 07:00:49,165 INFO daily stats for 2026-12-23 sent
 2026-12-24T07:51:36+00:00 localhost python3[788724]: 2026-12-24 07:51:36,467 INFO item 820519599791: no in 0.5s; reject=['дефект екрана: «Carrier Unlocked. Clean IEMI. Screen has dark spot. The battery is about 97% cha»']; warn=['є сліди використання (стан 4)']
 2026-12-24T07:51:36+00:00 localhost python3[788724]: 2026-12-24 07:51:36,468 INFO message 3766: margin / for-parts reject(s) hidden
 2026-12-24T08:04:44+00:00 localhost python3[788724]: 2026-12-24 08:04:44,730 INFO USD rate 45.10 (minfin)
@@ -971,3 +967,7 @@
 2026-12-26T06:30:22+00:00 localhost systemd[1]: Started ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot).
 2026-12-26T06:30:23+00:00 localhost python3[820360]: 2026-12-26 06:30:23,324 INFO seller feedback check: mode=on, source=Trading API
 2026-12-26T06:30:23+00:00 localhost python3[820360]: 2026-12-26 06:30:23,636 INFO started v2 as @EbayCleanRelayBot; source=-1005637041920 target=-1005618256584; ebay api=on; ai=on; prices=297; reject_mode=short
+2026-12-26T06:52:35+00:00 localhost python3[820360]: 2026-12-26 06:52:35,528 INFO USD rate 45.15 (minfin)
+2026-12-26T06:52:36+00:00 localhost python3[820360]: 2026-12-26 06:52:36,111 INFO item 377765600366: no in 0.6s; reject=['тріщина / розбито: «one  Back glass replaced  The cracked back glass was replaced with»', 'дефект екрана: «one  Back glass replaced  The cracked back glass was replaced with new glass.»', 'проблема батареї: «77% Battery health  Battery service recommended  Under 80%, so Settings shows»', 'неоригінальна / замінена деталь: «14 Pro Max\n 256GB · Unlocked · Silver\n Back glass replaced \n Tested thoroughly, multiple t»', 'маржа 24% / $145 < 25% і $150']; warn=['продається AS-IS', 'доставка по США не врахована']
+2026-12-26T06:52:36+00:00 localhost python3[820360]: 2026-12-26 06:52:36,111 INFO message 4050: margin / for-parts reject(s) hidden
+2026-12-26T07:00:10+00:00 localhost python3[820360]: 2026-12-26 07:00:10,711 INFO daily stats for 2026-12-25 sent
