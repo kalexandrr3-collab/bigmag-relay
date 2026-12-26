@@ -977,3 +977,5 @@
 2026-12-26T07:18:40+00:00 localhost python3[820360]: 2026-12-26 07:18:40,454 INFO item 377765647389: AI defect in 5.4s (9 img): Екран сильно подряпаний, рамка зношена, попри заяву продавця про Mint; батарея 80%.
 2026-12-26T07:18:40+00:00 localhost python3[820360]: 2026-12-26 07:18:40,454 INFO item 377765647389: no in 6.1s; reject=['маржа 25% / $127 < 25% і $150']; warn=['продається AS-IS', 'є сліди використання (стан 4)', 'доставка по США не врахована']
 2026-12-26T07:18:40+00:00 localhost python3[820360]: 2026-12-26 07:18:40,454 INFO message 4052: margin / for-parts reject(s) hidden
+2026-12-26T07:25:34+00:00 localhost python3[820360]: 2026-12-26 07:25:34,780 INFO item 377765656649: no in 0.4s; reject=['тріщина / розбито: «iginal, and far better than a cracked one.  Do Face ID and the came»', 'неоригінальна / замінена деталь: «Pro\n 512GB · Unlocked · Blue Titanium\n Display and back glass replaced \n Tested thoroughly»']; warn=['продається AS-IS', 'доставка по США не врахована']
+2026-12-26T07:25:34+00:00 localhost python3[820360]: 2026-12-26 07:25:34,781 INFO message 4053: margin / for-parts reject(s) hidden
