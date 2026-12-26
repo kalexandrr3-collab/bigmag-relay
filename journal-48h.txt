@@ -981,3 +981,16 @@
 2026-12-26T12:18:53+00:00 localhost python3[820360]: 2026-12-26 12:18:53,844 INFO message 4076: margin / for-parts reject(s) hidden
 2026-12-26T12:44:11+00:00 localhost python3[820360]: 2026-12-26 12:44:11,497 WARNING no listing link found; entity types=['bold', 'url']; links=[]
 2026-12-26T12:44:11+00:00 localhost python3[820360]: 2026-12-26 12:44:11,799 INFO relayed message 4077 via sendMessage
+2026-12-26T13:30:06+00:00 localhost systemd[1]: Stopping ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot)...
+2026-12-26T13:30:06+00:00 localhost systemd[1]: ebay-relay.service: Deactivated successfully.
+2026-12-26T13:30:06+00:00 localhost systemd[1]: Stopped ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot).
+2026-12-26T13:30:06+00:00 localhost systemd[1]: ebay-relay.service: Consumed 5.511s CPU time.
+2026-12-26T13:30:06+00:00 localhost systemd[1]: Started ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot).
+2026-12-26T13:30:07+00:00 localhost python3[827460]: 2026-12-26 13:30:07,162 INFO seller feedback check: mode=on, source=Trading API
+2026-12-26T13:30:07+00:00 localhost python3[827460]: 2026-12-26 13:30:07,492 INFO started v2 as @EbayCleanRelayBot; source=-1005637041920 target=-1005618256584; ebay api=on; ai=on; prices=297; reject_mode=short
+2026-12-26T13:35:10+00:00 localhost systemd[1]: Stopping ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot)...
+2026-12-26T13:35:10+00:00 localhost systemd[1]: ebay-relay.service: Deactivated successfully.
+2026-12-26T13:35:10+00:00 localhost systemd[1]: Stopped ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot).
+2026-12-26T13:35:10+00:00 localhost systemd[1]: Started ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot).
+2026-12-26T13:35:10+00:00 localhost python3[827653]: 2026-12-26 13:35:10,592 INFO seller feedback check: mode=on, source=Trading API
+2026-12-26T13:35:10+00:00 localhost python3[827653]: 2026-12-26 13:35:10,856 INFO started v2 as @EbayCleanRelayBot; source=-1005637041920 target=-1005618256584; ebay api=on; ai=on; prices=297; reject_mode=short
