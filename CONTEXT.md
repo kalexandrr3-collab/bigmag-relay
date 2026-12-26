@@ -124,6 +124,8 @@ functional faults (keyboard, trackpad, ports…).
 - API error → ⚠️ «відгуки продавця не перевірено», never a reject. 17.12: eBay answers the server's page request with a
   captcha (307 → /splashui/captcha); the page check then pauses 6 h. Reliable source = Trading API with EBAY_USER_TOKEN.
 - Below the separator only «🔗 View on eBay» (direct eBay link) is kept (17.12).
+- Owner, 26.12: nothing named «uBuyFirst» goes to the channel (at most «UBF»), no ubf.link / ubuyfirst.com links
+  or buttons (`no_ubf`; only eBay buttons are kept).
 - uBuyFirst may send the photo as a separate message without a link: relayed only right after a shown lot (17.12).
 - Duplicates (19.12): an item ID seen within 24 h is skipped; so is a NEW item ID with the same seller + title + price
   (seller relisted / posted the same lot twice).

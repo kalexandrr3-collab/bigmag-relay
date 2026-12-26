@@ -149,4 +149,16 @@ _e2 = relay.evaluate(_it2, _a, P, R)
 _e3 = relay.apply_ai(_e2, {"verdict": "ok", "ram_gb": 8}, _it2, _a, P, R)
 bad += _chk("AI About RAM 8 overrides 16", (_e2["facts"]["spec"], _e3["facts"]["spec"], bool(_e3["facts"].get("ram_note"))),
             ("MBP 13 M2 16/256", "MBP 13 M2 8/256", True))
+# 26.12: no «uBuyFirst» and no its links in the channel
+_t = "🔔 uBuyFirst: 1 new item\nTitle bold\n🔗 https://ubf.link/abc\n🔗 View on eBay"
+_off = len("🔔 uBuyFirst: 1 new item\n".encode("utf-16-le")) // 2
+_ents = [{"type": "bold", "offset": _off, "length": 10},
+         {"type": "text_link", "offset": _off + 11 + len("🔗 https://ubf.link/abc\n".encode("utf-16-le")) // 2, "length": 15,
+          "url": "https://www.ebay.com/itm/1"}]
+_nt, _ne = relay.no_ubf(_t, _ents)
+bad += _chk("no ubf text", (_nt, "ubuyfirst" in _nt.lower(), "ubf.link" in _nt), ("🔔 UBF: 1 new item\nTitle bold\n🔗 View on eBay", False, False))
+_u16 = _nt.encode("utf-16-le")
+bad += _chk("no ubf entities", [_u16[e["offset"]*2:(e["offset"]+e["length"])*2].decode("utf-16-le") for e in _ne],
+            ["Title bold", "🔗 View on eBay"])
+bad += _chk("stats says UBF", "Знайдено UBF і перевірено" in _w and "uBuyFirst" not in _w, True)
 print("FAILS", bad)

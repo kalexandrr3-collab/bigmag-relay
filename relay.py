@@ -94,6 +94,54 @@ def strip_header(text, entities):
 UBF_DROP_RE = re.compile(r"^\s*(🔍|💰|🕒|🛒|👤|✅|↩️|↩|⭐|📦|🚚)")
 
 
+UBF_LINK_RE = re.compile(r"ubf\.link|ubuyfirst\.com", re.IGNORECASE)
+
+
+def no_ubf(text, entities):
+    """Owner, 26.12: the channel never shows the name uBuyFirst (at most «UBF») nor its links.
+    Lines with a UBF address are dropped, links to non-eBay sites removed, the name replaced (same length kept)."""
+    if not text:
+        return text, entities
+    lines = text.split("\n")
+    keep_mask = [not UBF_LINK_RE.search(ln) for ln in lines]
+    if not all(keep_mask):
+        kept, spans, pos, new_pos = [], [], 0, 0
+        for i, ln in enumerate(lines):
+            full = ln + ("\n" if i < len(lines) - 1 else "")
+            n = u16len(full)
+            if keep_mask[i]:
+                kept.append(full)
+                spans.append((pos, pos + u16len(ln), new_pos))
+                new_pos += n
+            pos += n
+        out = []
+        for e in entities or []:
+            for a, b, na in spans:
+                if a <= e["offset"] < b:
+                    out.append(dict(e, offset=na + e["offset"] - a, length=min(e["length"], b - e["offset"])))
+                    break
+        text, entities = "".join(kept).rstrip("\n"), out
+    entities = [e for e in entities or [] if not (e.get("type") == "text_link" and UBF_LINK_RE.search(e.get("url", "")))]
+    for m in reversed(list(re.finditer(r"ubuyfirst", text, re.IGNORECASE))):  # 9 chars -> «UBF», shift entities
+        p, d = u16len(text[:m.start()]), 6
+        text = text[:m.start()] + "UBF" + text[m.end():]
+        fixed = []
+        for e in entities:
+            st, en = e["offset"], e["offset"] + e["length"]
+            if st >= p + 9:
+                st -= d
+            elif st > p:
+                st = p
+            if en >= p + 9:
+                en -= d
+            elif en > p + 3:
+                en = p + 3
+            if en > st:
+                fixed.append(dict(e, offset=st, length=en - st))
+        entities = fixed
+    return text, entities
+
+
 def slim_ubf(text, entities, link_only=False):
     """Drop duplicate uBuyFirst lines, keeping Telegram entity offsets (UTF-16) valid."""
     if not text:
@@ -1989,7 +2037,7 @@ class Stats:
             return f"${sum(xs) / len(xs):.0f}" if xs else "—"
 
         tot = {k: sum(1 for r in recs if r["v"] == k) for k in ("buy", "check", "no", "na")}
-        lines.append(f"Знайдено uBuyFirst і перевірено: {len(recs)}")
+        lines.append(f"Знайдено UBF і перевірено: {len(recs)}")
         lines.append(f"✅ підходять: {tot['buy']} · ⚠️ перевірити: {tot['check']} · ❌ ні: {tot['no']}"
                      + (f" · ⚪ без перевірки: {tot['na']}" if tot["na"] else ""))
         if days > 1:  # weekly: suitable lots per day
@@ -2294,6 +2342,7 @@ class Relay:
                 ents = [{"type": "text_link", "offset": 3, "length": 12, "url": url}]
             else:
                 text, ents = slim_ubf(text, ents, link_only=True)
+        text, ents = no_ubf(text, ents)  # owner, 26.12: nothing named uBuyFirst / no its links in the channel
         prefix = (self.summary(results) + "\n━━━━━━━━━━\n") if results else ""
         prefix, bold = take_bold(prefix)
         body = prefix + (text or "")
@@ -2302,7 +2351,8 @@ class Relay:
             ents = [{"type": "bold", "offset": 0, "length": u16len(prefix.split("\n")[0])}] + bold + ents
         kb = [[{"text": b["text"], "url": b["url"]} for b in row if isinstance(b, dict) and b.get("url")]
               for row in ((msg.get("reply_markup") or {}).get("inline_keyboard") or [])]
-        kb = [r for r in kb if r]
+        kb = [[b for b in r if re.search(r"(^|\.)ebay\.[a-z.]+/", b["url"].split("://")[-1], re.I)] for r in kb]
+        kb = [r for r in kb if r]  # owner, 26.12: only eBay buttons, no UBF links
         if is_photo:
             body, ents = clip(body, ents, 1024)
             p = {"chat_id": self.target_chat, "photo": msg["photo"][-1]["file_id"]}
