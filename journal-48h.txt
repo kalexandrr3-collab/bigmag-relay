@@ -1,5 +1,3 @@
-2026-12-24T05:57:40+00:00 localhost python3[788724]: 2026-12-24 05:57:40,347 INFO item 267881062496: no in 0.5s; reject=['дефект екрана: «es you will see a small black spot on the up corner of the screen that is the only imperfe»', 'маржа 11% / $77 < 25% і $150']; warn=[]
-2026-12-24T05:57:40+00:00 localhost python3[788724]: 2026-12-24 05:57:40,347 INFO message 3761: margin / for-parts reject(s) hidden
 2026-12-24T06:08:48+00:00 localhost python3[788724]: 2026-12-24 06:08:48,688 INFO item 377760360943: AI defect in 8.4s (4 img): Перевірте плями на екрані та білі сліди на панелі ліворуч від трекпада.
 2026-12-24T06:08:48+00:00 localhost python3[788724]: 2026-12-24 06:08:48,689 INFO item 377760360943: no in 8.8s; reject=['маржа 14% / $141 < 25% і $150']; warn=['опис шаблонний — стан не описано', 'доставка по США не врахована']
 2026-12-24T06:08:48+00:00 localhost python3[788724]: 2026-12-24 06:08:48,689 INFO message 3762: margin / for-parts reject(s) hidden
@@ -962,3 +960,7 @@
 2026-12-26T04:56:32+00:00 localhost python3[815953]: 2026-12-26 04:56:32,844 INFO message 4044: margin / for-parts reject(s) hidden
 2026-12-26T05:02:31+00:00 localhost python3[815953]: 2026-12-26 05:02:31,299 INFO item 900198347076: no in 0.4s; reject=['маржа 15% / $78 < 25% і $150']; warn=['доставка по США не врахована']
 2026-12-26T05:02:31+00:00 localhost python3[815953]: 2026-12-26 05:02:31,299 INFO message 4045: margin / for-parts reject(s) hidden
+2026-12-26T06:04:36+00:00 localhost python3[815953]: 2026-12-26 06:04:36,142 INFO USD rate 45.10 (minfin)
+2026-12-26T06:04:45+00:00 localhost python3[815953]: 2026-12-26 06:04:45,139 INFO item 168949151557: AI defect in 4.2s (14 img): Потрібна заміна екрана й заднього скла; перед купівлею переконатися, що продавець вийшов з iCloud.
+2026-12-26T06:04:45+00:00 localhost python3[815953]: 2026-12-26 06:04:45,140 INFO item 168949151557: no in 9.0s; reject=['AI: Тріснуте скло екрана біля верхнього правого краю, глибокі подряпини; Заднє скло вщент розбите, з дірами знизу; Нова неоригінальна дисплейна панель (Ruiju) у комплекті, не встановлена']; warn=['доставка по США не врахована']
+2026-12-26T06:04:45+00:00 localhost python3[815953]: 2026-12-26 06:04:45,141 INFO message 4046: margin / for-parts reject(s) hidden
