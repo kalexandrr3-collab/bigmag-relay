@@ -1,5 +1,3 @@
-2026-12-24T13:03:48+00:00 localhost python3[788724]: 2026-12-24 13:03:48,672 INFO item 960346684789: no in 0.5s; reject=['дефект екрана: «M1, 8GB, 512GB SSD, Gold )  •LCD DISPLAY PANEL DAMAGE (VISIBLE IN PHOTOS ABOVE) •WO»']; warn=['розбіжність з пошуком: SSD', 'моделі немає в прайсі — маржу не пораховано']
-2026-12-24T13:03:48+00:00 localhost python3[788724]: 2026-12-24 13:03:48,672 INFO message 3788: margin / for-parts reject(s) hidden
 2026-12-24T13:48:49+00:00 localhost python3[788724]: 2026-12-24 13:48:49,088 INFO USD rate 45.10 (minfin)
 2026-12-24T13:48:53+00:00 localhost python3[788724]: 2026-12-24 13:48:53,269 INFO item 267881351957: no in 4.2s; reject=['продавець (відгуки як продавця): 151 відгук(ів) як продавець, 95.3% позитивних, негативних: 7; потрібно ≥ 98% позитивних як продавець']; warn=[]
 2026-12-24T13:48:53+00:00 localhost python3[788724]: 2026-12-24 13:48:53,269 INFO message 3789: margin / for-parts reject(s) hidden
