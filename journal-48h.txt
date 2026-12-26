@@ -1,9 +1,3 @@
-2026-12-24T17:40:51+00:00 localhost python3[788724]: 2026-12-24 17:40:51,229 INFO item 920289498285: no in 0.4s; reject=['маржа 16% / $121 < 25% і $150']; warn=['є сліди використання (стан 4)']
-2026-12-24T17:40:51+00:00 localhost python3[788724]: 2026-12-24 17:40:51,235 INFO message 3833: margin / for-parts reject(s) hidden
-2026-12-24T17:49:50+00:00 localhost python3[788724]: 2026-12-24 17:49:50,652 INFO item 147742679725: no in 0.4s; reject=['неоригінальна / замінена деталь: «EM LCD*\n*SOLD AS-IS* Functional with an aftermarket LCD screen installed. Other issues may»']; warn=['продається AS-IS', 'є сліди використання (стан 4)']
-2026-12-24T17:49:50+00:00 localhost python3[788724]: 2026-12-24 17:49:50,654 INFO message 3834: margin / for-parts reject(s) hidden
-2026-12-24T17:52:51+00:00 localhost python3[788724]: 2026-12-24 17:52:51,190 INFO item 168946667870: no in 0.5s; reject=['тріщина / розбито: «function, but the housing is cracked/damaged. The bezel is in fair»', "вм'ятина / погнутий корпус: «fair condition due to scuffs, dents, scratches and wear. Some of»"]; warn=['є сліди використання (стан 4)']
-2026-12-24T17:52:51+00:00 localhost python3[788724]: 2026-12-24 17:52:51,190 INFO message 3835: margin / for-parts reject(s) hidden
 2026-12-24T17:56:51+00:00 localhost python3[788724]: 2026-12-24 17:56:51,802 INFO item 147742682180: no in 0.4s; reject=['маржа 20% / $103 < 25% і $150']; warn=['продається AS-IS', 'є сліди використання (стан 4)']
 2026-12-24T17:56:51+00:00 localhost python3[788724]: 2026-12-24 17:56:51,802 INFO message 3836: margin / for-parts reject(s) hidden
 2026-12-24T18:02:52+00:00 localhost python3[788724]: 2026-12-24 18:02:52,250 INFO USD rate 45.10 (minfin)
@@ -1006,3 +1000,8 @@
 2026-12-26T17:39:04+00:00 localhost python3[827653]: 2026-12-26 17:39:04,212 INFO item 366906231618: AI ok in 4.0s (7 img): Явних дефектів не видно, є легкі сліди використання; колір схожий на Space Gray, а не Silver.
 2026-12-26T17:39:05+00:00 localhost python3[827653]: 2026-12-26 17:39:05,816 INFO item 366906231618: buy in 6.1s; reject=[]; warn=['доставка по США не врахована']
 2026-12-26T17:39:06+00:00 localhost python3[827653]: 2026-12-26 17:39:06,104 INFO relayed message 4122 via sendPhoto
+2026-12-26T17:42:00+00:00 localhost python3[827653]: 2026-12-26 17:42:00,862 INFO item 860267307187: no in 0.4s; reject=['вода / рідина: «idental or physical damage  • Liquid damage    • Unauthorized repairs or»', 'маржа 19% / $152 < 25% і $150']; warn=[]
+2026-12-26T17:42:00+00:00 localhost python3[827653]: 2026-12-26 17:42:00,862 INFO message 4123: margin / for-parts reject(s) hidden
+2026-12-26T17:47:09+00:00 localhost python3[827653]: 2026-12-26 17:47:09,016 INFO item 880237943471: AI defect in 8.7s (7 img): Корпус як новий, але на екрані на двох фото видно дугоподібну тріщину.
+2026-12-26T17:47:09+00:00 localhost python3[827653]: 2026-12-26 17:47:09,017 INFO item 880237943471: no in 9.1s; reject=['батарея невідома, а заміна для цієї моделі не робиться', 'маржа 18% / $226 < 20% і $150']; warn=['опис шаблонний — стан не описано', 'доставка по США не врахована']
+2026-12-26T17:47:09+00:00 localhost python3[827653]: 2026-12-26 17:47:09,017 INFO message 4124: margin / for-parts reject(s) hidden
