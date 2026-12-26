@@ -956,3 +956,8 @@
 2026-12-26T01:14:02+00:00 localhost systemd[1]: Started ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot).
 2026-12-26T01:14:02+00:00 localhost python3[815953]: 2026-12-26 01:14:02,915 INFO seller feedback check: mode=on, source=Trading API
 2026-12-26T01:14:03+00:00 localhost python3[815953]: 2026-12-26 01:14:03,176 INFO started v2 as @EbayCleanRelayBot; source=-1005637041920 target=-1005618256584; ebay api=on; ai=on; prices=297; reject_mode=short
+2026-12-26T01:35:27+00:00 localhost python3[815953]: 2026-12-26 01:35:27,936 INFO USD rate 45.13 (minfin)
+2026-12-26T01:35:28+00:00 localhost python3[815953]: 2026-12-26 01:35:28,753 INFO AI model: claude-sonnet-5-6
+2026-12-26T01:35:34+00:00 localhost python3[815953]: 2026-12-26 01:35:34,723 INFO item 147744286062: AI defect in 6.1s (5 img): Корпус виглядає дуже добре, але екран помітно подряпаний; батарея 88%, без прив'язки до оператора.
+2026-12-26T01:35:34+00:00 localhost python3[815953]: 2026-12-26 01:35:34,723 INFO item 147744286062: no in 6.8s; reject=['маржа 21% / $144 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $180)']; warn=['батарея невідома — заміну враховано']
+2026-12-26T01:35:34+00:00 localhost python3[815953]: 2026-12-26 01:35:34,724 INFO message 4021: margin / for-parts reject(s) hidden
