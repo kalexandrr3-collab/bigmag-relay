@@ -1,5 +1,3 @@
-2026-12-24T14:18:48+00:00 localhost python3[788724]: 2026-12-24 14:18:48,819 INFO item 940191876774: no in 0.4s; reject=['маржа 14% / $126 < 20% і $150']; warn=['доставка по США не врахована']
-2026-12-24T14:18:48+00:00 localhost python3[788724]: 2026-12-24 14:18:48,819 INFO message 3791: margin / for-parts reject(s) hidden
 2026-12-24T14:28:48+00:00 localhost python3[788724]: 2026-12-24 14:28:48,945 INFO item 287815170604: no in 0.4s; reject=['дефект екрана: «lus - 128GB - Pink (Unlocked) LCD Spot - Battery Health 90%  iPhone»', 'маржа 25% / $119 < 25% і $150']; warn=['доставка по США не врахована']
 2026-12-24T14:28:48+00:00 localhost python3[788724]: 2026-12-24 14:28:48,945 INFO message 3792: margin / for-parts reject(s) hidden
 2026-12-24T14:35:48+00:00 localhost python3[788724]: 2026-12-24 14:35:48,468 INFO item 336959397526: no in 0.4s; reject=['дефект екрана: «RAM 512GB SSD Read Laptop has defective screen, power adapter not included.»']; warn=[]
