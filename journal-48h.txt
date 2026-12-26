@@ -1,5 +1,3 @@
-2026-12-24T16:22:56+00:00 localhost python3[788724]: 2026-12-24 16:22:56,309 INFO item 377761645582: no in 0.5s; reject=['не працює / на запчастини: «one of the volume speakers is not working so when watching videos it is»', 'функціональна несправність: «ndition but one of the volume speakers is not working so when watching videos it is»', 'маржа 17% / $67 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $96)']; warn=['продавець просить читати опис', 'батарея невідома — заміну враховано', 'доставка по США не врахована']
-2026-12-24T16:22:56+00:00 localhost python3[788724]: 2026-12-24 16:22:56,310 INFO message 3817: margin / for-parts reject(s) hidden
 2026-12-24T16:27:49+00:00 localhost python3[788724]: 2026-12-24 16:27:49,412 INFO item 287815277233: same seller / title / price as a lot within 24h, skipped
 2026-12-24T16:33:51+00:00 localhost python3[788724]: 2026-12-24 16:33:51,140 INFO item 900194829810: no in 0.5s; reject=['маржа 16% / $154 < 25% і $150']; warn=[]
 2026-12-24T16:33:51+00:00 localhost python3[788724]: 2026-12-24 16:33:51,140 INFO message 3819: margin / for-parts reject(s) hidden
@@ -975,3 +973,8 @@
 2026-12-26T16:05:03+00:00 localhost python3[827653]: 2026-12-26 16:05:03,805 INFO message 4096: margin / for-parts reject(s) hidden
 2026-12-26T16:08:59+00:00 localhost python3[827653]: 2026-12-26 16:08:59,123 INFO item 287818177548: no in 0.4s; reject=['тріщина / розбито: «graded to new device. Nothing broken. Unlocked and is icloud unloc»', 'маржа 12% / $86 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $121)']; warn=['батарея невідома — заміну враховано', 'доставка по США не врахована']
 2026-12-26T16:08:59+00:00 localhost python3[827653]: 2026-12-26 16:08:59,123 INFO message 4097: margin / for-parts reject(s) hidden
+2026-12-26T16:13:59+00:00 localhost python3[827653]: 2026-12-26 16:13:59,116 INFO item 407458292149: no in 0.4s; reject=['дефект екрана: «nctional, but there is a dark spot near the center of the display that can be easily seen »', "вм'ятина / погнутий корпус: «fair condition due to scuffs, dents, scratches and wear. Some of»", 'маржа 20% / $251 < 25% і $150']; warn=['є сліди використання (стан 4)']
+2026-12-26T16:13:59+00:00 localhost python3[827653]: 2026-12-26 16:13:59,118 INFO message 4098: margin / for-parts reject(s) hidden
+2026-12-26T16:22:08+00:00 localhost python3[827653]: 2026-12-26 16:22:08,831 INFO item 168949929864: AI ok in 4.5s (10 img): Корпус і екран без видимих дефектів; здоров'я батареї не показано.
+2026-12-26T16:22:08+00:00 localhost python3[827653]: 2026-12-26 16:22:08,832 INFO item 168949929864: buy in 10.0s; reject=[]; warn=['батарея невідома — заміну враховано', 'доставка по США не врахована']
+2026-12-26T16:22:09+00:00 localhost python3[827653]: 2026-12-26 16:22:09,143 INFO relayed message 4099 via sendPhoto
