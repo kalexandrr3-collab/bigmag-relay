@@ -1,6 +1,3 @@
-2026-12-24T02:36:42+00:00 localhost python3[788724]: 2026-12-24 02:36:42,328 INFO item 920287523278: AI defect in 4.5s (10 img): Корпус майже ідеальний, але екран сильно подряпаний, що підтверджує й продавець.
-2026-12-24T02:36:42+00:00 localhost python3[788724]: 2026-12-24 02:36:42,328 INFO item 920287523278: no in 4.9s; reject=['маржа 20% / $129 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $165)']; warn=['батарея невідома — заміну враховано', 'доставка по США не врахована']
-2026-12-24T02:36:42+00:00 localhost python3[788724]: 2026-12-24 02:36:42,328 INFO message 3741: margin / for-parts reject(s) hidden
 2026-12-24T02:58:37+00:00 localhost python3[788724]: 2026-12-24 02:58:37,247 INFO item 366901839354: no in 0.4s; reject=["вм'ятина / погнутий корпус: «(photo #8). There is a slight bend on one corner of the laptop h»"]; warn=['є сліди використання (стан 4)']
 2026-12-24T02:58:37+00:00 localhost python3[788724]: 2026-12-24 02:58:37,248 INFO message 3742: margin / for-parts reject(s) hidden
 2026-12-24T03:00:38+00:00 localhost python3[788724]: 2026-12-24 03:00:38,720 INFO item 287814482032: no in 1.3s; reject=['проблема батареї: «ULD   BATTERY IS @76% AND HAS SERVICE BATTERY MESSAGE (SEE PICS )   ICLOUD»', 'маржа 16% / $73 < 25% і $150']; warn=[]
@@ -965,3 +962,9 @@
 2026-12-26T02:17:28+00:00 localhost python3[815953]: 2026-12-26 02:17:28,945 INFO message 4026: margin / for-parts reject(s) hidden
 2026-12-26T02:17:30+00:00 localhost python3[815953]: 2026-12-26 02:17:30,181 INFO item 307353301741: no in 0.4s; reject=['маржа 18% / $122 < 25% і $150']; warn=[]
 2026-12-26T02:17:30+00:00 localhost python3[815953]: 2026-12-26 02:17:30,181 INFO message 4027: margin / for-parts reject(s) hidden
+2026-12-26T02:45:29+00:00 localhost python3[815953]: 2026-12-26 02:45:29,436 INFO USD rate 45.14 (minfin)
+2026-12-26T02:45:34+00:00 localhost python3[815953]: 2026-12-26 02:45:34,016 INFO item 880236483851: AI ok in 4.1s (15 img): Помітних дефектів не видно, розблокований, але батарея зношена: 81% і 1216 циклів.
+2026-12-26T02:45:34+00:00 localhost python3[815953]: 2026-12-26 02:45:34,016 INFO item 880236483851: no in 4.6s; reject=['маржа 14% / $85 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $120)']; warn=['батарея невідома — заміну враховано']
+2026-12-26T02:45:34+00:00 localhost python3[815953]: 2026-12-26 02:45:34,017 INFO message 4028: margin / for-parts reject(s) hidden
+2026-12-26T02:46:28+00:00 localhost python3[815953]: 2026-12-26 02:46:28,987 INFO item 237275828168: no in 0.4s; reject=['маржа 32% / $146 < 25% і $150']; warn=['доставка по США не врахована']
+2026-12-26T02:46:28+00:00 localhost python3[815953]: 2026-12-26 02:46:28,987 INFO message 4029: margin / for-parts reject(s) hidden
