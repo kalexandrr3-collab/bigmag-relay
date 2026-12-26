@@ -989,3 +989,5 @@
 2026-12-26T11:23:53+00:00 localhost python3[820360]: 2026-12-26 11:23:53,021 INFO USD rate 45.16 (minfin)
 2026-12-26T11:23:53+00:00 localhost python3[820360]: 2026-12-26 11:23:53,422 INFO item 168949550914: no in 0.4s; reject=['неоригінальна / замінена деталь: «d a USB-C to Lightning cable.\nI had the screen replaced with a new one at an authorized se»', 'маржа 21% / $86 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $115)']; warn=['батарея невідома — заміну враховано']
 2026-12-26T11:23:53+00:00 localhost python3[820360]: 2026-12-26 11:23:53,422 INFO message 4075: margin / for-parts reject(s) hidden
+2026-12-26T12:18:53+00:00 localhost python3[820360]: 2026-12-26 12:18:53,843 INFO item 287817920946: no in 0.8s; reject=['маржа 24% / $94 < 25% і $150']; warn=[]
+2026-12-26T12:18:53+00:00 localhost python3[820360]: 2026-12-26 12:18:53,844 INFO message 4076: margin / for-parts reject(s) hidden
