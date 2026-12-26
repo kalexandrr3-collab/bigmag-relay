@@ -1,14 +1,3 @@
-2026-12-24T03:23:43+00:00 localhost python3[788724]: 2026-12-24 03:23:43,192 INFO USD rate 45.10 (minfin)
-2026-12-24T03:23:50+00:00 localhost python3[788724]: 2026-12-24 03:23:50,821 INFO item 366901875528: AI ok in 4.9s (13 img): Робочий, але на нижній кришці тонка помітна подряпина до краю; зарядки на фото немає.
-2026-12-24T03:23:50+00:00 localhost python3[788724]: 2026-12-24 03:23:50,821 INFO item 366901875528: check in 7.6s; reject=[]; warn=['моделі немає в прайсі — маржу не пораховано']
-2026-12-24T03:23:51+00:00 localhost python3[788724]: 2026-12-24 03:23:51,196 INFO relayed message 3745 via sendPhoto
-2026-12-24T03:30:53+00:00 localhost python3[788724]: 2026-12-24 03:30:53,776 INFO item 206787979751: no in 0.4s; reject=['тріщина / розбито: «256gb - Graphite unlocked   1 Broken camera lens selling as is. Ba»', 'маржа 31% / $145 < 25% і $150']; warn=['продається AS-IS']
-2026-12-24T03:30:53+00:00 localhost python3[788724]: 2026-12-24 03:30:53,776 INFO message 3746: margin / for-parts reject(s) hidden
-2026-12-24T03:31:01+00:00 localhost python3[788724]: 2026-12-24 03:31:01,001 INFO item 366901884902: AI defect in 5.7s (16 img): Є дрібні сколи на краю кришки та пляма; батарея Normal, відсоток не показано.
-2026-12-24T03:31:01+00:00 localhost python3[788724]: 2026-12-24 03:31:01,002 INFO item 366901884902: no in 6.2s; reject=['AI: Сколи покриття на краю кришки, видно світлий метал; Світла пляма на покритті кришки (видно крупним планом)']; warn=['розбіжність з пошуком: SSD', 'моделі немає в прайсі — маржу не пораховано']
-2026-12-24T03:31:01+00:00 localhost python3[788724]: 2026-12-24 03:31:01,002 INFO message 3747: margin / for-parts reject(s) hidden
-2026-12-24T03:33:37+00:00 localhost python3[788724]: 2026-12-24 03:33:37,713 INFO item 206787985139: no in 0.4s; reject=['тріщина / розбито: «GB - white (Unlocked)  Small crack on back right corner. Selling»', 'маржа 29% / $134 < 25% і $150']; warn=['продається AS-IS']
-2026-12-24T03:33:37+00:00 localhost python3[788724]: 2026-12-24 03:33:37,715 INFO message 3748: margin / for-parts reject(s) hidden
 2026-12-24T04:15:39+00:00 localhost python3[788724]: 2026-12-24 04:15:39,844 INFO item 880232045938: no in 0.5s; reject=['дефект екрана: «ect the LCD. There is a minor screen laminate damage, which is visible on lighter»']; warn=[]
 2026-12-24T04:15:39+00:00 localhost python3[788724]: 2026-12-24 04:15:39,845 INFO message 3749: margin / for-parts reject(s) hidden
 2026-12-24T04:32:38+00:00 localhost python3[788724]: 2026-12-24 04:32:38,164 INFO USD rate 45.10 (minfin)
@@ -970,3 +959,9 @@
 2026-12-26T02:53:33+00:00 localhost python3[815953]: 2026-12-26 02:53:33,966 INFO item 257917125416: AI defect in 5.2s (9 img): Екран чистий, але на синьому корпусі й кільці камери видно сколи фарби.
 2026-12-26T02:53:33+00:00 localhost python3[815953]: 2026-12-26 02:53:33,967 INFO item 257917125416: no in 5.6s; reject=['батарея невідома, а заміна для цієї моделі не робиться', 'маржа 13% / $158 < 20% і $150']; warn=['є сліди використання (стан 4)', 'доставка по США не врахована']
 2026-12-26T02:53:33+00:00 localhost python3[815953]: 2026-12-26 02:53:33,967 INFO message 4032: margin / for-parts reject(s) hidden
+2026-12-26T03:19:39+00:00 localhost python3[815953]: 2026-12-26 03:19:39,453 INFO item 128270320204: AI ok in 9.9s (7 img): Явних дефектів корпусу й екрана не видно; здоров'я батареї та статус деталей не показані.
+2026-12-26T03:19:39+00:00 localhost python3[815953]: 2026-12-26 03:19:39,453 INFO item 128270320204: no in 10.4s; reject=['батарея невідома, а заміна для цієї моделі не робиться']; warn=[]
+2026-12-26T03:19:39+00:00 localhost python3[815953]: 2026-12-26 03:19:39,453 INFO message 4033: margin / for-parts reject(s) hidden
+2026-12-26T03:32:34+00:00 localhost python3[815953]: 2026-12-26 03:32:34,944 INFO item 198892532524: AI ok in 3.8s (5 img): Видимих дефектів немає, батарея 87%, без прив'язки до оператора; торці на фото не показані.
+2026-12-26T03:32:36+00:00 localhost python3[815953]: 2026-12-26 03:32:36,420 INFO item 198892532524: no in 5.8s; reject=['продавець (відгуки як продавця): 0 відгук(ів) як продавець, 100.0% позитивних; менше 5 відгуків як продавець']; warn=['доставка по США не врахована']
+2026-12-26T03:32:36+00:00 localhost python3[815953]: 2026-12-26 03:32:36,421 INFO message 4034: margin / for-parts reject(s) hidden
