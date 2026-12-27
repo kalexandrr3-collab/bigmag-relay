@@ -944,3 +944,7 @@
 2026-12-27T08:17:14+00:00 localhost python3[847433]: 2026-12-27 08:17:14,564 INFO message 4210: margin / for-parts reject(s) hidden
 2026-12-27T08:46:11+00:00 localhost python3[847433]: 2026-12-27 08:46:11,732 INFO item 860268803047: no in 0.4s; reject=['маржа 17% / $121 < 25% і $150']; warn=['є сліди використання (стан 4)']
 2026-12-27T08:46:11+00:00 localhost python3[847433]: 2026-12-27 08:46:11,732 INFO message 4211: margin / for-parts reject(s) hidden
+2026-12-27T09:09:12+00:00 localhost python3[847433]: 2026-12-27 09:09:12,676 INFO USD rate 45.20 (minfin)
+2026-12-27T09:09:21+00:00 localhost python3[847433]: 2026-12-27 09:09:21,803 INFO item 237278937942: AI ok in 6.9s (4 img): Видимих дефектів немає; в описі помилково вказано 18 Pro Max, фото показують 16 Pro Max.
+2026-12-27T09:09:21+00:00 localhost python3[847433]: 2026-12-27 09:09:21,804 INFO item 237278937942: buy in 9.1s; reject=[]; warn=['доставка по США не врахована']
+2026-12-27T09:09:22+00:00 localhost python3[847433]: 2026-12-27 09:09:22,121 INFO relayed message 4212 via sendPhoto
