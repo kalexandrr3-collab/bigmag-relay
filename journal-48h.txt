@@ -967,3 +967,6 @@
 2026-12-27T01:50:09+00:00 localhost python3[847433]: 2026-12-27 01:50:09,409 INFO message 4189: margin / for-parts reject(s) hidden
 2026-12-27T02:10:09+00:00 localhost python3[847433]: 2026-12-27 02:10:09,635 INFO item 407458956336: no in 0.7s; reject=['тріщина / розбито: «1TB Storage Laptop  Screen is broken along the left side and botto»']; warn=['моделі немає в прайсі — маржу не пораховано', 'доставка по США не врахована']
 2026-12-27T02:10:09+00:00 localhost python3[847433]: 2026-12-27 02:10:09,636 INFO message 4190: margin / for-parts reject(s) hidden
+2026-12-27T02:37:10+00:00 localhost python3[847433]: 2026-12-27 02:37:10,352 INFO USD rate 45.20 (minfin)
+2026-12-27T02:37:10+00:00 localhost python3[847433]: 2026-12-27 02:37:10,796 INFO item 880238798720: no in 0.4s; reject=['дефект екрана: «)  Perfectly working. Slight screen damage.»', 'маржа 15% / $103 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $138)']; warn=['батарея невідома — заміну враховано', 'доставка по США не врахована']
+2026-12-27T02:37:10+00:00 localhost python3[847433]: 2026-12-27 02:37:10,797 INFO message 4191: margin / for-parts reject(s) hidden
