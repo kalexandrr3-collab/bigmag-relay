@@ -949,3 +949,5 @@
 2026-12-27T16:30:18+00:00 localhost python3[847433]: 2026-12-27 16:30:18,722 INFO message 4226: margin / for-parts reject(s) hidden
 2026-12-27T16:32:18+00:00 localhost python3[847433]: 2026-12-27 16:32:18,461 INFO item 336964975812: no in 0.5s; reject=["вм'ятина / погнутий корпус: «d phone. It has some cosmetic dings and scratches. Phone is carri»", 'маржа 19% / $88 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $117)']; warn=['є сліди використання (стан 4)', 'батарея невідома — заміну враховано']
 2026-12-27T16:32:18+00:00 localhost python3[847433]: 2026-12-27 16:32:18,463 INFO message 4227: margin / for-parts reject(s) hidden
+2026-12-27T16:49:17+00:00 localhost python3[847433]: 2026-12-27 16:49:17,637 INFO item 377769096010: no in 0.5s; reject=['тріщина / розбито: «5 Plus 128GB Black (Unlocked) Cracked Front -WORKS-. Condition is U»']; warn=['батарея невідома — заміну враховано', 'доставка по США не врахована']
+2026-12-27T16:49:17+00:00 localhost python3[847433]: 2026-12-27 16:49:17,639 INFO message 4228: margin / for-parts reject(s) hidden
