@@ -993,3 +993,9 @@
 2026-12-27T22:54:27+00:00 localhost python3[847433]: 2026-12-27 22:54:27,647 INFO relayed message 4291 via sendPhoto
 2026-12-27T22:56:20+00:00 localhost python3[847433]: 2026-12-27 22:56:20,111 INFO item 880241217567: no in 0.6s; reject=['тріщина / розбито: «udes original box.   Hairline crack in the bottom-left corner of»', 'маржа 16% / $91 < 25% і $150']; warn=[]
 2026-12-27T22:56:20+00:00 localhost python3[847433]: 2026-12-27 22:56:20,112 INFO message 4292: margin / for-parts reject(s) hidden
+2026-12-27T23:07:32+00:00 localhost python3[847433]: 2026-12-27 23:07:32,728 INFO item 920298833474: AI defect in 11.3s (12 img): Корпус чистий, але продавець заявляє знос екрана, який на фото чітко не видно; зарядки немає.
+2026-12-27T23:07:32+00:00 localhost python3[847433]: 2026-12-27 23:07:32,728 INFO item 920298833474: no in 11.8s; reject=['маржа 13% / $106 < 25% і $150']; warn=['є сліди використання (стан 4)']
+2026-12-27T23:07:32+00:00 localhost python3[847433]: 2026-12-27 23:07:32,728 INFO message 4293: margin / for-parts reject(s) hidden
+2026-12-27T23:13:24+00:00 localhost python3[847433]: 2026-12-27 23:13:24,745 INFO item 366908102184: AI defect in 4.2s (6 img): Несправна дротова зарядка (порт забруднений або зламаний), на рамці помітні подряпини та наліт.
+2026-12-27T23:13:24+00:00 localhost python3[847433]: 2026-12-27 23:13:24,746 INFO item 366908102184: no in 4.6s; reject=['маржа 33% / $138 < 25% і $150']; warn=['доставка по США не врахована']
+2026-12-27T23:13:24+00:00 localhost python3[847433]: 2026-12-27 23:13:24,746 INFO message 4294: margin / for-parts reject(s) hidden
