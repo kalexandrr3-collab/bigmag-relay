@@ -1,9 +1,3 @@
-2026-12-25T16:05:15+00:00 localhost python3[804887]: 2026-12-25 16:05:15,309 INFO USD rate 45.15 (minfin)
-2026-12-25T16:05:16+00:00 localhost python3[804887]: 2026-12-25 16:05:16,395 INFO item 257916344225: no in 1.1s; reject=['неоригінальна / замінена деталь: «using exhibits some pitting \n Note: The display was replaced (with a used part). All funct»', 'маржа 21% / $164 < 25% і $150']; warn=[]
-2026-12-25T16:05:16+00:00 localhost python3[804887]: 2026-12-25 16:05:16,396 INFO message 3960: margin / for-parts reject(s) hidden
-2026-12-25T16:16:19+00:00 localhost python3[804887]: 2026-12-25 16:16:19,176 INFO item 336961389566: AI ok in 3.7s (8 img): Видимих дефектів немає, лише сліди бруду на клавішах; без зарядки, екран увімкненим не показано.
-2026-12-25T16:16:19+00:00 localhost python3[804887]: 2026-12-25 16:16:19,176 INFO item 336961389566: no in 4.2s; reject=['маржа 13% / $102 < 25% і $150']; warn=['доставка по США не врахована']
-2026-12-25T16:16:19+00:00 localhost python3[804887]: 2026-12-25 16:16:19,176 INFO message 3961: margin / for-parts reject(s) hidden
 2026-12-25T16:24:30+00:00 localhost python3[804887]: 2026-12-25 16:24:30,492 INFO item 267882216467: no in 0.5s; reject=["вм'ятина / погнутий корпус: «intermittently. Front corner dent pictured. Starts to macOS lan»"]; warn=['є сліди використання (стан 4)', 'доставка по США не врахована']
 2026-12-25T16:24:30+00:00 localhost python3[804887]: 2026-12-25 16:24:30,492 INFO message 3962: margin / for-parts reject(s) hidden
 2026-12-25T16:34:27+00:00 localhost python3[804887]: 2026-12-25 16:34:27,947 INFO item 147743829854: AI defect in 5.8s (5 img): Екран помітно подряпаний, задня кришка чиста; торці окремо не сфотографовані.
@@ -946,3 +940,8 @@
 2026-12-27T16:02:16+00:00 localhost python3[847433]: 2026-12-27 16:02:16,084 INFO item 820532074127: AI unclear in 2.9s (1 img): Лише одне стокове зображення задньої панелі, реальний стан пристрою оцінити неможливо.
 2026-12-27T16:02:16+00:00 localhost python3[847433]: 2026-12-27 16:02:16,086 INFO item 820532074127: no in 3.4s; reject=['батарея невідома, а заміна для цієї моделі не робиться', 'маржа 19% / $251 < 20% і $150']; warn=['опис шаблонний — стан не описано', 'доставка по США не врахована']
 2026-12-27T16:02:16+00:00 localhost python3[847433]: 2026-12-27 16:02:16,087 INFO message 4221: margin / for-parts reject(s) hidden
+2026-12-27T16:15:15+00:00 localhost python3[847433]: 2026-12-27 16:15:15,110 INFO USD rate 45.20 (minfin)
+2026-12-27T16:15:15+00:00 localhost python3[847433]: 2026-12-27 16:15:15,497 INFO item 920298022051: no in 0.4s; reject=['блокування / MDM / iCloud: «Apple Account   Signed Out   MDM Enrollment   None Detected»']; warn=['є сліди використання (стан 4)']
+2026-12-27T16:15:15+00:00 localhost python3[847433]: 2026-12-27 16:15:15,498 INFO message 4222: margin / for-parts reject(s) hidden
+2026-12-27T16:18:14+00:00 localhost python3[847433]: 2026-12-27 16:18:14,553 INFO item 128272562498: no in 0.4s; reject=['тріщина / розбито: «n protector. There is a small crack on the back of the phone and»', 'маржа 9% / $46 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $77)']; warn=['є сліди використання (стан 4)', 'батарея невідома — заміну враховано']
+2026-12-27T16:18:14+00:00 localhost python3[847433]: 2026-12-27 16:18:14,554 INFO message 4223: margin / for-parts reject(s) hidden
