@@ -943,3 +943,6 @@
 2026-12-27T15:09:20+00:00 localhost python3[847433]: 2026-12-27 15:09:20,865 INFO message 4219: margin / for-parts reject(s) hidden
 2026-12-27T15:27:14+00:00 localhost python3[847433]: 2026-12-27 15:27:14,467 INFO item 336964886632: no in 0.9s; reject=["вм'ятина / погнутий корпус: «for some time. It’s slightly bent. I’ve replaced the screen on»", 'неоригінальна / замінена деталь: «for some time. It’s slightly bent. I’ve replaced the screen on it before. It still works v»', 'маржа 16% / $185 < 20% і $150']; warn=['доставка по США не врахована']
 2026-12-27T15:27:14+00:00 localhost python3[847433]: 2026-12-27 15:27:14,468 INFO message 4220: margin / for-parts reject(s) hidden
+2026-12-27T16:02:16+00:00 localhost python3[847433]: 2026-12-27 16:02:16,084 INFO item 820532074127: AI unclear in 2.9s (1 img): Лише одне стокове зображення задньої панелі, реальний стан пристрою оцінити неможливо.
+2026-12-27T16:02:16+00:00 localhost python3[847433]: 2026-12-27 16:02:16,086 INFO item 820532074127: no in 3.4s; reject=['батарея невідома, а заміна для цієї моделі не робиться', 'маржа 19% / $251 < 20% і $150']; warn=['опис шаблонний — стан не описано', 'доставка по США не врахована']
+2026-12-27T16:02:16+00:00 localhost python3[847433]: 2026-12-27 16:02:16,087 INFO message 4221: margin / for-parts reject(s) hidden
