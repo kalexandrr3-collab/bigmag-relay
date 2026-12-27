@@ -944,3 +944,11 @@
 2026-12-27T17:30:22+00:00 localhost python3[847433]: 2026-12-27 17:30:22,448 INFO message 4233: margin / for-parts reject(s) hidden
 2026-12-27T17:32:18+00:00 localhost python3[847433]: 2026-12-27 17:32:18,394 INFO item 117584140645: no in 0.4s; reject=['тріщина / розбито: «ropped about 6 months ago and shattered the back I continued to use i»']; warn=['продавець просить читати опис', 'батарея невідома — заміну враховано', 'доставка по США не врахована']
 2026-12-27T17:32:18+00:00 localhost python3[847433]: 2026-12-27 17:32:18,394 INFO message 4234: margin / for-parts reject(s) hidden
+2026-12-27T17:46:23+00:00 localhost python3[847433]: 2026-12-27 17:46:23,304 INFO item 366907786838: AI ok in 5.1s (13 img): Явних дефектів не видно, на рамці лише дрібні сліди користування; батарея 90%, 518 циклів.
+2026-12-27T17:46:23+00:00 localhost python3[847433]: 2026-12-27 17:46:23,305 INFO item 366907786838: no in 5.5s; reject=['маржа 19% / $152 < 25% і $150']; warn=['доставка по США не врахована']
+2026-12-27T17:46:23+00:00 localhost python3[847433]: 2026-12-27 17:46:23,305 INFO message 4235: margin / for-parts reject(s) hidden
+2026-12-27T17:48:19+00:00 localhost python3[847433]: 2026-12-27 17:48:19,756 INFO item 147746131083: no in 0.5s; reject=['тріщина / розбито: «it was brand new with nothing broken. Only signs of wear are from»', 'маржа 17% / $119 < 25% і $150']; warn=['є сліди використання (стан 4)', 'доставка по США не врахована']
+2026-12-27T17:48:19+00:00 localhost python3[847433]: 2026-12-27 17:48:19,756 INFO message 4236: margin / for-parts reject(s) hidden
+2026-12-27T17:48:25+00:00 localhost python3[847433]: 2026-12-27 17:48:25,094 INFO item 407460105756: AI ok in 3.2s (2 img): Чітких дефектів на фото не видно, є лише легкі сліди використання; торці детально не показані.
+2026-12-27T17:48:25+00:00 localhost python3[847433]: 2026-12-27 17:48:25,094 INFO item 407460105756: no in 3.7s; reject=['маржа 11% / $64 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $132)']; warn=['батарея невідома — заміну враховано', 'доставка по США не врахована']
+2026-12-27T17:48:25+00:00 localhost python3[847433]: 2026-12-27 17:48:25,094 INFO message 4237: margin / for-parts reject(s) hidden
