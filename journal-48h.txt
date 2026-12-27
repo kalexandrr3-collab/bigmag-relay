@@ -937,3 +937,15 @@
 2026-12-27T13:13:13+00:00 localhost python3[847433]: 2026-12-27 13:13:13,472 INFO USD rate 45.20 (minfin)
 2026-12-27T13:13:14+00:00 localhost python3[847433]: 2026-12-27 13:13:14,042 INFO item 128272410041: no in 0.6s; reject=['маржа 22% / $111 < 25% і $150']; warn=['доставка по США не врахована']
 2026-12-27T13:13:14+00:00 localhost python3[847433]: 2026-12-27 13:13:14,042 INFO message 4215: margin / for-parts reject(s) hidden
+2026-12-27T15:06:14+00:00 localhost python3[847433]: 2026-12-27 15:06:14,895 INFO USD rate 45.20 (minfin)
+2026-12-27T15:06:15+00:00 localhost python3[847433]: 2026-12-27 15:06:15,344 INFO item 267883797420: no in 0.4s; reject=['дефект екрана: «es you will see a small black spot on the up corner of the screen that is the only imperfe»', 'маржа 19% / $133 < 25% і $150']; warn=[]
+2026-12-27T15:06:15+00:00 localhost python3[847433]: 2026-12-27 15:06:15,344 INFO message 4216: margin / for-parts reject(s) hidden
+2026-12-27T15:06:23+00:00 localhost python3[847433]: 2026-12-27 15:06:23,317 INFO item 860269490238: AI defect in 7.3s (5 img): Фронтальна камера не працює, Face ID працює; перевірте дрібну цятку на екрані (видно на About).
+2026-12-27T15:06:23+00:00 localhost python3[847433]: 2026-12-27 15:06:23,317 INFO item 860269490238: no in 7.7s; reject=['маржа 21% / $143 < 25% і $150']; warn=['є сліди використання (стан 4)', 'доставка по США не врахована']
+2026-12-27T15:06:23+00:00 localhost python3[847433]: 2026-12-27 15:06:23,318 INFO message 4217: margin / for-parts reject(s) hidden
+2026-12-27T15:07:23+00:00 localhost python3[847433]: 2026-12-27 15:07:23,915 INFO item 940198276155: AI ok in 5.3s (10 img): Справний на вигляд, із зарядкою; на кришці й дні дрібні подряпини та сліди використання.
+2026-12-27T15:07:23+00:00 localhost python3[847433]: 2026-12-27 15:07:23,916 INFO item 940198276155: buy in 10.7s; reject=[]; warn=['доставка по США не врахована']
+2026-12-27T15:07:24+00:00 localhost python3[847433]: 2026-12-27 15:07:24,231 INFO relayed message 4218 via sendPhoto
+2026-12-27T15:09:20+00:00 localhost python3[847433]: 2026-12-27 15:09:20,865 INFO item 128272509241: AI ok in 6.3s (8 img): Явних дефектів не видно, батарея 97%, є зарядка; продавець згадує сліди використання.
+2026-12-27T15:09:20+00:00 localhost python3[847433]: 2026-12-27 15:09:20,865 INFO item 128272509241: no in 6.7s; reject=['маржа 19% / $238 < 25% і $150']; warn=['доставка по США не врахована']
+2026-12-27T15:09:20+00:00 localhost python3[847433]: 2026-12-27 15:09:20,865 INFO message 4219: margin / for-parts reject(s) hidden
