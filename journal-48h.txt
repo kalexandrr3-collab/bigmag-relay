@@ -1,6 +1,3 @@
-2026-12-25T21:01:26+00:00 localhost python3[804887]: 2026-12-25 21:01:26,670 INFO item 287816980292: AI ok in 5.9s (3 img): Корпус без явних сколів, забруднений; руді цятки на екрані схожі на відблиски, варто уточнити.
-2026-12-25T21:01:26+00:00 localhost python3[804887]: 2026-12-25 21:01:26,670 INFO item 287816980292: no in 6.5s; reject=['маржа 11% / $62 < 25% і $150']; warn=['доставка по США не врахована']
-2026-12-25T21:01:26+00:00 localhost python3[804887]: 2026-12-25 21:01:26,670 INFO message 4005: margin / for-parts reject(s) hidden
 2026-12-25T21:32:22+00:00 localhost python3[804887]: 2026-12-25 21:32:22,193 INFO item 801083194705: no in 1.3s; reject=['вже недоступний', 'маржа 12% / $48 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $72)']; warn=['батарея невідома — заміну враховано']
 2026-12-25T21:32:22+00:00 localhost python3[804887]: 2026-12-25 21:32:22,195 INFO message 4006: margin / for-parts reject(s) hidden
 2026-12-25T21:34:23+00:00 localhost python3[804887]: 2026-12-25 21:34:23,195 INFO USD rate 45.15 (minfin)
@@ -939,3 +936,13 @@
 2026-12-27T20:39:25+00:00 localhost python3[847433]: 2026-12-27 20:39:25,899 INFO message 4261: margin / for-parts reject(s) hidden
 2026-12-27T20:46:19+00:00 localhost python3[847433]: 2026-12-27 20:46:19,566 INFO item 860270031306: no in 0.5s; reject=['тріщина / розбито: «ne 16 Pro Max 256GB Unlocked  Cracked back , screen in great condit»', 'дефект екрана: «ne 16 Pro Max 256GB Unlocked  Cracked back , screen in great condition!  Battery»', 'маржа 8% / $66 < 20% і $150 (із заміною батареї, бо батарея невідома; без заміни $152)']; warn=['батарея невідома — заміну враховано', 'доставка по США не врахована']
 2026-12-27T20:46:19+00:00 localhost python3[847433]: 2026-12-27 20:46:19,568 INFO message 4262: margin / for-parts reject(s) hidden
+2026-12-27T20:53:19+00:00 localhost python3[847433]: 2026-12-27 20:53:19,403 INFO item 287820122687: no in 0.4s; reject=['тріщина / розбито: «GB White Unlocked Smartphone  Crack back glass, front is fine and»', 'маржа 21% / $94 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $130)']; warn=['батарея невідома — заміну враховано', 'доставка по США не врахована']
+2026-12-27T20:53:19+00:00 localhost python3[847433]: 2026-12-27 20:53:19,404 INFO message 4263: margin / for-parts reject(s) hidden
+2026-12-27T20:54:19+00:00 localhost python3[847433]: 2026-12-27 20:54:19,998 INFO item 840254803342: no in 0.4s; reject=['тріщина / розбито: «below the screen has hairline cracks, and the trackpad has a chip»', 'сколи / відсутня фарба на корпусі — потрібна заміна корпусу: «cracks, and the trackpad has a chip in its top-right corner. There are scratches on the s»', 'маржа 4% / $32 < 25% і $150']; warn=['продавець просить читати опис', 'є сліди використання (стан 4)', 'доставка по США не врахована']
+2026-12-27T20:54:20+00:00 localhost python3[847433]: 2026-12-27 20:54:20,000 INFO message 4264: margin / for-parts reject(s) hidden
+2026-12-27T20:57:21+00:00 localhost python3[847433]: 2026-12-27 20:57:21,014 INFO item 138034935741: no in 0.4s; reject=['маржа 25% / $87 < 25% і $150']; warn=['доставка по США не врахована']
+2026-12-27T20:57:21+00:00 localhost python3[847433]: 2026-12-27 20:57:21,015 INFO message 4265: margin / for-parts reject(s) hidden
+2026-12-27T21:00:20+00:00 localhost python3[847433]: 2026-12-27 21:00:20,242 INFO item 287820129549: no in 0.7s; reject=["вм'ятина / погнутий корпус: «fair condition due to scuffs, dents, scratches and wear. Some of»", 'маржа 11% / $64 < 25% і $150']; warn=['є сліди використання (стан 4)']
+2026-12-27T21:00:20+00:00 localhost python3[847433]: 2026-12-27 21:00:20,242 INFO message 4266: margin / for-parts reject(s) hidden
+2026-12-27T21:05:20+00:00 localhost python3[847433]: 2026-12-27 21:05:20,182 INFO item 198896054123: no in 0.4s; reject=['тріщина / розбито: «d - 71% Battery Read  Back is cracked!  Only stays on when plugged»']; warn=[]
+2026-12-27T21:05:20+00:00 localhost python3[847433]: 2026-12-27 21:05:20,184 INFO message 4267: margin / for-parts reject(s) hidden
