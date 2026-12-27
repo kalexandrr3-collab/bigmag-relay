@@ -958,3 +958,18 @@
 2026-12-27T21:40:24+00:00 localhost python3[847433]: 2026-12-27 21:40:24,117 INFO relayed message 4275 via sendPhoto
 2026-12-27T21:48:21+00:00 localhost python3[847433]: 2026-12-27 21:48:21,054 INFO item 198896109838: no in 0.4s; reject=['маржа 17% / $86 < 25% і $150']; warn=[]
 2026-12-27T21:48:21+00:00 localhost python3[847433]: 2026-12-27 21:48:21,055 INFO message 4276: margin / for-parts reject(s) hidden
+2026-12-27T21:54:30+00:00 localhost python3[847433]: 2026-12-27 21:54:30,076 INFO item 257920480499: AI ok in 10.0s (2 img): Видимих дефектів немає, але глянцева рамка і 6.1″ у назві вказують на 14 Pro, не 16 Pro.
+2026-12-27T21:54:30+00:00 localhost python3[847433]: 2026-12-27 21:54:30,076 INFO item 257920480499: no in 10.4s; reject=['маржа 8% / $59 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $143)']; warn=['батарея невідома — заміну враховано', 'доставка по США не врахована']
+2026-12-27T21:54:30+00:00 localhost python3[847433]: 2026-12-27 21:54:30,077 INFO message 4277: margin / for-parts reject(s) hidden
+2026-12-27T21:57:23+00:00 localhost python3[847433]: 2026-12-27 21:57:23,152 INFO item 880241110486: AI ok in 3.3s (5 img): Видимих дефектів немає; колір на фото Space Gray, а не Silver, як в описі.
+2026-12-27T21:57:23+00:00 localhost python3[847433]: 2026-12-27 21:57:23,153 INFO item 880241110486: no in 3.7s; reject=['маржа 15% / $117 < 25% і $150']; warn=['доставка по США не врахована']
+2026-12-27T21:57:23+00:00 localhost python3[847433]: 2026-12-27 21:57:23,153 INFO message 4278: margin / for-parts reject(s) hidden
+2026-12-27T21:57:23+00:00 localhost python3[847433]: 2026-12-27 21:57:23,775 INFO item 227680724671: no in 0.4s; reject=["вм'ятина / погнутий корпус: «condition, with just a slight dent on the back of the case next»", 'маржа 4% / $23 < 25% і $150']; warn=[]
+2026-12-27T21:57:23+00:00 localhost python3[847433]: 2026-12-27 21:57:23,775 INFO message 4279: margin / for-parts reject(s) hidden
+2026-12-27T22:02:20+00:00 localhost python3[847433]: 2026-12-27 22:02:20,272 INFO item 801089988391: no in 0.4s; reject=['маржа 25% / $126 < 25% і $150']; warn=['доставка по США не врахована']
+2026-12-27T22:02:20+00:00 localhost python3[847433]: 2026-12-27 22:02:20,274 INFO message 4280: margin / for-parts reject(s) hidden
+2026-12-27T22:03:20+00:00 localhost python3[847433]: 2026-12-27 22:03:20,408 INFO item 840254922050: no in 0.4s; reject=['тріщина / розбито: «ftermarket replaced screen is broken. Please review photos careful»', 'неоригінальна / замінена деталь: «256gb. Battery maximum capacity at 77% aftermarket replaced screen is broken. Please revie»']; warn=['доставка по США не врахована']
+2026-12-27T22:03:20+00:00 localhost python3[847433]: 2026-12-27 22:03:20,408 INFO message 4281: margin / for-parts reject(s) hidden
+2026-12-27T22:06:24+00:00 localhost python3[847433]: 2026-12-27 22:06:24,449 INFO item 860270135169: AI ok in 4.6s (10 img): Корпус і екран без чітко видимих дефектів, батарея 95%, без прив'язки до оператора.
+2026-12-27T22:06:31+00:00 localhost python3[847433]: 2026-12-27 22:06:31,250 INFO item 860270135169: buy in 11.8s; reject=[]; warn=[]
+2026-12-27T22:06:31+00:00 localhost python3[847433]: 2026-12-27 22:06:31,533 INFO relayed message 4282 via sendPhoto
