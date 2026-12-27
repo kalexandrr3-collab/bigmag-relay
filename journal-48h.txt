@@ -1,5 +1,3 @@
-2026-12-25T04:11:03+00:00 localhost python3[801360]: 2026-12-25 04:11:03,578 INFO item 287815960284: no in 0.4s; reject=['маржа 23% / $88 < 25% і $150']; warn=[]
-2026-12-25T04:11:03+00:00 localhost python3[801360]: 2026-12-25 04:11:03,582 INFO message 3929: margin / for-parts reject(s) hidden
 2026-12-25T04:22:09+00:00 localhost python3[801360]: 2026-12-25 04:22:09,952 INFO item 407455529433: AI ok in 4.5s (8 img): Стан добрий, на кришці тонка дрібна подряпина; зарядка неоригінальна (за описом).
 2026-12-25T04:22:09+00:00 localhost python3[801360]: 2026-12-25 04:22:09,952 INFO item 407455529433: no in 5.0s; reject=['маржа 11% / $100 < 25% і $150']; warn=[]
 2026-12-25T04:22:09+00:00 localhost python3[801360]: 2026-12-25 04:22:09,952 INFO message 3930: margin / for-parts reject(s) hidden
