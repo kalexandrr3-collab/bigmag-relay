@@ -1158,3 +1158,14 @@
 2026-12-28T23:36:47+00:00 localhost python3[880245]: 2026-12-28 23:36:47,792 INFO message 4536: margin / for-parts reject(s) hidden
 2026-12-28T23:37:44+00:00 localhost python3[880245]: 2026-12-28 23:37:44,864 INFO item 198898527620: no in 0.4s; reject=['вже недоступний', 'маржа 18% / $89 < 25% і $150']; warn=['є сліди використання (стан 4)']
 2026-12-28T23:37:44+00:00 localhost python3[880245]: 2026-12-28 23:37:44,864 INFO message 4537: margin / for-parts reject(s) hidden
+2026-12-28T23:40:42+00:00 localhost python3[880245]: 2026-12-28 23:40:42,837 INFO USD rate 45.30 (minfin)
+2026-12-28T23:40:44+00:00 localhost python3[880245]: 2026-12-28 23:40:44,312 INFO item 407462664940: no in 1.5s; reject=['продавець (відгуки як продавця): 4 відгук(ів) як продавець, 100.0% позитивних; менше 5 відгуків як продавець']; warn=['доставка по США не врахована']
+2026-12-28T23:40:44+00:00 localhost python3[880245]: 2026-12-28 23:40:44,313 INFO message 4538: margin / for-parts reject(s) hidden
+2026-12-28T23:46:50+00:00 localhost python3[880245]: 2026-12-28 23:46:50,448 INFO item 840257775450: AI ok in 7.8s (12 img): Дисплей замінено на оригінальний; на рамці й кутах дрібні потертості без явних глибоких сколів.
+2026-12-28T23:46:50+00:00 localhost python3[880245]: 2026-12-28 23:46:50,448 INFO item 840257775450: no in 8.2s; reject=['маржа 20% / $161 < 25% і $150']; warn=['заміна деталі (Apple?) — перевірити оригінальність', 'доставка по США не врахована']
+2026-12-28T23:46:50+00:00 localhost python3[880245]: 2026-12-28 23:46:50,449 INFO message 4539: margin / for-parts reject(s) hidden
+2026-12-28T23:51:42+00:00 localhost python3[880245]: 2026-12-28 23:51:42,303 INFO item 128274862881: no in 0.5s; reject=['неоригінальна / замінена деталь: «raded battery health / Service warning. Battery replacement is recommended; the price refl»', 'маржа 19% / $112 < 25% і $150']; warn=['є сліди використання (стан 4)']
+2026-12-28T23:51:42+00:00 localhost python3[880245]: 2026-12-28 23:51:42,303 INFO message 4540: margin / for-parts reject(s) hidden
+2026-12-28T23:52:47+00:00 localhost python3[880245]: 2026-12-28 23:52:47,870 INFO item 147747795877: AI ok in 4.6s (8 img): Чітких дефектів не видно, лише легкі сліди користування; батарея 90%, без прив'язки до оператора.
+2026-12-28T23:52:47+00:00 localhost python3[880245]: 2026-12-28 23:52:47,872 INFO item 147747795877: no in 5.0s; reject=['маржа 20% / $142 < 25% і $150']; warn=['є сліди використання (стан 4)']
+2026-12-28T23:52:47+00:00 localhost python3[880245]: 2026-12-28 23:52:47,872 INFO message 4541: margin / for-parts reject(s) hidden
