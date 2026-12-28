@@ -1114,3 +1114,10 @@
 2026-12-28T21:59:44+00:00 localhost python3[880245]: 2026-12-28 21:59:44,251 INFO message 4504: margin / for-parts reject(s) hidden
 2026-12-28T22:03:40+00:00 localhost python3[880245]: 2026-12-28 22:03:40,901 INFO item 138037217317: no in 0.5s; reject=['тріщина / розбито: «supply not included. Unit has broken haptic motor. Carrier is unlo»', 'маржа 30% / $98 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $127)']; warn=['є сліди використання (стан 4)', 'батарея невідома — заміну враховано']
 2026-12-28T22:03:40+00:00 localhost python3[880245]: 2026-12-28 22:03:40,902 INFO message 4505: margin / for-parts reject(s) hidden
+2026-12-28T22:08:40+00:00 localhost python3[880245]: 2026-12-28 22:08:40,328 INFO item 920302554479: no in 0.5s; reject=['маржа 15% / $86 < 25% і $150']; warn=['продається AS-IS']
+2026-12-28T22:08:40+00:00 localhost python3[880245]: 2026-12-28 22:08:40,329 INFO message 4506: margin / for-parts reject(s) hidden
+2026-12-28T22:16:41+00:00 localhost python3[880245]: 2026-12-28 22:16:41,141 INFO item 206796928356: no in 0.7s; reject=['маржа 17% / $98 < 25% і $150']; warn=[]
+2026-12-28T22:16:41+00:00 localhost python3[880245]: 2026-12-28 22:16:41,142 INFO message 4507: margin / for-parts reject(s) hidden
+2026-12-28T22:19:47+00:00 localhost python3[880245]: 2026-12-28 22:19:47,526 INFO item 377772757358: AI ok in 5.0s (5 img): Корпус з помірними слідами використання та потертостями, явних сколів чи пошкоджень екрана не видно.
+2026-12-28T22:19:47+00:00 localhost python3[880245]: 2026-12-28 22:19:47,526 INFO item 377772757358: no in 5.5s; reject=['маржа 21% / $168 < 25% і $150']; warn=[]
+2026-12-28T22:19:47+00:00 localhost python3[880245]: 2026-12-28 22:19:47,526 INFO message 4508: margin / for-parts reject(s) hidden
