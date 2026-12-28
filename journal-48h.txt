@@ -1,6 +1,3 @@
-2026-12-26T15:48:02+00:00 localhost python3[827653]: 2026-12-26 15:48:02,866 INFO item 257918066828: AI defect in 3.8s (8 img): Екран виглядає чистим, але на рамці є видимі сколи, тож потрібна заміна корпусу.
-2026-12-26T15:48:02+00:00 localhost python3[827653]: 2026-12-26 15:48:02,866 INFO item 257918066828: no in 4.2s; reject=['маржа 15% / $153 < 20% і $150']; warn=['є сліди використання (стан 4)']
-2026-12-26T15:48:02+00:00 localhost python3[827653]: 2026-12-26 15:48:02,867 INFO message 4092: margin / for-parts reject(s) hidden
 2026-12-26T16:03:59+00:00 localhost python3[827653]: 2026-12-26 16:03:59,317 INFO USD rate 45.20 (minfin)
 2026-12-26T16:04:04+00:00 localhost python3[827653]: 2026-12-26 16:04:04,322 INFO item 128271146196: AI defect in 4.2s (5 img): Заднє скло розбите в куті й пошкоджена рамка, потрібна заміна корпусу.
 2026-12-26T16:04:04+00:00 localhost python3[827653]: 2026-12-26 16:04:04,323 INFO item 128271146196: no in 5.0s; reject=['маржа 4% / $31 < 20% і $150 (із заміною батареї, бо батарея невідома; без заміни $117)']; warn=['опис шаблонний — стан не описано', 'батарея невідома — заміну враховано', 'доставка по США не врахована']
@@ -1054,3 +1051,9 @@
 2026-12-28T15:37:38+00:00 localhost python3[880245]: 2026-12-28 15:37:37,999 INFO message 4404: margin / for-parts reject(s) hidden
 2026-12-28T15:40:35+00:00 localhost python3[880245]: 2026-12-28 15:40:35,288 INFO item 327530751912: no in 0.4s; reject=["вм'ятина / погнутий корпус: «and a few scratches, scrapes, dents and dings , I did notice one»", 'сколи / відсутня фарба на корпусі — потрібна заміна корпусу: «t and keyboard. There is also a chip on the edge of the trackpad (see photos).»', 'маржа 17% / $165 < 25% і $150']; warn=['є сліди використання (стан 4)']
 2026-12-28T15:40:35+00:00 localhost python3[880245]: 2026-12-28 15:40:35,288 INFO message 4405: margin / for-parts reject(s) hidden
+2026-12-28T15:53:35+00:00 localhost python3[880245]: 2026-12-28 15:53:35,645 INFO item 820536020080: no in 0.5s; reject=["вм'ятина / погнутий корпус: «fair condition due to scuffs, dents, scratches and wear. Some of»", 'маржа 13% / $75 < 25% і $150']; warn=['є сліди використання (стан 4)']
+2026-12-28T15:53:35+00:00 localhost python3[880245]: 2026-12-28 15:53:35,646 INFO message 4406: margin / for-parts reject(s) hidden
+2026-12-28T16:00:34+00:00 localhost python3[880245]: 2026-12-28 16:00:34,767 INFO item 206796353050: no in 0.6s; reject=['не працює / на запчастини: «r and condition. Parts and/or not working means the item is "as is" and»', "вм'ятина / погнутий корпус: «.  It has a few scratches and dings on the corners with closeups»"]; warn=['є сліди використання (стан 4)']
+2026-12-28T16:00:34+00:00 localhost python3[880245]: 2026-12-28 16:00:34,768 INFO message 4407: margin / for-parts reject(s) hidden
+2026-12-28T16:00:36+00:00 localhost python3[880245]: 2026-12-28 16:00:36,098 WARNING no listing link found; entity types=[]; links=[]
+2026-12-28T16:00:36+00:00 localhost python3[880245]: 2026-12-28 16:00:36,099 INFO message 4408: photo without a listing link skipped (lot hidden or unknown)
