@@ -713,12 +713,6 @@ SC_PCT_LOW, SC_PCT_HIGH, SC_PRICE_SPLIT = 8, 5, 500   # SC price < $500: ≥ 8% 
 SC_MISSING_GRADE_PCT = 2  # no AB -> 4/5 lot vs A/A- with +2%; no A/A- -> 5/5 lot vs AB with −2%
 
 
-def landed_ua(price, consolidation=False):
-    """Cost in Ukraine (owner, 23.12/28.12): price + 3.6% payment + 5% of the price + $12 shipping (+ $5 consolidation)."""
-    r = lambda x: int(x + 0.5)  # each part rounded half up to a whole dollar
-    return r(price * 1.036) + r(price * 0.05) + 12 + (5 if consolidation else 0)
-
-
 def sc_model(name):
     """'iPhone 15 Pro Max' -> ('15 pro max', 'esim'); 'iPhone 14 (Psim)' -> ('14', 'sim'); 'iPhone 17 Air' -> ('air', ...)."""
     n = (name or "").lower()
@@ -757,8 +751,8 @@ def sc_need_pct(sc_price, shift=0):
 
 
 def sc_compare(row, lot_price):
-    """For grade 4 and 5: (sc_price, sc_landed, lot_landed, saving $, saving %, needed %, sc grade used)."""
-    lot = landed_ua(lot_price, consolidation=True)
+    """Owner, 28.12: bare prices — lot (BIN + US shipping) vs the SC price, no fees / shipping to Ukraine on either side.
+    For grade 4 and 5: (sc_price, lot_price, saving $, saving %, needed %, sc grade used)."""
     res = {}
     for g in (4, 5):
         if g in row:
@@ -769,13 +763,13 @@ def sc_compare(row, lot_price):
             shift = SC_MISSING_GRADE_PCT if g == 4 else -SC_MISSING_GRADE_PCT
         else:
             continue
-        land = landed_ua(price)
-        save = land - lot
-        res[g] = (price, land, lot, save, save / land * 100, sc_need_pct(price, shift), used)
+        save = price - lot_price
+        res[g] = (price, lot_price, save, save / price * 100, sc_need_pct(price, shift), used)
     return res
 
 
-def evaluate_iphone_sc(item, model, storage, full, sc, warn, rej, facts, bin_price, ship):
+def evaluate_iphone_sc(item, model, storage, full, sc, warn, rej, facts, bin_price, ship, prices=None, rate=None):
+    prices = prices or {}
     gen = iphone_gen(model)
     variant = "esim" if (gen and gen >= 14 and not (model or "").startswith("air")
                          and not re.search(r"physical sim|dual sim|nano[- ]?sim|sim tray", full, re.I)) else "sim"
@@ -794,11 +788,18 @@ def evaluate_iphone_sc(item, model, storage, full, sc, warn, rej, facts, bin_pri
     g5 = facts.get("grade") == 5
     c = cmp[5 if g5 else 4]
     # margin = saving vs SC in $, so the stats / AI grade rescue keep working
-    need = (cmp[4][1] * cmp[4][5] / 100, cmp[5][1] * cmp[5][5] / 100, None)
-    facts["margin"] = (cmp[4][3], cmp[5][3], need)
-    if c[4] < c[5] - 1e-9:
+    need = (cmp[4][0] * cmp[4][4] / 100, cmp[5][0] * cmp[5][4] / 100, None)
+    facts["margin"] = (cmp[4][2], cmp[5][2], need)
+    if c[3] < c[4] - 1e-9:
         grade_txt = "5/5" if g5 else "4/5"
-        rej.append(f"маржа: дешевше за SC лише на {c[4]:.0f}% (${c[3]:.0f}) для {grade_txt}, потрібно ≥ {c[5]}%")
+        rej.append(f"маржа: дешевше за SC лише на {c[3]:.0f}% (${c[2]:.0f}) для {grade_txt}, потрібно ≥ {c[4]}%")
+    # owner, 28.12: the card also shows our Ukrainian retail price (РРЦ) in $ for the same grade
+    key = f"iphone|{model}|{storage}|{variant}"
+    if key not in prices:
+        key = f"iphone|{model}|{storage}|sim"
+    if key in prices and rate:
+        p4, p5 = prices[key]
+        facts["rrc"] = (p4 / rate, p5 / rate)
     if ship is None:
         warn.append("доставка по США не врахована")
 
@@ -836,7 +837,7 @@ def evaluate_iphone(item, alias, full, prices, rate, rej, warn, facts, bin_price
         rej.append("Face ID не працює")
     sc = prices.get("_sc") if isinstance(prices, dict) else None
     if sc:  # owner, 28.12: compared with SC wholesale prices; repairs (battery, glass) are not counted
-        evaluate_iphone_sc(item, model, storage, full, sc, warn, rej, facts, bin_price, ship)
+        evaluate_iphone_sc(item, model, storage, full, sc, warn, rej, facts, bin_price, ship, prices, rate)
         return
     # battery: below the threshold = replacement, its cost is deducted from the margin
     bmin = iphone_battery_min(model)
@@ -1238,12 +1239,18 @@ def render(ev):
         parts = []
         for g in (4, 5):
             c = f["sc"][g]
-            t = f"{c[3]:.0f}$ ({c[4]:.0f}%) - {g}/5"
+            t = f"{c[2]:.0f}$ ({c[3]:.0f}%) - {g}/5"
             if f.get("grade") == g:
                 t = B0 + t + B1
             parts.append(t)
-        n4, n5 = f["sc"][4][5], f["sc"][5][5]
+        n4, n5 = f["sc"][4][4], f["sc"][5][4]
         lines.append(f"Дешевше за SC: {parts[0]} / {parts[1]}, поріг {n4}%" + (f" / {n5}%" if n5 != n4 else ""))
+        g = 5 if f.get("grade") == 5 else 4
+        c = f["sc"][g]
+        sc_txt = f"Прайс SC: ${c[0]:.0f}" + ("" if c[5] == g else (" (AB)" if c[5] == 4 else " (A/A-)"))
+        if f.get("rrc"):
+            sc_txt += f" · РРЦ Укр: ${f['rrc'][1 if g == 5 else 0]:.0f}"
+        lines.append(sc_txt)
     elif f.get("margin"):
         m4, m5, need = f["margin"]
         sale = f.get("sale")

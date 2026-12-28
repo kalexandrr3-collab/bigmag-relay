@@ -72,13 +72,15 @@ functional faults (keyboard, trackpad, ports…).
 - **Owner, 28.12: iPhone is selected against the SC wholesale price list** (owner's Google Sheet «SC Price List», tab «SC»,
   read by the server via an Apps Script web app, env `SC_PRICES_URL` with a token; refreshed every 6 h, last copy in
   `sc_prices.json`). Without `SC_PRICES_URL` the old retail-price margin is used.
-  - Cost in Ukraine = price + 3.6% + 5% of the price + $12 (each part rounded half up); an eBay lot (BIN + US shipping)
-    also + $5 consolidation.
-  - Lot 5/5 vs SC «A / A-», lot 4/5 vs SC «AB». Saving % = (SC cost − lot cost) ÷ SC cost.
+  - Bare prices (owner, 28.12): the lot price = BIN + US shipping, compared directly with the SC price; no fees,
+    shipping to Ukraine or consolidation on either side.
+  - Lot 5/5 vs SC «A / A-», lot 4/5 vs SC «AB». Saving % = (SC price − lot price) ÷ SC price.
   - Needed: SC price < $500 → ≥ 8%; ≥ $500 → ≥ 5%. No AB → 4/5 lot vs A/A- with +2% (10% / 7%);
     no A/A- → 5/5 lot vs AB with −2% (6% / 3%). Model not in the list → ⚠️.
   - Battery / glass replacement are not counted in this mode. Unlocked, defects, locks, seller rules stay.
-  - Card: «Дешевше за SC: $ (%) - 4/5 / $ (%) - 5/5, поріг 8%». Test prices in test_sc.py are synthetic (the repo is public).
+  - Card: «Дешевше за SC: $ (%) - 4/5 / $ (%) - 5/5, поріг 8%» and «Прайс SC: $ · РРЦ Укр: $» for the lot's grade
+    (РРЦ = our retail price from prices.json ÷ rate; «(AB)» / «(A/A-)» if the other SC grade was used).
+    Test prices in test_sc.py are synthetic (the repo is public).
 - Unlocked only. If Unlocked is not confirmed anywhere (title, description, screenshot «No SIM restrictions») → ❌.
 - Any non-genuine / unknown / replaced part → ❌ (replacement by Apple → AI checks Parts & Service History).
 - Battery: replacement needed below 87% for 14–17 Pro / Pro Max, below 85% for the rest.
