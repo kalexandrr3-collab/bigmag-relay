@@ -1020,3 +1020,10 @@
 2026-12-28T12:34:36+00:00 localhost python3[880245]: 2026-12-28 12:34:36,876 INFO item 940200309497: AI ok in 4.0s (15 img): Явних дефектів не видно, батарея 85%, без прив'язки до оператора, у комплекті коробка та чохол.
 2026-12-28T12:34:39+00:00 localhost python3[880245]: 2026-12-28 12:34:39,815 INFO item 940200309497: buy in 7.4s; reject=[]; warn=['доставка по США не врахована']
 2026-12-28T12:34:40+00:00 localhost python3[880245]: 2026-12-28 12:34:40,134 INFO relayed message 4370 via sendPhoto
+2026-12-28T13:02:32+00:00 localhost python3[880245]: 2026-12-28 13:02:32,703 INFO item 206795970467: no in 0.5s; reject=['не працює / на запчастини: «tomers to return defective or non-working items to us for responsible r»', 'блокування / MDM / iCloud: «B   Battery Cycle Count 272   MDM / Remote Management None - No»', 'маржа 26% / $134 < 25% і $150']; warn=[]
+2026-12-28T13:02:32+00:00 localhost python3[880245]: 2026-12-28 13:02:32,703 INFO message 4371: margin / for-parts reject(s) hidden
+2026-12-28T13:04:32+00:00 localhost python3[880245]: 2026-12-28 13:04:32,894 INFO item 206795973596: same seller / title / price as a lot within 24h, skipped
+2026-12-28T13:13:33+00:00 localhost python3[880245]: 2026-12-28 13:13:33,407 INFO USD rate 45.25 (minfin)
+2026-12-28T13:13:38+00:00 localhost python3[880245]: 2026-12-28 13:13:38,549 INFO item 128274031576: AI defect in 4.8s (5 img): Заднє скло розбите в куті біля камер, потрібна заміна корпусу; оператор не заблокований.
+2026-12-28T13:13:38+00:00 localhost python3[880245]: 2026-12-28 13:13:38,549 INFO item 128274031576: no in 5.1s; reject=['маржа 4% / $30 < 20% і $150 (із заміною батареї, бо батарея невідома; без заміни $116)']; warn=['опис шаблонний — стан не описано', 'батарея невідома — заміну враховано', 'доставка по США не врахована']
+2026-12-28T13:13:38+00:00 localhost python3[880245]: 2026-12-28 13:13:38,549 INFO message 4373: margin / for-parts reject(s) hidden
