@@ -75,8 +75,8 @@ functional faults (keyboard, trackpad, ports…).
   - Bare prices (owner, 28.12): the lot price = BIN + US shipping, compared directly with the SC price; no fees,
     shipping to Ukraine or consolidation on either side.
   - Lot 5/5 vs SC «A / A-», lot 4/5 vs SC «AB». Saving % = (SC price − lot price) ÷ SC price.
-  - Needed: SC price < $500 → ≥ 8%; ≥ $500 → ≥ 5%. No AB → 4/5 lot vs A/A- with +2% (10% / 7%);
-    no A/A- → 5/5 lot vs AB with −2% (6% / 3%). Model not in the list → ⚠️.
+  - Needed (owner, 28.12), by the SC price: < $350 → ≥ 15%; $350–499 → ≥ 10%; $500–699 → ≥ 8%; ≥ $700 → ≥ 5%.
+    No AB → 4/5 lot vs A/A- with +2%; no A/A- → 5/5 lot vs AB with −2%. Model not in the list → ⚠️.
   - Battery / glass replacement are not counted in this mode. Unlocked, defects, locks, seller rules stay.
   - Card: «Дешевше за SC: $ (%) - 4/5 / $ (%) - 5/5, поріг 8%» and «Прайс SC: $ · РРЦ Укр: $» for the lot's grade
     (РРЦ = our retail price from prices.json ÷ rate; «(AB)» / «(A/A-)» if the other SC grade was used).

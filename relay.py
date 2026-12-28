@@ -709,7 +709,9 @@ def iphone_spec(item, alias):
 # ---------------------------------------------------------------------------
 # iPhone vs SC wholesale price list (owner, 28.12)
 # ---------------------------------------------------------------------------
-SC_PCT_LOW, SC_PCT_HIGH, SC_PRICE_SPLIT = 8, 5, 500   # SC price < $500: ≥ 8% cheaper; ≥ $500: ≥ 5%
+# owner, 28.12: how much cheaper than the SC price a lot must be, by the SC price
+SC_TIERS = ((350, 15), (500, 10), (700, 8))  # SC < $350: ≥ 15%; < $500: ≥ 10%; < $700: ≥ 8%
+SC_PCT_TOP = 5                                # SC ≥ $700: ≥ 5%
 SC_MISSING_GRADE_PCT = 2  # no AB -> 4/5 lot vs A/A- with +2%; no A/A- -> 5/5 lot vs AB with −2%
 
 
@@ -747,7 +749,7 @@ def parse_sc(data):
 
 
 def sc_need_pct(sc_price, shift=0):
-    return (SC_PCT_LOW if sc_price < SC_PRICE_SPLIT else SC_PCT_HIGH) + shift
+    return next((p for lim, p in SC_TIERS if sc_price < lim), SC_PCT_TOP) + shift
 
 
 def sc_compare(row, lot_price):

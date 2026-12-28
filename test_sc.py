@@ -35,7 +35,8 @@ def chk(name, got, want):
     print(("OK " if ok else "XX ") + name, got)
 
 
-chk("bare compare", relay.sc_compare({4: 300, 5: 330}, 276)[4][:5], (300, 276, 24, 8.0, 8))
+chk("bare compare", relay.sc_compare({4: 300, 5: 330}, 255)[4][:5], (300, 255, 45, 15.0, 15))
+chk("tiers", [relay.sc_need_pct(x) for x in (349, 350, 499, 500, 699, 700, 950, 1400)], [15, 10, 10, 8, 8, 5, 5, 5])
 chk("model air", relay.sc_model("iPhone 17 Air"), ("air", "esim"))
 chk("model psim", relay.sc_model("iPhone 14 (Psim)"), ("14", "sim"))
 chk("model 16e", relay.sc_model("iPhone 16e"), ("16e", "esim"))
@@ -50,31 +51,31 @@ def ev(title, price, desc, model, storage, alias, cid="3000"):
 
 
 A13 = "iPhone 13 Pro 128GB | C4 review"
-# SC AB 300, need 8% -> the lot (BIN + US shipping) <= $276
-e = ev("Apple iPhone 13 Pro 128GB Unlocked", 268, "Works great, minor scratches. Battery 80%.", "Apple iPhone 13 Pro", "128 GB", A13)
-chk("13 Pro 4/5 $268 passes (battery not counted)", (e["verdict"], round(e["facts"]["sc"][4][3])), ("buy", 11))
-e = ev("Apple iPhone 13 Pro 128GB Unlocked", 280, "Works great, minor scratches.", "Apple iPhone 13 Pro", "128 GB", A13)
-chk("13 Pro 4/5 $280 fails", (e["verdict"], e["reject"][0][:24]), ("no", "маржа: дешевше за SC лиш"))
-e = ev("Apple iPhone 13 Pro 128GB Unlocked", 290, "Mint condition, like new. Fully tested, all original parts, Face ID works.", "Apple iPhone 13 Pro", "128 GB", A13)
-chk("13 Pro 5/5 $290 vs A/A- passes", (e["verdict"], e["facts"]["sc"][5][5]), ("buy", 5))
+# SC AB 300 (< $350), need 15% -> the lot (BIN + US shipping) <= $255
+e = ev("Apple iPhone 13 Pro 128GB Unlocked", 255, "Works great, minor scratches. Battery 80%.", "Apple iPhone 13 Pro", "128 GB", A13)
+chk("13 Pro 4/5 $255 passes (battery not counted)", (e["verdict"], round(e["facts"]["sc"][4][3])), ("buy", 15))
+e = ev("Apple iPhone 13 Pro 128GB Unlocked", 260, "Works great, minor scratches.", "Apple iPhone 13 Pro", "128 GB", A13)
+chk("13 Pro 4/5 $260 fails", (e["verdict"], e["reject"][0][:24]), ("no", "маржа: дешевше за SC лиш"))
+e = ev("Apple iPhone 13 Pro 128GB Unlocked", 280, "Mint condition, like new. Fully tested, all original parts, Face ID works.", "Apple iPhone 13 Pro", "128 GB", A13)
+chk("13 Pro 5/5 $280 vs A/A- passes", (e["verdict"], e["facts"]["sc"][5][5]), ("buy", 5))
 card = relay.render(e).replace(relay.B0, "").replace(relay.B1, "")
 chk("card line", [l for l in card.splitlines() if l.startswith("Дешевше за SC")][0],
-    "Дешевше за SC: 10$ (3%) - 4/5 / 40$ (12%) - 5/5, поріг 8%")
+    "Дешевше за SC: 20$ (7%) - 4/5 / 50$ (15%) - 5/5, поріг 15%")
 _rrc = P["iphone|13 pro|128|sim"][1] / R
 chk("card SC + RRC", [l for l in card.splitlines() if l.startswith("Прайс SC")][0], f"Прайс SC: $330 · РРЦ Укр: ${_rrc:.0f}")
 # no A/A-: a 5/5 lot is compared with AB at 8-2 = 6%
 e = ev("Apple iPhone 13 Pro Max 256GB Unlocked", 360, "Mint, like new. Fully tested, all original parts, Face ID works.", "Apple iPhone 13 Pro Max", "256 GB",
        "iPhone 13 Pro max 256GB | C4 review")
-chk("no A/A-: 5/5 vs AB at 6%", (e["facts"]["sc"][5][5], e["facts"]["sc"][5][4], e["verdict"]), (4, 6, "buy"))
+chk("no A/A-: 5/5 vs AB at 10-2=8%", (e["facts"]["sc"][5][5], e["facts"]["sc"][5][4], e["verdict"]), (4, 8, "buy"))
 chk("card says (AB)", "Прайс SC: $400 (AB)" in relay.render(e), True)
 # no AB: a 4/5 lot is compared with A/A- at 8+2 = 10%
 e = ev("Apple iPhone 14 256GB Unlocked", 255, "Works great, light scratches on the frame, fully tested.", "Apple iPhone 14", "256 GB", "iPhone 14 256GB | C4 review")
-chk("no AB: 4/5 vs A/A- at 10%", (e["facts"]["sc"][4][5], e["facts"]["sc"][4][4]), (5, 10))
+chk("no AB: 4/5 vs A/A- at 15+2=17%", (e["facts"]["sc"][4][5], e["facts"]["sc"][4][4]), (5, 17))
 # SC price >= $500: 5%
-# SC AB 630, 5% -> lot <= $598
-e = ev("Apple iPhone 16 Pro Max 256GB Unlocked", 590, "Works great, light scratches on the frame, fully tested.", "Apple iPhone 16 Pro Max", "256 GB",
+# SC AB 630 (< $700), 8% -> lot <= $579
+e = ev("Apple iPhone 16 Pro Max 256GB Unlocked", 575, "Works great, light scratches on the frame, fully tested.", "Apple iPhone 16 Pro Max", "256 GB",
        "iPhone 16 Pro max 256GB | C4 review")
-chk(">= $500: 5%", (e["facts"]["sc"][4][4], e["verdict"]), (5, "buy"))
+chk("$500-700: 8%", (e["facts"]["sc"][4][4], e["verdict"]), (8, "buy"))
 # not in the SC list -> ⚠️, never a margin reject
 e = ev("Apple iPhone 15 Plus 128GB Unlocked", 200, "Works great, light scratches on the frame, fully tested.", "Apple iPhone 15 Plus", "128 GB",
        "iPhone 15 plus 128GB | C4 review")
@@ -83,8 +84,8 @@ chk("not in SC list", (e["verdict"], "моделі немає в прайсі SC
 e = ev("Apple iPhone 13 Pro 128GB", 200, "Carrier locked to AT&T.", "Apple iPhone 13 Pro", "128 GB", A13)
 chk("lock still rejects", e["verdict"], "no")
 # AI sees grade 5 on photos: margin passes only at 5/5 -> rescued
-e = ev("Apple iPhone 13 Pro 128GB Unlocked", 290, "Works great, light scratches on the frame, fully tested.", "Apple iPhone 13 Pro", "128 GB", A13)
+e = ev("Apple iPhone 13 Pro 128GB Unlocked", 280, "Works great, light scratches on the frame, fully tested.", "Apple iPhone 13 Pro", "128 GB", A13)
 v0 = e["verdict"]
-e2 = relay.apply_ai(e, {"verdict": "ok", "grade": 5}, it("x", 290, "", model="Apple iPhone 13 Pro", storage="128 GB"), A13, P2, R)
+e2 = relay.apply_ai(e, {"verdict": "ok", "grade": 5}, it("x", 280, "", model="Apple iPhone 13 Pro", storage="128 GB"), A13, P2, R)
 chk("AI grade 5 rescue", (v0, e2["verdict"], e2["facts"]["grade"]), ("no", "buy", 5))
 print("FAILS", bad)
