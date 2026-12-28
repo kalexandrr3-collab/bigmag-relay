@@ -1030,3 +1030,13 @@
 2026-12-28T13:48:32+00:00 localhost python3[880245]: 2026-12-28 13:48:32,854 INFO message 4380: margin / for-parts reject(s) hidden
 2026-12-28T13:56:32+00:00 localhost python3[880245]: 2026-12-28 13:56:32,681 INFO item 147747179342: no in 0.4s; reject=["вм'ятина / погнутий корпус: «health 613 cycles   *Has tiny dent on top lid*   If you have any»", 'блокування / MDM / iCloud: «obal Shipping program. If you bypass that and decide to use a 3rd»', 'маржа 15% / $114 < 25% і $150']; warn=['є сліди використання (стан 4)']
 2026-12-28T13:56:32+00:00 localhost python3[880245]: 2026-12-28 13:56:32,682 INFO message 4381: margin / for-parts reject(s) hidden
+2026-12-28T14:03:33+00:00 localhost python3[880245]: 2026-12-28 14:03:33,878 INFO item 840256761490: no in 0.4s; reject=['маржа 22% / $151 < 25% і $150']; warn=[]
+2026-12-28T14:03:33+00:00 localhost python3[880245]: 2026-12-28 14:03:33,879 INFO message 4382: margin / for-parts reject(s) hidden
+2026-12-28T14:10:38+00:00 localhost python3[880245]: 2026-12-28 14:10:38,486 INFO item 960360245081: AI ok in 4.1s (6 img): Корпус і екран без видимих пошкоджень; «Activate Mac» потребує лише Wi-Fi, блокування не видно.
+2026-12-28T14:10:38+00:00 localhost python3[880245]: 2026-12-28 14:10:38,487 INFO item 960360245081: no in 4.8s; reject=['маржа 19% / $128 < 25% і $150']; warn=['доставка по США не врахована']
+2026-12-28T14:10:38+00:00 localhost python3[880245]: 2026-12-28 14:10:38,487 INFO message 4383: margin / for-parts reject(s) hidden
+2026-12-28T14:10:39+00:00 localhost python3[880245]: 2026-12-28 14:10:39,346 INFO item 257921562749: no in 0.6s; reject=["вм'ятина / погнутий корпус: «zel shows a few tiny cosmetic dings   The housing exhibits visibl»", 'неоригінальна / замінена деталь: «erything else in the listing is free!)\n After-market/generic box, USB cable - all that you»', 'маржа 14% / $129 < 25% і $150']; warn=[]
+2026-12-28T14:10:39+00:00 localhost python3[880245]: 2026-12-28 14:10:39,346 INFO message 4384: margin / for-parts reject(s) hidden
+2026-12-28T14:13:34+00:00 localhost python3[880245]: 2026-12-28 14:13:34,055 INFO USD rate 45.30 (minfin)
+2026-12-28T14:13:34+00:00 localhost python3[880245]: 2026-12-28 14:13:34,446 INFO item 860271919257: no in 0.4s; reject=['маржа 10% / $64 < 25% і $150']; warn=[]
+2026-12-28T14:13:34+00:00 localhost python3[880245]: 2026-12-28 14:13:34,446 INFO message 4385: margin / for-parts reject(s) hidden
