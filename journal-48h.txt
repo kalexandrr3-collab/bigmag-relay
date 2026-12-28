@@ -1,12 +1,3 @@
-2026-12-26T15:32:20+00:00 localhost python3[827653]: 2026-12-26 15:32:20,769 INFO item 227678831622: same seller / title / price as a lot within 24h, skipped
-2026-12-26T15:34:28+00:00 localhost python3[827653]: 2026-12-26 15:34:28,438 INFO item 206792445659: AI defect in 6.9s (12 img): Пошкоджений дисплей (чорна пляма) та подряпини на склі, батарея зношена до 75%.
-2026-12-26T15:34:28+00:00 localhost python3[827653]: 2026-12-26 15:34:28,438 INFO item 206792445659: no in 7.5s; reject=['AI: Чорна пляма на екрані біля лівого краю внизу; Численні подряпини на склі екрана']; warn=[]
-2026-12-26T15:34:28+00:00 localhost python3[827653]: 2026-12-26 15:34:28,438 INFO message 4089: margin / for-parts reject(s) hidden
-2026-12-26T15:41:58+00:00 localhost python3[827653]: 2026-12-26 15:41:58,761 INFO item 206792452718: no in 0.5s; reject=["вм'ятина / погнутий корпус: «, there are several scratches/dents on the sides of the phone  Ba»", 'маржа 17% / $129 < 20% і $150']; warn=['є сліди використання (стан 4)', 'заміна деталі (Apple?) — перевірити оригінальність']
-2026-12-26T15:41:58+00:00 localhost python3[827653]: 2026-12-26 15:41:58,762 INFO message 4090: margin / for-parts reject(s) hidden
-2026-12-26T15:43:02+00:00 localhost python3[827653]: 2026-12-26 15:43:02,689 INFO item 227678837003: AI defect in 3.7s (10 img): Корпус чистий, але є битий піксель; зарядка заявлена в описі, проте на фото її немає.
-2026-12-26T15:43:02+00:00 localhost python3[827653]: 2026-12-26 15:43:02,689 INFO item 227678837003: no in 4.1s; reject=['маржа 8% / $51 < 25% і $150']; warn=['доставка по США не врахована']
-2026-12-26T15:43:02+00:00 localhost python3[827653]: 2026-12-26 15:43:02,689 INFO message 4091: margin / for-parts reject(s) hidden
 2026-12-26T15:48:02+00:00 localhost python3[827653]: 2026-12-26 15:48:02,866 INFO item 257918066828: AI defect in 3.8s (8 img): Екран виглядає чистим, але на рамці є видимі сколи, тож потрібна заміна корпусу.
 2026-12-26T15:48:02+00:00 localhost python3[827653]: 2026-12-26 15:48:02,866 INFO item 257918066828: no in 4.2s; reject=['маржа 15% / $153 < 20% і $150']; warn=['є сліди використання (стан 4)']
 2026-12-26T15:48:02+00:00 localhost python3[827653]: 2026-12-26 15:48:02,867 INFO message 4092: margin / for-parts reject(s) hidden
@@ -1056,3 +1047,10 @@
 2026-12-28T15:27:40+00:00 localhost python3[880245]: 2026-12-28 15:27:40,316 INFO item 257921641873: AI ok in 4.6s (7 img): Явних дефектів не видно, є коробка та чохли; здоров'я батареї не показано.
 2026-12-28T15:27:40+00:00 localhost python3[880245]: 2026-12-28 15:27:40,317 INFO item 257921641873: no in 5.0s; reject=['батарея невідома, а заміна для цієї моделі не робиться', 'маржа 20% / $222 < 20% і $150']; warn=['продається AS-IS', 'опис шаблонний — стан не описано', 'доставка по США не врахована']
 2026-12-28T15:27:40+00:00 localhost python3[880245]: 2026-12-28 15:27:40,318 INFO message 4402: margin / for-parts reject(s) hidden
+2026-12-28T15:34:35+00:00 localhost python3[880245]: 2026-12-28 15:34:35,906 INFO item 206796308021: no in 0.4s; reject=['маржа 12% / $84 < 25% і $150']; warn=[]
+2026-12-28T15:34:35+00:00 localhost python3[880245]: 2026-12-28 15:34:35,906 INFO message 4403: margin / for-parts reject(s) hidden
+2026-12-28T15:37:37+00:00 localhost python3[880245]: 2026-12-28 15:37:37,998 INFO item 920301543880: AI ok in 3.6s (16 img): Легкі потертості та дрібні цятки на кришці, чітких сколів чи вм'ятин не видно; батарея 87%.
+2026-12-28T15:37:38+00:00 localhost python3[880245]: 2026-12-28 15:37:37,999 INFO item 920301543880: no in 4.0s; reject=['маржа 10% / $79 < 25% і $150']; warn=['є сліди використання (стан 4)']
+2026-12-28T15:37:38+00:00 localhost python3[880245]: 2026-12-28 15:37:37,999 INFO message 4404: margin / for-parts reject(s) hidden
+2026-12-28T15:40:35+00:00 localhost python3[880245]: 2026-12-28 15:40:35,288 INFO item 327530751912: no in 0.4s; reject=["вм'ятина / погнутий корпус: «and a few scratches, scrapes, dents and dings , I did notice one»", 'сколи / відсутня фарба на корпусі — потрібна заміна корпусу: «t and keyboard. There is also a chip on the edge of the trackpad (see photos).»', 'маржа 17% / $165 < 25% і $150']; warn=['є сліди використання (стан 4)']
+2026-12-28T15:40:35+00:00 localhost python3[880245]: 2026-12-28 15:40:35,288 INFO message 4405: margin / for-parts reject(s) hidden
