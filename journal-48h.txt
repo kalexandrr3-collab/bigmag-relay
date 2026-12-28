@@ -1,5 +1,3 @@
-2026-12-26T18:46:00+00:00 localhost python3[827653]: 2026-12-26 18:46:00,985 INFO item 920295401821: no in 0.4s; reject=['неоригінальна / замінена деталь: «ial#\n K3QGG7594N\n Replaced Parts?\n Yes\n Aftermarket Screen\n FCC ID\n BCG-E8949A\n Cosmetic c»', 'маржа 12% / $130 < 20% і $150']; warn=['є сліди використання (стан 4)']
-2026-12-26T18:46:00+00:00 localhost python3[827653]: 2026-12-26 18:46:00,987 INFO message 4132: margin / for-parts reject(s) hidden
 2026-12-26T18:49:06+00:00 localhost python3[827653]: 2026-12-26 18:49:06,952 INFO item 801086042931: AI unclear in 4.7s (7 img): Лише стокові фото, стан Fair зі слідами зносу; реальний стан конкретного телефона невідомий.
 2026-12-26T18:49:06+00:00 localhost python3[827653]: 2026-12-26 18:49:06,953 INFO item 801086042931: no in 6.2s; reject=['маржа 13% / $50 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $74)']; warn=['є сліди використання (стан 4)', 'батарея невідома — заміну враховано']
 2026-12-26T18:49:06+00:00 localhost python3[827653]: 2026-12-26 18:49:06,953 INFO message 4133: margin / for-parts reject(s) hidden
@@ -1033,3 +1031,16 @@
 2026-12-28T18:32:38+00:00 localhost python3[880245]: 2026-12-28 18:32:38,848 INFO message 4435: margin / for-parts reject(s) hidden
 2026-12-28T18:33:37+00:00 localhost python3[880245]: 2026-12-28 18:33:37,191 INFO item 327530925399: no in 0.4s; reject=["вм'ятина / погнутий корпус: «and a few scratches, scrapes, dents and dings , I did notice one»", 'сколи / відсутня фарба на корпусі — потрібна заміна корпусу: «t and keyboard. There is also a chip on the edge of the trackpad (see photos).»', 'маржа 18% / $177 < 25% і $150']; warn=['є сліди використання (стан 4)']
 2026-12-28T18:33:37+00:00 localhost python3[880245]: 2026-12-28 18:33:37,192 INFO message 4436: margin / for-parts reject(s) hidden
+2026-12-28T18:34:41+00:00 localhost python3[880245]: 2026-12-28 18:34:41,477 INFO item 327530924668: AI defect in 4.4s (16 img): Екран має помітну подряпину в куті, корпус із легкими слідами користування, батарея 92%.
+2026-12-28T18:34:41+00:00 localhost python3[880245]: 2026-12-28 18:34:41,478 INFO item 327530924668: no in 4.8s; reject=['маржа 21% / $181 < 25% і $150']; warn=['є сліди використання (стан 4)']
+2026-12-28T18:34:41+00:00 localhost python3[880245]: 2026-12-28 18:34:41,478 INFO message 4437: margin / for-parts reject(s) hidden
+2026-12-28T18:41:38+00:00 localhost python3[880245]: 2026-12-28 18:41:38,318 INFO item 117585367101: no in 0.5s; reject=['маржа 16% / $71 < 25% і $150']; warn=[]
+2026-12-28T18:41:38+00:00 localhost python3[880245]: 2026-12-28 18:41:38,319 INFO message 4438: margin / for-parts reject(s) hidden
+2026-12-28T18:45:42+00:00 localhost python3[880245]: 2026-12-28 18:45:42,329 INFO item 407462293439: AI defect in 4.0s (3 img): Зношена батарея 70%, є сколи на куті та біля камер; торці не показані.
+2026-12-28T18:45:42+00:00 localhost python3[880245]: 2026-12-28 18:45:42,329 INFO item 407462293439: no in 4.4s; reject=['маржа 46% / $143 < 25% і $150']; warn=[]
+2026-12-28T18:45:42+00:00 localhost python3[880245]: 2026-12-28 18:45:42,330 INFO message 4439: margin / for-parts reject(s) hidden
+2026-12-28T18:45:42+00:00 localhost python3[880245]: 2026-12-28 18:45:42,988 INFO item 117585368462: no in 0.4s; reject=['маржа 20% / $90 < 25% і $150']; warn=['доставка по США не врахована']
+2026-12-28T18:45:42+00:00 localhost python3[880245]: 2026-12-28 18:45:42,989 INFO message 4440: margin / for-parts reject(s) hidden
+2026-12-28T18:45:47+00:00 localhost python3[880245]: 2026-12-28 18:45:47,852 INFO item 237282717179: AI defect in 4.4s (13 img): Потрібна заміна корпусу й, імовірно, екранного скла; за словами продавця, заднє скло замінювала Appl
+2026-12-28T18:45:47+00:00 localhost python3[880245]: 2026-12-28 18:45:47,852 INFO item 237282717179: no in 4.9s; reject=['маржа 11% / $62 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $97)']; warn=['є сліди використання (стан 4)', 'заміна деталі (Apple?) — перевірити оригінальність', 'батарея невідома — заміну враховано']
+2026-12-28T18:45:47+00:00 localhost python3[880245]: 2026-12-28 18:45:47,852 INFO message 4441: margin / for-parts reject(s) hidden
