@@ -69,6 +69,16 @@ functional faults (keyboard, trackpad, ports…).
 - Seller rating: 200+ feedback and ≥ 95%; 20–199 and ≥ 98%; < 20 and 100%.
 
 ### iPhone specifics
+- **Owner, 28.12: iPhone is selected against the SC wholesale price list** (owner's Google Sheet «SC Price List», tab «SC»,
+  read by the server via an Apps Script web app, env `SC_PRICES_URL` with a token; refreshed every 6 h, last copy in
+  `sc_prices.json`). Without `SC_PRICES_URL` the old retail-price margin is used.
+  - Cost in Ukraine = price + 3.6% + 5% of the price + $12 (each part rounded half up); an eBay lot (BIN + US shipping)
+    also + $5 consolidation.
+  - Lot 5/5 vs SC «A / A-», lot 4/5 vs SC «AB». Saving % = (SC cost − lot cost) ÷ SC cost.
+  - Needed: SC price < $500 → ≥ 8%; ≥ $500 → ≥ 5%. No AB → 4/5 lot vs A/A- with +2% (10% / 7%);
+    no A/A- → 5/5 lot vs AB with −2% (6% / 3%). Model not in the list → ⚠️.
+  - Battery / glass replacement are not counted in this mode. Unlocked, defects, locks, seller rules stay.
+  - Card: «Дешевше за SC: $ (%) - 4/5 / $ (%) - 5/5, поріг 8%». Test prices in test_sc.py are synthetic (the repo is public).
 - Unlocked only. If Unlocked is not confirmed anywhere (title, description, screenshot «No SIM restrictions») → ❌.
 - Any non-genuine / unknown / replaced part → ❌ (replacement by Apple → AI checks Parts & Service History).
 - Battery: replacement needed below 87% for 14–17 Pro / Pro Max, below 85% for the rest.

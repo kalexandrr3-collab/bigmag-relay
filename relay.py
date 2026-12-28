@@ -706,6 +706,103 @@ def iphone_spec(item, alias):
     return m_alias, m_item, s_alias, s_item, asp
 
 
+# ---------------------------------------------------------------------------
+# iPhone vs SC wholesale price list (owner, 28.12)
+# ---------------------------------------------------------------------------
+SC_PCT_LOW, SC_PCT_HIGH, SC_PRICE_SPLIT = 8, 5, 500   # SC price < $500: ≥ 8% cheaper; ≥ $500: ≥ 5%
+SC_MISSING_GRADE_PCT = 2  # no AB -> 4/5 lot vs A/A- with +2%; no A/A- -> 5/5 lot vs AB with −2%
+
+
+def landed_ua(price, consolidation=False):
+    """Cost in Ukraine (owner, 23.12/28.12): price + 3.6% payment + 5% of the price + $12 shipping (+ $5 consolidation)."""
+    r = lambda x: int(x + 0.5)  # each part rounded half up to a whole dollar
+    return r(price * 1.036) + r(price * 0.05) + 12 + (5 if consolidation else 0)
+
+
+def sc_model(name):
+    """'iPhone 15 Pro Max' -> ('15 pro max', 'esim'); 'iPhone 14 (Psim)' -> ('14', 'sim'); 'iPhone 17 Air' -> ('air', ...)."""
+    n = (name or "").lower()
+    variant = "sim" if "psim" in n or "physical" in n else "esim"
+    n = re.sub(r"\(.*?\)", " ", n)
+    if re.search(r"\bair\b", n):
+        return "air", variant
+    m = re.search(r"iphone\s*(1[3-9])\s*(e)?\b\s*(pro\s*max|pro|plus|mini)?", n)
+    if not m:
+        return None, None
+    suf = re.sub(r"\s+", " ", m.group(3) or "").strip()
+    return (m.group(1) + (m.group(2) or "") + (" " + suf if suf else "")).strip(), variant
+
+
+def parse_sc(data):
+    """Apps Script JSON {date, items:[{model, gb, grade, price}]} -> {'date', 'p': {'model|gb|variant': {4: $, 5: $}}}."""
+    out = {}
+    for it in (data or {}).get("items") or []:
+        model, variant = sc_model(it.get("model"))
+        gb = norm_storage(str(it.get("gb") or ""))
+        try:
+            price = float(it.get("price"))
+        except (TypeError, ValueError):
+            continue
+        if not model or not gb or price <= 0:
+            continue
+        g = str(it.get("grade") or "").upper().replace(" ", "")
+        grade = 5 if g.startswith("A/") or g in ("A", "A-") else (4 if g.startswith("AB") else None)
+        if grade:
+            out.setdefault(f"{model}|{gb}|{variant}", {})[grade] = price
+    return {"date": (data or {}).get("date"), "p": out}
+
+
+def sc_need_pct(sc_price, shift=0):
+    return (SC_PCT_LOW if sc_price < SC_PRICE_SPLIT else SC_PCT_HIGH) + shift
+
+
+def sc_compare(row, lot_price):
+    """For grade 4 and 5: (sc_price, sc_landed, lot_landed, saving $, saving %, needed %, sc grade used)."""
+    lot = landed_ua(lot_price, consolidation=True)
+    res = {}
+    for g in (4, 5):
+        if g in row:
+            price, shift, used = row[g], 0, g
+        elif row:
+            used = 5 if g == 4 else 4
+            price = row[used]
+            shift = SC_MISSING_GRADE_PCT if g == 4 else -SC_MISSING_GRADE_PCT
+        else:
+            continue
+        land = landed_ua(price)
+        save = land - lot
+        res[g] = (price, land, lot, save, save / land * 100, sc_need_pct(price, shift), used)
+    return res
+
+
+def evaluate_iphone_sc(item, model, storage, full, sc, warn, rej, facts, bin_price, ship):
+    gen = iphone_gen(model)
+    variant = "esim" if (gen and gen >= 14 and not (model or "").startswith("air")
+                         and not re.search(r"physical sim|dual sim|nano[- ]?sim|sim tray", full, re.I)) else "sim"
+    facts["spec"] = f"iPhone {(model or '?').title()} {storage or '?'}GB" + (" eSIM" if variant == "esim" else "")
+    facts["margin"] = None
+    p = sc.get("p") or {}
+    row = p.get(f"{model}|{storage}|{variant}") or p.get(f"{model}|{storage}|esim") or p.get(f"{model}|{storage}|sim")
+    if bin_price is None:
+        warn.append("ціна невідома")
+        return
+    if not row:
+        warn.append("моделі немає в прайсі SC — вигоду не пораховано")
+        return
+    cmp = sc_compare(row, bin_price + (ship or 0))
+    facts["sc"] = cmp
+    g5 = facts.get("grade") == 5
+    c = cmp[5 if g5 else 4]
+    # margin = saving vs SC in $, so the stats / AI grade rescue keep working
+    need = (cmp[4][1] * cmp[4][5] / 100, cmp[5][1] * cmp[5][5] / 100, None)
+    facts["margin"] = (cmp[4][3], cmp[5][3], need)
+    if c[4] < c[5] - 1e-9:
+        grade_txt = "5/5" if g5 else "4/5"
+        rej.append(f"маржа: дешевше за SC лише на {c[4]:.0f}% (${c[3]:.0f}) для {grade_txt}, потрібно ≥ {c[5]}%")
+    if ship is None:
+        warn.append("доставка по США не врахована")
+
+
 def evaluate_iphone(item, alias, full, prices, rate, rej, warn, facts, bin_price, ship, pct):
     m_alias, m_item, s_alias, s_item, asp = iphone_spec(item, alias)
     model = m_alias or m_item
@@ -737,6 +834,10 @@ def evaluate_iphone(item, alias, full, prices, rate, rej, warn, facts, bin_price
     m = FACEID_RE.search(full)
     if m and not negated(full, m.start()):
         rej.append("Face ID не працює")
+    sc = prices.get("_sc") if isinstance(prices, dict) else None
+    if sc:  # owner, 28.12: compared with SC wholesale prices; repairs (battery, glass) are not counted
+        evaluate_iphone_sc(item, model, storage, full, sc, warn, rej, facts, bin_price, ship)
+        return
     # battery: below the threshold = replacement, its cost is deducted from the margin
     bmin = iphone_battery_min(model)
     repl_uah = IPHONE_BATTERY_UAH.get(model)
@@ -1133,7 +1234,17 @@ def render(ev):
     b, ship = f.get("bin"), f.get("ship")
     price = money(b + ship) if (b is not None and ship) else money(b)  # owner: one number, shipping included
     lines = [f"{label} · {f.get('spec', '?')} · {price}"]
-    if f.get("margin"):
+    if f.get("sc"):  # owner, 28.12: iPhone vs SC wholesale price
+        parts = []
+        for g in (4, 5):
+            c = f["sc"][g]
+            t = f"{c[3]:.0f}$ ({c[4]:.0f}%) - {g}/5"
+            if f.get("grade") == g:
+                t = B0 + t + B1
+            parts.append(t)
+        n4, n5 = f["sc"][4][5], f["sc"][5][5]
+        lines.append(f"Дешевше за SC: {parts[0]} / {parts[1]}, поріг {n4}%" + (f" / {n5}%" if n5 != n4 else ""))
+    elif f.get("margin"):
         m4, m5, need = f["margin"]
         sale = f.get("sale")
         if sale:  # owner, 15.12: show the landed cost, the sale price and the margin in % of the sale price
@@ -1802,7 +1913,7 @@ def apply_ai(ev, res, item, alias, prices, rate):
     # owner, 14.12: many / deep scratches on an iPhone screen → front glass replacement is added to the cost
     # owner, 15.12: a scratched screen protector → count the front glass too (the screen under it is not visible)
     protector = bool(res.get("screen_protector")) and res.get("screen_scratches") in ("light", "heavy")
-    if not hard and (res.get("screen_scratches") == "heavy" or protector) \
+    if not hard and (res.get("screen_scratches") == "heavy" or protector) and not ev["facts"].get("sc") \
             and (ev["facts"].get("spec") or "").startswith("iPhone"):
         model = iphone_model(alias) or iphone_model((item or {}).get("title", ""))
         g_uah = IPHONE_GLASS_UAH.get(model)  # the grade (4/5) still depends on the housing only
@@ -1916,6 +2027,43 @@ class Rate:
 
 
 
+class SCPrices:
+    """Owner, 28.12: SC wholesale iPhone prices from the owner's sheet (Apps Script JSON, SC_PRICES_URL with a token).
+    Refreshed every 6 h; the last good copy is kept on disk and used if the sheet cannot be read."""
+
+    def __init__(self, url, cache_path=None, every=6 * 3600):
+        self.url, self.cache_path, self.every = url, cache_path, every
+        self.data, self.ts = None, 0
+        if cache_path:
+            try:
+                with open(cache_path, encoding="utf-8") as f:
+                    self.data = parse_sc(json.load(f))
+            except (OSError, ValueError):
+                pass
+
+    def get(self):
+        if self.url and time.time() - self.ts >= self.every:
+            self.ts = time.time()
+            try:
+                req = urllib.request.Request(self.url, headers={"User-Agent": "ebay-relay/2"})
+                with urllib.request.urlopen(req, timeout=20) as r:
+                    raw = json.load(r)
+                parsed = parse_sc(raw)
+                if len(parsed["p"]) >= 10:
+                    self.data = parsed
+                    log.info("SC prices: %d iPhone positions, list date %s", len(parsed["p"]), parsed.get("date"))
+                    if self.cache_path:
+                        tmp = self.cache_path + ".tmp"
+                        with open(tmp, "w", encoding="utf-8") as f:
+                            json.dump(raw, f)
+                        os.replace(tmp, self.cache_path)
+                else:
+                    log.warning("SC prices: answer has only %d positions, keeping the previous list", len(parsed["p"]))
+            except Exception as e:  # noqa: BLE001  (the URL holds a token: never log it)
+                log.warning("SC prices not loaded (%s), keeping the previous list", type(e).__name__)
+        return self.data
+
+
 # ---------------------------------------------------------------------------
 # Daily statistics (owner, 13.12): how many lots were found and how many pass
 # ---------------------------------------------------------------------------
@@ -1971,7 +2119,7 @@ class Stats:
                "price": f.get("bin"), "ai": bool(f.get("ai")),
                "margin": (m[1] if f.get("grade") == 5 else m[0]) if m else None,
                "why": sorted({reject_kind(r) for r in ev.get("reject") or []}), "hidden": hidden,
-               "sfb": (f.get("seller_fb") or [None])[0]}
+               "sfb": (f.get("seller_fb") or [None])[0], "sc": bool(f.get("sc"))}
         try:
             with open(self.path, "a", encoding="utf-8") as fh:
                 fh.write(json.dumps(rec, ensure_ascii=False) + "\n")
@@ -2057,7 +2205,12 @@ class Stats:
             lines.append(f"{names[cat]}: {len(rs)} → ✅ {len(ok)}, ⚠️ {sum(1 for r in rs if r['v'] == 'check')}, "
                          f"❌ {sum(1 for r in rs if r['v'] == 'no')}")
             if ok:  # owner, 19.12: only the average margin of the suitable (✅) lots
-                lines.append(f"  середня маржа ✅: {avg(r['margin'] for r in ok)}")
+                okm = [r for r in ok if not r.get("sc")]
+                oks = [r for r in ok if r.get("sc")]
+                if okm:
+                    lines.append(f"  середня маржа ✅: {avg(r['margin'] for r in okm)}")
+                if oks:  # owner, 28.12: iPhone vs SC
+                    lines.append(f"  середня вигода проти SC ✅: {avg(r['margin'] for r in oks)}")
         why = {}
         for r in recs:
             if r["v"] == "no":
@@ -2098,6 +2251,7 @@ class Relay:
         self.seen = {}
         self.stats = None
         self.seller = None  # SellerCheck (feedback received as seller)
+        self.sc = None  # SCPrices (owner, 28.12)
 
     def call(self, method, params=None, timeout=70):
         url = API.format(token=self.token, method=method)
@@ -2173,6 +2327,10 @@ class Relay:
         if not (self.ebay and self.ebay.configured):
             return [{"verdict": "na", "error": "ключі eBay API не налаштовані"}]
         rate = self.rate.get() if self.rate else None
+        if self.sc:  # owner, 28.12: iPhone is compared with the SC price list
+            scd = self.sc.get()
+            if scd:
+                self.prices["_sc"] = scd
         now = time.time()
         self.seen = {k: v for k, v in self.seen.items() if now - v < 86400}
         for u in urls[:5]:
@@ -2210,7 +2368,7 @@ class Relay:
                              or bool(ev["facts"].get("charger_unknown"))) \
                     and ev["verdict"] == "no" and all(r.startswith(("маржа", "батарея невідома")) for r in ev["reject"])
                 mg = ev["facts"].get("margin")
-                grade_rescue = (ev["verdict"] == "no" and ev["facts"].get("grade") == 4 and mg and mg[2] is not None
+                grade_rescue = (ev["verdict"] == "no" and ev["facts"].get("grade") == 4 and mg and (mg[2] is not None or ev["facts"].get("sc"))
                                 and mg[1] >= need_at(mg[2], True) and all(r.startswith("маржа") for r in ev["reject"]))
                 rescuable = rescuable or grade_rescue
                 if self.ai and self.ai.configured and (ev["verdict"] in ("buy", "check") or rescuable):
@@ -2500,6 +2658,12 @@ def main():
                                os.path.join(sdir, "sellers.json") if sdir else None)
     log.info("seller feedback check: %s", (f"mode={relay.seller.mode}, source={relay.seller.source}")
              if relay.seller.active else "OFF")
+    sc_url = os.environ.get("SC_PRICES_URL", "").strip()
+    if sc_url:
+        relay.sc = SCPrices(sc_url, os.path.join(sdir, "sc_prices.json") if sdir else None)
+        log.info("iPhone: compared with the SC price list")
+    else:
+        log.info("iPhone: SC_PRICES_URL not set — retail-price margin as before")
     if sdir:
         relay.stats = Stats(os.path.join(sdir, "stats.jsonl"), int(os.environ.get("STATS_HOUR", "9")))
     else:
