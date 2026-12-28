@@ -1040,3 +1040,10 @@
 2026-12-28T02:23:26+00:00 localhost python3[880245]: 2026-12-28 02:23:26,617 INFO USD rate 45.20 (minfin)
 2026-12-28T02:23:27+00:00 localhost python3[880245]: 2026-12-28 02:23:27,121 INFO item 307356487017: no in 0.5s; reject=['маржа 13% / $92 < 25% і $150']; warn=[]
 2026-12-28T02:23:27+00:00 localhost python3[880245]: 2026-12-28 02:23:27,121 INFO message 4325: margin / for-parts reject(s) hidden
+2026-12-28T02:25:24+00:00 localhost python3[880245]: 2026-12-28 02:25:24,475 INFO item 960358350822: no in 0.5s; reject=['тріщина / розбито: «d the edges. There is a small crack in one of the rear camera len»', 'маржа 28% / $128 < 25% і $150']; warn=['є сліди використання (стан 4)', 'доставка по США не врахована']
+2026-12-28T02:25:24+00:00 localhost python3[880245]: 2026-12-28 02:25:24,475 INFO message 4326: margin / for-parts reject(s) hidden
+2026-12-28T02:36:24+00:00 localhost python3[880245]: 2026-12-28 02:36:24,810 INFO item 840255389834: no in 0.7s; reject=['блокування / MDM / iCloud: «d out of iCloud, Find My, and Activation Lock. It has been restored to a fa»', 'маржа 19% / $152 < 25% і $150']; warn=['є сліди використання (стан 4)', 'доставка по США не врахована']
+2026-12-28T02:36:24+00:00 localhost python3[880245]: 2026-12-28 02:36:24,811 INFO message 4327: margin / for-parts reject(s) hidden
+2026-12-28T02:38:34+00:00 localhost python3[880245]: 2026-12-28 02:38:34,898 INFO item 801090763419: AI ok in 7.1s (14 img): Увага: About показує 256 ГБ замість 1 ТБ, а батарея знята з іншого телефона (натуральний титан).
+2026-12-28T02:38:34+00:00 localhost python3[880245]: 2026-12-28 02:38:34,900 INFO item 801090763419: check in 9.5s; reject=[]; warn=['1208 циклів']
+2026-12-28T02:38:35+00:00 localhost python3[880245]: 2026-12-28 02:38:35,178 INFO relayed message 4328 via sendPhoto
