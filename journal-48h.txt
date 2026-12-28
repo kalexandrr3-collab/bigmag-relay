@@ -1,10 +1,3 @@
-2026-12-26T06:30:22+00:00 localhost systemd[1]: Stopping ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot)...
-2026-12-26T06:30:22+00:00 localhost systemd[1]: ebay-relay.service: Deactivated successfully.
-2026-12-26T06:30:22+00:00 localhost systemd[1]: Stopped ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot).
-2026-12-26T06:30:22+00:00 localhost systemd[1]: ebay-relay.service: Consumed 4.770s CPU time, 25.2M memory peak, 0B memory swap peak.
-2026-12-26T06:30:22+00:00 localhost systemd[1]: Started ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot).
-2026-12-26T06:30:23+00:00 localhost python3[820360]: 2026-12-26 06:30:23,324 INFO seller feedback check: mode=on, source=Trading API
-2026-12-26T06:30:23+00:00 localhost python3[820360]: 2026-12-26 06:30:23,636 INFO started v2 as @EbayCleanRelayBot; source=-1005637041920 target=-1005618256584; ebay api=on; ai=on; prices=297; reject_mode=short
 2026-12-26T06:52:35+00:00 localhost python3[820360]: 2026-12-26 06:52:35,528 INFO USD rate 45.15 (minfin)
 2026-12-26T06:52:36+00:00 localhost python3[820360]: 2026-12-26 06:52:36,111 INFO item 377765600366: no in 0.6s; reject=['тріщина / розбито: «one  Back glass replaced  The cracked back glass was replaced with»', 'дефект екрана: «one  Back glass replaced  The cracked back glass was replaced with new glass.»', 'проблема батареї: «77% Battery health  Battery service recommended  Under 80%, so Settings shows»', 'неоригінальна / замінена деталь: «14 Pro Max\n 256GB · Unlocked · Silver\n Back glass replaced \n Tested thoroughly, multiple t»', 'маржа 24% / $145 < 25% і $150']; warn=['продається AS-IS', 'доставка по США не врахована']
 2026-12-26T06:52:36+00:00 localhost python3[820360]: 2026-12-26 06:52:36,111 INFO message 4050: margin / for-parts reject(s) hidden
@@ -1043,3 +1036,9 @@
 2026-12-28T06:23:35+00:00 localhost python3[880245]: 2026-12-28 06:23:35,316 INFO item 960358922064: AI ok in 5.5s (6 img): Дрібні потертості на краю кришки; колір на фото Space Gray, хоча в назві Silver.
 2026-12-28T06:23:35+00:00 localhost python3[880245]: 2026-12-28 06:23:35,316 INFO item 960358922064: no in 5.8s; reject=['маржа 18% / $100 < 25% і $150']; warn=[]
 2026-12-28T06:23:35+00:00 localhost python3[880245]: 2026-12-28 06:23:35,316 INFO message 4349: margin / for-parts reject(s) hidden
+2026-12-28T06:31:29+00:00 localhost python3[880245]: 2026-12-28 06:31:29,702 INFO item 377770624022: no in 0.5s; reject=['дефект екрана: «onal aside from the localized display defect described below. Device Speci»', 'неоригінальна / замінена деталь: «can be used in its current condition. A display replacement would be necessary to eliminat»']; warn=['є сліди використання (стан 4)', 'доставка по США не врахована']
+2026-12-28T06:31:29+00:00 localhost python3[880245]: 2026-12-28 06:31:29,703 INFO message 4350: margin / for-parts reject(s) hidden
+2026-12-28T06:40:31+00:00 localhost python3[880245]: 2026-12-28 06:40:31,910 INFO USD rate 45.20 (minfin)
+2026-12-28T06:40:41+00:00 localhost python3[880245]: 2026-12-28 06:40:41,087 INFO item 168953077378: AI ok in 8.7s (7 img): Рамка має сліди використання, особливо знизу біля порту; явних сколів чи тріщин не видно.
+2026-12-28T06:40:41+00:00 localhost python3[880245]: 2026-12-28 06:40:41,088 INFO item 168953077378: no in 9.2s; reject=['маржа 15% / $90 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $126)']; warn=['батарея невідома — заміну враховано', 'доставка по США не врахована']
+2026-12-28T06:40:41+00:00 localhost python3[880245]: 2026-12-28 06:40:41,088 INFO message 4351: margin / for-parts reject(s) hidden
