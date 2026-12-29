@@ -1785,3 +1785,18 @@
 2026-12-29T14:44:12+00:00 localhost python3[905291]: 2026-12-29 14:44:12,804 INFO message 4812: margin / for-parts reject(s) hidden
 2026-12-29T14:44:14+00:00 localhost python3[905291]: 2026-12-29 14:44:14,112 INFO item 860274811347: no in 0.4s; reject=['тріщина / розбито: «ood condition except for some cracks on the back, fully functional»', 'маржа 1% / $4 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $32)']; warn=['батарея невідома — заміну враховано', 'доставка по США не врахована']
 2026-12-29T14:44:14+00:00 localhost python3[905291]: 2026-12-29 14:44:14,113 INFO message 4813: margin / for-parts reject(s) hidden
+2026-12-29T14:50:11+00:00 localhost python3[905291]: 2026-12-29 14:50:11,312 INFO item 227683443769: no in 0.6s; reject=['блокування / оператор: «Listing Pictures)\n• IMEI/Blacklist Status: CLEAN\nNOTE: List»', 'маржа 5% / $15 < 25% і $150']; warn=['продавець просить читати опис', 'є сліди використання (стан 4)']
+2026-12-29T14:50:11+00:00 localhost python3[905291]: 2026-12-29 14:50:11,312 INFO message 4814: margin / for-parts reject(s) hidden
+2026-12-29T14:57:11+00:00 localhost python3[905291]: 2026-12-29 14:57:11,669 INFO item 257923223381: no in 0.7s; reject=['маржа 15% / $127 < 25% і $150']; warn=['продавець просить читати опис', 'заміна деталі (Apple?) — перевірити оригінальність']
+2026-12-29T14:57:11+00:00 localhost python3[905291]: 2026-12-29 14:57:11,669 INFO message 4815: margin / for-parts reject(s) hidden
+2026-12-29T14:58:21+00:00 localhost python3[905291]: 2026-12-29 14:58:21,911 INFO item 900207212633: AI defect in 5.1s (10 img): Немає двох клавіш, на кришці дрібні подряпини; перед купівлею перевірте, що MDM справді знято.
+2026-12-29T14:58:21+00:00 localhost python3[905291]: 2026-12-29 14:58:21,911 INFO item 900207212633: no in 11.3s; reject=['AI: Відсутні клавіші стрілок вгору та вниз, оголений механізм; Згадка Apple Business: за правилом MDM, хоча продавець пише «видалено»; блокування iCloud/MDM на фото']; warn=['продавець просить читати опис']
+2026-12-29T14:58:21+00:00 localhost python3[905291]: 2026-12-29 14:58:21,912 INFO message 4816: margin / for-parts reject(s) hidden
+2026-12-29T15:01:15+00:00 localhost python3[905291]: 2026-12-29 15:01:15,212 INFO item 366911223698: AI ok in 3.8s (12 img): Стан добрий, лише дрібні сліди на корпусі; батарея 93%, 101 цикл, зарядка є.
+2026-12-29T15:01:15+00:00 localhost python3[905291]: 2026-12-29 15:01:15,212 INFO item 366911223698: no in 4.4s; reject=['маржа 1% / $8 < 25% і $150']; warn=['опис шаблонний — стан не описано', 'доставка по США не врахована']
+2026-12-29T15:01:15+00:00 localhost python3[905291]: 2026-12-29 15:01:15,213 INFO message 4817: margin / for-parts reject(s) hidden
+2026-12-29T15:01:20+00:00 localhost python3[905291]: 2026-12-29 15:01:20,592 INFO item 880245830842: AI defect in 4.7s (8 img): Корпус має вибоїни на нижньому краю та мітку на куті; зарядка заявлена в описі, але не показана.
+2026-12-29T15:01:20+00:00 localhost python3[905291]: 2026-12-29 15:01:20,592 INFO item 880245830842: no in 5.1s; reject=['маржа 24% / $188 < 25% і $150']; warn=['є сліди використання (стан 4)', 'доставка по США не врахована']
+2026-12-29T15:01:20+00:00 localhost python3[905291]: 2026-12-29 15:01:20,592 INFO message 4818: margin / for-parts reject(s) hidden
+2026-12-29T15:04:11+00:00 localhost python3[905291]: 2026-12-29 15:04:11,644 INFO item 257923235781: no in 0.5s; reject=['неоригінальна / замінена деталь: «erything else in the listing is free!)\n After-market/generic box, USB cable - all that you»', 'маржа 19% / $151 < 25% і $150']; warn=['продавець просить читати опис']
+2026-12-29T15:04:11+00:00 localhost python3[905291]: 2026-12-29 15:04:11,644 INFO message 4819: margin / for-parts reject(s) hidden
