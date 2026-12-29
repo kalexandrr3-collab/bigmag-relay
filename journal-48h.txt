@@ -1283,3 +1283,6 @@
 2026-12-29T06:46:54+00:00 localhost python3[901448]: 2026-12-29 06:46:54,173 INFO item 900206226223: no in 7.0s; reject=['маржа 1% / $9 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $92)']; warn=['є сліди використання (стан 4)', 'батарея невідома — заміну враховано']
 2026-12-29T06:46:54+00:00 localhost python3[901448]: 2026-12-29 06:46:54,173 INFO message 4615: margin / for-parts reject(s) hidden
 2026-12-29T07:00:18+00:00 localhost python3[901448]: 2026-12-29 07:00:18,688 INFO daily stats for 2026-12-28 sent
+2026-12-29T07:20:48+00:00 localhost python3[901448]: 2026-12-29 07:20:48,997 INFO USD rate 45.30 (minfin)
+2026-12-29T07:20:49+00:00 localhost python3[901448]: 2026-12-29 07:20:49,381 INFO item 880244957087: no in 0.4s; reject=['дефект екрана: «k 1TB 69% BH OLED Burn In  ** Screen has OLED burn in but it is fully functional ot»', 'маржа 18% / $113 < 25% і $150']; warn=['продається AS-IS', 'доставка по США не врахована']
+2026-12-29T07:20:49+00:00 localhost python3[901448]: 2026-12-29 07:20:49,381 INFO message 4616: margin / for-parts reject(s) hidden
