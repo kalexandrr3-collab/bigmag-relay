@@ -1229,3 +1229,13 @@
 2026-12-29T03:18:51+00:00 localhost python3[901448]: 2026-12-29 03:18:51,113 INFO message 4578: margin / for-parts reject(s) hidden
 2026-12-29T03:21:45+00:00 localhost python3[901448]: 2026-12-29 03:21:45,020 INFO item 900205865566: no in 0.5s; reject=['тріщина / розбито: «Read- This phone does have a cracked screen in the top right corne»', 'дефект екрана: «Read- This phone does have a cracked screen in the top right corner, and»', 'маржа 9% / $64 < 25% і $150']; warn=['продавець просить читати опис', 'є сліди використання (стан 4)']
 2026-12-29T03:21:45+00:00 localhost python3[901448]: 2026-12-29 03:21:45,022 INFO message 4579: margin / for-parts reject(s) hidden
+2026-12-29T03:26:45+00:00 localhost python3[901448]: 2026-12-29 03:26:45,326 INFO item 336967615914: no in 0.8s; reject=['тріщина / розбито: «n protector and back glass is cracked can be replaced for a low pri»']; warn=['є сліди використання (стан 4)', 'доставка по США не врахована']
+2026-12-29T03:26:45+00:00 localhost python3[901448]: 2026-12-29 03:26:45,326 INFO message 4580: margin / for-parts reject(s) hidden
+2026-12-29T03:27:54+00:00 localhost python3[901448]: 2026-12-29 03:27:54,030 INFO item 206797436901: AI defect in 7.0s (9 img): Рамка потерта на верхніх кутах, батарея 76%; в історії сервісу є запис про батарею без «Unknown Part
+2026-12-29T03:27:54+00:00 localhost python3[901448]: 2026-12-29 03:27:54,030 INFO item 206797436901: no in 7.5s; reject=['маржа 23% / $114 < 25% і $150']; warn=['опис шаблонний — стан не описано']
+2026-12-29T03:27:54+00:00 localhost python3[901448]: 2026-12-29 03:27:54,030 INFO message 4581: margin / for-parts reject(s) hidden
+2026-12-29T03:29:46+00:00 localhost python3[901448]: 2026-12-29 03:29:46,700 INFO item 407462963540: no in 2.0s; reject=['продавець (відгуки як продавця): 0 відгук(ів) як продавець, 100.0% позитивних; менше 5 відгуків як продавець']; warn=['опис шаблонний — стан не описано', 'моделі немає в прайсі — маржу не пораховано', 'доставка по США не врахована']
+2026-12-29T03:29:46+00:00 localhost python3[901448]: 2026-12-29 03:29:46,700 INFO message 4582: margin / for-parts reject(s) hidden
+2026-12-29T03:36:54+00:00 localhost python3[901448]: 2026-12-29 03:36:54,521 INFO item 920303383851: AI ok in 9.4s (7 img): Видимих дефектів немає; колір схожий на White Titanium, а не Natural, як у назві.
+2026-12-29T03:36:54+00:00 localhost python3[901448]: 2026-12-29 03:36:54,522 INFO item 920303383851: no in 9.8s; reject=['маржа 18% / $102 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $137)']; warn=['батарея невідома — заміну враховано']
+2026-12-29T03:36:54+00:00 localhost python3[901448]: 2026-12-29 03:36:54,522 INFO message 4583: margin / for-parts reject(s) hidden
