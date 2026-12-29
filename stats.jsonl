@@ -4542,3 +4542,10 @@
 {"ts": 1798585943.7551477, "id": "307359637469", "cat": "iphone", "v": "no", "price": 227.5, "ai": false, "margin": 17.85358085808582, "why": ["блокування / оператор", "маржа"], "hidden": true, "sfb": null, "sc": false}
 {"ts": 1798586122.1581671, "id": "820541465619", "cat": "iphone", "v": "no", "price": 140.0, "ai": true, "margin": 138.00990099009897, "why": ["маржа"], "hidden": true, "sfb": null, "sc": false}
 {"ts": 1798586482.9161348, "id": "860275739146", "cat": "iphone", "v": "no", "price": 250.0, "ai": true, "margin": 11.50990099009897, "why": ["маржа"], "hidden": true, "sfb": null, "sc": false}
+{"ts": 1798586784.3818524, "id": "860275749874", "cat": "iphone", "v": "no", "price": 237.0, "ai": false, "margin": 5.04858085808587, "why": ["дефект за описом", "маржа"], "hidden": true, "sfb": null, "sc": false}
+{"ts": 1798587143.288889, "id": "840260547792", "cat": "iphone", "v": "no", "price": 250.0, "ai": false, "margin": 77.51650165016497, "why": ["маржа"], "hidden": true, "sfb": null, "sc": false}
+{"ts": 1798587146.2291305, "id": "880246743759", "cat": "iphone", "v": "no", "price": 210.0, "ai": false, "margin": 57.50990099009903, "why": ["блокування / оператор", "маржа"], "hidden": true, "sfb": null, "sc": false}
+{"ts": 1798587264.5509572, "id": "287823948870", "cat": "iphone", "v": "no", "price": 399.99, "ai": false, "margin": 23.839882838283756, "why": ["маржа"], "hidden": true, "sfb": null, "sc": false}
+{"ts": 1798587324.6172905, "id": "820541514518", "cat": "iphone", "v": "no", "price": 199.99, "ai": false, "margin": 69.02140099009898, "why": ["батарея", "маржа"], "hidden": true, "sfb": null, "sc": false}
+{"ts": 1798587326.405461, "id": "880246760923", "cat": "iphone", "v": "no", "price": 449.99, "ai": true, "margin": 140.1572645764577, "why": ["маржа"], "hidden": true, "sfb": null, "sc": false}
+{"ts": 1798587503.117111, "id": "820541523220", "cat": "iphone", "v": "no", "price": 554.5, "ai": false, "margin": 19.97076457645767, "why": ["блокування / оператор", "дефект за описом", "маржа"], "hidden": true, "sfb": null, "sc": false}
