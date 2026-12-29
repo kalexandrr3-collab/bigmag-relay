@@ -1,11 +1,3 @@
-2026-12-27T01:29:09+00:00 localhost python3[847433]: 2026-12-27 01:29:09,693 INFO USD rate 45.20 (minfin)
-2026-12-27T01:29:11+00:00 localhost python3[847433]: 2026-12-27 01:29:11,668 INFO AI model: claude-sonnet-5-6
-2026-12-27T01:29:15+00:00 localhost python3[847433]: 2026-12-27 01:29:15,805 INFO item 801086900555: AI unclear in 4.3s (7 img): Лише рекламні стокові фото; продавець заявляє стан Fair (6+/10), реальний вигляд невідомий.
-2026-12-27T01:29:15+00:00 localhost python3[847433]: 2026-12-27 01:29:15,806 INFO item 801086900555: no in 6.1s; reject=['маржа 21% / $68 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $97)']; warn=["розбіжність з пошуком: пам'ять (128)", 'батарея невідома — заміну враховано']
-2026-12-27T01:29:15+00:00 localhost python3[847433]: 2026-12-27 01:29:15,806 INFO message 4187: margin / for-parts reject(s) hidden
-2026-12-27T01:34:15+00:00 localhost python3[847433]: 2026-12-27 01:34:15,709 INFO item 168950623323: AI ok in 4.0s (8 img): Чистий корпус без помітних сколів і вм'ятин, батарея 97%, у комплекті зарядка та чохол.
-2026-12-27T01:34:15+00:00 localhost python3[847433]: 2026-12-27 01:34:15,709 INFO item 168950623323: buy in 7.0s; reject=[]; warn=['доставка по США не врахована']
-2026-12-27T01:34:15+00:00 localhost python3[847433]: 2026-12-27 01:34:15,992 INFO relayed message 4188 via sendPhoto
 2026-12-27T01:50:09+00:00 localhost python3[847433]: 2026-12-27 01:50:09,409 INFO item 267883338756: no in 0.5s; reject=['маржа 20% / $135 < 25% і $150']; warn=[]
 2026-12-27T01:50:09+00:00 localhost python3[847433]: 2026-12-27 01:50:09,409 INFO message 4189: margin / for-parts reject(s) hidden
 2026-12-27T02:10:09+00:00 localhost python3[847433]: 2026-12-27 02:10:09,635 INFO item 407458956336: no in 0.7s; reject=['тріщина / розбито: «1TB Storage Laptop  Screen is broken along the left side and botto»']; warn=['моделі немає в прайсі — маржу не пораховано', 'доставка по США не врахована']
@@ -1209,3 +1201,14 @@
 2026-12-29T01:13:22+00:00 localhost systemd[1]: Started ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot).
 2026-12-29T01:13:22+00:00 localhost python3[901448]: 2026-12-29 01:13:22,995 INFO seller feedback check: mode=on, source=Trading API
 2026-12-29T01:13:23+00:00 localhost python3[901448]: 2026-12-29 01:13:23,263 INFO started v2 as @EbayCleanRelayBot; source=-1005637041920 target=-1005618256584; ebay api=on; ai=on; prices=297; reject_mode=short
+2026-12-29T01:25:43+00:00 localhost python3[901448]: 2026-12-29 01:25:43,795 INFO USD rate 45.30 (minfin)
+2026-12-29T01:25:44+00:00 localhost python3[901448]: 2026-12-29 01:25:44,610 INFO AI model: claude-sonnet-5-6
+2026-12-29T01:25:49+00:00 localhost python3[901448]: 2026-12-29 01:25:49,167 INFO item 237283321564: AI defect in 4.7s (5 img): Продавець прямо вказує на проблемний порт зарядки; видимих пошкоджень корпусу чи екрана немає.
+2026-12-29T01:25:49+00:00 localhost python3[901448]: 2026-12-29 01:25:49,167 INFO item 237283321564: no in 5.4s; reject=['маржа 24% / $190 < 25% і $150']; warn=['доставка по США не врахована']
+2026-12-29T01:25:49+00:00 localhost python3[901448]: 2026-12-29 01:25:49,167 INFO message 4563: margin / for-parts reject(s) hidden
+2026-12-29T01:34:48+00:00 localhost python3[901448]: 2026-12-29 01:34:48,003 INFO item 407462826357: AI ok in 4.8s (4 img): Явних дефектів не видно; Find My Mac увімкнено, перед купівлею продавець має вийти з Apple Account.
+2026-12-29T01:34:48+00:00 localhost python3[901448]: 2026-12-29 01:34:48,004 INFO item 407462826357: no in 5.1s; reject=['маржа 2% / $8 < 25% і $150']; warn=['опис шаблонний — стан не описано', 'доставка по США не врахована']
+2026-12-29T01:34:48+00:00 localhost python3[901448]: 2026-12-29 01:34:48,004 INFO message 4564: margin / for-parts reject(s) hidden
+2026-12-29T01:37:48+00:00 localhost python3[901448]: 2026-12-29 01:37:48,693 INFO item 860273222109: AI ok in 4.4s (1 img): Явних дефектів не видно, є сліди звичайного використання; зарядного блока в комплекті немає.
+2026-12-29T01:37:48+00:00 localhost python3[901448]: 2026-12-29 01:37:48,693 INFO item 860273222109: no in 4.9s; reject=['маржа 21% / $144 < 25% і $150']; warn=['продається AS-IS', 'є сліди використання (стан 4)']
+2026-12-29T01:37:48+00:00 localhost python3[901448]: 2026-12-29 01:37:48,693 INFO message 4565: margin / for-parts reject(s) hidden
