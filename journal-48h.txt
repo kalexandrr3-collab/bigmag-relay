@@ -1,11 +1,3 @@
-2026-12-27T17:46:23+00:00 localhost python3[847433]: 2026-12-27 17:46:23,304 INFO item 366907786838: AI ok in 5.1s (13 img): Явних дефектів не видно, на рамці лише дрібні сліди користування; батарея 90%, 518 циклів.
-2026-12-27T17:46:23+00:00 localhost python3[847433]: 2026-12-27 17:46:23,305 INFO item 366907786838: no in 5.5s; reject=['маржа 19% / $152 < 25% і $150']; warn=['доставка по США не врахована']
-2026-12-27T17:46:23+00:00 localhost python3[847433]: 2026-12-27 17:46:23,305 INFO message 4235: margin / for-parts reject(s) hidden
-2026-12-27T17:48:19+00:00 localhost python3[847433]: 2026-12-27 17:48:19,756 INFO item 147746131083: no in 0.5s; reject=['тріщина / розбито: «it was brand new with nothing broken. Only signs of wear are from»', 'маржа 17% / $119 < 25% і $150']; warn=['є сліди використання (стан 4)', 'доставка по США не врахована']
-2026-12-27T17:48:19+00:00 localhost python3[847433]: 2026-12-27 17:48:19,756 INFO message 4236: margin / for-parts reject(s) hidden
-2026-12-27T17:48:25+00:00 localhost python3[847433]: 2026-12-27 17:48:25,094 INFO item 407460105756: AI ok in 3.2s (2 img): Чітких дефектів на фото не видно, є лише легкі сліди використання; торці детально не показані.
-2026-12-27T17:48:25+00:00 localhost python3[847433]: 2026-12-27 17:48:25,094 INFO item 407460105756: no in 3.7s; reject=['маржа 11% / $64 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $132)']; warn=['батарея невідома — заміну враховано', 'доставка по США не врахована']
-2026-12-27T17:48:25+00:00 localhost python3[847433]: 2026-12-27 17:48:25,094 INFO message 4237: margin / for-parts reject(s) hidden
 2026-12-27T18:09:21+00:00 localhost python3[847433]: 2026-12-27 18:09:21,079 INFO item 407460126613: no in 0.4s; reject=['неоригінальна / замінена деталь: «128GB - Fully Unlocked\n\nAll original \n Back glass needs replaced \n Screen has scratches as»', 'маржа 32% / $105 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $133)']; warn=['батарея невідома — заміну враховано', 'доставка по США не врахована']
 2026-12-27T18:09:21+00:00 localhost python3[847433]: 2026-12-27 18:09:21,079 INFO message 4238: margin / for-parts reject(s) hidden
 2026-12-27T18:12:24+00:00 localhost python3[847433]: 2026-12-27 18:12:24,173 INFO item 287819965525: AI ok in 5.4s (4 img): Явних дефектів не видно; торці, здоров'я батареї та блокування активації фото не показують.
@@ -2015,3 +2007,57 @@
 2026-12-29T17:36:21+00:00 localhost python3[905291]: 2026-12-29 17:36:21,230 INFO item 267885489629: AI defect in 7.7s (13 img): Подряпаний екран, знос біля камери та слабка батарея (трохи понад 70%).
 2026-12-29T17:36:21+00:00 localhost python3[905291]: 2026-12-29 17:36:21,230 INFO item 267885489629: no in 8.0s; reject=['маржа 11% / $44 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $72)']; warn=['є сліди використання (стан 4)', 'батарея невідома — заміну враховано', 'доставка по США не врахована']
 2026-12-29T17:36:21+00:00 localhost python3[905291]: 2026-12-29 17:36:21,231 INFO message 4930: margin / for-parts reject(s) hidden
+2026-12-29T17:36:26+00:00 localhost python3[905291]: 2026-12-29 17:36:26,665 INFO item 198900015776: AI unclear in 4.7s (4 img): Лише рекламні фото, реальний стан невідомий; продавець оцінює косметику на 7/10.
+2026-12-29T17:36:26+00:00 localhost python3[905291]: 2026-12-29 17:36:26,666 INFO item 198900015776: no in 5.2s; reject=['маржа -10% / $-87 < 20% і $150 (із заміною батареї, бо батарея невідома; без заміни $-2)']; warn=['батарея невідома — заміну враховано']
+2026-12-29T17:36:26+00:00 localhost python3[905291]: 2026-12-29 17:36:26,666 INFO message 4931: margin / for-parts reject(s) hidden
+2026-12-29T17:37:11+00:00 localhost python3[905291]: 2026-12-29 17:37:11,985 INFO item 377775181615: same seller / title / price as a lot within 24h, skipped
+2026-12-29T17:37:13+00:00 localhost python3[905291]: 2026-12-29 17:37:13,850 INFO item 900207600365: same seller / title / price as a lot within 24h, skipped
+2026-12-29T17:37:15+00:00 localhost python3[905291]: 2026-12-29 17:37:15,231 INFO item 377775180994: same seller / title / price as a lot within 24h, skipped
+2026-12-29T17:37:16+00:00 localhost python3[905291]: 2026-12-29 17:37:16,365 INFO item 900207600187: same seller / title / price as a lot within 24h, skipped
+2026-12-29T17:37:17+00:00 localhost python3[905291]: 2026-12-29 17:37:17,700 INFO item 407464389212: same seller / title / price as a lot within 24h, skipped
+2026-12-29T17:37:18+00:00 localhost python3[905291]: 2026-12-29 17:37:18,931 INFO item 900207600156: same seller / title / price as a lot within 24h, skipped
+2026-12-29T17:37:20+00:00 localhost python3[905291]: 2026-12-29 17:37:20,155 INFO item 407464389152: same seller / title / price as a lot within 24h, skipped
+2026-12-29T17:37:21+00:00 localhost python3[905291]: 2026-12-29 17:37:21,505 INFO item 407464389104: same seller / title / price as a lot within 24h, skipped
+2026-12-29T17:37:23+00:00 localhost python3[905291]: 2026-12-29 17:37:23,899 INFO item 940203286238: same seller / title / price as a lot within 24h, skipped
+2026-12-29T17:37:25+00:00 localhost python3[905291]: 2026-12-29 17:37:25,329 INFO item 407464389068: same seller / title / price as a lot within 24h, skipped
+2026-12-29T17:37:26+00:00 localhost python3[905291]: 2026-12-29 17:37:26,540 INFO item 900207599940: same seller / title / price as a lot within 24h, skipped
+2026-12-29T17:37:28+00:00 localhost python3[905291]: 2026-12-29 17:37:28,090 INFO item 257923396887: same seller / title / price as a lot within 24h, skipped
+2026-12-29T17:37:30+00:00 localhost python3[905291]: 2026-12-29 17:37:30,085 INFO item 267885489731: same seller / title / price as a lot within 24h, skipped
+2026-12-29T17:37:31+00:00 localhost python3[905291]: 2026-12-29 17:37:31,610 INFO item 267885489727: same seller / title / price as a lot within 24h, skipped
+2026-12-29T17:37:32+00:00 localhost python3[905291]: 2026-12-29 17:37:32,976 INFO item 407464388957: same seller / title / price as a lot within 24h, skipped
+2026-12-29T17:37:42+00:00 localhost python3[905291]: 2026-12-29 17:37:42,841 INFO item 407464388880: AI defect in 8.4s (7 img): Рамка помітно оббита, потрібна заміна корпусу; явних пошкоджень екрана й задньої кришки не видно.
+2026-12-29T17:37:42+00:00 localhost python3[905291]: 2026-12-29 17:37:42,841 INFO item 407464388880: no in 8.9s; reject=['маржа -4% / $-33 < 20% і $150 (із заміною батареї, бо батарея невідома; без заміни $51)']; warn=['батарея невідома — заміну враховано']
+2026-12-29T17:37:42+00:00 localhost python3[905291]: 2026-12-29 17:37:42,841 INFO message 4947: margin / for-parts reject(s) hidden
+2026-12-29T17:37:49+00:00 localhost python3[905291]: 2026-12-29 17:37:49,335 INFO item 407464388771: AI ok in 5.9s (7 img): Подряпини й потертості на рамці та кутах, дрібна подряпина на екрані; явних сколів немає.
+2026-12-29T17:37:49+00:00 localhost python3[905291]: 2026-12-29 17:37:49,336 INFO item 407464388771: no in 6.3s; reject=['маржа 3% / $20 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $50)']; warn=['батарея невідома — заміну враховано']
+2026-12-29T17:37:49+00:00 localhost python3[905291]: 2026-12-29 17:37:49,336 INFO message 4948: margin / for-parts reject(s) hidden
+2026-12-29T17:38:17+00:00 localhost python3[905291]: 2026-12-29 17:38:17,834 INFO item 407464390028: AI defect in 5.7s (7 img): Рамка сильно оббита з оголеним металом, потрібна заміна корпусу; на екрані наклеєна захисна плівка.
+2026-12-29T17:38:17+00:00 localhost python3[905291]: 2026-12-29 17:38:17,834 INFO item 407464390028: no in 6.2s; reject=['маржа 8% / $48 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $79)']; warn=['батарея невідома — заміну враховано']
+2026-12-29T17:38:17+00:00 localhost python3[905291]: 2026-12-29 17:38:17,834 INFO message 4949: margin / for-parts reject(s) hidden
+2026-12-29T17:38:18+00:00 localhost python3[905291]: 2026-12-29 17:38:18,514 INFO item 407464390094: same seller / title / price as a lot within 24h, skipped
+2026-12-29T17:38:18+00:00 localhost python3[905291]: 2026-12-29 17:38:18,910 INFO item 377775181903: same seller / title / price as a lot within 24h, skipped
+2026-12-29T17:39:12+00:00 localhost python3[905291]: 2026-12-29 17:39:12,574 INFO item 138039006790: no in 0.4s; reject=['тріщина / розбито: «any network, and comes with a cracked screen and a phone case for a»', 'дефект екрана: «any network, and comes with a cracked screen and a phone case for added pr»', 'маржа 20% / $158 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $193)']; warn=['батарея невідома — заміну враховано', 'доставка по США не врахована']
+2026-12-29T17:39:12+00:00 localhost python3[905291]: 2026-12-29 17:39:12,575 INFO message 4952: margin / for-parts reject(s) hidden
+2026-12-29T17:39:17+00:00 localhost python3[905291]: 2026-12-29 17:39:17,958 INFO item 900207602424: AI defect in 3.9s (7 img): Рамка має численні сколи фарби, потрібна заміна корпусу; екран і задня кришка без видимих пошкоджень
+2026-12-29T17:39:17+00:00 localhost python3[905291]: 2026-12-29 17:39:17,959 INFO item 900207602424: no in 4.4s; reject=['маржа 3% / $20 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $50)']; warn=['батарея невідома — заміну враховано']
+2026-12-29T17:39:17+00:00 localhost python3[905291]: 2026-12-29 17:39:17,959 INFO message 4953: margin / for-parts reject(s) hidden
+2026-12-29T17:39:22+00:00 localhost python3[905291]: 2026-12-29 17:39:22,509 INFO item 407464391823: AI defect in 3.9s (7 img): Рамка сильно побита зі сколами фарби, потрібна заміна корпусу; тріщин скла не видно.
+2026-12-29T17:39:22+00:00 localhost python3[905291]: 2026-12-29 17:39:22,510 INFO item 407464391823: no in 4.3s; reject=['маржа 2% / $10 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $40)']; warn=['батарея невідома — заміну враховано']
+2026-12-29T17:39:22+00:00 localhost python3[905291]: 2026-12-29 17:39:22,510 INFO message 4954: margin / for-parts reject(s) hidden
+2026-12-29T17:40:12+00:00 localhost python3[905291]: 2026-12-29 17:40:12,890 INFO item 377775186819: same seller / title / price as a lot within 24h, skipped
+2026-12-29T17:40:14+00:00 localhost python3[905291]: 2026-12-29 17:40:14,741 INFO item 900207603274: same seller / title / price as a lot within 24h, skipped
+2026-12-29T17:40:16+00:00 localhost python3[905291]: 2026-12-29 17:40:16,669 INFO item 407464392659: same seller / title / price as a lot within 24h, skipped
+2026-12-29T17:44:12+00:00 localhost python3[905291]: 2026-12-29 17:44:12,527 INFO item 336968586107: no in 0.5s; reject=['тріщина / розбито: «r Condition | Gold | UNLOCKED Cracked back panel. The IMEI/ESN is G»', 'дефект екрана: «peration.    Devices can have screen issues of all types or other minor i»', 'дефект екрана: «re may be screen burns, white spots, other LCD marks, nonfunctional buttons»', 'дефект екрана: «r Condition | Gold | UNLOCKED Cracked back panel. The IMEI/ESN is GOOD. This i»', 'блокування / MDM / iCloud: «show what carrier the device is locked to  If the device is unlocked»', 'маржа 26% / $130 < 25% і $150']; warn=['є сліди використання (стан 4)']
+2026-12-29T17:44:12+00:00 localhost python3[905291]: 2026-12-29 17:44:12,529 INFO message 4958: margin / for-parts reject(s) hidden
+2026-12-29T17:44:19+00:00 localhost python3[905291]: 2026-12-29 17:44:19,131 INFO item 900207607656: AI ok in 4.1s (7 img): Явних дефектів не видно, але це iPhone Air, а рамка прихована чохлом.
+2026-12-29T17:44:19+00:00 localhost python3[905291]: 2026-12-29 17:44:19,131 INFO item 900207607656: no in 4.5s; reject=['батарея невідома, а заміна для цієї моделі не робиться', 'маржа 12% / $99 < 25% і $150']; warn=['доставка по США не врахована']
+2026-12-29T17:44:19+00:00 localhost python3[905291]: 2026-12-29 17:44:19,131 INFO message 4959: margin / for-parts reject(s) hidden
+2026-12-29T17:45:19+00:00 localhost python3[905291]: 2026-12-29 17:45:19,523 INFO item 377775197890: AI defect in 6.5s (7 img): Рамка має чіткі сколи фарби з оголеним металом, потрібна заміна корпусу.
+2026-12-29T17:45:19+00:00 localhost python3[905291]: 2026-12-29 17:45:19,523 INFO item 377775197890: no in 6.9s; reject=['маржа -1% / $-6 < 20% і $150 (із заміною батареї, бо батарея невідома; без заміни $79)']; warn=['батарея невідома — заміну враховано']
+2026-12-29T17:45:19+00:00 localhost python3[905291]: 2026-12-29 17:45:19,523 INFO message 4960: margin / for-parts reject(s) hidden
+2026-12-29T17:45:26+00:00 localhost python3[905291]: 2026-12-29 17:45:26,883 INFO item 377775197549: AI ok in 6.4s (7 img): Корпус і екран без помітних дефектів; відсоток батареї не вказаний.
+2026-12-29T17:45:26+00:00 localhost python3[905291]: 2026-12-29 17:45:26,884 INFO item 377775197549: no in 6.9s; reject=['маржа 15% / $117 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $152)']; warn=['батарея невідома — заміну враховано']
+2026-12-29T17:45:26+00:00 localhost python3[905291]: 2026-12-29 17:45:26,884 INFO message 4961: margin / for-parts reject(s) hidden
+2026-12-29T17:45:31+00:00 localhost python3[905291]: 2026-12-29 17:45:31,743 INFO item 407464402225: AI defect in 4.3s (7 img): Екран виглядає цілим, але рамка має численні сколи фарби, потрібна заміна корпусу.
+2026-12-29T17:45:31+00:00 localhost python3[905291]: 2026-12-29 17:45:31,744 INFO item 407464402225: no in 4.9s; reject=['маржа -1% / $-6 < 20% і $150 (із заміною батареї, бо батарея невідома; без заміни $79)']; warn=['батарея невідома — заміну враховано']
+2026-12-29T17:45:31+00:00 localhost python3[905291]: 2026-12-29 17:45:31,745 INFO message 4962: margin / for-parts reject(s) hidden
