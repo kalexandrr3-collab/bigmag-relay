@@ -1745,3 +1745,15 @@
 2026-12-29T13:46:14+00:00 localhost python3[905291]: 2026-12-29 13:46:14,467 INFO message 4796: margin / for-parts reject(s) hidden
 2026-12-29T13:46:15+00:00 localhost python3[905291]: 2026-12-29 13:46:15,084 INFO item 820539883694: no in 0.4s; reject=['тріщина / розбито: «available in retail; may have broken or missing parts   F2 - Verif»', "вм'ятина / погнутий корпус: «and age; cosmetic blemishes, dents, discoloration, and heavy scr»", 'маржа 8% / $81 < 25% і $150']; warn=['є сліди використання (стан 4)']
 2026-12-29T13:46:15+00:00 localhost python3[905291]: 2026-12-29 13:46:15,084 INFO message 4797: margin / for-parts reject(s) hidden
+2026-12-29T13:49:15+00:00 localhost python3[905291]: 2026-12-29 13:49:15,416 INFO item 138038622222: AI ok in 3.0s (3 img): Видимих дефектів немає, корпус чистий; стан батареї не вказано, зарядки на фото немає.
+2026-12-29T13:49:15+00:00 localhost python3[905291]: 2026-12-29 13:49:15,416 INFO item 138038622222: no in 3.4s; reject=['маржа 12% / $127 < 25% і $150']; warn=[]
+2026-12-29T13:49:15+00:00 localhost python3[905291]: 2026-12-29 13:49:15,417 INFO message 4798: margin / for-parts reject(s) hidden
+2026-12-29T13:50:14+00:00 localhost python3[905291]: 2026-12-29 13:50:14,747 INFO item 138038622922: AI unclear in 4.2s (1 img): Є лише фото закритої кришки з дрібною позначкою; екран, клавіатуру й торці оцінити неможливо.
+2026-12-29T13:50:14+00:00 localhost python3[905291]: 2026-12-29 13:50:14,747 INFO item 138038622922: no in 4.5s; reject=['маржа 21% / $244 < 25% і $150']; warn=['опис шаблонний — стан не описано']
+2026-12-29T13:50:14+00:00 localhost python3[905291]: 2026-12-29 13:50:14,747 INFO message 4799: margin / for-parts reject(s) hidden
+2026-12-29T13:57:11+00:00 localhost python3[905291]: 2026-12-29 13:57:11,314 INFO item 257923162709: no in 0.7s; reject=['неоригінальна / замінена деталь: «erything else in the listing is free!)\n After-market/generic box, USB cable - all that you»', 'маржа 9% / $65 < 25% і $150']; warn=[]
+2026-12-29T13:57:11+00:00 localhost python3[905291]: 2026-12-29 13:57:11,315 INFO message 4800: margin / for-parts reject(s) hidden
+2026-12-29T14:01:11+00:00 localhost python3[905291]: 2026-12-29 14:01:11,044 INFO item 237284516399: no in 0.6s; reject=['тріщина / розбито: «Please note: there is a tiny crack on the bottom of the screen b»', 'маржа 17% / $117 < 25% і $150']; warn=['доставка по США не врахована']
+2026-12-29T14:01:11+00:00 localhost python3[905291]: 2026-12-29 14:01:11,046 INFO message 4801: margin / for-parts reject(s) hidden
+2026-12-29T14:03:11+00:00 localhost python3[905291]: 2026-12-29 14:03:11,561 INFO item 206798380556: no in 0.6s; reject=['дефект екрана: «3.1 Purple MPW83LL/A  Lightly Scratched Display  *Please note, if it is not l»', 'маржа 21% / $79 < 25% і $150']; warn=['є сліди використання (стан 4)']
+2026-12-29T14:03:11+00:00 localhost python3[905291]: 2026-12-29 14:03:11,562 INFO message 4802: margin / for-parts reject(s) hidden
