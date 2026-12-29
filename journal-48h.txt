@@ -1260,3 +1260,10 @@
 2026-12-29T04:45:48+00:00 localhost python3[901448]: 2026-12-29 04:45:48,000 INFO message 4599: margin / for-parts reject(s) hidden
 2026-12-29T04:51:46+00:00 localhost python3[901448]: 2026-12-29 04:51:46,021 INFO item 801094694474: no in 0.4s; reject=['дефект екрана: «cked iPhone 17 Pro Max with a burnt screen as you can see in photos. 256»', 'батарея невідома, а заміна для цієї моделі не робиться']; warn=['продається AS-IS', 'доставка по США не врахована']
 2026-12-29T04:51:46+00:00 localhost python3[901448]: 2026-12-29 04:51:46,023 INFO message 4600: margin / for-parts reject(s) hidden
+2026-12-29T04:57:49+00:00 localhost python3[901448]: 2026-12-29 04:57:49,212 INFO item 198898887631: AI ok in 3.3s (3 img): Явних тріщин чи сколів не видно; на рамці легкі сліди користування, екран у відбитках.
+2026-12-29T04:57:49+00:00 localhost python3[901448]: 2026-12-29 04:57:49,212 INFO item 198898887631: no in 3.8s; reject=['маржа 11% / $60 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $91)']; warn=['опис шаблонний — стан не описано', 'батарея невідома — заміну враховано', 'доставка по США не врахована']
+2026-12-29T04:57:49+00:00 localhost python3[901448]: 2026-12-29 04:57:49,213 INFO message 4601: margin / for-parts reject(s) hidden
+2026-12-29T04:58:46+00:00 localhost python3[901448]: 2026-12-29 04:58:46,240 INFO item 237283633649: no in 0.4s; reject=["вм'ятина / погнутий корпус: «There are some scratches and dents on the body, as shown in the»", 'маржа 0% / $1 < 25% і $150']; warn=['є сліди використання (стан 4)', 'доставка по США не врахована']
+2026-12-29T04:58:46+00:00 localhost python3[901448]: 2026-12-29 04:58:46,240 INFO message 4602: margin / for-parts reject(s) hidden
+2026-12-29T05:01:46+00:00 localhost python3[901448]: 2026-12-29 05:01:46,566 INFO item 267885041873: no in 0.5s; reject=['маржа 15% / $102 < 25% і $150']; warn=[]
+2026-12-29T05:01:46+00:00 localhost python3[901448]: 2026-12-29 05:01:46,567 INFO message 4603: margin / for-parts reject(s) hidden
