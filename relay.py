@@ -1249,10 +1249,10 @@ def render(ev):
         lines.append(f"Дешевше за SC: {parts[0]} / {parts[1]}, поріг {n4}%" + (f" / {n5}%" if n5 != n4 else ""))
         g = 5 if f.get("grade") == 5 else 4
         c = f["sc"][g]
-        sc_txt = f"Прайс SC: ${c[0]:.0f}" + ("" if c[5] == g else (" (AB)" if c[5] == 4 else " (A/A-)"))
+        # owner, 29.12: two prices, each on its own line
         if f.get("rrc"):
-            sc_txt += f" · РРЦ Укр: ${f['rrc'][1 if g == 5 else 0]:.0f}"
-        lines.append(sc_txt)
+            lines.append(f"{f['rrc'][1 if g == 5 else 0]:.0f}$ РРЦ BigMag")
+        lines.append(f"{c[0]:.0f}$ прайс SC" + ("" if c[5] == g else (" (AB)" if c[5] == 4 else " (A/A-)")))
     elif f.get("margin"):
         m4, m5, need = f["margin"]
         sale = f.get("sale")

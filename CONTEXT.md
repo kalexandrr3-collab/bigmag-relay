@@ -78,8 +78,9 @@ functional faults (keyboard, trackpad, ports…).
   - Needed (owner, 28.12), by the SC price: < $350 → ≥ 15%; $350–499 → ≥ 10%; $500–699 → ≥ 8%; ≥ $700 → ≥ 5%.
     No AB → 4/5 lot vs A/A- with +2%; no A/A- → 5/5 lot vs AB with −2%. Model not in the list → ⚠️.
   - Battery / glass replacement are not counted in this mode. Unlocked, defects, locks, seller rules stay.
-  - Card: «Дешевше за SC: $ (%) - 4/5 / $ (%) - 5/5, поріг 8%» and «Прайс SC: $ · РРЦ Укр: $» for the lot's grade
-    (РРЦ = our retail price from prices.json ÷ rate; «(AB)» / «(A/A-)» if the other SC grade was used).
+  - Card: «Дешевше за SC: $ (%) - 4/5 / $ (%) - 5/5, поріг N%», then two lines for the lot's grade (owner, 29.12):
+    «400$ РРЦ BigMag» (our retail price from prices.json ÷ rate) and «370$ прайс SC» («(AB)» / «(A/A-)» if the
+    other SC grade was used).
     Test prices in test_sc.py are synthetic (the repo is public).
 - Unlocked only. If Unlocked is not confirmed anywhere (title, description, screenshot «No SIM restrictions») → ❌.
 - Any non-genuine / unknown / replaced part → ❌ (replacement by Apple → AI checks Parts & Service History).

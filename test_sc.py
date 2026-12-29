@@ -62,12 +62,12 @@ card = relay.render(e).replace(relay.B0, "").replace(relay.B1, "")
 chk("card line", [l for l in card.splitlines() if l.startswith("Дешевше за SC")][0],
     "Дешевше за SC: 20$ (7%) - 4/5 / 50$ (15%) - 5/5, поріг 15%")
 _rrc = P["iphone|13 pro|128|sim"][1] / R
-chk("card SC + RRC", [l for l in card.splitlines() if l.startswith("Прайс SC")][0], f"Прайс SC: $330 · РРЦ Укр: ${_rrc:.0f}")
+chk("card RRC + SC lines", [l for l in card.splitlines() if "РРЦ BigMag" in l or "прайс SC" in l], [f"{_rrc:.0f}$ РРЦ BigMag", "330$ прайс SC"])
 # no A/A-: a 5/5 lot is compared with AB at 8-2 = 6%
 e = ev("Apple iPhone 13 Pro Max 256GB Unlocked", 360, "Mint, like new. Fully tested, all original parts, Face ID works.", "Apple iPhone 13 Pro Max", "256 GB",
        "iPhone 13 Pro max 256GB | C4 review")
 chk("no A/A-: 5/5 vs AB at 10-2=8%", (e["facts"]["sc"][5][5], e["facts"]["sc"][5][4], e["verdict"]), (4, 8, "buy"))
-chk("card says (AB)", "Прайс SC: $400 (AB)" in relay.render(e), True)
+chk("card says (AB)", "400$ прайс SC (AB)" in relay.render(e), True)
 # no AB: a 4/5 lot is compared with A/A- at 8+2 = 10%
 e = ev("Apple iPhone 14 256GB Unlocked", 255, "Works great, light scratches on the frame, fully tested.", "Apple iPhone 14", "256 GB", "iPhone 14 256GB | C4 review")
 chk("no AB: 4/5 vs A/A- at 15+2=17%", (e["facts"]["sc"][4][5], e["facts"]["sc"][4][4]), (5, 17))
