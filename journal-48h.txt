@@ -1,9 +1,3 @@
-2026-12-27T22:39:23+00:00 localhost python3[847433]: 2026-12-27 22:39:23,586 INFO USD rate 45.20 (minfin)
-2026-12-27T22:39:24+00:00 localhost python3[847433]: 2026-12-27 22:39:24,028 INFO item 206794811700: no in 0.4s; reject=["вм'ятина / погнутий корпус: «as first released. Very small dent on corner, photo attached abo»"]; warn=[]
-2026-12-27T22:39:24+00:00 localhost python3[847433]: 2026-12-27 22:39:24,029 INFO message 4289: margin / for-parts reject(s) hidden
-2026-12-27T22:40:26+00:00 localhost python3[847433]: 2026-12-27 22:40:26,948 INFO item 336965476036: AI ok in 6.3s (12 img): Лише дрібні сліди користування; третє фото, схоже, показує інший телефон (з вирізом), уточніть у про
-2026-12-27T22:40:26+00:00 localhost python3[847433]: 2026-12-27 22:40:26,948 INFO item 336965476036: no in 6.8s; reject=['маржа 29% / $141 < 25% і $150']; warn=['доставка по США не врахована']
-2026-12-27T22:40:26+00:00 localhost python3[847433]: 2026-12-27 22:40:26,948 INFO message 4290: margin / for-parts reject(s) hidden
 2026-12-27T22:54:23+00:00 localhost python3[847433]: 2026-12-27 22:54:23,141 INFO item 900202656838: AI ok in 2.7s (6 img): Чистий корпус і екран без видимих дефектів, у комплекті зарядка, кабель і коробка.
 2026-12-27T22:54:27+00:00 localhost python3[847433]: 2026-12-27 22:54:27,354 INFO item 900202656838: buy in 7.5s; reject=[]; warn=['доставка по США не врахована']
 2026-12-27T22:54:27+00:00 localhost python3[847433]: 2026-12-27 22:54:27,647 INFO relayed message 4291 via sendPhoto
@@ -2466,3 +2460,27 @@
 2026-12-29T22:38:26+00:00 localhost python3[905291]: 2026-12-29 22:38:26,825 WARNING item 900208070848: AI failed: AI: HTTP 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.
 2026-12-29T22:38:26+00:00 localhost python3[905291]: 2026-12-29 22:38:26,827 INFO item 900208070848: no in 0.7s; reject=['маржа 6% / $46 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $129)']; warn=['батарея невідома — заміну враховано', 'AI недоступний — фото не перевірено']
 2026-12-29T22:38:26+00:00 localhost python3[905291]: 2026-12-29 22:38:26,827 INFO message 5190: margin / for-parts reject(s) hidden
+2026-12-29T22:39:22+00:00 localhost python3[905291]: 2026-12-29 22:39:22,964 INFO item 960365297698: no in 0.4s; reject=['маржа -17% / $-63 < 25% і $150']; warn=['є сліди використання (стан 4)']
+2026-12-29T22:39:22+00:00 localhost python3[905291]: 2026-12-29 22:39:22,964 INFO message 5191: margin / for-parts reject(s) hidden
+2026-12-29T22:42:22+00:00 localhost python3[905291]: 2026-12-29 22:42:22,754 WARNING item 237285475256: AI failed: AI: HTTP 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.
+2026-12-29T22:42:22+00:00 localhost python3[905291]: 2026-12-29 22:42:22,755 INFO item 237285475256: no in 0.8s; reject=['маржа 24% / $192 < 25% і $150']; warn=['AI недоступний — фото не перевірено']
+2026-12-29T22:42:22+00:00 localhost python3[905291]: 2026-12-29 22:42:22,755 INFO message 5192: margin / for-parts reject(s) hidden
+2026-12-29T22:43:22+00:00 localhost python3[905291]: 2026-12-29 22:43:22,320 INFO item 860275674090: no in 0.8s; reject=['маржа 6% / $42 < 25% і $150']; warn=['є сліди використання (стан 4)']
+2026-12-29T22:43:22+00:00 localhost python3[905291]: 2026-12-29 22:43:22,321 INFO message 5193: margin / for-parts reject(s) hidden
+2026-12-29T22:44:21+00:00 localhost python3[905291]: 2026-12-29 22:44:21,949 WARNING item 336968999960: AI failed: AI: HTTP 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.
+2026-12-29T22:44:21+00:00 localhost python3[905291]: 2026-12-29 22:44:21,951 INFO item 336968999960: no in 0.8s; reject=['маржа 16% / $111 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $146)']; warn=['батарея невідома — заміну враховано', 'доставка по США не врахована', 'AI недоступний — фото не перевірено']
+2026-12-29T22:44:21+00:00 localhost python3[905291]: 2026-12-29 22:44:21,951 INFO message 5194: margin / for-parts reject(s) hidden
+2026-12-29T22:47:22+00:00 localhost python3[905291]: 2026-12-29 22:47:22,231 WARNING item 940203768958: AI failed: AI: HTTP 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.
+2026-12-29T22:47:22+00:00 localhost python3[905291]: 2026-12-29 22:47:22,232 INFO item 940203768958: no in 0.8s; reject=['батарея невідома, а заміна для цієї моделі не робиться', 'маржа 15% / $168 < 20% і $150']; warn=['AI недоступний — фото не перевірено']
+2026-12-29T22:47:22+00:00 localhost python3[905291]: 2026-12-29 22:47:22,232 INFO message 5195: margin / for-parts reject(s) hidden
+2026-12-29T22:47:23+00:00 localhost python3[905291]: 2026-12-29 22:47:23,540 INFO item 920306098772: no in 0.4s; reject=['маржа -0% / $-1 < 25% і $150']; warn=['є сліди використання (стан 4)', '1065 циклів']
+2026-12-29T22:47:23+00:00 localhost python3[905291]: 2026-12-29 22:47:23,540 INFO message 5196: margin / for-parts reject(s) hidden
+2026-12-29T22:48:22+00:00 localhost python3[905291]: 2026-12-29 22:48:22,044 INFO item 198900433034: no in 0.4s; reject=['маржа 6% / $18 < 25% і $150']; warn=['доставка по США не врахована']
+2026-12-29T22:48:22+00:00 localhost python3[905291]: 2026-12-29 22:48:22,044 INFO message 5197: margin / for-parts reject(s) hidden
+2026-12-29T22:49:24+00:00 localhost python3[905291]: 2026-12-29 22:49:24,029 INFO item 138039481357: no in 0.5s; reject=['неоригінальна / замінена деталь: «with an Apple charging cable, but some aftermarket cables will not charge it. It may need»', 'маржа 21% / $73 < 25% і $150']; warn=['продавець просить читати опис', 'є сліди використання (стан 4)', 'доставка по США не врахована']
+2026-12-29T22:49:24+00:00 localhost python3[905291]: 2026-12-29 22:49:24,030 INFO message 5198: margin / for-parts reject(s) hidden
+2026-12-29T22:50:23+00:00 localhost python3[905291]: 2026-12-29 22:50:23,777 WARNING item 257923751628: AI failed: AI: HTTP 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.
+2026-12-29T22:50:23+00:00 localhost python3[905291]: 2026-12-29 22:50:23,779 INFO item 257923751628: check in 2.3s; reject=[]; warn=['доставка по США не врахована', 'AI недоступний — фото не перевірено']
+2026-12-29T22:50:24+00:00 localhost python3[905291]: 2026-12-29 22:50:24,070 INFO relayed message 5199 via sendPhoto
+2026-12-29T22:50:24+00:00 localhost python3[905291]: 2026-12-29 22:50:24,666 INFO item 287823886051: no in 0.4s; reject=['маржа 8% / $56 < 25% і $150']; warn=['доставка по США не врахована']
+2026-12-29T22:50:24+00:00 localhost python3[905291]: 2026-12-29 22:50:24,666 INFO message 5200: margin / for-parts reject(s) hidden
