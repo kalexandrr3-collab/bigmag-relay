@@ -1,5 +1,3 @@
-2026-12-27T08:46:11+00:00 localhost python3[847433]: 2026-12-27 08:46:11,732 INFO item 860268803047: no in 0.4s; reject=['маржа 17% / $121 < 25% і $150']; warn=['є сліди використання (стан 4)']
-2026-12-27T08:46:11+00:00 localhost python3[847433]: 2026-12-27 08:46:11,732 INFO message 4211: margin / for-parts reject(s) hidden
 2026-12-27T09:09:12+00:00 localhost python3[847433]: 2026-12-27 09:09:12,676 INFO USD rate 45.20 (minfin)
 2026-12-27T09:09:21+00:00 localhost python3[847433]: 2026-12-27 09:09:21,803 INFO item 237278937942: AI ok in 6.9s (4 img): Видимих дефектів немає; в описі помилково вказано 18 Pro Max, фото показують 16 Pro Max.
 2026-12-27T09:09:21+00:00 localhost python3[847433]: 2026-12-27 09:09:21,804 INFO item 237278937942: buy in 9.1s; reject=[]; warn=['доставка по США не врахована']
@@ -1305,3 +1303,10 @@
 2026-12-29T08:35:25+00:00 localhost python3[905291]: 2026-12-29 08:35:25,821 INFO seller feedback check: mode=on, source=Trading API
 2026-12-29T08:35:25+00:00 localhost python3[905291]: 2026-12-29 08:35:25,822 INFO iPhone: SC_PRICES_URL not set — retail-price margin as before
 2026-12-29T08:35:26+00:00 localhost python3[905291]: 2026-12-29 08:35:26,109 INFO started v2 as @EbayCleanRelayBot; source=-1005637041920 target=-1005618256584; ebay api=on; ai=on; prices=297; reject_mode=short
+2026-12-29T08:47:50+00:00 localhost python3[905291]: 2026-12-29 08:47:50,578 INFO USD rate 45.35 (minfin)
+2026-12-29T08:47:52+00:00 localhost python3[905291]: 2026-12-29 08:47:52,400 INFO item 801095213844: no in 1.8s; reject=['вже недоступний', 'маржа 15% / $55 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $79)']; warn=['батарея невідома — заміну враховано']
+2026-12-29T08:47:52+00:00 localhost python3[905291]: 2026-12-29 08:47:52,401 INFO message 4624: margin / for-parts reject(s) hidden
+2026-12-29T08:56:51+00:00 localhost python3[905291]: 2026-12-29 08:56:51,251 INFO AI model: claude-sonnet-5-6
+2026-12-29T08:56:54+00:00 localhost python3[905291]: 2026-12-29 08:56:54,715 INFO item 801095225877: AI ok in 3.6s (7 img): Mint зі слів продавця — косметику на фото не оцінено. Мультиваріантне оголошення зі стоковими фото т
+2026-12-29T08:56:54+00:00 localhost python3[905291]: 2026-12-29 08:56:54,715 INFO item 801095225877: no in 5.1s; reject=['маржа 29% / $107 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $135)']; warn=["розбіжність з пошуком: пам'ять (128)", 'батарея невідома — заміну враховано']
+2026-12-29T08:56:54+00:00 localhost python3[905291]: 2026-12-29 08:56:54,715 INFO message 4625: margin / for-parts reject(s) hidden
