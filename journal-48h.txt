@@ -1267,3 +1267,7 @@
 2026-12-29T04:58:46+00:00 localhost python3[901448]: 2026-12-29 04:58:46,240 INFO message 4602: margin / for-parts reject(s) hidden
 2026-12-29T05:01:46+00:00 localhost python3[901448]: 2026-12-29 05:01:46,566 INFO item 267885041873: no in 0.5s; reject=['маржа 15% / $102 < 25% і $150']; warn=[]
 2026-12-29T05:01:46+00:00 localhost python3[901448]: 2026-12-29 05:01:46,567 INFO message 4603: margin / for-parts reject(s) hidden
+2026-12-29T05:17:46+00:00 localhost python3[901448]: 2026-12-29 05:17:46,388 INFO item 117585831492: no in 0.4s; reject=["вм'ятина / погнутий корпус: «he screen, some of them deep. Dent with missing paint on the low»", 'сколи / відсутня фарба на корпусі — потрібна заміна корпусу: «some of them deep. Dent with missing paint on the lower right corner, sc»', 'маржа 15% / $164 < 20% і $150']; warn=['є сліди використання (стан 4)']
+2026-12-29T05:17:46+00:00 localhost python3[901448]: 2026-12-29 05:17:46,388 INFO message 4604: margin / for-parts reject(s) hidden
+2026-12-29T05:23:46+00:00 localhost python3[901448]: 2026-12-29 05:23:46,700 INFO item 900206079311: no in 0.4s; reject=['дефект екрана: «5 Plus 256GB Black Unlocked - Display Defect, Read Description The display»', 'неоригінальна / замінена деталь: «o. The glass itself is not cracked. The display will need to be replaced if you want a per»']; warn=['продавець просить читати опис', 'доставка по США не врахована']
+2026-12-29T05:23:46+00:00 localhost python3[901448]: 2026-12-29 05:23:46,700 INFO message 4605: margin / for-parts reject(s) hidden
