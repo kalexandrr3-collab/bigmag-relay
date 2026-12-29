@@ -1251,3 +1251,14 @@
 2026-12-29T03:52:45+00:00 localhost python3[901448]: 2026-12-29 03:52:45,172 INFO message 4589: margin / for-parts reject(s) hidden
 2026-12-29T03:54:44+00:00 localhost python3[901448]: 2026-12-29 03:54:44,813 INFO item 327531499540: no in 0.5s; reject=['маржа 21% / $96 < 25% і $150']; warn=['є сліди використання (стан 4)']
 2026-12-29T03:54:44+00:00 localhost python3[901448]: 2026-12-29 03:54:44,815 INFO message 4590: margin / for-parts reject(s) hidden
+2026-12-29T03:59:45+00:00 localhost python3[901448]: 2026-12-29 03:59:45,002 INFO item 920303418472: no in 0.6s; reject=['тріщина / розбито: «otos  Thanks for looking  Has cracked back and light scratches»', 'маржа 21% / $93 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $122)']; warn=['є сліди використання (стан 4)', 'батарея невідома — заміну враховано']
+2026-12-29T03:59:45+00:00 localhost python3[901448]: 2026-12-29 03:59:45,004 INFO message 4591: margin / for-parts reject(s) hidden
+2026-12-29T04:00:49+00:00 localhost python3[901448]: 2026-12-29 04:00:49,382 INFO item 940201796651: no in 4.7s; reject=['продавець (відгуки як продавця): 98 відгук(ів) як продавець, 97.9% позитивних, негативних: 2; потрібно ≥ 98% позитивних як продавець']; warn=['є сліди використання (стан 4)']
+2026-12-29T04:00:49+00:00 localhost python3[901448]: 2026-12-29 04:00:49,382 INFO message 4592: margin / for-parts reject(s) hidden
+2026-12-29T04:02:44+00:00 localhost python3[901448]: 2026-12-29 04:02:44,886 INFO item 900205955153: no in 0.4s; reject=['маржа 17% / $122 < 25% і $150']; warn=[]
+2026-12-29T04:02:44+00:00 localhost python3[901448]: 2026-12-29 04:02:44,886 INFO message 4593: margin / for-parts reject(s) hidden
+2026-12-29T04:08:45+00:00 localhost python3[901448]: 2026-12-29 04:08:45,517 INFO item 206797512086: no in 0.4s; reject=['тріщина / розбито: «ly flaw is hairline spiderweb cracks on the back glass (see photos»']; warn=['доставка по США не врахована']
+2026-12-29T04:08:45+00:00 localhost python3[901448]: 2026-12-29 04:08:45,518 INFO message 4594: margin / for-parts reject(s) hidden
+2026-12-29T04:08:52+00:00 localhost python3[901448]: 2026-12-29 04:08:52,698 INFO item 377773439478: AI defect in 5.6s (8 img): Екран помітно подряпаний, на кутах рамки є вибоїни; стан батареї не показано.
+2026-12-29T04:08:52+00:00 localhost python3[901448]: 2026-12-29 04:08:52,698 INFO item 377773439478: no in 6.0s; reject=['батарея невідома, а заміна для цієї моделі не робиться', 'маржа 13% / $153 < 20% і $150']; warn=['опис шаблонний — стан не описано', 'доставка по США не врахована']
+2026-12-29T04:08:52+00:00 localhost python3[901448]: 2026-12-29 04:08:52,699 INFO message 4595: margin / for-parts reject(s) hidden
