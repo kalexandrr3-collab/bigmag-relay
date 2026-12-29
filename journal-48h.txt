@@ -1,6 +1,3 @@
-2026-12-27T13:13:13+00:00 localhost python3[847433]: 2026-12-27 13:13:13,472 INFO USD rate 45.20 (minfin)
-2026-12-27T13:13:14+00:00 localhost python3[847433]: 2026-12-27 13:13:14,042 INFO item 128272410041: no in 0.6s; reject=['маржа 22% / $111 < 25% і $150']; warn=['доставка по США не врахована']
-2026-12-27T13:13:14+00:00 localhost python3[847433]: 2026-12-27 13:13:14,042 INFO message 4215: margin / for-parts reject(s) hidden
 2026-12-27T15:06:14+00:00 localhost python3[847433]: 2026-12-27 15:06:14,895 INFO USD rate 45.20 (minfin)
 2026-12-27T15:06:15+00:00 localhost python3[847433]: 2026-12-27 15:06:15,344 INFO item 267883797420: no in 0.4s; reject=['дефект екрана: «es you will see a small black spot on the up corner of the screen that is the only imperfe»', 'маржа 19% / $133 < 25% і $150']; warn=[]
 2026-12-27T15:06:15+00:00 localhost python3[847433]: 2026-12-27 15:06:15,344 INFO message 4216: margin / for-parts reject(s) hidden
@@ -1676,3 +1673,10 @@
 2026-12-29T12:59:10+00:00 localhost python3[905291]: 2026-12-29 12:59:10,585 INFO message 4769: margin / for-parts reject(s) hidden
 2026-12-29T13:01:10+00:00 localhost python3[905291]: 2026-12-29 13:01:10,634 INFO item 287823155204: no in 0.5s; reject=['маржа 9% / $60 < 25% і $150']; warn=[]
 2026-12-29T13:01:10+00:00 localhost python3[905291]: 2026-12-29 13:01:10,636 INFO message 4770: margin / for-parts reject(s) hidden
+2026-12-29T13:12:11+00:00 localhost python3[905291]: 2026-12-29 13:12:11,883 INFO USD rate 45.42 (minfin)
+2026-12-29T13:12:12+00:00 localhost python3[905291]: 2026-12-29 13:12:12,338 INFO item 366911070528: no in 0.4s; reject=['тріщина / розбито: «ack display bezel has visible cracks/chips, as shown in the photos»']; warn=['є сліди використання (стан 4)', 'доставка по США не врахована']
+2026-12-29T13:12:12+00:00 localhost python3[905291]: 2026-12-29 13:12:12,339 INFO message 4771: margin / for-parts reject(s) hidden
+2026-12-29T13:15:10+00:00 localhost python3[905291]: 2026-12-29 13:15:10,829 INFO item 206798306332: no in 0.4s; reject=['дефект екрана: «rks on front by earpiece from screen protector, some marks on back from phone case. Very»', 'маржа 17% / $60 < 25% і $150']; warn=['доставка по США не врахована']
+2026-12-29T13:15:10+00:00 localhost python3[905291]: 2026-12-29 13:15:10,829 INFO message 4772: margin / for-parts reject(s) hidden
+2026-12-29T13:16:10+00:00 localhost python3[905291]: 2026-12-29 13:16:10,345 INFO item 147748551008: no in 0.5s; reject=['дефект екрана: «condition. Many scratches on screen and damaged body. Device is in 100% WORKI»', 'проблема батареї: «ealth: Under 80% (may display service battery message) Apple iPhone 13 128G»', 'маржа 22% / $67 < 25% і $150']; warn=['є сліди використання (стан 4)']
+2026-12-29T13:16:10+00:00 localhost python3[905291]: 2026-12-29 13:16:10,347 INFO message 4773: margin / for-parts reject(s) hidden
