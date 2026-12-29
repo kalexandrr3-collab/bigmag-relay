@@ -1293,3 +1293,15 @@
 2026-12-29T08:09:54+00:00 localhost python3[901448]: 2026-12-29 08:09:54,818 INFO item 138038083594: AI defect in 5.8s (14 img): Діагностика пройдена, але кути корпусу й кришки мають сколи; також подряпаний логотип.
 2026-12-29T08:09:54+00:00 localhost python3[901448]: 2026-12-29 08:09:54,818 INFO item 138038083594: no in 6.3s; reject=['маржа 16% / $92 < 25% і $150']; warn=['є сліди використання (стан 4)', 'доставка по США не врахована']
 2026-12-29T08:09:54+00:00 localhost python3[901448]: 2026-12-29 08:09:54,819 INFO message 4622: margin / for-parts reject(s) hidden
+2026-12-29T08:29:50+00:00 localhost python3[901448]: 2026-12-29 08:29:50,704 INFO USD rate 45.35 (minfin)
+2026-12-29T08:29:56+00:00 localhost python3[901448]: 2026-12-29 08:29:56,373 INFO item 801095174836: AI unclear in 4.5s (7 img): Багатоваріантний лот зі стоковими фото, лише одне реальне фото задніх кришок, конкретний пристрій оц
+2026-12-29T08:29:56+00:00 localhost python3[901448]: 2026-12-29 08:29:56,374 INFO item 801095174836: no in 5.7s; reject=['маржа 29% / $107 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $135)']; warn=['продавець просить читати опис', "розбіжність з пошуком: пам'ять (128)", 'батарея невідома — заміну враховано']
+2026-12-29T08:29:56+00:00 localhost python3[901448]: 2026-12-29 08:29:56,374 INFO message 4623: margin / for-parts reject(s) hidden
+2026-12-29T08:35:25+00:00 localhost systemd[1]: Stopping ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot)...
+2026-12-29T08:35:25+00:00 localhost systemd[1]: ebay-relay.service: Deactivated successfully.
+2026-12-29T08:35:25+00:00 localhost systemd[1]: Stopped ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot).
+2026-12-29T08:35:25+00:00 localhost systemd[1]: ebay-relay.service: Consumed 6.762s CPU time.
+2026-12-29T08:35:25+00:00 localhost systemd[1]: Started ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot).
+2026-12-29T08:35:25+00:00 localhost python3[905291]: 2026-12-29 08:35:25,821 INFO seller feedback check: mode=on, source=Trading API
+2026-12-29T08:35:25+00:00 localhost python3[905291]: 2026-12-29 08:35:25,822 INFO iPhone: SC_PRICES_URL not set — retail-price margin as before
+2026-12-29T08:35:26+00:00 localhost python3[905291]: 2026-12-29 08:35:26,109 INFO started v2 as @EbayCleanRelayBot; source=-1005637041920 target=-1005618256584; ebay api=on; ai=on; prices=297; reject_mode=short
