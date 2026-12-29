@@ -1646,3 +1646,9 @@
 2026-12-29T11:53:10+00:00 localhost python3[905291]: 2026-12-29 11:53:10,153 INFO message 4757: margin / for-parts reject(s) hidden
 2026-12-29T11:55:10+00:00 localhost python3[905291]: 2026-12-29 11:55:10,171 INFO item 227683280980: no in 0.4s; reject=['маржа 16% / $119 < 25% і $150']; warn=['доставка по США не врахована']
 2026-12-29T11:55:10+00:00 localhost python3[905291]: 2026-12-29 11:55:10,174 INFO message 4758: margin / for-parts reject(s) hidden
+2026-12-29T12:08:11+00:00 localhost python3[905291]: 2026-12-29 12:08:11,292 INFO USD rate 45.40 (minfin)
+2026-12-29T12:08:17+00:00 localhost python3[905291]: 2026-12-29 12:08:17,513 INFO item 801095734316: AI unclear in 4.9s (7 img): Переважно стокові фото, реальне лише одне (задня кришка), стан екрана й торців оцінити неможливо.
+2026-12-29T12:08:17+00:00 localhost python3[905291]: 2026-12-29 12:08:17,514 INFO item 801095734316: no in 6.2s; reject=['маржа 21% / $70 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $99)']; warn=['продавець просить читати опис', "розбіжність з пошуком: пам'ять (128)", 'батарея невідома — заміну враховано']
+2026-12-29T12:08:17+00:00 localhost python3[905291]: 2026-12-29 12:08:17,514 INFO message 4759: margin / for-parts reject(s) hidden
+2026-12-29T12:08:18+00:00 localhost python3[905291]: 2026-12-29 12:08:18,236 INFO item 880245499724: no in 0.5s; reject=['тріщина / розбито: «locked 80% Battery Health  ** Cracked back glass ** ** Some wear /»', 'дефект екрана: «locked 80% Battery Health  ** Cracked back glass ** ** Some wear / damage arou»', 'маржа 16% / $88 < 25% і $150']; warn=['продається AS-IS', 'є сліди використання (стан 4)', 'доставка по США не врахована']
+2026-12-29T12:08:18+00:00 localhost python3[905291]: 2026-12-29 12:08:18,237 INFO message 4760: margin / for-parts reject(s) hidden
