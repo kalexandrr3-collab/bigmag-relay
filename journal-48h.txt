@@ -2618,3 +2618,6 @@
 2026-12-30T10:54:10+00:00 localhost python3[920100]: 2026-12-30 10:54:10,516 INFO message 5378: margin / for-parts reject(s) hidden
 2026-12-30T11:36:10+00:00 localhost python3[920100]: 2026-12-30 11:36:10,414 INFO item 407465936361: no in 0.6s; reject=['тріщина / розбито: «s 100% functional despite the Cracked Backdoor, does not impact fun»', 'проблема батареї: «ealth: Under 80% (may display service battery message)   Cleaned, sanitized»', 'маржа: дешевше за SC лише на -17% ($-40) для 4/5, потрібно ≥ 15%']; warn=['є сліди використання (стан 4)']
 2026-12-30T11:36:10+00:00 localhost python3[920100]: 2026-12-30 11:36:10,415 INFO message 5379: margin / for-parts reject(s) hidden
+2026-12-30T11:54:14+00:00 localhost python3[920100]: 2026-12-30 11:54:14,595 INFO USD rate 45.51 (minfin)
+2026-12-30T11:54:15+00:00 localhost python3[920100]: 2026-12-30 11:54:15,078 INFO item 336970079338: no in 0.5s; reject=['маржа: дешевше за SC лише на 0% ($1) для 5/5, потрібно ≥ 8%']; warn=['опис шаблонний — стан не описано', 'доставка по США не врахована']
+2026-12-30T11:54:15+00:00 localhost python3[920100]: 2026-12-30 11:54:15,079 INFO message 5380: margin / for-parts reject(s) hidden
