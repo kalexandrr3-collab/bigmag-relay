@@ -1,5 +1,3 @@
-2026-12-28T13:48:32+00:00 localhost python3[880245]: 2026-12-28 13:48:32,854 INFO item 336966611987: no in 0.4s; reject=['маржа 19% / $121 < 25% і $150']; warn=[]
-2026-12-28T13:48:32+00:00 localhost python3[880245]: 2026-12-28 13:48:32,854 INFO message 4380: margin / for-parts reject(s) hidden
 2026-12-28T13:56:32+00:00 localhost python3[880245]: 2026-12-28 13:56:32,681 INFO item 147747179342: no in 0.4s; reject=["вм'ятина / погнутий корпус: «health 613 cycles   *Has tiny dent on top lid*   If you have any»", 'блокування / MDM / iCloud: «obal Shipping program. If you bypass that and decide to use a 3rd»', 'маржа 15% / $114 < 25% і $150']; warn=['є сліди використання (стан 4)']
 2026-12-28T13:56:32+00:00 localhost python3[880245]: 2026-12-28 13:56:32,682 INFO message 4381: margin / for-parts reject(s) hidden
 2026-12-28T14:03:33+00:00 localhost python3[880245]: 2026-12-28 14:03:33,878 INFO item 840256761490: no in 0.4s; reject=['маржа 22% / $151 < 25% і $150']; warn=[]
@@ -2648,3 +2646,8 @@
 2026-12-30T13:32:12+00:00 localhost python3[920100]: 2026-12-30 13:32:12,600 INFO item 801099648176: no in 0.4s; reject=['маржа: дешевше за SC лише на -7% ($-34) для 4/5, потрібно ≥ 10%']; warn=[]
 2026-12-30T13:32:12+00:00 localhost python3[920100]: 2026-12-30 13:32:12,602 INFO message 5403: margin / for-parts reject(s) hidden
 2026-12-30T13:35:10+00:00 localhost python3[920100]: 2026-12-30 13:35:10,481 INFO item 267886226745: same seller / title / price as a lot within 24h, skipped
+2026-12-30T13:42:11+00:00 localhost python3[920100]: 2026-12-30 13:42:11,401 INFO item 147749943620: no in 0.4s; reject=['вже недоступний']; warn=['опис шаблонний — стан не описано', 'доставка по США не врахована']
+2026-12-30T13:42:11+00:00 localhost python3[920100]: 2026-12-30 13:42:11,402 INFO message 5405: margin / for-parts reject(s) hidden
+2026-12-30T13:49:21+00:00 localhost python3[920100]: 2026-12-30 13:49:21,719 INFO item 801099726561: AI ok in 7.1s (6 img): Явних дефектів не видно, лише дрібні подряпини; торці окремо крупним планом не показані.
+2026-12-30T13:49:22+00:00 localhost python3[920100]: 2026-12-30 13:49:22,947 INFO item 801099726561: buy in 8.7s; reject=[]; warn=['доставка по США не врахована']
+2026-12-30T13:49:23+00:00 localhost python3[920100]: 2026-12-30 13:49:23,258 INFO relayed message 5406 via sendPhoto
