@@ -1,7 +1,3 @@
-2026-12-28T13:56:32+00:00 localhost python3[880245]: 2026-12-28 13:56:32,681 INFO item 147747179342: no in 0.4s; reject=["вм'ятина / погнутий корпус: «health 613 cycles   *Has tiny dent on top lid*   If you have any»", 'блокування / MDM / iCloud: «obal Shipping program. If you bypass that and decide to use a 3rd»', 'маржа 15% / $114 < 25% і $150']; warn=['є сліди використання (стан 4)']
-2026-12-28T13:56:32+00:00 localhost python3[880245]: 2026-12-28 13:56:32,682 INFO message 4381: margin / for-parts reject(s) hidden
-2026-12-28T14:03:33+00:00 localhost python3[880245]: 2026-12-28 14:03:33,878 INFO item 840256761490: no in 0.4s; reject=['маржа 22% / $151 < 25% і $150']; warn=[]
-2026-12-28T14:03:33+00:00 localhost python3[880245]: 2026-12-28 14:03:33,879 INFO message 4382: margin / for-parts reject(s) hidden
 2026-12-28T14:10:38+00:00 localhost python3[880245]: 2026-12-28 14:10:38,486 INFO item 960360245081: AI ok in 4.1s (6 img): Корпус і екран без видимих пошкоджень; «Activate Mac» потребує лише Wi-Fi, блокування не видно.
 2026-12-28T14:10:38+00:00 localhost python3[880245]: 2026-12-28 14:10:38,487 INFO item 960360245081: no in 4.8s; reject=['маржа 19% / $128 < 25% і $150']; warn=['доставка по США не врахована']
 2026-12-28T14:10:38+00:00 localhost python3[880245]: 2026-12-28 14:10:38,487 INFO message 4383: margin / for-parts reject(s) hidden
@@ -2651,3 +2647,10 @@
 2026-12-30T13:49:21+00:00 localhost python3[920100]: 2026-12-30 13:49:21,719 INFO item 801099726561: AI ok in 7.1s (6 img): Явних дефектів не видно, лише дрібні подряпини; торці окремо крупним планом не показані.
 2026-12-30T13:49:22+00:00 localhost python3[920100]: 2026-12-30 13:49:22,947 INFO item 801099726561: buy in 8.7s; reject=[]; warn=['доставка по США не врахована']
 2026-12-30T13:49:23+00:00 localhost python3[920100]: 2026-12-30 13:49:23,258 INFO relayed message 5406 via sendPhoto
+2026-12-30T13:51:11+00:00 localhost python3[920100]: 2026-12-30 13:51:11,375 INFO item 138040781488: no in 0.5s; reject=['маржа: дешевше за SC лише на -13% ($-30) для 4/5, потрібно ≥ 15%']; warn=['є сліди використання (стан 4)']
+2026-12-30T13:51:11+00:00 localhost python3[920100]: 2026-12-30 13:51:11,377 INFO message 5407: margin / for-parts reject(s) hidden
+2026-12-30T13:54:11+00:00 localhost python3[920100]: 2026-12-30 13:54:11,500 INFO item 960367758355: no in 0.5s; reject=['маржа: дешевше за SC лише на -5% ($-11) для 4/5, потрібно ≥ 15%']; warn=['є сліди використання (стан 4)']
+2026-12-30T13:54:11+00:00 localhost python3[920100]: 2026-12-30 13:54:11,501 INFO message 5408: margin / for-parts reject(s) hidden
+2026-12-30T14:04:12+00:00 localhost python3[920100]: 2026-12-30 14:04:12,802 INFO USD rate 45.55 (minfin)
+2026-12-30T14:04:13+00:00 localhost python3[920100]: 2026-12-30 14:04:13,206 INFO item 237287049332: no in 0.4s; reject=["вм'ятина / погнутий корпус: «020). Good condition, minimal dents on exterior. Comes with origi»", 'маржа 6% / $35 < 25% і $150']; warn=[]
+2026-12-30T14:04:13+00:00 localhost python3[920100]: 2026-12-30 14:04:13,206 INFO message 5409: margin / for-parts reject(s) hidden
