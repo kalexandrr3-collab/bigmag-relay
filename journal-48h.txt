@@ -1,10 +1,3 @@
-2026-12-28T12:06:33+00:00 localhost python3[880245]: 2026-12-28 12:06:33,529 INFO USD rate 45.23 (minfin)
-2026-12-28T12:06:34+00:00 localhost python3[880245]: 2026-12-28 12:06:34,096 INFO item 287821218221: same seller / title / price as a lot within 24h, skipped
-2026-12-28T12:13:32+00:00 localhost python3[880245]: 2026-12-28 12:13:32,280 INFO item 257921454746: no in 0.6s; reject=["вм'ятина / погнутий корпус: «cratches, a few tiny cosmetic dents, and a few tiny cosmetic ding»", 'неоригінальна / замінена деталь: «erything else in the listing is free!)\n After-market/generic box, USB cable - all that you»', 'маржа 20% / $154 < 25% і $150']; warn=['є сліди використання (стан 4)']
-2026-12-28T12:13:32+00:00 localhost python3[880245]: 2026-12-28 12:13:32,282 INFO message 4368: margin / for-parts reject(s) hidden
-2026-12-28T12:17:36+00:00 localhost python3[880245]: 2026-12-28 12:17:36,015 INFO item 287821228602: AI ok in 4.2s (7 img): Явних дефектів не видно, але фото темні й трохи розмиті; стан батареї не показано.
-2026-12-28T12:17:37+00:00 localhost python3[880245]: 2026-12-28 12:17:37,553 INFO item 287821228602: buy in 6.1s; reject=[]; warn=['батарея невідома — заміну враховано', 'доставка по США не врахована']
-2026-12-28T12:17:37+00:00 localhost python3[880245]: 2026-12-28 12:17:37,842 INFO relayed message 4369 via sendPhoto
 2026-12-28T12:34:36+00:00 localhost python3[880245]: 2026-12-28 12:34:36,876 INFO item 940200309497: AI ok in 4.0s (15 img): Явних дефектів не видно, батарея 85%, без прив'язки до оператора, у комплекті коробка та чохол.
 2026-12-28T12:34:39+00:00 localhost python3[880245]: 2026-12-28 12:34:39,815 INFO item 940200309497: buy in 7.4s; reject=[]; warn=['доставка по США не врахована']
 2026-12-28T12:34:40+00:00 localhost python3[880245]: 2026-12-28 12:34:40,134 INFO relayed message 4370 via sendPhoto
