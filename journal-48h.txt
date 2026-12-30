@@ -2565,3 +2565,7 @@
 2026-12-30T08:43:30+00:00 localhost python3[905291]: 2026-12-30 08:43:30,800 INFO message 5362: margin / for-parts reject(s) hidden
 2026-12-30T08:45:27+00:00 localhost python3[905291]: 2026-12-30 08:45:27,644 INFO item 128277037884: no in 0.4s; reject=['маржа -3% / $-24 < 20% і $150']; warn=['є сліди використання (стан 4)']
 2026-12-30T08:45:27+00:00 localhost python3[905291]: 2026-12-30 08:45:27,645 INFO message 5363: margin / for-parts reject(s) hidden
+2026-12-30T08:49:28+00:00 localhost python3[905291]: 2026-12-30 08:49:28,450 INFO item 860276880714: no in 0.4s; reject=['маржа 1% / $9 < 20% і $150']; warn=['є сліди використання (стан 4)']
+2026-12-30T08:49:28+00:00 localhost python3[905291]: 2026-12-30 08:49:28,450 INFO message 5364: margin / for-parts reject(s) hidden
+2026-12-30T08:58:30+00:00 localhost python3[905291]: 2026-12-30 08:58:30,653 INFO item 287824646841: no in 0.4s; reject=['неоригінальна / замінена деталь: «ks as intended. The only thing that was replaced was the display with an aftermarket OLED »', 'маржа 1% / $4 < 25% і $150']; warn=[]
+2026-12-30T08:58:30+00:00 localhost python3[905291]: 2026-12-30 08:58:30,654 INFO message 5365: margin / for-parts reject(s) hidden
