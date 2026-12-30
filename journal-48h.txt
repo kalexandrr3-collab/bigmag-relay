@@ -2585,3 +2585,28 @@
 2026-12-30T10:18:11+00:00 localhost python3[905291]: 2026-12-30 10:18:11,257 WARNING item 860277040426: AI failed: AI: HTTP 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.
 2026-12-30T10:18:11+00:00 localhost python3[905291]: 2026-12-30 10:18:11,257 INFO item 860277040426: no in 1.0s; reject=['маржа 9% / $48 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $79)']; warn=['опис шаблонний — стан не описано', 'батарея невідома — заміну враховано', 'доставка по США не врахована', 'AI недоступний — фото не перевірено']
 2026-12-30T10:18:11+00:00 localhost python3[905291]: 2026-12-30 10:18:11,258 INFO message 5373: margin / for-parts reject(s) hidden
+2026-12-30T10:33:12+00:00 localhost python3[905291]: 2026-12-30 10:33:12,667 INFO item 206800197558: no in 0.5s; reject=['проблема батареї: «ble and working properly. The battery needs to be serviced, meaning it ne»', 'маржа 22% / $117 < 25% і $150']; warn=['є сліди використання (стан 4)']
+2026-12-30T10:33:12+00:00 localhost python3[905291]: 2026-12-30 10:33:12,669 INFO message 5374: margin / for-parts reject(s) hidden
+2026-12-30T10:44:02+00:00 localhost systemd[1]: Stopping ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot)...
+2026-12-30T10:44:02+00:00 localhost systemd[1]: ebay-relay.service: Deactivated successfully.
+2026-12-30T10:44:02+00:00 localhost systemd[1]: Stopped ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot).
+2026-12-30T10:44:02+00:00 localhost systemd[1]: ebay-relay.service: Consumed 41.637s CPU time, 44.1M memory peak, 0B memory swap peak.
+2026-12-30T10:44:02+00:00 localhost systemd[1]: Started ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot).
+2026-12-30T10:44:03+00:00 localhost python3[920052]: 2026-12-30 10:44:03,321 INFO seller feedback check: mode=on, source=Trading API
+2026-12-30T10:44:03+00:00 localhost python3[920052]: 2026-12-30 10:44:03,322 INFO iPhone: compared with the SC price list
+2026-12-30T10:44:03+00:00 localhost python3[920052]: 2026-12-30 10:44:03,602 INFO started v2 as @EbayCleanRelayBot; source=-1005637041920 target=-1005618256584; ebay api=on; ai=on; prices=297; reject_mode=short
+2026-12-30T10:44:14+00:00 localhost python3[920052]: 2026-12-30 10:44:14,099 INFO USD rate 45.50 (minfin)
+2026-12-30T10:44:14+00:00 localhost python3[920052]: 2026-12-30 10:44:14,101 WARNING SC prices not loaded (UnicodeEncodeError), keeping the previous list
+2026-12-30T10:44:14+00:00 localhost python3[920052]: 2026-12-30 10:44:14,648 INFO item 366909837292: no in 0.5s; reject=['маржа 12% / $123 < 20% і $150']; warn=['доставка по США не врахована']
+2026-12-30T10:44:14+00:00 localhost python3[920052]: 2026-12-30 10:44:14,648 INFO message 5375: margin / for-parts reject(s) hidden
+2026-12-30T10:46:09+00:00 localhost python3[920052]: 2026-12-30 10:46:09,862 INFO AI model: claude-sonnet-5-6
+2026-12-30T10:46:10+00:00 localhost python3[920052]: 2026-12-30 10:46:10,215 WARNING item 128274791566: AI failed: AI: HTTP 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.
+2026-12-30T10:46:10+00:00 localhost python3[920052]: 2026-12-30 10:46:10,505 INFO item 128274791566: no in 1.3s; reject=['батарея невідома, а заміна для цієї моделі не робиться', 'маржа 5% / $62 < 20% і $150']; warn=['AI недоступний — фото не перевірено']
+2026-12-30T10:46:10+00:00 localhost python3[920052]: 2026-12-30 10:46:10,506 INFO message 5376: margin / for-parts reject(s) hidden
+2026-12-30T10:47:44+00:00 localhost systemd[1]: Stopping ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot)...
+2026-12-30T10:47:44+00:00 localhost systemd[1]: ebay-relay.service: Deactivated successfully.
+2026-12-30T10:47:44+00:00 localhost systemd[1]: Stopped ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot).
+2026-12-30T10:47:44+00:00 localhost systemd[1]: Started ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot).
+2026-12-30T10:47:44+00:00 localhost python3[920100]: 2026-12-30 10:47:44,533 INFO seller feedback check: mode=on, source=Trading API
+2026-12-30T10:47:44+00:00 localhost python3[920100]: 2026-12-30 10:47:44,535 INFO iPhone: compared with the SC price list
+2026-12-30T10:47:44+00:00 localhost python3[920100]: 2026-12-30 10:47:44,804 INFO started v2 as @EbayCleanRelayBot; source=-1005637041920 target=-1005618256584; ebay api=on; ai=on; prices=297; reject_mode=short
