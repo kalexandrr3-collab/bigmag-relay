@@ -4729,3 +4729,10 @@
 {"ts": 1798640531.3138266, "id": "257924905181", "cat": "iphone", "v": "no", "price": 325.0, "ai": false, "margin": 16.0, "why": ["маржа"], "hidden": true, "sfb": null, "sc": true}
 {"ts": 1798640533.0079026, "id": "407466227832", "cat": "iphone", "v": "no", "price": 499.99, "ai": false, "margin": -44.99000000000001, "why": ["дефект за описом", "маржа"], "hidden": true, "sfb": null, "sc": true}
 {"ts": 1798640832.3297656, "id": "920308688806", "cat": "iphone", "v": "no", "price": 640.0, "ai": false, "margin": -8.0, "why": ["маржа"], "hidden": true, "sfb": null, "sc": true}
+{"ts": 1798641373.6448135, "id": "900209986549", "cat": "iphone", "v": "no", "price": 468.0, "ai": false, "margin": -11.0, "why": ["маржа"], "hidden": true, "sfb": null, "sc": true}
+{"ts": 1798641491.7909343, "id": "198901876571", "cat": "macbook", "v": "no", "price": 499.99, "ai": false, "margin": 66.9434429198684, "why": ["дефект за описом", "маржа"], "hidden": true, "sfb": null, "sc": false}
+{"ts": 1798641611.3530507, "id": "206800580928", "cat": "macbook", "v": "no", "price": 474.99, "ai": false, "margin": 95.6934429198684, "why": ["дефект за описом", "маржа"], "hidden": true, "sfb": null, "sc": false}
+{"ts": 1798641733.5935717, "id": "336970309107", "cat": "iphone", "v": "no", "price": 379.99, "ai": false, "margin": 24.00999999999999, "why": ["блокування / оператор", "дефект за описом", "маржа"], "hidden": true, "sfb": null, "sc": true}
+{"ts": 1798641735.0367565, "id": "138040880177", "cat": "iphone", "v": "no", "price": 640.99, "ai": false, "margin": 25.00999999999999, "why": ["дефект за описом", "маржа"], "hidden": true, "sfb": null, "sc": true}
+{"ts": 1798641791.81591, "id": "206800582487", "cat": "iphone", "v": "no", "price": 249.0, "ai": false, "margin": -19.0, "why": ["маржа"], "hidden": true, "sfb": null, "sc": true}
+{"ts": 1798642091.5987477, "id": "147750009693", "cat": "iphone", "v": "no", "price": 540.99, "ai": false, "margin": -53.99000000000001, "why": ["маржа"], "hidden": true, "sfb": null, "sc": true}
