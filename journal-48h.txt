@@ -1,7 +1,3 @@
-2026-12-28T10:08:32+00:00 localhost python3[880245]: 2026-12-28 10:08:32,880 INFO USD rate 45.20 (minfin)
-2026-12-28T10:08:37+00:00 localhost python3[880245]: 2026-12-28 10:08:37,629 INFO item 138036071025: AI ok in 4.1s (7 img): Корпус без помітних дефектів, але на фото MacBook Air M1, а не заявлений M2.
-2026-12-28T10:08:38+00:00 localhost python3[880245]: 2026-12-28 10:08:38,927 INFO item 138036071025: no in 6.0s; reject=['продавець (відгуки як продавця): 1 відгук(ів) як продавець, 100.0% позитивних; менше 5 відгуків як продавець']; warn=['доставка по США не врахована', 'на фото інша модель (MacBook Air M1) — перевірити']
-2026-12-28T10:08:38+00:00 localhost python3[880245]: 2026-12-28 10:08:38,927 INFO message 4366: margin / for-parts reject(s) hidden
 2026-12-28T12:06:33+00:00 localhost python3[880245]: 2026-12-28 12:06:33,529 INFO USD rate 45.23 (minfin)
 2026-12-28T12:06:34+00:00 localhost python3[880245]: 2026-12-28 12:06:34,096 INFO item 287821218221: same seller / title / price as a lot within 24h, skipped
 2026-12-28T12:13:32+00:00 localhost python3[880245]: 2026-12-28 12:13:32,280 INFO item 257921454746: no in 0.6s; reject=["вм'ятина / погнутий корпус: «cratches, a few tiny cosmetic dents, and a few tiny cosmetic ding»", 'неоригінальна / замінена деталь: «erything else in the listing is free!)\n After-market/generic box, USB cable - all that you»', 'маржа 20% / $154 < 25% і $150']; warn=['є сліди використання (стан 4)']
@@ -2581,3 +2577,8 @@
 2026-12-30T09:41:10+00:00 localhost python3[905291]: 2026-12-30 09:41:10,561 INFO message 5369: margin / for-parts reject(s) hidden
 2026-12-30T10:02:10+00:00 localhost python3[905291]: 2026-12-30 10:02:10,552 INFO item 366912660358: no in 0.4s; reject=['маржа 14% / $45 < 25% і $150']; warn=['продається AS-IS', 'є сліди використання (стан 4)']
 2026-12-30T10:02:10+00:00 localhost python3[905291]: 2026-12-30 10:02:10,554 INFO message 5370: margin / for-parts reject(s) hidden
+2026-12-30T10:06:09+00:00 localhost python3[905291]: 2026-12-30 10:06:09,491 INFO item 377777137626: no in 0.4s; reject=['маржа -2% / $-24 < 20% і $150']; warn=['є сліди використання (стан 4)']
+2026-12-30T10:06:09+00:00 localhost python3[905291]: 2026-12-30 10:06:09,491 INFO message 5371: margin / for-parts reject(s) hidden
+2026-12-30T10:09:10+00:00 localhost python3[905291]: 2026-12-30 10:09:10,954 WARNING item 860277024892: AI failed: AI: HTTP 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.
+2026-12-30T10:09:10+00:00 localhost python3[905291]: 2026-12-30 10:09:10,956 INFO item 860277024892: no in 0.7s; reject=['маржа 7% / $31 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $59)']; warn=['опис шаблонний — стан не описано', 'батарея невідома — заміну враховано', 'доставка по США не врахована', 'AI недоступний — фото не перевірено']
+2026-12-30T10:09:10+00:00 localhost python3[905291]: 2026-12-30 10:09:10,956 INFO message 5372: margin / for-parts reject(s) hidden
