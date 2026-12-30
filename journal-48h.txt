@@ -1,12 +1,3 @@
-2026-12-28T18:09:41+00:00 localhost python3[880245]: 2026-12-28 18:09:41,640 INFO item 307357717994: AI defect in 3.9s (9 img): Потрібна заміна топкейса через стерте покриття; батарея зношена (62%, Service Recommended).
-2026-12-28T18:09:41+00:00 localhost python3[880245]: 2026-12-28 18:09:41,641 INFO item 307357717994: no in 4.5s; reject=['маржа 19% / $120 < 25% і $150']; warn=['є сліди використання (стан 4)', 'доставка по США не врахована']
-2026-12-28T18:09:41+00:00 localhost python3[880245]: 2026-12-28 18:09:41,641 INFO message 4426: margin / for-parts reject(s) hidden
-2026-12-28T18:16:43+00:00 localhost python3[880245]: 2026-12-28 18:16:43,210 INFO item 147747465990: AI defect in 4.4s (11 img): Корпус побитий: вм'ятий кут і сколи фарби, потрібна заміна частин корпусу.
-2026-12-28T18:16:43+00:00 localhost python3[880245]: 2026-12-28 18:16:43,210 INFO item 147747465990: no in 5.0s; reject=['маржа 25% / $163 < 25% і $150']; warn=['є сліди використання (стан 4)']
-2026-12-28T18:16:43+00:00 localhost python3[880245]: 2026-12-28 18:16:43,211 INFO message 4427: margin / for-parts reject(s) hidden
-2026-12-28T18:20:42+00:00 localhost python3[880245]: 2026-12-28 18:20:42,570 INFO item 940200940571: AI ok in 4.2s (7 img): Явних дефектів не видно: лише дрібні сліди використання на корпусі, стан батареї не показано.
-2026-12-28T18:20:42+00:00 localhost python3[880245]: 2026-12-28 18:20:42,571 INFO item 940200940571: no in 4.8s; reject=['маржа 25% / $101 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $130)']; warn=['батарея невідома — заміну враховано']
-2026-12-28T18:20:42+00:00 localhost python3[880245]: 2026-12-28 18:20:42,571 INFO message 4428: margin / for-parts reject(s) hidden
 2026-12-28T18:24:39+00:00 localhost python3[880245]: 2026-12-28 18:24:39,278 INFO item 336966930222: no in 0.4s; reject=['тріщина / розбито: «is a genuine Apple part) and cracked back panel (see photos). The»', 'дефект екрана: «peration.    Devices can have screen issues of all types or other minor i»', 'дефект екрана: «re may be screen burns, white spots, other LCD marks, nonfunctional buttons»', 'дефект екрана: «is a genuine Apple part) and cracked back panel (see photos). The IMEI/ESN is»', 'блокування / MDM / iCloud: «show what carrier the device is locked to  If the device is unlocked»', 'маржа 25% / $127 < 25% і $150']; warn=['є сліди використання (стан 4)']
 2026-12-28T18:24:39+00:00 localhost python3[880245]: 2026-12-28 18:24:39,278 INFO message 4429: margin / for-parts reject(s) hidden
 2026-12-28T18:28:37+00:00 localhost python3[880245]: 2026-12-28 18:28:37,242 INFO item 327530915979: no in 0.5s; reject=["вм'ятина / погнутий корпус: «cond photo). There is a small dent on the bottom and some other»", 'маржа 21% / $181 < 25% і $150']; warn=['є сліди використання (стан 4)']
@@ -2879,3 +2870,30 @@
 2026-12-30T18:07:21+00:00 localhost python3[920100]: 2026-12-30 18:07:21,622 INFO relayed message 5556 via sendPhoto
 2026-12-30T18:07:22+00:00 localhost python3[920100]: 2026-12-30 18:07:22,618 INFO item 860278260903: no in 0.7s; reject=['маржа: дешевше за SC лише на 5% ($19) для 4/5, потрібно ≥ 10%']; warn=['є сліди використання (стан 4)']
 2026-12-30T18:07:22+00:00 localhost python3[920100]: 2026-12-30 18:07:22,619 INFO message 5557: margin / for-parts reject(s) hidden
+2026-12-30T18:10:14+00:00 localhost python3[920100]: 2026-12-30 18:10:14,077 INFO USD rate 45.60 (minfin)
+2026-12-30T18:10:16+00:00 localhost python3[920100]: 2026-12-30 18:10:16,664 INFO item 128277784018: no in 2.6s; reject=['продавець (відгуки як продавця): 33 відгук(ів) як продавець, 97.0% позитивних, негативних: 1; потрібно ≥ 98% позитивних як продавець']; warn=['доставка по США не врахована']
+2026-12-30T18:10:16+00:00 localhost python3[920100]: 2026-12-30 18:10:16,664 INFO message 5558: margin / for-parts reject(s) hidden
+2026-12-30T18:10:17+00:00 localhost python3[920100]: 2026-12-30 18:10:17,254 INFO item 880248934810: no in 0.4s; reject=['маржа: дешевше за SC лише на -13% ($-29) для 4/5, потрібно ≥ 15%']; warn=[]
+2026-12-30T18:10:17+00:00 localhost python3[920100]: 2026-12-30 18:10:17,254 INFO message 5559: margin / for-parts reject(s) hidden
+2026-12-30T18:11:16+00:00 localhost python3[920100]: 2026-12-30 18:11:16,082 INFO item 307361000724: no in 0.5s; reject=['маржа: дешевше за SC лише на -20% ($-45) для 4/5, потрібно ≥ 15%']; warn=['є сліди використання (стан 4)']
+2026-12-30T18:11:16+00:00 localhost python3[920100]: 2026-12-30 18:11:16,083 INFO message 5560: margin / for-parts reject(s) hidden
+2026-12-30T18:16:17+00:00 localhost python3[920100]: 2026-12-30 18:16:17,081 INFO item 860278284887: AI ok in 3.4s (9 img): Явних дефектів не видно, на рамці лише легкі сліди використання, батарея 87%.
+2026-12-30T18:16:17+00:00 localhost python3[920100]: 2026-12-30 18:16:17,081 INFO item 860278284887: no in 3.9s; reject=['маржа: дешевше за SC лише на 4% ($13) для 4/5, потрібно ≥ 15%']; warn=['є сліди використання (стан 4)']
+2026-12-30T18:16:17+00:00 localhost python3[920100]: 2026-12-30 18:16:17,082 INFO message 5561: margin / for-parts reject(s) hidden
+2026-12-30T18:17:13+00:00 localhost python3[920100]: 2026-12-30 18:17:13,784 INFO item 117587805144: no in 0.4s; reject=['тріщина / розбито: «d   Pic pictures. Has a small crack on the mouse pad and a crack/»', 'маржа 5% / $42 < 25% і $150']; warn=['є сліди використання (стан 4)', 'доставка по США не врахована']
+2026-12-30T18:17:13+00:00 localhost python3[920100]: 2026-12-30 18:17:13,784 INFO message 5562: margin / for-parts reject(s) hidden
+2026-12-30T18:18:13+00:00 localhost python3[920100]: 2026-12-30 18:18:13,620 INFO item 960368554920: no in 0.4s; reject=['маржа: дешевше за SC лише на 0% ($0) для 5/5, потрібно ≥ 13%']; warn=['доставка по США не врахована']
+2026-12-30T18:18:13+00:00 localhost python3[920100]: 2026-12-30 18:18:13,620 INFO message 5563: margin / for-parts reject(s) hidden
+2026-12-30T18:18:16+00:00 localhost python3[920100]: 2026-12-30 18:18:16,544 INFO item 801100381256: no in 1.8s; reject=['продавець (відгуки як продавця): 0 відгук(ів) як продавець, 100.0% позитивних; менше 5 відгуків як продавець; ціна підозріло низька (менше половини ціни, від якої рахується маржа) — перевірити']; warn=['RAM не вказано в характеристиках — взято з пошуку']
+2026-12-30T18:18:16+00:00 localhost python3[920100]: 2026-12-30 18:18:16,545 INFO message 5564: margin / for-parts reject(s) hidden
+2026-12-30T18:20:21+00:00 localhost python3[920100]: 2026-12-30 18:20:21,990 INFO item 920309312178: AI ok in 4.4s (11 img): Дрібні подряпини на екрані та легкі сліди на рамці; тріщин і вм'ятин не видно.
+2026-12-30T18:20:21+00:00 localhost python3[920100]: 2026-12-30 18:20:21,991 INFO item 920309312178: buy in 8.1s; reject=[]; warn=['доставка по США не врахована']
+2026-12-30T18:20:22+00:00 localhost python3[920100]: 2026-12-30 18:20:22,270 INFO relayed message 5565 via sendPhoto
+2026-12-30T18:20:22+00:00 localhost python3[920100]: 2026-12-30 18:20:22,900 INFO item 257925130301: no in 0.4s; reject=['маржа: дешевше за SC лише на -9% ($-20) для 4/5, потрібно ≥ 15%']; warn=['є сліди використання (стан 4)']
+2026-12-30T18:20:22+00:00 localhost python3[920100]: 2026-12-30 18:20:22,900 INFO message 5566: margin / for-parts reject(s) hidden
+2026-12-30T18:21:13+00:00 localhost python3[920100]: 2026-12-30 18:21:13,340 INFO item 336970598594: no in 0.3s; reject=['тріщина / розбито: «unlocked minor scratches and crack on phone»', 'маржа: дешевше за SC лише на 3% ($5) для 4/5, потрібно ≥ 15%']; warn=['є сліди використання (стан 4)', 'доставка по США не врахована']
+2026-12-30T18:21:13+00:00 localhost python3[920100]: 2026-12-30 18:21:13,340 INFO message 5567: margin / for-parts reject(s) hidden
+2026-12-30T18:21:15+00:00 localhost python3[920100]: 2026-12-30 18:21:15,046 WARNING check failed: eBay getItem 920309312318: HTTP 404
+2026-12-30T18:21:15+00:00 localhost python3[920100]: 2026-12-30 18:21:15,433 INFO relayed message 5568 via sendPhoto
+2026-12-30T18:22:13+00:00 localhost python3[920100]: 2026-12-30 18:22:13,571 INFO item 960368563360: no in 0.6s; reject=['маржа: дешевше за SC лише на -3% ($-6) для 4/5, потрібно ≥ 15%']; warn=['є сліди використання (стан 4)']
+2026-12-30T18:22:13+00:00 localhost python3[920100]: 2026-12-30 18:22:13,571 INFO message 5569: margin / for-parts reject(s) hidden
