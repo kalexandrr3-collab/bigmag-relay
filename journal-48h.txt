@@ -2581,3 +2581,4 @@
 2026-12-30T06:24:34+00:00 localhost python3[905291]: 2026-12-30 06:24:34,769 INFO message 5352: margin / for-parts reject(s) hidden
 2026-12-30T06:29:25+00:00 localhost python3[905291]: 2026-12-30 06:29:25,634 INFO item 267885955591: no in 0.5s; reject=['маржа 7% / $52 < 25% і $150']; warn=[]
 2026-12-30T06:29:25+00:00 localhost python3[905291]: 2026-12-30 06:29:25,634 INFO message 5353: margin / for-parts reject(s) hidden
+2026-12-30T07:00:25+00:00 localhost python3[905291]: 2026-12-30 07:00:25,387 INFO daily stats for 2026-12-29 sent
