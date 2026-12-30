@@ -5038,3 +5038,10 @@
 {"ts": 1798664610.1639912, "id": "168958645708", "cat": "iphone", "v": "no", "price": 584.86, "ai": false, "margin": 32.14999999999998, "why": ["маржа"], "hidden": true, "sfb": null, "sc": true}
 {"ts": 1798664716.9245114, "id": "198902470585", "cat": "iphone", "v": "no", "price": 240.0, "ai": false, "margin": 9.0, "why": ["маржа"], "hidden": true, "sfb": null, "sc": true}
 {"ts": 1798664722.0708792, "id": "267886537037", "cat": "macbook", "v": "no", "price": 400.0, "ai": true, "margin": 5.78947368421052, "why": ["маржа"], "hidden": true, "sfb": null, "sc": false}
+{"ts": 1798665318.340943, "id": "287825551040", "cat": "iphone", "v": "no", "price": 339.99, "ai": false, "margin": -10.990000000000009, "why": ["вже продано / недоступний", "маржа"], "hidden": true, "sfb": null, "sc": true}
+{"ts": 1798665319.0047903, "id": "336970840939", "cat": "iphone", "v": "no", "price": 458.99, "ai": false, "margin": -61.99000000000001, "why": ["блокування / оператор", "дефект за описом", "маржа"], "hidden": true, "sfb": null, "sc": true}
+{"ts": 1798665325.8112166, "id": "366913645161", "cat": "iphone", "v": "buy", "price": 799.0, "ai": true, "margin": 78.0, "why": [], "hidden": false, "sfb": "ok", "sc": true}
+{"ts": 1798665376.10138, "id": "840262996634", "cat": "macbook", "v": "no", "price": 639.99, "ai": false, "margin": 299.9764122807019, "why": ["дефект за описом"], "hidden": true, "sfb": null, "sc": false}
+{"ts": 1798665557.661642, "id": "287825555703", "cat": "iphone", "v": "no", "price": 417.0, "ai": false, "margin": null, "why": ["блокування / оператор", "вже продано / недоступний"], "hidden": true, "sfb": null, "sc": false}
+{"ts": 1798665617.2071056, "id": "168958668688", "cat": "iphone", "v": "no", "price": 539.86, "ai": false, "margin": null, "why": ["дефект за описом"], "hidden": true, "sfb": null, "sc": false}
+{"ts": 1798665916.6291144, "id": "336970852125", "cat": "iphone", "v": "no", "price": 369.99, "ai": false, "margin": -2.990000000000009, "why": ["блокування / оператор", "дефект за описом", "маржа"], "hidden": true, "sfb": null, "sc": true}
