@@ -2616,3 +2616,5 @@
 2026-12-30T10:53:13+00:00 localhost python3[920100]: 2026-12-30 10:53:13,626 INFO message 5377: margin / for-parts reject(s) hidden
 2026-12-30T10:54:10+00:00 localhost python3[920100]: 2026-12-30 10:54:10,516 INFO item 287824776444: no in 0.4s; reject=['маржа: дешевше за SC лише на -12% ($-101) для 4/5, потрібно ≥ 5%']; warn=[]
 2026-12-30T10:54:10+00:00 localhost python3[920100]: 2026-12-30 10:54:10,516 INFO message 5378: margin / for-parts reject(s) hidden
+2026-12-30T11:36:10+00:00 localhost python3[920100]: 2026-12-30 11:36:10,414 INFO item 407465936361: no in 0.6s; reject=['тріщина / розбито: «s 100% functional despite the Cracked Backdoor, does not impact fun»', 'проблема батареї: «ealth: Under 80% (may display service battery message)   Cleaned, sanitized»', 'маржа: дешевше за SC лише на -17% ($-40) для 4/5, потрібно ≥ 15%']; warn=['є сліди використання (стан 4)']
+2026-12-30T11:36:10+00:00 localhost python3[920100]: 2026-12-30 11:36:10,415 INFO message 5379: margin / for-parts reject(s) hidden
