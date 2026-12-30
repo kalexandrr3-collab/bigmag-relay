@@ -2517,3 +2517,7 @@
 2026-12-30T03:23:24+00:00 localhost python3[905291]: 2026-12-30 03:23:24,627 WARNING item 900208553687: AI failed: AI: HTTP 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.
 2026-12-30T03:23:24+00:00 localhost python3[905291]: 2026-12-30 03:23:24,628 INFO item 900208553687: no in 0.8s; reject=['маржа 18% / $122 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $158)']; warn=['батарея невідома — заміну враховано', 'AI недоступний — фото не перевірено']
 2026-12-30T03:23:24+00:00 localhost python3[905291]: 2026-12-30 03:23:24,628 INFO message 5303: margin / for-parts reject(s) hidden
+2026-12-30T03:37:27+00:00 localhost python3[905291]: 2026-12-30 03:37:27,511 INFO USD rate 45.45 (minfin)
+2026-12-30T03:37:28+00:00 localhost python3[905291]: 2026-12-30 03:37:28,447 WARNING item 117586993782: AI failed: AI: HTTP 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.
+2026-12-30T03:37:28+00:00 localhost python3[905291]: 2026-12-30 03:37:28,448 INFO item 117586993782: no in 0.9s; reject=['батарея невідома, а заміна для цієї моделі не робиться', 'маржа 12% / $150 < 20% і $150']; warn=['опис шаблонний — стан не описано', 'AI недоступний — фото не перевірено']
+2026-12-30T03:37:28+00:00 localhost python3[905291]: 2026-12-30 03:37:28,448 INFO message 5304: margin / for-parts reject(s) hidden
