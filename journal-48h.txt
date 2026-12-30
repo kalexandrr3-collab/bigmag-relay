@@ -2586,3 +2586,4 @@
 2026-12-30T07:34:28+00:00 localhost python3[905291]: 2026-12-30 07:34:28,897 WARNING item 227684475140: AI failed: AI: HTTP 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.
 2026-12-30T07:34:28+00:00 localhost python3[905291]: 2026-12-30 07:34:28,898 INFO item 227684475140: no in 0.8s; reject=['батарея невідома, а заміна для цієї моделі не робиться']; warn=['AI недоступний — фото не перевірено']
 2026-12-30T07:34:28+00:00 localhost python3[905291]: 2026-12-30 07:34:28,898 INFO message 5357: margin / for-parts reject(s) hidden
+2026-12-30T07:51:28+00:00 localhost python3[905291]: 2026-12-30 07:51:28,507 INFO item 940204567971: same seller / title / price as a lot within 24h, skipped
