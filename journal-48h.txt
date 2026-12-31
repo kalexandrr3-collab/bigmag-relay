@@ -1,12 +1,3 @@
-2026-12-29T01:13:22+00:00 localhost systemd[1]: ebay-relay.service: Scheduled restart job, restart counter is at 3.
-2026-12-29T01:13:22+00:00 localhost systemd[1]: Started ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot).
-2026-12-29T01:13:22+00:00 localhost python3[901448]: 2026-12-29 01:13:22,995 INFO seller feedback check: mode=on, source=Trading API
-2026-12-29T01:13:23+00:00 localhost python3[901448]: 2026-12-29 01:13:23,263 INFO started v2 as @EbayCleanRelayBot; source=-1005637041920 target=-1005618256584; ebay api=on; ai=on; prices=297; reject_mode=short
-2026-12-29T01:25:43+00:00 localhost python3[901448]: 2026-12-29 01:25:43,795 INFO USD rate 45.30 (minfin)
-2026-12-29T01:25:44+00:00 localhost python3[901448]: 2026-12-29 01:25:44,610 INFO AI model: claude-sonnet-5-6
-2026-12-29T01:25:49+00:00 localhost python3[901448]: 2026-12-29 01:25:49,167 INFO item 237283321564: AI defect in 4.7s (5 img): Продавець прямо вказує на проблемний порт зарядки; видимих пошкоджень корпусу чи екрана немає.
-2026-12-29T01:25:49+00:00 localhost python3[901448]: 2026-12-29 01:25:49,167 INFO item 237283321564: no in 5.4s; reject=['маржа 24% / $190 < 25% і $150']; warn=['доставка по США не врахована']
-2026-12-29T01:25:49+00:00 localhost python3[901448]: 2026-12-29 01:25:49,167 INFO message 4563: margin / for-parts reject(s) hidden
 2026-12-29T01:34:48+00:00 localhost python3[901448]: 2026-12-29 01:34:48,003 INFO item 407462826357: AI ok in 4.8s (4 img): Явних дефектів не видно; Find My Mac увімкнено, перед купівлею продавець має вийти з Apple Account.
 2026-12-29T01:34:48+00:00 localhost python3[901448]: 2026-12-29 01:34:48,004 INFO item 407462826357: no in 5.1s; reject=['маржа 2% / $8 < 25% і $150']; warn=['опис шаблонний — стан не описано', 'доставка по США не врахована']
 2026-12-29T01:34:48+00:00 localhost python3[901448]: 2026-12-29 01:34:48,004 INFO message 4564: margin / for-parts reject(s) hidden
@@ -3217,3 +3208,25 @@
 2026-12-31T01:13:18+00:00 localhost systemd[1]: Started ebay-relay.service - uBuyFirst -> Telegram relay (@EbayCleanRelayBot).
 2026-12-31T01:13:19+00:00 localhost python3[930913]: 2026-12-31 01:13:19,307 INFO seller feedback check: mode=on, source=Trading API
 2026-12-31T01:13:19+00:00 localhost python3[930913]: 2026-12-31 01:13:19,312 INFO iPhone: compared with the SC price list
+2026-12-31T01:13:19+00:00 localhost python3[930913]: 2026-12-31 01:13:19,625 INFO started v2 as @EbayCleanRelayBot; source=-1005637041920 target=-1005618256584; ebay api=on; ai=on; prices=297; reject_mode=short
+2026-12-31T01:14:43+00:00 localhost python3[930913]: 2026-12-31 01:14:43,805 INFO USD rate 45.60 (minfin)
+2026-12-31T01:14:45+00:00 localhost python3[930913]: 2026-12-31 01:14:45,920 INFO SC prices: 56 iPhone positions, list date 28-Dec-2026
+2026-12-31T01:14:46+00:00 localhost python3[930913]: 2026-12-31 01:14:46,745 INFO AI model: claude-sonnet-5-6
+2026-12-31T01:14:56+00:00 localhost python3[930913]: 2026-12-31 01:14:56,186 INFO item 307361493047: AI defect in 9.6s (16 img): Подряпина на екрані, сліди на верхньому торці, батарея зношена (77%), без прив'язки до оператора.
+2026-12-31T01:14:56+00:00 localhost python3[930913]: 2026-12-31 01:14:56,186 INFO item 307361493047: no in 10.3s; reject=['маржа: дешевше за SC лише на 5% ($32) для 4/5, потрібно ≥ 8%']; warn=['опис шаблонний — стан не описано', 'доставка по США не врахована']
+2026-12-31T01:14:56+00:00 localhost python3[930913]: 2026-12-31 01:14:56,186 INFO message 5859: margin / for-parts reject(s) hidden
+2026-12-31T01:14:56+00:00 localhost python3[930913]: 2026-12-31 01:14:56,618 INFO item 307361493047: duplicate within 24h, skipped
+2026-12-31T01:19:29+00:00 localhost python3[930913]: 2026-12-31 01:19:29,061 INFO item 138041971318: AI ok in 3.4s (6 img): Явних дефектів не видно, батарея 84%, є коробка та кабель, блока живлення немає.
+2026-12-31T01:19:29+00:00 localhost python3[930913]: 2026-12-31 01:19:29,062 INFO item 138041971318: check in 7.9s; reject=[]; warn=['доставка по США не врахована', 'продавець (відгуки як продавця): 75 відгук(ів) як продавець, 100.0% позитивних; давно не продавав (жодного відгуку як продавець за 12 міс.) — перевірити']
+2026-12-31T01:19:29+00:00 localhost python3[930913]: 2026-12-31 01:19:29,353 INFO relayed message 5861 via sendPhoto
+2026-12-31T01:22:24+00:00 localhost python3[930913]: 2026-12-31 01:22:24,657 INFO item 336971148709: no in 0.5s; reject=['тріщина / розбито: «gns of where. Most notably, a crack on the back glass case. I did»', 'дефект екрана: «protector off to show the un scratched original screen. Phone comes exactly as pictu»']; warn=['доставка по США не врахована']
+2026-12-31T01:22:24+00:00 localhost python3[930913]: 2026-12-31 01:22:24,658 INFO message 5862: margin / for-parts reject(s) hidden
+2026-12-31T01:23:23+00:00 localhost python3[930913]: 2026-12-31 01:23:23,234 INFO item 267886707017: no in 0.4s; reject=['блокування / оператор: «Hard Drive: \n Carrier Sim Locked: Unlocked AT&T WIRELESS»', "неоригінальна / замінена деталь: «functions as intended. The presence of third-party parts does not affect the phone's overa»", 'маржа: дешевше за SC лише на -3% ($-10) для 5/5, потрібно ≥ 10%']; warn=[]
+2026-12-31T01:23:23+00:00 localhost python3[930913]: 2026-12-31 01:23:23,234 INFO message 5863: margin / for-parts reject(s) hidden
+2026-12-31T01:25:31+00:00 localhost python3[930913]: 2026-12-31 01:25:31,556 INFO item 168959013797: AI ok in 4.7s (6 img): Mint зі слів продавця — косметику на фото не оцінено. Батарея 86%, явних дефектів немає; номер NLFD3
+2026-12-31T01:25:31+00:00 localhost python3[930913]: 2026-12-31 01:25:31,556 INFO item 168959013797: buy in 9.1s; reject=[]; warn=['доставка по США не врахована']
+2026-12-31T01:25:31+00:00 localhost python3[930913]: 2026-12-31 01:25:31,866 INFO relayed message 5864 via sendPhoto
+2026-12-31T01:25:32+00:00 localhost python3[930913]: 2026-12-31 01:25:32,499 INFO item 900211173187: no in 0.4s; reject=['маржа: дешевше за SC лише на -5% ($-28) для 5/5, потрібно ≥ 8%']; warn=[]
+2026-12-31T01:25:32+00:00 localhost python3[930913]: 2026-12-31 01:25:32,499 INFO message 5865: margin / for-parts reject(s) hidden
+2026-12-31T01:28:24+00:00 localhost python3[930913]: 2026-12-31 01:28:24,724 INFO item 307361505686: no in 0.5s; reject=['маржа: дешевше за SC лише на -9% ($-49) для 4/5, потрібно ≥ 8%']; warn=['доставка по США не врахована']
+2026-12-31T01:28:24+00:00 localhost python3[930913]: 2026-12-31 01:28:24,725 INFO message 5866: margin / for-parts reject(s) hidden
