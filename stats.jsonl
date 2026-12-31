@@ -5298,3 +5298,6 @@
 {"ts": 1798721805.3760324, "id": "801102957265", "cat": "iphone", "v": "check", "price": 283.0, "ai": true, "margin": null, "why": [], "hidden": false, "sfb": "ok", "sc": false}
 {"ts": 1798721811.9395676, "id": "801102957577", "cat": "iphone", "v": "check", "price": 187.0, "ai": true, "margin": 62.0, "why": [], "hidden": false, "sfb": "ok", "sc": true}
 {"ts": 1798721918.1430743, "id": "900212462917", "cat": "iphone", "v": "no", "price": 250.0, "ai": false, "margin": 83.0, "why": ["продавець: відгуки як продавця"], "hidden": true, "sfb": "hide", "sc": true}
+{"ts": 1798722636.7035031, "id": "801103004984", "cat": "iphone", "v": "no", "price": 255.0, "ai": false, "margin": 17.0, "why": ["маржа"], "hidden": true, "sfb": null, "sc": true}
+{"ts": 1798722696.499751, "id": "287826806353", "cat": "iphone", "v": "no", "price": 479.99, "ai": false, "margin": 152.01, "why": ["блокування / оператор", "дефект за описом"], "hidden": true, "sfb": null, "sc": true}
+{"ts": 1798723063.5617654, "id": "287826816155", "cat": "iphone", "v": "no", "price": 520.99, "ai": true, "margin": 152.01, "why": ["дефект на фото / в описі (AI)"], "hidden": true, "sfb": null, "sc": true}
