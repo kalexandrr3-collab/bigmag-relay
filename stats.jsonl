@@ -5317,3 +5317,11 @@
 {"ts": 1798728396.7151682, "id": "147751253052", "cat": "iphone", "v": "no", "price": 300.0, "ai": false, "margin": 0.0, "why": ["маржа"], "hidden": true, "sfb": null, "sc": true}
 {"ts": 1798728640.3369765, "id": "307362492379", "cat": "iphone", "v": "no", "price": 219.0, "ai": false, "margin": 114.0, "why": ["дефект за описом"], "hidden": true, "sfb": null, "sc": true}
 {"ts": 1798728697.2848752, "id": "198904042497", "cat": "iphone", "v": "no", "price": 228.0, "ai": false, "margin": -9.0, "why": ["маржа"], "hidden": true, "sfb": null, "sc": true}
+{"ts": 1798728882.2361622, "id": "168960245447", "cat": "iphone", "v": "no", "price": 635.0, "ai": true, "margin": 16.0, "why": ["маржа"], "hidden": true, "sfb": null, "sc": true}
+{"ts": 1798728940.4110904, "id": "198904045313", "cat": "iphone", "v": "no", "price": 249.61, "ai": false, "margin": -36.940000000000026, "why": ["маржа"], "hidden": true, "sfb": null, "sc": true}
+{"ts": 1798729176.698549, "id": "147751259590", "cat": "iphone", "v": "no", "price": 849.99, "ai": false, "margin": -62.99000000000001, "why": ["дефект за описом", "маржа"], "hidden": true, "sfb": null, "sc": true}
+{"ts": 1798729178.260631, "id": "227686542979", "cat": "iphone", "v": "no", "price": 629.99, "ai": false, "margin": 2.009999999999991, "why": ["блокування / оператор", "маржа"], "hidden": true, "sfb": null, "sc": true}
+{"ts": 1798729242.0461917, "id": "407468463815", "cat": "iphone", "v": "no", "price": 398.0, "ai": true, "margin": -1.0, "why": ["маржа"], "hidden": true, "sfb": null, "sc": true}
+{"ts": 1798729242.6898286, "id": "267887136228", "cat": "iphone", "v": "no", "price": 509.99, "ai": false, "margin": 31.00999999999999, "why": ["маржа"], "hidden": true, "sfb": null, "sc": true}
+{"ts": 1798729296.926924, "id": "257926484313", "cat": "iphone", "v": "no", "price": 699.99, "ai": false, "margin": -26.99000000000001, "why": ["маржа"], "hidden": true, "sfb": null, "sc": true}
+{"ts": 1798729542.3967993, "id": "257926487165", "cat": "iphone", "v": "no", "price": 889.99, "ai": false, "margin": -12.990000000000009, "why": ["маржа"], "hidden": true, "sfb": null, "sc": true}
