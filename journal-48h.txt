@@ -1,26 +1,3 @@
-2026-12-29T21:55:21+00:00 localhost python3[905291]: 2026-12-29 21:55:21,860 WARNING item 198900373467: AI failed: AI: HTTP 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.
-2026-12-29T21:55:21+00:00 localhost python3[905291]: 2026-12-29 21:55:21,861 INFO item 198900373467: no in 0.8s; reject=['маржа 22% / $161 < 25% і $150']; warn=['є сліди використання (стан 4)', 'AI недоступний — фото не перевірено']
-2026-12-29T21:55:21+00:00 localhost python3[905291]: 2026-12-29 21:55:21,861 INFO message 5156: margin / for-parts reject(s) hidden
-2026-12-29T21:55:23+00:00 localhost python3[905291]: 2026-12-29 21:55:23,799 INFO item 287823822715: same seller / title / price as a lot within 24h, skipped
-2026-12-29T21:55:25+00:00 localhost python3[905291]: 2026-12-29 21:55:25,176 INFO item 237285377869: no in 0.5s; reject=['маржа 12% / $61 < 25% і $150']; warn=[]
-2026-12-29T21:55:25+00:00 localhost python3[905291]: 2026-12-29 21:55:25,176 INFO message 5158: margin / for-parts reject(s) hidden
-2026-12-29T21:56:21+00:00 localhost python3[905291]: 2026-12-29 21:56:21,311 INFO item 307359556464: no in 0.5s; reject=["вм'ятина / погнутий корпус: «the form of scratches, minor dents and/or black markings on the»", 'маржа 0% / $1 < 25% і $150']; warn=['продавець просить читати опис', 'є сліди використання (стан 4)']
-2026-12-29T21:56:21+00:00 localhost python3[905291]: 2026-12-29 21:56:21,312 INFO message 5159: margin / for-parts reject(s) hidden
-2026-12-29T21:56:22+00:00 localhost python3[905291]: 2026-12-29 21:56:22,596 INFO item 840260378192: no in 0.4s; reject=['маржа 12% / $40 < 25% і $150']; warn=['є сліди використання (стан 4)']
-2026-12-29T21:56:22+00:00 localhost python3[905291]: 2026-12-29 21:56:22,597 INFO message 5160: margin / for-parts reject(s) hidden
-2026-12-29T22:02:22+00:00 localhost python3[905291]: 2026-12-29 22:02:22,314 WARNING item 366911700771: AI failed: AI: HTTP 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.
-2026-12-29T22:02:22+00:00 localhost python3[905291]: 2026-12-29 22:02:22,315 INFO item 366911700771: no in 0.8s; reject=['батарея невідома, а заміна для цієї моделі не робиться', 'маржа 9% / $99 < 20% і $150']; warn=['опис шаблонний — стан не описано', 'доставка по США не врахована', 'AI недоступний — фото не перевірено']
-2026-12-29T22:02:22+00:00 localhost python3[905291]: 2026-12-29 22:02:22,315 INFO message 5161: margin / for-parts reject(s) hidden
-2026-12-29T22:05:21+00:00 localhost python3[905291]: 2026-12-29 22:05:21,686 INFO item 147749047919: no in 0.4s; reject=['дефект екрана: «battery 🔋 health. There is a dead pixel (black spot) on the screen (shown in the picture),»']; warn=[]
-2026-12-29T22:05:21+00:00 localhost python3[905291]: 2026-12-29 22:05:21,688 INFO message 5162: margin / for-parts reject(s) hidden
-2026-12-29T22:05:23+00:00 localhost python3[905291]: 2026-12-29 22:05:23,441 INFO item 147749047804: same seller / title / price as a lot within 24h, skipped
-2026-12-29T22:06:21+00:00 localhost python3[905291]: 2026-12-29 22:06:21,834 INFO item 366911708311: no in 0.4s; reject=['маржа 3% / $21 < 25% і $150']; warn=['є сліди використання (стан 4)']
-2026-12-29T22:06:21+00:00 localhost python3[905291]: 2026-12-29 22:06:21,835 INFO message 5164: margin / for-parts reject(s) hidden
-2026-12-29T22:09:22+00:00 localhost python3[905291]: 2026-12-29 22:09:22,089 WARNING item 920306028437: AI failed: AI: HTTP 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.
-2026-12-29T22:09:22+00:00 localhost python3[905291]: 2026-12-29 22:09:22,089 INFO item 920306028437: no in 0.8s; reject=['маржа 5% / $23 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $59)']; warn=['батарея невідома — заміну враховано', 'AI недоступний — фото не перевірено']
-2026-12-29T22:09:22+00:00 localhost python3[905291]: 2026-12-29 22:09:22,090 INFO message 5165: margin / for-parts reject(s) hidden
-2026-12-29T22:09:23+00:00 localhost python3[905291]: 2026-12-29 22:09:23,552 INFO item 128276360479: no in 0.5s; reject=["вм'ятина / погнутий корпус: «n fair condition with scuffs, dents, scratches, and overall wear,»", 'маржа 21% / $119 < 25% і $150']; warn=['є сліди використання (стан 4)']
-2026-12-29T22:09:23+00:00 localhost python3[905291]: 2026-12-29 22:09:23,553 INFO message 5166: margin / for-parts reject(s) hidden
 2026-12-29T22:14:22+00:00 localhost python3[905291]: 2026-12-29 22:14:22,031 INFO item 860275620413: no in 0.8s; reject=['маржа 12% / $40 < 25% і $150']; warn=['є сліди використання (стан 4)']
 2026-12-29T22:14:22+00:00 localhost python3[905291]: 2026-12-29 22:14:22,032 INFO message 5167: margin / for-parts reject(s) hidden
 2026-12-29T22:14:24+00:00 localhost python3[905291]: 2026-12-29 22:14:24,055 WARNING item 147749053886: AI failed: AI: HTTP 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.
@@ -2756,3 +2733,25 @@
 2026-12-31T21:52:44+00:00 localhost python3[942606]: 2026-12-31 21:52:44,337 INFO message 6232: margin / for-parts reject(s) hidden
 2026-12-31T21:52:44+00:00 localhost python3[942606]: 2026-12-31 21:52:44,960 INFO item 336972635631: no in 0.4s; reject=['дефект екрана: «n | White Titanium | UNLOCKED LCD black spot on screen (see photos). The I»', 'дефект екрана: «Titanium | UNLOCKED LCD black spot on screen (see photos). The IMEI/ESN is»', 'блокування / MDM / iCloud: «show what carrier the device is locked to  If the device is unlocked»']; warn=['є сліди використання (стан 4)']
 2026-12-31T21:52:44+00:00 localhost python3[942606]: 2026-12-31 21:52:44,960 INFO message 6233: margin / for-parts reject(s) hidden
+2026-12-31T21:55:42+00:00 localhost python3[942606]: 2026-12-31 21:55:42,631 INFO item 940208473804: no in 0.4s; reject=["вм'ятина / погнутий корпус: «iceable scratches, scuffs, or dings on the screen or body, howeve»", 'маржа: дешевше за SC лише на -11% ($-95) для 4/5, потрібно ≥ 5%']; warn=['є сліди використання (стан 4)']
+2026-12-31T21:55:42+00:00 localhost python3[942606]: 2026-12-31 21:55:42,631 INFO message 6234: margin / for-parts reject(s) hidden
+2026-12-31T21:55:43+00:00 localhost python3[942606]: 2026-12-31 21:55:43,905 INFO item 287827449918: no in 0.4s; reject=["вм'ятина / погнутий корпус: «iceable scratches, scuffs, or dings on the screen or body, howeve»", 'маржа 2% / $17 < 25% і $150']; warn=['є сліди використання (стан 4)']
+2026-12-31T21:55:43+00:00 localhost python3[942606]: 2026-12-31 21:55:43,906 INFO message 6235: margin / for-parts reject(s) hidden
+2026-12-31T21:55:44+00:00 localhost python3[942606]: 2026-12-31 21:55:44,941 INFO item 940208473531: no in 0.4s; reject=["вм'ятина / погнутий корпус: «iceable scratches, scuffs, or dings on the screen or body, howeve»", 'маржа 2% / $11 < 25% і $150']; warn=['є сліди використання (стан 4)']
+2026-12-31T21:55:44+00:00 localhost python3[942606]: 2026-12-31 21:55:44,941 INFO message 6236: margin / for-parts reject(s) hidden
+2026-12-31T21:57:42+00:00 localhost python3[942606]: 2026-12-31 21:57:42,859 INFO item 377781727287: no in 0.4s; reject=['маржа: дешевше за SC лише на 1% ($7) для 5/5, потрібно ≥ 5%']; warn=[]
+2026-12-31T21:57:42+00:00 localhost python3[942606]: 2026-12-31 21:57:42,859 INFO message 6237: margin / for-parts reject(s) hidden
+2026-12-31T22:00:42+00:00 localhost python3[942606]: 2026-12-31 22:00:42,767 INFO item 860281676888: no in 0.4s; reject=['маржа: дешевше за SC лише на 0% ($0) для 4/5, потрібно ≥ 15%']; warn=['є сліди використання (стан 4)']
+2026-12-31T22:00:42+00:00 localhost python3[942606]: 2026-12-31 22:00:42,769 INFO message 6238: margin / for-parts reject(s) hidden
+2026-12-31T22:00:44+00:00 localhost python3[942606]: 2026-12-31 22:00:44,895 INFO item 237289891556: no in 0.4s; reject=['маржа: дешевше за SC лише на -11% ($-25) для 4/5, потрібно ≥ 15%']; warn=['доставка по США не врахована']
+2026-12-31T22:00:44+00:00 localhost python3[942606]: 2026-12-31 22:00:44,896 INFO message 6239: margin / for-parts reject(s) hidden
+2026-12-31T22:01:43+00:00 localhost python3[942606]: 2026-12-31 22:01:43,723 INFO item 960372787214: no in 0.4s; reject=['маржа: дешевше за SC лише на 2% ($4) для 4/5, потрібно ≥ 15%']; warn=['є сліди використання (стан 4)']
+2026-12-31T22:01:43+00:00 localhost python3[942606]: 2026-12-31 22:01:43,723 INFO message 6240: margin / for-parts reject(s) hidden
+2026-12-31T22:01:45+00:00 localhost python3[942606]: 2026-12-31 22:01:45,666 INFO item 820549341822: no in 0.4s; reject=['маржа: дешевше за SC лише на -6% ($-21) для 4/5, потрібно ≥ 15%']; warn=['доставка по США не врахована']
+2026-12-31T22:01:45+00:00 localhost python3[942606]: 2026-12-31 22:01:45,667 INFO message 6241: margin / for-parts reject(s) hidden
+2026-12-31T22:02:49+00:00 localhost python3[942606]: 2026-12-31 22:02:49,647 INFO item 147751725189: AI defect in 7.2s (12 img): Батарея 97%, але продавець визнає відчутні подряпини екрана; корпус із незначними слідами використан
+2026-12-31T22:02:49+00:00 localhost python3[942606]: 2026-12-31 22:02:49,648 INFO item 147751725189: no in 7.6s; reject=['маржа: дешевше за SC лише на 9% ($20) для 4/5, потрібно ≥ 15%']; warn=['є сліди використання (стан 4)']
+2026-12-31T22:02:49+00:00 localhost python3[942606]: 2026-12-31 22:02:49,648 INFO message 6242: margin / for-parts reject(s) hidden
+2026-12-31T22:06:48+00:00 localhost python3[942606]: 2026-12-31 22:06:48,434 INFO item 336972655450: AI ok in 5.6s (9 img): Лише дрібні подряпини й сліди на кришці та дні; кабель живлення не входить.
+2026-12-31T22:06:48+00:00 localhost python3[942606]: 2026-12-31 22:06:48,435 INFO item 336972655450: no in 6.0s; reject=['маржа 2% / $12 < 25% і $150']; warn=['є сліди використання (стан 4)']
+2026-12-31T22:06:48+00:00 localhost python3[942606]: 2026-12-31 22:06:48,435 INFO message 6243: margin / for-parts reject(s) hidden
