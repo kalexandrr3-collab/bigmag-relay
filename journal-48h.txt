@@ -3340,3 +3340,14 @@
 2026-12-31T05:28:30+00:00 localhost python3[930913]: 2026-12-31 05:28:30,598 INFO message 5957: margin / for-parts reject(s) hidden
 2026-12-31T05:28:32+00:00 localhost python3[930913]: 2026-12-31 05:28:32,310 INFO item 128278526779: no in 0.4s; reject=["вм'ятина / погнутий корпус: «scratch on the screen   minor dings around the edges. Rated 8.5/1»", 'маржа: дешевше за SC лише на -9% ($-33) для 4/5, потрібно ≥ 10%']; warn=['є сліди використання (стан 4)']
 2026-12-31T05:28:32+00:00 localhost python3[930913]: 2026-12-31 05:28:32,310 INFO message 5958: margin / for-parts reject(s) hidden
+2026-12-31T05:31:28+00:00 localhost python3[930913]: 2026-12-31 05:31:28,707 INFO item 801101928798: no in 1.5s; reject=['маржа: дешевше за SC лише на 8% ($21) для 4/5, потрібно ≥ 17%']; warn=['продавець просить читати опис', 'є сліди використання (стан 4)']
+2026-12-31T05:31:28+00:00 localhost python3[930913]: 2026-12-31 05:31:28,708 INFO message 5959: margin / for-parts reject(s) hidden
+2026-12-31T05:36:27+00:00 localhost python3[930913]: 2026-12-31 05:36:27,307 INFO item 287826200832: no in 0.4s; reject=['маржа: дешевше за SC лише на -15% ($-52) для 4/5, потрібно ≥ 15%']; warn=['є сліди використання (стан 4)']
+2026-12-31T05:36:27+00:00 localhost python3[930913]: 2026-12-31 05:36:27,309 INFO message 5960: margin / for-parts reject(s) hidden
+2026-12-31T05:36:29+00:00 localhost python3[930913]: 2026-12-31 05:36:29,114 WARNING no listing link found; entity types=[]; links=[]
+2026-12-31T05:36:29+00:00 localhost python3[930913]: 2026-12-31 05:36:29,114 INFO message 5961: photo without a listing link skipped (lot hidden or unknown)
+2026-12-31T05:38:35+00:00 localhost python3[930913]: 2026-12-31 05:38:35,946 INFO item 267886855382: AI ok in 3.7s (4 img): Видимих дефектів немає, але батарея зношена (74%); торці окремо не сфотографовані.
+2026-12-31T05:38:35+00:00 localhost python3[930913]: 2026-12-31 05:38:35,947 INFO item 267886855382: buy in 6.9s; reject=[]; warn=[]
+2026-12-31T05:38:36+00:00 localhost python3[930913]: 2026-12-31 05:38:36,238 INFO relayed message 5962 via sendPhoto
+2026-12-31T05:40:29+00:00 localhost python3[930913]: 2026-12-31 05:40:29,269 INFO item 801101953220: no in 1.4s; reject=['вже недоступний', 'маржа: дешевше за SC лише на 2% ($5) для 5/5, потрібно ≥ 15%']; warn=[]
+2026-12-31T05:40:29+00:00 localhost python3[930913]: 2026-12-31 05:40:29,271 INFO message 5963: margin / for-parts reject(s) hidden
