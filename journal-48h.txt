@@ -1,16 +1,3 @@
-2026-12-29T15:09:14+00:00 localhost python3[905291]: 2026-12-29 15:09:14,820 INFO item 801096274502: AI ok in 3.3s (9 img): Mint зі слів продавця — косметику на фото не оцінено. Переважно стокові фото, пам'ять обирається зі
-2026-12-29T15:09:14+00:00 localhost python3[905291]: 2026-12-29 15:09:14,820 INFO item 801096274502: no in 5.0s; reject=['маржа 17% / $73 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $97)']; warn=['батарея невідома — заміну враховано']
-2026-12-29T15:09:14+00:00 localhost python3[905291]: 2026-12-29 15:09:14,823 INFO message 4821: margin / for-parts reject(s) hidden
-2026-12-29T15:15:12+00:00 localhost python3[905291]: 2026-12-29 15:15:12,186 INFO item 257923247674: no in 0.8s; reject=["вм'ятина / погнутий корпус: «zel shows a few tiny cosmetic dings   The housing exhibits light»", 'неоригінальна / замінена деталь: «erything else in the listing is free!)\n After-market/generic box, USB cable - all that you»', 'маржа 12% / $104 < 25% і $150']; warn=['продавець просить читати опис']
-2026-12-29T15:15:12+00:00 localhost python3[905291]: 2026-12-29 15:15:12,188 INFO message 4822: margin / for-parts reject(s) hidden
-2026-12-29T15:18:16+00:00 localhost python3[905291]: 2026-12-29 15:18:16,779 INFO item 227683475429: AI ok in 5.9s (13 img): Явних дефектів не видно; на корпусі цятки, схожі на бруд, варто перевірити після чищення.
-2026-12-29T15:18:16+00:00 localhost python3[905291]: 2026-12-29 15:18:16,779 INFO item 227683475429: no in 6.4s; reject=['батарея невідома, а заміна для цієї моделі не робиться', 'маржа 9% / $101 < 20% і $150']; warn=[]
-2026-12-29T15:18:16+00:00 localhost python3[905291]: 2026-12-29 15:18:16,779 INFO message 4823: margin / for-parts reject(s) hidden
-2026-12-29T15:18:18+00:00 localhost python3[905291]: 2026-12-29 15:18:18,480 INFO USD rate 45.49 (minfin)
-2026-12-29T15:18:18+00:00 localhost python3[905291]: 2026-12-29 15:18:18,956 INFO item 287823316997: no in 0.5s; reject=['не працює / на запчастини: «se note that the Touch Bar is not working / unresponsive; physical Esc»', "вм'ятина / погнутий корпус: «th light cosmetic corner wear/dings and minor scuffing along the»", 'блокування / MDM / iCloud: «Activation Lock, or business MDM locks.»', 'маржа 3% / $16 < 25% і $150']; warn=['є сліди використання (стан 4)']
-2026-12-29T15:18:18+00:00 localhost python3[905291]: 2026-12-29 15:18:18,957 INFO message 4824: margin / for-parts reject(s) hidden
-2026-12-29T15:21:11+00:00 localhost python3[905291]: 2026-12-29 15:21:11,307 INFO item 257923252358: no in 0.4s; reject=['маржа 14% / $98 < 25% і $150']; warn=['продавець просить читати опис', 'заміна деталі (Apple?) — перевірити оригінальність']
-2026-12-29T15:21:11+00:00 localhost python3[905291]: 2026-12-29 15:21:11,309 INFO message 4825: margin / for-parts reject(s) hidden
 2026-12-29T15:23:12+00:00 localhost python3[905291]: 2026-12-29 15:23:12,387 INFO item 206798505205: no in 0.4s; reject=["вм'ятина / погнутий корпус: «zel shows a few tiny cosmetic dings and one tiny cosmetic dent  N»", 'неоригінальна / замінена деталь: «erything else in the listing is free!)\n After-market/generic box, USB cable - all that you»', 'маржа 1% / $15 < 20% і $150']; warn=[]
 2026-12-29T15:23:12+00:00 localhost python3[905291]: 2026-12-29 15:23:12,387 INFO message 4826: margin / for-parts reject(s) hidden
 2026-12-29T15:25:11+00:00 localhost python3[905291]: 2026-12-29 15:25:11,562 INFO item 257923253860: no in 0.7s; reject=['неоригінальна / замінена деталь: «erything else in the listing is free!)\n After-market/generic box, USB cable - all that you»', 'маржа 10% / $70 < 25% і $150']; warn=['продавець просить читати опис']
@@ -3072,3 +3059,17 @@
 2026-12-31T15:01:36+00:00 localhost python3[942606]: 2026-12-31 15:01:36,926 INFO message 6035: margin / for-parts reject(s) hidden
 2026-12-31T15:05:42+00:00 localhost python3[942606]: 2026-12-31 15:05:42,395 INFO item 257926487165: no in 0.4s; reject=['маржа: дешевше за SC лише на -1% ($-13) для 5/5, потрібно ≥ 5%']; warn=[]
 2026-12-31T15:05:42+00:00 localhost python3[942606]: 2026-12-31 15:05:42,396 INFO message 6036: margin / for-parts reject(s) hidden
+2026-12-31T15:08:37+00:00 localhost python3[942606]: 2026-12-31 15:08:37,206 INFO item 307362519667: no in 0.5s; reject=["вм'ятина / погнутий корпус: «Green (Unlocked).   Phone has dings and scratches as seen in pict»", 'маржа: дешевше за SC лише на -4% ($-8) для 4/5, потрібно ≥ 15%']; warn=['є сліди використання (стан 4)']
+2026-12-31T15:08:37+00:00 localhost python3[942606]: 2026-12-31 15:08:37,206 INFO message 6037: margin / for-parts reject(s) hidden
+2026-12-31T15:09:36+00:00 localhost python3[942606]: 2026-12-31 15:09:36,652 INFO item 257926493045: no in 0.4s; reject=['маржа: дешевше за SC лише на -4% ($-43) для 5/5, потрібно ≥ 5%']; warn=[]
+2026-12-31T15:09:36+00:00 localhost python3[942606]: 2026-12-31 15:09:36,653 INFO message 6038: margin / for-parts reject(s) hidden
+2026-12-31T15:14:58+00:00 localhost python3[942606]: 2026-12-31 15:14:58,711 INFO item 840265190311: AI ok in 7.9s (8 img): На одному фото світла пляма на кришці, на інших її немає; уточніть у продавця. RAM 8 ГБ.
+2026-12-31T15:14:58+00:00 localhost python3[942606]: 2026-12-31 15:14:58,712 INFO item 840265190311: no in 14.3s; reject=['AI: специфікація не збігається з пошуком']; warn=['моделі немає в прайсі — маржу не пораховано']
+2026-12-31T15:14:58+00:00 localhost python3[942606]: 2026-12-31 15:14:58,712 INFO message 6039: margin / for-parts reject(s) hidden
+2026-12-31T15:15:48+00:00 localhost python3[942606]: 2026-12-31 15:15:48,346 INFO item 960371757883: AI ok in 5.0s (3 img): Явних дефектів не видно, без прив'язки до оператора; фото торців немає.
+2026-12-31T15:15:48+00:00 localhost python3[942606]: 2026-12-31 15:15:48,346 INFO item 960371757883: buy in 10.9s; reject=[]; warn=[]
+2026-12-31T15:15:48+00:00 localhost python3[942606]: 2026-12-31 15:15:48,717 INFO relayed message 6040 via sendPhoto
+2026-12-31T15:19:36+00:00 localhost python3[942606]: 2026-12-31 15:19:36,899 INFO item 198904073379: no in 0.4s; reject=['маржа: дешевше за SC лише на -16% ($-75) для 4/5, потрібно ≥ 10%']; warn=['є сліди використання (стан 4)']
+2026-12-31T15:19:36+00:00 localhost python3[942606]: 2026-12-31 15:19:36,901 INFO message 6041: margin / for-parts reject(s) hidden
+2026-12-31T15:19:38+00:00 localhost python3[942606]: 2026-12-31 15:19:38,424 INFO item 257926504132: no in 0.4s; reject=['блокування / MDM / iCloud: «ts , and has a Good financial/blacklist status with iCloud Lock Off,»', 'блокування / оператор: «and has a Good financial/blacklist status with iCloud Lock»', 'маржа: дешевше за SC лише на -12% ($-26) для 4/5, потрібно ≥ 15%']; warn=['є сліди використання (стан 4)']
+2026-12-31T15:19:38+00:00 localhost python3[942606]: 2026-12-31 15:19:38,425 INFO message 6042: margin / for-parts reject(s) hidden
