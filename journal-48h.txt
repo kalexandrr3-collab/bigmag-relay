@@ -1,25 +1,3 @@
-2026-12-29T21:26:22+00:00 localhost python3[905291]: 2026-12-29 21:26:22,497 INFO USD rate 45.45 (minfin)
-2026-12-29T21:26:22+00:00 localhost python3[905291]: 2026-12-29 21:26:22,886 INFO item 206799060895: no in 0.4s; reject=["вм'ятина / погнутий корпус: «ng some light scratches/small dings on its exterior (see pictures»", 'маржа 9% / $60 < 25% і $150']; warn=['є сліди використання (стан 4)']
-2026-12-29T21:26:22+00:00 localhost python3[905291]: 2026-12-29 21:26:22,886 INFO message 5136: margin / for-parts reject(s) hidden
-2026-12-29T21:27:21+00:00 localhost python3[905291]: 2026-12-29 21:27:21,201 INFO item 147748994607: no in 0.5s; reject=['маржа -4% / $-18 < 25% і $150']; warn=['є сліди використання (стан 4)']
-2026-12-29T21:27:21+00:00 localhost python3[905291]: 2026-12-29 21:27:21,201 INFO message 5137: margin / for-parts reject(s) hidden
-2026-12-29T21:28:21+00:00 localhost python3[905291]: 2026-12-29 21:28:21,199 INFO item 147748995387: no in 0.5s; reject=['дефект екрана: «ED~ 16GB 256GB 27.3.1 BH 81% *BAD DISPLAY* SEE DESCRIPTION!! APPLE   MA»']; warn=['продавець просить читати опис', 'доставка по США не врахована']
-2026-12-29T21:28:21+00:00 localhost python3[905291]: 2026-12-29 21:28:21,199 INFO message 5138: margin / for-parts reject(s) hidden
-2026-12-29T21:29:21+00:00 localhost python3[905291]: 2026-12-29 21:29:21,393 INFO item 307359535611: no in 0.5s; reject=['дефект екрана: «, and may include white spots/LCD bleeding on the display.  Expect moder»', 'дефект екрана: «verity, and may include white spots/LCD bleeding on the display.  Expect moderate signs of»', "вм'ятина / погнутий корпус: «ear in the form of scratches, dents and/or black markings on the»", 'маржа 0% / $0 < 20% і $150']; warn=['продавець просить читати опис', 'є сліди використання (стан 4)']
-2026-12-29T21:29:21+00:00 localhost python3[905291]: 2026-12-29 21:29:21,393 INFO message 5139: margin / for-parts reject(s) hidden
-2026-12-29T21:32:22+00:00 localhost python3[905291]: 2026-12-29 21:32:22,270 WARNING item 820541196255: AI failed: AI: HTTP 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.
-2026-12-29T21:32:22+00:00 localhost python3[905291]: 2026-12-29 21:32:22,270 INFO item 820541196255: no in 0.8s; reject=['маржа 9% / $51 < 25% і $150']; warn=['є сліди використання (стан 4)', 'доставка по США не врахована', 'AI недоступний — фото не перевірено']
-2026-12-29T21:32:22+00:00 localhost python3[905291]: 2026-12-29 21:32:22,271 INFO message 5140: margin / for-parts reject(s) hidden
-2026-12-29T21:35:20+00:00 localhost python3[905291]: 2026-12-29 21:35:20,934 WARNING item 840260356643: AI failed: AI: HTTP 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.
-2026-12-29T21:35:20+00:00 localhost python3[905291]: 2026-12-29 21:35:20,935 INFO item 840260356643: no in 0.8s; reject=['маржа 16% / $102 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $137)']; warn=['є сліди використання (стан 4)', 'батарея невідома — заміну враховано', 'AI недоступний — фото не перевірено']
-2026-12-29T21:35:20+00:00 localhost python3[905291]: 2026-12-29 21:35:20,935 INFO message 5141: margin / for-parts reject(s) hidden
-2026-12-29T21:36:21+00:00 localhost python3[905291]: 2026-12-29 21:36:21,258 INFO item 407464685157: no in 0.5s; reject=["вм'ятина / погнутий корпус: «ir condition, showing scuffs, dents, scratches, and wear, includi»", 'маржа 19% / $107 < 25% і $150']; warn=['є сліди використання (стан 4)']
-2026-12-29T21:36:21+00:00 localhost python3[905291]: 2026-12-29 21:36:21,259 INFO message 5142: margin / for-parts reject(s) hidden
-2026-12-29T21:37:21+00:00 localhost python3[905291]: 2026-12-29 21:37:21,692 WARNING item 168956500211: AI failed: AI: HTTP 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.
-2026-12-29T21:37:21+00:00 localhost python3[905291]: 2026-12-29 21:37:21,693 INFO item 168956500211: no in 0.8s; reject=['батарея невідома, а заміна для цієї моделі не робиться', 'маржа 17% / $182 < 20% і $150']; warn=['опис шаблонний — стан не описано', 'доставка по США не врахована', 'AI недоступний — фото не перевірено']
-2026-12-29T21:37:21+00:00 localhost python3[905291]: 2026-12-29 21:37:21,693 INFO message 5143: margin / for-parts reject(s) hidden
-2026-12-29T21:38:22+00:00 localhost python3[905291]: 2026-12-29 21:38:22,338 INFO item 407464686906: no in 0.4s; reject=['маржа 4% / $24 < 25% і $150']; warn=['є сліди використання (стан 4)']
-2026-12-29T21:38:22+00:00 localhost python3[905291]: 2026-12-29 21:38:22,340 INFO message 5144: margin / for-parts reject(s) hidden
 2026-12-29T21:41:21+00:00 localhost python3[905291]: 2026-12-29 21:41:21,617 INFO item 366911667562: no in 0.4s; reject=['тріщина / розбито: «t condition. There is a minor crack on the lens, but it does not»', 'маржа 7% / $23 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $51)']; warn=['батарея невідома — заміну враховано', 'доставка по США не врахована']
 2026-12-29T21:41:21+00:00 localhost python3[905291]: 2026-12-29 21:41:21,617 INFO message 5145: margin / for-parts reject(s) hidden
 2026-12-29T21:42:21+00:00 localhost python3[905291]: 2026-12-29 21:42:21,711 WARNING item 257923681676: AI failed: AI: HTTP 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.
@@ -2766,3 +2744,22 @@
 2026-12-31T21:22:46+00:00 localhost python3[942606]: 2026-12-31 21:22:46,709 INFO message 6215: margin / for-parts reject(s) hidden
 2026-12-31T21:22:47+00:00 localhost python3[942606]: 2026-12-31 21:22:47,378 INFO item 860281604559: no in 0.4s; reject=["вм'ятина / погнутий корпус: «ir condition, showing scuffs, dents, scratches, and general wear,»", 'маржа 20% / $115 < 25% і $150']; warn=['є сліди використання (стан 4)']
 2026-12-31T21:22:47+00:00 localhost python3[942606]: 2026-12-31 21:22:47,378 INFO message 6216: margin / for-parts reject(s) hidden
+2026-12-31T21:26:42+00:00 localhost python3[942606]: 2026-12-31 21:26:42,170 INFO item 327535916192: no in 0.5s; reject=['маржа: дешевше за SC лише на -3% ($-17) для 4/5, потрібно ≥ 8%']; warn=[]
+2026-12-31T21:26:42+00:00 localhost python3[942606]: 2026-12-31 21:26:42,170 INFO message 6217: margin / for-parts reject(s) hidden
+2026-12-31T21:31:41+00:00 localhost python3[942606]: 2026-12-31 21:31:41,904 INFO item 128279642087: no in 0.4s; reject=['не працює / на запчастини: «tised as working arrives in a non-working condition. Any return shippin»']; warn=['продавець просить читати опис', 'є сліди використання (стан 4)', 'моделі немає в прайсі — маржу не пораховано']
+2026-12-31T21:31:41+00:00 localhost python3[942606]: 2026-12-31 21:31:41,904 INFO message 6218: margin / for-parts reject(s) hidden
+2026-12-31T21:32:43+00:00 localhost python3[942606]: 2026-12-31 21:32:43,378 INFO item 801104144336: no in 0.6s; reject=['маржа: дешевше за SC лише на -20% ($-78) для 4/5, потрібно ≥ 10%']; warn=['доставка по США не врахована']
+2026-12-31T21:32:43+00:00 localhost python3[942606]: 2026-12-31 21:32:43,378 INFO message 6219: margin / for-parts reject(s) hidden
+2026-12-31T21:33:47+00:00 localhost python3[942606]: 2026-12-31 21:33:47,232 INFO item 900213373657: AI ok in 4.8s (5 img): Явних дефектів не видно, батарея 86%, без прив'язки до оператора; торці окремо не сфотографовані.
+2026-12-31T21:33:53+00:00 localhost python3[942606]: 2026-12-31 21:33:53,796 INFO item 900213373657: buy in 11.8s; reject=[]; warn=['доставка по США не врахована']
+2026-12-31T21:33:54+00:00 localhost python3[942606]: 2026-12-31 21:33:54,107 INFO relayed message 6220 via sendPhoto
+2026-12-31T21:34:46+00:00 localhost python3[942606]: 2026-12-31 21:34:46,812 INFO item 900213379812: AI ok in 3.3s (5 img): Видимих дефектів немає, батарея 83%, без прив'язки до оператора; фото торців відсутні.
+2026-12-31T21:34:46+00:00 localhost python3[942606]: 2026-12-31 21:34:46,812 INFO item 900213379812: buy in 3.8s; reject=[]; warn=['доставка по США не врахована']
+2026-12-31T21:34:47+00:00 localhost python3[942606]: 2026-12-31 21:34:47,109 INFO relayed message 6221 via sendPhoto
+2026-12-31T21:34:52+00:00 localhost python3[942606]: 2026-12-31 21:34:52,109 INFO item 860281629974: AI ok in 4.4s (14 img): Видимих дефектів немає, але RAM 8 ГБ замість очікуваних 16 ГБ.
+2026-12-31T21:34:52+00:00 localhost python3[942606]: 2026-12-31 21:34:52,109 INFO item 860281629974: no in 4.8s; reject=['маржа 22% / $233 < 25% і $150']; warn=['продавець просить читати опис', 'є сліди використання (стан 4)']
+2026-12-31T21:34:52+00:00 localhost python3[942606]: 2026-12-31 21:34:52,110 INFO message 6222: margin / for-parts reject(s) hidden
+2026-12-31T21:34:52+00:00 localhost python3[942606]: 2026-12-31 21:34:52,111 WARNING no listing link found; entity types=[]; links=[]
+2026-12-31T21:34:52+00:00 localhost python3[942606]: 2026-12-31 21:34:52,111 INFO message 6223: photo without a listing link skipped (lot hidden or unknown)
+2026-12-31T21:35:44+00:00 localhost python3[942606]: 2026-12-31 21:35:44,067 INFO item 880251974782: no in 0.3s; reject=['дефект екрана: «Silver Unlocked Erased Black Spot on Screen 74% Battery  Apple iPhone 13»']; warn=['є сліди використання (стан 4)', 'доставка по США не врахована']
+2026-12-31T21:35:44+00:00 localhost python3[942606]: 2026-12-31 21:35:44,068 INFO message 6224: margin / for-parts reject(s) hidden
