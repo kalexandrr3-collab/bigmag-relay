@@ -1,6 +1,3 @@
-2026-12-29T07:35:55+00:00 localhost python3[901448]: 2026-12-29 07:35:55,066 INFO item 801095059978: AI unclear in 5.6s (7 img): Багатоваріантний лот: стокові зображення та лише одне фото задньої кришки, екран конкретного пристро
-2026-12-29T07:35:55+00:00 localhost python3[901448]: 2026-12-29 07:35:55,066 INFO item 801095059978: no in 7.6s; reject=['маржа 21% / $67 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $96)']; warn=["розбіжність з пошуком: пам'ять (128)", 'батарея невідома — заміну враховано']
-2026-12-29T07:35:55+00:00 localhost python3[901448]: 2026-12-29 07:35:55,067 INFO message 4617: margin / for-parts reject(s) hidden
 2026-12-29T07:57:54+00:00 localhost python3[901448]: 2026-12-29 07:57:54,770 INFO item 138038067491: AI ok in 5.2s (12 img): Явних дефектів не видно, серійний номер збігається з коробкою, батарея 87%.
 2026-12-29T07:57:54+00:00 localhost python3[901448]: 2026-12-29 07:57:54,770 INFO item 138038067491: no in 6.0s; reject=['маржа 16% / $125 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $161)']; warn=['батарея невідома — заміну враховано']
 2026-12-29T07:57:54+00:00 localhost python3[901448]: 2026-12-29 07:57:54,771 INFO message 4618: margin / for-parts reject(s) hidden
@@ -3350,3 +3347,17 @@
 2026-12-31T07:18:29+00:00 localhost python3[930913]: 2026-12-31 07:18:29,768 INFO message 5975: margin / for-parts reject(s) hidden
 2026-12-31T07:26:32+00:00 localhost python3[930913]: 2026-12-31 07:26:32,743 INFO item 198903406793: no in 0.6s; reject=['неоригінальна / замінена деталь: «erything else in the listing is free!)\n After-market/generic box, USB cable - all that you»', 'маржа: дешевше за SC лише на -22% ($-90) для 4/5, потрібно ≥ 10%']; warn=['продавець просить читати опис', 'є сліди використання (стан 4)']
 2026-12-31T07:26:32+00:00 localhost python3[930913]: 2026-12-31 07:26:32,744 INFO message 5976: margin / for-parts reject(s) hidden
+2026-12-31T07:33:31+00:00 localhost python3[930913]: 2026-12-31 07:33:31,671 INFO USD rate 45.63 (minfin)
+2026-12-31T07:33:32+00:00 localhost python3[930913]: 2026-12-31 07:33:32,040 INFO item 407467702775: no in 0.4s; reject=['маржа: дешевше за SC лише на 1% ($7) для 5/5, потрібно ≥ 5%']; warn=[]
+2026-12-31T07:33:32+00:00 localhost python3[930913]: 2026-12-31 07:33:32,040 INFO message 5977: margin / for-parts reject(s) hidden
+2026-12-31T07:34:29+00:00 localhost python3[930913]: 2026-12-31 07:34:29,381 INFO item 820546679954: no in 0.3s; reject=['маржа: дешевше за SC лише на -12% ($-58) для 4/5, потрібно ≥ 10%']; warn=[]
+2026-12-31T07:34:29+00:00 localhost python3[930913]: 2026-12-31 07:34:29,381 INFO message 5978: margin / for-parts reject(s) hidden
+2026-12-31T07:36:28+00:00 localhost python3[930913]: 2026-12-31 07:36:28,952 INFO item 206800764632: no in 0.6s; reject=['дефект екрана: «g normal operation,   pixels, screen scratches, discolorations or scuffs. Data has been wi»', 'маржа 21% / $135 < 25% і $150']; warn=['продавець просить читати опис']
+2026-12-31T07:36:28+00:00 localhost python3[930913]: 2026-12-31 07:36:28,953 INFO message 5979: margin / for-parts reject(s) hidden
+2026-12-31T07:37:30+00:00 localhost python3[930913]: 2026-12-31 07:37:30,454 INFO item 198903423307: no in 0.5s; reject=["вм'ятина / погнутий корпус: «zel shows a few tiny cosmetic dings and light pitting  Note: The»", 'маржа: дешевше за SC лише на -15% ($-79) для 4/5, потрібно ≥ 8%']; warn=['заміна деталі (Apple?) — перевірити оригінальність']
+2026-12-31T07:37:30+00:00 localhost python3[930913]: 2026-12-31 07:37:30,455 INFO message 5980: margin / for-parts reject(s) hidden
+2026-12-31T07:40:28+00:00 localhost python3[930913]: 2026-12-31 07:40:28,775 INFO item 206801148958: no in 0.6s; reject=['дефект екрана: «g normal operation,   pixels, screen scratches, discolorations or scuffs. Data has been wi»']; warn=['продавець просить читати опис', 'розбіжність з пошуком: SSD']
+2026-12-31T07:40:28+00:00 localhost python3[930913]: 2026-12-31 07:40:28,775 INFO message 5981: margin / for-parts reject(s) hidden
+2026-12-31T07:43:34+00:00 localhost python3[930913]: 2026-12-31 07:43:34,369 INFO item 287826345615: AI ok in 4.6s (12 img): Корпус із легкими потертостями, батарея зношена; колір блакитний, а не Natural Titanium, як у назві.
+2026-12-31T07:43:34+00:00 localhost python3[930913]: 2026-12-31 07:43:34,370 INFO item 287826345615: no in 5.2s; reject=['маржа: дешевше за SC лише на 4% ($14) для 4/5, потрібно ≥ 15%']; warn=['є сліди використання (стан 4)', 'доставка по США не врахована']
+2026-12-31T07:43:34+00:00 localhost python3[930913]: 2026-12-31 07:43:34,370 INFO message 5982: margin / for-parts reject(s) hidden
