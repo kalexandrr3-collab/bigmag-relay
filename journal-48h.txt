@@ -1,11 +1,3 @@
-2026-12-29T13:57:11+00:00 localhost python3[905291]: 2026-12-29 13:57:11,314 INFO item 257923162709: no in 0.7s; reject=['неоригінальна / замінена деталь: «erything else in the listing is free!)\n After-market/generic box, USB cable - all that you»', 'маржа 9% / $65 < 25% і $150']; warn=[]
-2026-12-29T13:57:11+00:00 localhost python3[905291]: 2026-12-29 13:57:11,315 INFO message 4800: margin / for-parts reject(s) hidden
-2026-12-29T14:01:11+00:00 localhost python3[905291]: 2026-12-29 14:01:11,044 INFO item 237284516399: no in 0.6s; reject=['тріщина / розбито: «Please note: there is a tiny crack on the bottom of the screen b»', 'маржа 17% / $117 < 25% і $150']; warn=['доставка по США не врахована']
-2026-12-29T14:01:11+00:00 localhost python3[905291]: 2026-12-29 14:01:11,046 INFO message 4801: margin / for-parts reject(s) hidden
-2026-12-29T14:03:11+00:00 localhost python3[905291]: 2026-12-29 14:03:11,561 INFO item 206798380556: no in 0.6s; reject=['дефект екрана: «3.1 Purple MPW83LL/A  Lightly Scratched Display  *Please note, if it is not l»', 'маржа 21% / $79 < 25% і $150']; warn=['є сліди використання (стан 4)']
-2026-12-29T14:03:11+00:00 localhost python3[905291]: 2026-12-29 14:03:11,562 INFO message 4802: margin / for-parts reject(s) hidden
-2026-12-29T14:04:12+00:00 localhost python3[905291]: 2026-12-29 14:04:12,114 INFO item 206798392722: no in 0.5s; reject=['неоригінальна / замінена деталь: «erything else in the listing is free!)\n After-market/generic box, USB cable - all that you»', 'маржа 3% / $17 < 25% і $150']; warn=[]
-2026-12-29T14:04:12+00:00 localhost python3[905291]: 2026-12-29 14:04:12,114 INFO message 4803: margin / for-parts reject(s) hidden
 2026-12-29T14:18:15+00:00 localhost python3[905291]: 2026-12-29 14:18:15,344 INFO USD rate 45.45 (minfin)
 2026-12-29T14:18:22+00:00 localhost python3[905291]: 2026-12-29 14:18:22,465 INFO item 801096142694: AI unclear in 5.8s (7 img): Загальний лот із вибором варіантів: переважно стокові фото, екранів не видно, стан конкретного телеф
 2026-12-29T14:18:22+00:00 localhost python3[905291]: 2026-12-29 14:18:22,465 INFO item 801096142694: no in 7.1s; reject=['маржа 21% / $69 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $97)']; warn=["розбіжність з пошуком: пам'ять (128)", 'батарея невідома — заміну враховано']
@@ -3073,3 +3065,5 @@
 2026-12-31T13:37:36+00:00 localhost python3[942606]: 2026-12-31 13:37:36,629 INFO message 6013: margin / for-parts reject(s) hidden
 2026-12-31T13:42:41+00:00 localhost python3[942606]: 2026-12-31 13:42:41,342 INFO item 407468379998: no in 5.0s; reject=['продавець (відгуки як продавця): 20 відгук(ів) як продавець, 95.0% позитивних, негативних: 1; потрібно ≥ 98% позитивних як продавець']; warn=[]
 2026-12-31T13:42:41+00:00 localhost python3[942606]: 2026-12-31 13:42:41,344 INFO message 6014: margin / for-parts reject(s) hidden
+2026-12-31T14:03:36+00:00 localhost python3[942606]: 2026-12-31 14:03:36,675 INFO item 960371581053: no in 0.4s; reject=['маржа: дешевше за SC лише на -3% ($-6) для 4/5, потрібно ≥ 15%']; warn=['є сліди використання (стан 4)']
+2026-12-31T14:03:36+00:00 localhost python3[942606]: 2026-12-31 14:03:36,676 INFO message 6015: margin / for-parts reject(s) hidden
