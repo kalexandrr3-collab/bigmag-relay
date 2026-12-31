@@ -3341,3 +3341,11 @@
 2026-12-31T06:55:29+00:00 localhost python3[930913]: 2026-12-31 06:55:29,689 INFO item 147750893050: no in 0.5s; reject=['неоригінальна / замінена деталь: «rk. Battery health is 78%, so plan on a battery replacement for full battery life.\nDetails»', 'маржа: дешевше за SC лише на 3% ($10) для 4/5, потрібно ≥ 15%']; warn=['є сліди використання (стан 4)', 'доставка по США не врахована']
 2026-12-31T06:55:29+00:00 localhost python3[930913]: 2026-12-31 06:55:29,691 INFO message 5971: margin / for-parts reject(s) hidden
 2026-12-31T07:00:31+00:00 localhost python3[930913]: 2026-12-31 07:00:31,490 INFO daily stats for 2026-12-30 sent
+2026-12-31T07:05:29+00:00 localhost python3[930913]: 2026-12-31 07:05:29,480 INFO item 168959532158: no in 0.4s; reject=['маржа: дешевше за SC лише на -14% ($-31) для 4/5, потрібно ≥ 15%']; warn=['доставка по США не врахована']
+2026-12-31T07:05:29+00:00 localhost python3[930913]: 2026-12-31 07:05:29,482 INFO message 5972: margin / for-parts reject(s) hidden
+2026-12-31T07:08:30+00:00 localhost python3[930913]: 2026-12-31 07:08:30,650 INFO item 198903392138: no in 0.4s; reject=['неоригінальна / замінена деталь: «erything else in the listing is free!)\n After-market/generic box, USB cable - all that you»', 'маржа: дешевше за SC лише на -18% ($-84) для 4/5, потрібно ≥ 10%']; warn=[]
+2026-12-31T07:08:30+00:00 localhost python3[930913]: 2026-12-31 07:08:30,652 INFO message 5973: margin / for-parts reject(s) hidden
+2026-12-31T07:15:31+00:00 localhost python3[930913]: 2026-12-31 07:15:31,966 INFO SC prices: 56 iPhone positions, list date 28-Dec-2026
+2026-12-31T07:15:37+00:00 localhost python3[930913]: 2026-12-31 07:15:37,962 INFO item 860279915418: AI ok in 5.4s (6 img): Корпус чистий, але на склі екрана багато помітних подряпин; батарея 99%.
+2026-12-31T07:15:39+00:00 localhost python3[930913]: 2026-12-31 07:15:39,950 INFO item 860279915418: buy in 8.0s; reject=[]; warn=['доставка по США не врахована']
+2026-12-31T07:15:40+00:00 localhost python3[930913]: 2026-12-31 07:15:40,290 INFO relayed message 5974 via sendPhoto
