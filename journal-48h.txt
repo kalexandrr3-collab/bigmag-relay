@@ -2653,3 +2653,7 @@
 2027-01-01T06:12:51+00:00 localhost python3[959136]: 2027-01-01 06:12:51,302 INFO message 6345: margin / for-parts reject(s) hidden
 2027-01-01T06:20:47+00:00 localhost python3[959136]: 2027-01-01 06:20:47,607 INFO item 198905355169: no in 0.6s; reject=['маржа: дешевше за SC лише на -17% ($-40) для 4/5, потрібно ≥ 15%']; warn=[]
 2027-01-01T06:20:47+00:00 localhost python3[959136]: 2027-01-01 06:20:47,607 INFO message 6346: margin / for-parts reject(s) hidden
+2027-01-01T06:42:47+00:00 localhost python3[959136]: 2027-01-01 06:42:47,733 INFO USD rate 45.75 (minfin)
+2027-01-01T06:42:53+00:00 localhost python3[959136]: 2027-01-01 06:42:53,454 INFO item 801105369662: AI ok in 4.5s (8 img): Видимих дефектів немає, але фото загальні та стокові, екран і торці реального пристрою не показані.
+2027-01-01T06:42:53+00:00 localhost python3[959136]: 2027-01-01 06:42:53,455 INFO item 801105369662: buy in 5.7s; reject=[]; warn=[]
+2027-01-01T06:42:53+00:00 localhost python3[959136]: 2027-01-01 06:42:53,787 INFO relayed message 6347 via sendPhoto
