@@ -1,21 +1,3 @@
-2026-12-30T23:38:20+00:00 localhost python3[920100]: 2026-12-30 23:38:20,683 INFO item 820545475817: no in 2.0s; reject=['продавець (відгуки як продавця): 0 відгук(ів) як продавець, 100.0% позитивних; менше 5 відгуків як продавець']; warn=['є сліди використання (стан 4)', 'доставка по США не врахована']
-2026-12-30T23:38:20+00:00 localhost python3[920100]: 2026-12-30 23:38:20,684 INFO message 5813: margin / for-parts reject(s) hidden
-2026-12-30T23:41:19+00:00 localhost python3[920100]: 2026-12-30 23:41:19,588 INFO item 960369313003: no in 0.4s; reject=['маржа: дешевше за SC лише на -15% ($-56) для 4/5, потрібно ≥ 10%']; warn=[]
-2026-12-30T23:41:19+00:00 localhost python3[920100]: 2026-12-30 23:41:19,590 INFO message 5814: margin / for-parts reject(s) hidden
-2026-12-30T23:41:20+00:00 localhost python3[920100]: 2026-12-30 23:41:20,961 INFO item 920310174178: no in 0.4s; reject=['маржа: дешевше за SC лише на 2% ($4) для 4/5, потрібно ≥ 15%']; warn=['доставка по США не врахована']
-2026-12-30T23:41:20+00:00 localhost python3[920100]: 2026-12-30 23:41:20,963 INFO message 5815: margin / for-parts reject(s) hidden
-2026-12-30T23:41:22+00:00 localhost python3[920100]: 2026-12-30 23:41:22,483 INFO item 257925501847: no in 0.4s; reject=['маржа: дешевше за SC лише на -5% ($-25) для 4/5, потрібно ≥ 10%']; warn=['є сліди використання (стан 4)']
-2026-12-30T23:41:22+00:00 localhost python3[920100]: 2026-12-30 23:41:22,483 INFO message 5816: margin / for-parts reject(s) hidden
-2026-12-30T23:43:22+00:00 localhost python3[920100]: 2026-12-30 23:43:22,237 INFO item 407466997182: same seller / title / price as a lot within 24h, skipped
-2026-12-30T23:43:29+00:00 localhost python3[920100]: 2026-12-30 23:43:29,506 INFO item 801101121049: AI defect in 5.6s (4 img): Корпус Space Gray, а не Silver; кабель на фото є, але продається без зарядки.
-2026-12-30T23:43:29+00:00 localhost python3[920100]: 2026-12-30 23:43:29,506 INFO item 801101121049: no in 6.0s; reject=['маржа 9% / $67 < 25% і $150']; warn=['є сліди використання (стан 4)', 'доставка по США не врахована']
-2026-12-30T23:43:29+00:00 localhost python3[920100]: 2026-12-30 23:43:29,506 INFO message 5818: margin / for-parts reject(s) hidden
-2026-12-30T23:50:19+00:00 localhost python3[920100]: 2026-12-30 23:50:19,080 INFO item 257925508515: no in 0.4s; reject=['блокування / MDM / iCloud: «ck: none, unlocked - iCloud / Activation Lock (Find My): off - Screen:MINT»', 'маржа: дешевше за SC лише на -4% ($-25) для 5/5, потрібно ≥ 8%']; warn=[]
-2026-12-30T23:50:19+00:00 localhost python3[920100]: 2026-12-30 23:50:19,081 INFO message 5819: margin / for-parts reject(s) hidden
-2026-12-30T23:51:21+00:00 localhost python3[920100]: 2026-12-30 23:51:21,489 INFO item 880249490592: no in 0.4s; reject=['маржа: дешевше за SC лише на -10% ($-48) для 4/5, потрібно ≥ 10%']; warn=[]
-2026-12-30T23:51:21+00:00 localhost python3[920100]: 2026-12-30 23:51:21,489 INFO message 5820: margin / for-parts reject(s) hidden
-2026-12-30T23:51:23+00:00 localhost python3[920100]: 2026-12-30 23:51:23,160 INFO item 198902686143: no in 0.4s; reject=['маржа: дешевше за SC лише на -9% ($-20) для 4/5, потрібно ≥ 15%']; warn=['є сліди використання (стан 4)', 'доставка по США не врахована']
-2026-12-30T23:51:23+00:00 localhost python3[920100]: 2026-12-30 23:51:23,161 INFO message 5821: margin / for-parts reject(s) hidden
 2026-12-31T00:00:20+00:00 localhost python3[920100]: 2026-12-31 00:00:20,556 INFO item 366913833216: no in 0.5s; reject=['маржа: дешевше за SC лише на -8% ($-63) для 4/5, потрібно ≥ 5%']; warn=['є сліди використання (стан 4)']
 2026-12-31T00:00:20+00:00 localhost python3[920100]: 2026-12-31 00:00:20,558 INFO message 5822: margin / for-parts reject(s) hidden
 2026-12-31T00:02:23+00:00 localhost python3[920100]: 2026-12-31 00:02:23,330 INFO item 138041863549: AI ok in 4.2s (4 img): Помітних дефектів на фото немає, батарея 100%, 144 цикли; фото торців відсутні.
