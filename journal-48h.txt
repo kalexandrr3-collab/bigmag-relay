@@ -1,18 +1,3 @@
-2026-12-30T16:05:14+00:00 localhost python3[920100]: 2026-12-30 16:05:14,375 INFO USD rate 45.60 (minfin)
-2026-12-30T16:05:14+00:00 localhost python3[920100]: 2026-12-30 16:05:14,852 INFO item 900210212726: no in 0.5s; reject=['неоригінальна / замінена деталь: «amera is still fully functional. It was replaced with an aftermarket camera.\n Functional C»', 'маржа: дешевше за SC лише на 12% ($37) для 4/5, потрібно ≥ 15%']; warn=[]
-2026-12-30T16:05:14+00:00 localhost python3[920100]: 2026-12-30 16:05:14,852 INFO message 5463: margin / for-parts reject(s) hidden
-2026-12-30T16:06:11+00:00 localhost python3[920100]: 2026-12-30 16:06:11,904 INFO item 820544167067: no in 0.4s; reject=['маржа: дешевше за SC лише на -14% ($-113) для 4/5, потрібно ≥ 5%']; warn=['є сліди використання (стан 4)']
-2026-12-30T16:06:11+00:00 localhost python3[920100]: 2026-12-30 16:06:11,904 INFO message 5464: margin / for-parts reject(s) hidden
-2026-12-30T16:07:12+00:00 localhost python3[920100]: 2026-12-30 16:07:12,087 INFO item 820544171660: no in 0.5s; reject=['маржа: дешевше за SC лише на -14% ($-47) для 4/5, потрібно ≥ 15%']; warn=['є сліди використання (стан 4)']
-2026-12-30T16:07:12+00:00 localhost python3[920100]: 2026-12-30 16:07:12,088 INFO message 5465: margin / for-parts reject(s) hidden
-2026-12-30T16:09:11+00:00 localhost python3[920100]: 2026-12-30 16:09:11,993 INFO item 820544181144: no in 0.5s; reject=['вже недоступний', 'маржа: дешевше за SC лише на 3% ($15) для 4/5, потрібно ≥ 10%']; warn=['є сліди використання (стан 4)']
-2026-12-30T16:09:11+00:00 localhost python3[920100]: 2026-12-30 16:09:11,994 INFO message 5466: margin / for-parts reject(s) hidden
-2026-12-30T16:09:15+00:00 localhost python3[920100]: 2026-12-30 16:09:15,414 INFO item 960368182123: no in 1.8s; reject=['продавець (відгуки як продавця): 0 відгук(ів) як продавець, 100.0% позитивних; менше 5 відгуків як продавець']; warn=['опис шаблонний — стан не описано', 'доставка по США не врахована']
-2026-12-30T16:09:15+00:00 localhost python3[920100]: 2026-12-30 16:09:15,415 INFO message 5467: margin / for-parts reject(s) hidden
-2026-12-30T16:12:11+00:00 localhost python3[920100]: 2026-12-30 16:12:11,698 INFO item 407466404701: no in 0.4s; reject=['маржа: дешевше за SC лише на -1% ($-5) для 4/5, потрібно ≥ 10%']; warn=['доставка по США не врахована']
-2026-12-30T16:12:11+00:00 localhost python3[920100]: 2026-12-30 16:12:11,699 INFO message 5468: margin / for-parts reject(s) hidden
-2026-12-30T16:16:12+00:00 localhost python3[920100]: 2026-12-30 16:16:12,194 INFO item 407466409787: no in 0.4s; reject=['маржа: дешевше за SC лише на -9% ($-36) для 4/5, потрібно ≥ 10%']; warn=['доставка по США не врахована']
-2026-12-30T16:16:12+00:00 localhost python3[920100]: 2026-12-30 16:16:12,194 INFO message 5469: margin / for-parts reject(s) hidden
 2026-12-30T16:20:13+00:00 localhost python3[920100]: 2026-12-30 16:20:13,658 INFO item 287825200701: no in 1.5s; reject=['продавець (відгуки як продавця): 2 відгук(ів) як продавець, 100.0% позитивних; менше 5 відгуків як продавець']; warn=['опис шаблонний — стан не описано', 'доставка по США не врахована']
 2026-12-30T16:20:13+00:00 localhost python3[920100]: 2026-12-30 16:20:13,658 INFO message 5470: margin / for-parts reject(s) hidden
 2026-12-30T16:24:11+00:00 localhost python3[920100]: 2026-12-30 16:24:11,726 INFO item 147750085364: no in 0.5s; reject=["вм'ятина / погнутий корпус: «fs, scratches, wear, and some dings along the corner. The front a»", 'неоригінальна / замінена деталь: «Y4QX0Y\n Replaced Parts?\n Yes\n Battery - Unknown Part\n FCC ID\n BCG-E3997A\n Cosmetic conditi»', 'маржа: дешевше за SC лише на 9% ($19) для 4/5, потрібно ≥ 15%']; warn=['є сліди використання (стан 4)']
