@@ -1,11 +1,3 @@
-2026-12-30T13:21:12+00:00 localhost python3[920100]: 2026-12-30 13:21:12,282 INFO item 900209835536: no in 0.5s; reject=['дефект екрана: «dition and Working Except the LCD is damaged - Showing normal wear - Batte»', "вм'ятина / погнутий корпус: «he left palm rest has a small dent. The LCD display has been dam»"]; warn=['є сліди використання (стан 4)', 'доставка по США не врахована']
-2026-12-30T13:21:12+00:00 localhost python3[920100]: 2026-12-30 13:21:12,284 INFO message 5400: margin / for-parts reject(s) hidden
-2026-12-30T13:22:10+00:00 localhost python3[920100]: 2026-12-30 13:22:10,766 INFO item 198901733401: no in 0.5s; reject=['маржа: дешевше за SC лише на -4% ($-9) для 4/5, потрібно ≥ 15%']; warn=['є сліди використання (стан 4)']
-2026-12-30T13:22:10+00:00 localhost python3[920100]: 2026-12-30 13:22:10,767 INFO message 5401: margin / for-parts reject(s) hidden
-2026-12-30T13:27:10+00:00 localhost python3[920100]: 2026-12-30 13:27:10,289 INFO item 257924843445: no in 0.4s; reject=['блокування / MDM / iCloud: «ts , and has a Good financial/blacklist status with iCloud Lock Off,»', 'блокування / оператор: «and has a Good financial/blacklist status with iCloud Lock»', 'маржа: дешевше за SC лише на -16% ($-36) для 4/5, потрібно ≥ 15%']; warn=['є сліди використання (стан 4)']
-2026-12-30T13:27:10+00:00 localhost python3[920100]: 2026-12-30 13:27:10,291 INFO message 5402: margin / for-parts reject(s) hidden
-2026-12-30T13:32:12+00:00 localhost python3[920100]: 2026-12-30 13:32:12,600 INFO item 801099648176: no in 0.4s; reject=['маржа: дешевше за SC лише на -7% ($-34) для 4/5, потрібно ≥ 10%']; warn=[]
-2026-12-30T13:32:12+00:00 localhost python3[920100]: 2026-12-30 13:32:12,602 INFO message 5403: margin / for-parts reject(s) hidden
 2026-12-30T13:35:10+00:00 localhost python3[920100]: 2026-12-30 13:35:10,481 INFO item 267886226745: same seller / title / price as a lot within 24h, skipped
 2026-12-30T13:42:11+00:00 localhost python3[920100]: 2026-12-30 13:42:11,401 INFO item 147749943620: no in 0.4s; reject=['вже недоступний']; warn=['опис шаблонний — стан не описано', 'доставка по США не врахована']
 2026-12-30T13:42:11+00:00 localhost python3[920100]: 2026-12-30 13:42:11,402 INFO message 5405: margin / for-parts reject(s) hidden
