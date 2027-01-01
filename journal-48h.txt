@@ -1,9 +1,3 @@
-2026-12-30T06:16:26+00:00 localhost python3[905291]: 2026-12-30 06:16:26,621 INFO item 940204453259: no in 0.5s; reject=['маржа 11% / $32 < 25% і $150']; warn=['є сліди використання (стан 4)']
-2026-12-30T06:16:26+00:00 localhost python3[905291]: 2026-12-30 06:16:26,621 INFO message 5351: margin / for-parts reject(s) hidden
-2026-12-30T06:24:34+00:00 localhost python3[905291]: 2026-12-30 06:24:34,768 INFO item 336969531267: no in 0.3s; reject=['маржа -8% / $-35 < 25% і $150']; warn=[]
-2026-12-30T06:24:34+00:00 localhost python3[905291]: 2026-12-30 06:24:34,769 INFO message 5352: margin / for-parts reject(s) hidden
-2026-12-30T06:29:25+00:00 localhost python3[905291]: 2026-12-30 06:29:25,634 INFO item 267885955591: no in 0.5s; reject=['маржа 7% / $52 < 25% і $150']; warn=[]
-2026-12-30T06:29:25+00:00 localhost python3[905291]: 2026-12-30 06:29:25,634 INFO message 5353: margin / for-parts reject(s) hidden
 2026-12-30T07:00:25+00:00 localhost python3[905291]: 2026-12-30 07:00:25,387 INFO daily stats for 2026-12-29 sent
 2026-12-30T07:03:27+00:00 localhost python3[905291]: 2026-12-30 07:03:27,681 INFO USD rate 45.45 (minfin)
 2026-12-30T07:03:28+00:00 localhost python3[905291]: 2026-12-30 07:03:28,271 INFO item 920307307666: no in 0.6s; reject=['тріщина / розбито: «use anymore. The screen isn’t broken, it’s the screen protector on»', 'дефект екрана: «use anymore. The screen isn’t broken, it’s the screen protector on it. It literally»', 'маржа 7% / $38 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $69)']; warn=['батарея невідома — заміну враховано']
@@ -2657,3 +2651,5 @@
 2027-01-01T06:12:51+00:00 localhost python3[959136]: 2027-01-01 06:12:51,301 INFO item 801105313019: AI ok in 4.3s (7 img): Лот із вибором кольору, фото здебільшого стокові; явних дефектів не видно, конкретний стан невідомий
 2027-01-01T06:12:51+00:00 localhost python3[959136]: 2027-01-01 06:12:51,302 INFO item 801105313019: no in 5.5s; reject=['маржа: дешевше за SC лише на 13% ($30) для 4/5, потрібно ≥ 15%']; warn=[]
 2027-01-01T06:12:51+00:00 localhost python3[959136]: 2027-01-01 06:12:51,302 INFO message 6345: margin / for-parts reject(s) hidden
+2027-01-01T06:20:47+00:00 localhost python3[959136]: 2027-01-01 06:20:47,607 INFO item 198905355169: no in 0.6s; reject=['маржа: дешевше за SC лише на -17% ($-40) для 4/5, потрібно ≥ 15%']; warn=[]
+2027-01-01T06:20:47+00:00 localhost python3[959136]: 2027-01-01 06:20:47,607 INFO message 6346: margin / for-parts reject(s) hidden
