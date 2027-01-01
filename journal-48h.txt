@@ -1,30 +1,3 @@
-2026-12-30T21:37:16+00:00 localhost python3[920100]: 2026-12-30 21:37:16,449 INFO item 138041616534: no in 0.4s; reject=["вм'ятина / погнутий корпус: «/sides of the phone has a few dings. 100% battery health.  Comes»", 'маржа: дешевше за SC лише на -6% ($-26) для 4/5, потрібно ≥ 10%']; warn=[]
-2026-12-30T21:37:16+00:00 localhost python3[920100]: 2026-12-30 21:37:16,449 INFO message 5748: margin / for-parts reject(s) hidden
-2026-12-30T21:37:17+00:00 localhost python3[920100]: 2026-12-30 21:37:17,963 INFO item 801100828736: no in 0.5s; reject=['тріщина / розбито: «ches, markings,  dents and/or cracks.   Ship ping :   We provide o»', "вм'ятина / погнутий корпус: «of deep scratches, markings,  dents and/or cracks.   Ship ping :»", 'маржа: дешевше за SC лише на -6% ($-21) для 4/5, потрібно ≥ 15%']; warn=['є сліди використання (стан 4)']
-2026-12-30T21:37:17+00:00 localhost python3[920100]: 2026-12-30 21:37:17,964 INFO message 5749: margin / for-parts reject(s) hidden
-2026-12-30T21:38:18+00:00 localhost python3[920100]: 2026-12-30 21:38:18,284 INFO item 366913675487: no in 0.5s; reject=['маржа: дешевше за SC лише на -4% ($-23) для 4/5, потрібно ≥ 8%']; warn=['є сліди використання (стан 4)']
-2026-12-30T21:38:18+00:00 localhost python3[920100]: 2026-12-30 21:38:18,286 INFO message 5750: margin / for-parts reject(s) hidden
-2026-12-30T21:38:26+00:00 localhost python3[920100]: 2026-12-30 21:38:26,383 INFO item 407466819048: AI ok in 3.2s (2 img): Явних дефектів на фото не видно, але торці крупним планом і стан батареї не показані.
-2026-12-30T21:38:27+00:00 localhost python3[920100]: 2026-12-30 21:38:27,553 INFO item 407466819048: no in 4.7s; reject=['продавець (відгуки як продавця): 0 відгук(ів) як продавець, 100.0% позитивних; менше 5 відгуків як продавець']; warn=['доставка по США не врахована']
-2026-12-30T21:38:27+00:00 localhost python3[920100]: 2026-12-30 21:38:27,553 INFO message 5751: margin / for-parts reject(s) hidden
-2026-12-30T21:39:20+00:00 localhost python3[920100]: 2026-12-30 21:39:20,504 INFO item 147750354786: AI ok in 4.4s (4 img): Видимих дефектів корпусу та екрана немає, але батарея зношена: 76%.
-2026-12-30T21:39:20+00:00 localhost python3[920100]: 2026-12-30 21:39:20,505 INFO item 147750354786: buy in 4.8s; reject=[]; warn=[]
-2026-12-30T21:39:20+00:00 localhost python3[920100]: 2026-12-30 21:39:20,801 INFO relayed message 5752 via sendPhoto
-2026-12-30T21:44:16+00:00 localhost python3[920100]: 2026-12-30 21:44:16,773 INFO item 267886568629: no in 0.6s; reject=['маржа: дешевше за SC лише на 1% ($7) для 5/5, потрібно ≥ 5%']; warn=[]
-2026-12-30T21:44:16+00:00 localhost python3[920100]: 2026-12-30 21:44:16,773 INFO message 5753: margin / for-parts reject(s) hidden
-2026-12-30T21:45:28+00:00 localhost python3[920100]: 2026-12-30 21:45:28,728 INFO item 900210801181: AI defect in 6.0s (9 img): Рамка побита, екран подряпаний; у назві вказано Black, але телефон білий.
-2026-12-30T21:45:28+00:00 localhost python3[920100]: 2026-12-30 21:45:28,729 INFO item 900210801181: no in 12.7s; reject=['AI: Вибоїни та сколи на рамці біля нижніх кутів; Помітні подряпини на склі екрана']; warn=['опис шаблонний — стан не описано']
-2026-12-30T21:45:28+00:00 localhost python3[920100]: 2026-12-30 21:45:28,730 INFO message 5754: margin / for-parts reject(s) hidden
-2026-12-30T21:45:29+00:00 localhost python3[920100]: 2026-12-30 21:45:29,342 INFO item 336970878365: no in 0.4s; reject=['маржа: дешевше за SC лише на 2% ($22) для 5/5, потрібно ≥ 5%']; warn=[]
-2026-12-30T21:45:29+00:00 localhost python3[920100]: 2026-12-30 21:45:29,342 INFO message 5755: margin / for-parts reject(s) hidden
-2026-12-30T21:46:16+00:00 localhost python3[920100]: 2026-12-30 21:46:16,285 INFO item 940206099225: no in 0.5s; reject=['тріщина / розбито: «hip near the camera and has a crack. See images for more cosmetic»', 'сколи / відсутня фарба на корпусі — потрібна заміна корпусу: «he back lid of the device has a chip near the camera and has a crack. See images f»', 'маржа: дешевше за SC лише на -3% ($-5) для 4/5, потрібно ≥ 15%']; warn=[]
-2026-12-30T21:46:16+00:00 localhost python3[920100]: 2026-12-30 21:46:16,285 INFO message 5756: margin / for-parts reject(s) hidden
-2026-12-30T21:47:16+00:00 localhost python3[920100]: 2026-12-30 21:47:16,246 INFO item 147750360320: no in 0.4s; reject=["вм'ятина / погнутий корпус: «corners. It does have a small dent on the lid. It has a real lea»", 'маржа 12% / $141 < 25% і $150']; warn=['є сліди використання (стан 4)']
-2026-12-30T21:47:16+00:00 localhost python3[920100]: 2026-12-30 21:47:16,246 INFO message 5757: margin / for-parts reject(s) hidden
-2026-12-30T21:49:21+00:00 localhost python3[920100]: 2026-12-30 21:49:21,499 INFO item 366913685542: no in 0.5s; reject=['маржа: дешевше за SC лише на -10% ($-45) для 4/5, потрібно ≥ 10%']; warn=['є сліди використання (стан 4)']
-2026-12-30T21:49:21+00:00 localhost python3[920100]: 2026-12-30 21:49:21,500 INFO message 5758: margin / for-parts reject(s) hidden
-2026-12-30T21:50:17+00:00 localhost python3[920100]: 2026-12-30 21:50:17,231 INFO item 820545194869: no in 0.4s; reject=['тріщина / розбито: «ead  Good condition but has a crack in the back ( see pictures) 8»', 'маржа: дешевше за SC лише на 7% ($36) для 4/5, потрібно ≥ 8%']; warn=['є сліди використання (стан 4)']
-2026-12-30T21:50:17+00:00 localhost python3[920100]: 2026-12-30 21:50:17,231 INFO message 5759: margin / for-parts reject(s) hidden
 2026-12-30T21:56:27+00:00 localhost python3[920100]: 2026-12-30 21:56:27,195 INFO item 820545211269: AI defect in 7.1s (10 img): Рамка помітно побита; дисплей і батарея позначені «Used», тобто оригінальні, але переставлені з іншо
 2026-12-30T21:56:27+00:00 localhost python3[920100]: 2026-12-30 21:56:27,195 INFO item 820545211269: no in 10.7s; reject=['AI: Вибоїни та задири на верхніх кутах титанової рамки; Подряпини й дрібні щербини на бокових і нижньому торцях']; warn=['доставка по США не врахована']
 2026-12-30T21:56:27+00:00 localhost python3[920100]: 2026-12-30 21:56:27,196 INFO message 5760: margin / for-parts reject(s) hidden
