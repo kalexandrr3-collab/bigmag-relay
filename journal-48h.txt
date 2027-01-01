@@ -1,5 +1,3 @@
-2026-12-30T10:02:10+00:00 localhost python3[905291]: 2026-12-30 10:02:10,552 INFO item 366912660358: no in 0.4s; reject=['маржа 14% / $45 < 25% і $150']; warn=['продається AS-IS', 'є сліди використання (стан 4)']
-2026-12-30T10:02:10+00:00 localhost python3[905291]: 2026-12-30 10:02:10,554 INFO message 5370: margin / for-parts reject(s) hidden
 2026-12-30T10:06:09+00:00 localhost python3[905291]: 2026-12-30 10:06:09,491 INFO item 377777137626: no in 0.4s; reject=['маржа -2% / $-24 < 20% і $150']; warn=['є сліди використання (стан 4)']
 2026-12-30T10:06:09+00:00 localhost python3[905291]: 2026-12-30 10:06:09,491 INFO message 5371: margin / for-parts reject(s) hidden
 2026-12-30T10:09:10+00:00 localhost python3[905291]: 2026-12-30 10:09:10,954 WARNING item 860277024892: AI failed: AI: HTTP 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.
