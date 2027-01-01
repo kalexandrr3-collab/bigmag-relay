@@ -1,10 +1,3 @@
-2026-12-30T03:20:25+00:00 localhost python3[905291]: 2026-12-30 03:20:25,563 INFO item 801097902017: no in 0.4s; reject=["тріщина / розбито: «Titanium. The front glass is cracked, but it's only the glass. The»"]; warn=['продавець просить читати опис', 'є сліди використання (стан 4)', 'доставка по США не врахована']
-2026-12-30T03:20:25+00:00 localhost python3[905291]: 2026-12-30 03:20:25,565 INFO message 5301: margin / for-parts reject(s) hidden
-2026-12-30T03:21:24+00:00 localhost python3[905291]: 2026-12-30 03:21:24,622 INFO item 267885840031: no in 0.4s; reject=['маржа 6% / $49 < 20% і $150']; warn=[]
-2026-12-30T03:21:24+00:00 localhost python3[905291]: 2026-12-30 03:21:24,622 INFO message 5302: margin / for-parts reject(s) hidden
-2026-12-30T03:23:24+00:00 localhost python3[905291]: 2026-12-30 03:23:24,627 WARNING item 900208553687: AI failed: AI: HTTP 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.
-2026-12-30T03:23:24+00:00 localhost python3[905291]: 2026-12-30 03:23:24,628 INFO item 900208553687: no in 0.8s; reject=['маржа 18% / $122 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $158)']; warn=['батарея невідома — заміну враховано', 'AI недоступний — фото не перевірено']
-2026-12-30T03:23:24+00:00 localhost python3[905291]: 2026-12-30 03:23:24,628 INFO message 5303: margin / for-parts reject(s) hidden
 2026-12-30T03:37:27+00:00 localhost python3[905291]: 2026-12-30 03:37:27,511 INFO USD rate 45.45 (minfin)
 2026-12-30T03:37:28+00:00 localhost python3[905291]: 2026-12-30 03:37:28,447 WARNING item 117586993782: AI failed: AI: HTTP 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.
 2026-12-30T03:37:28+00:00 localhost python3[905291]: 2026-12-30 03:37:28,448 INFO item 117586993782: no in 0.9s; reject=['батарея невідома, а заміна для цієї моделі не робиться', 'маржа 12% / $150 < 20% і $150']; warn=['опис шаблонний — стан не описано', 'AI недоступний — фото не перевірено']
@@ -2717,3 +2710,7 @@
 2027-01-01T03:08:46+00:00 localhost python3[959136]: 2027-01-01 03:08:46,364 INFO message 6322: margin / for-parts reject(s) hidden
 2027-01-01T03:09:45+00:00 localhost python3[959136]: 2027-01-01 03:09:45,600 INFO item 336973042492: no in 0.5s; reject=['маржа: дешевше за SC лише на -15% ($-118) для 4/5, потрібно ≥ 5%']; warn=[]
 2027-01-01T03:09:45+00:00 localhost python3[959136]: 2027-01-01 03:09:45,600 INFO message 6323: margin / for-parts reject(s) hidden
+2027-01-01T03:24:48+00:00 localhost python3[959136]: 2027-01-01 03:24:48,412 INFO USD rate 45.75 (minfin)
+2027-01-01T03:25:03+00:00 localhost python3[959136]: 2027-01-01 03:25:03,280 INFO item 801104951876: AI defect in 12.7s (12 img): Тріснуте заднє скло, побита рамка; колір на фото схожий на Black Titanium, а не Natural.
+2027-01-01T03:25:03+00:00 localhost python3[959136]: 2027-01-01 03:25:03,280 INFO item 801104951876: no in 14.9s; reject=['AI: Тріщина заднього скла в нижньому куті; Сколи покриття на рамці біля нижнього кута; Подряпини на склі екрана']; warn=['доставка по США не врахована']
+2027-01-01T03:25:03+00:00 localhost python3[959136]: 2027-01-01 03:25:03,280 INFO message 6324: margin / for-parts reject(s) hidden
