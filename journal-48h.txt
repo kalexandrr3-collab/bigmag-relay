@@ -1,10 +1,3 @@
-2026-12-30T04:16:24+00:00 localhost python3[905291]: 2026-12-30 04:16:24,632 INFO item 287824333038: no in 0.4s; reject=['маржа 8% / $57 < 25% і $150']; warn=[]
-2026-12-30T04:16:24+00:00 localhost python3[905291]: 2026-12-30 04:16:24,633 INFO message 5320: margin / for-parts reject(s) hidden
-2026-12-30T04:17:25+00:00 localhost python3[905291]: 2026-12-30 04:17:25,494 INFO item 920306894511: no in 0.4s; reject=['вже недоступний']; warn=['опис шаблонний — стан не описано', 'батарея невідома — заміну враховано', 'доставка по США не врахована']
-2026-12-30T04:17:25+00:00 localhost python3[905291]: 2026-12-30 04:17:25,495 INFO message 5321: margin / for-parts reject(s) hidden
-2026-12-30T04:19:24+00:00 localhost python3[905291]: 2026-12-30 04:19:24,491 INFO item 287824336204: same seller / title / price as a lot within 24h, skipped
-2026-12-30T04:27:26+00:00 localhost python3[905291]: 2026-12-30 04:27:26,525 INFO item 920306918681: no in 1.4s; reject=['продавець (відгуки як продавця): 0 відгук(ів) як продавець, 100.0% позитивних; менше 5 відгуків як продавець; ціна підозріло низька (менше половини ціни, від якої рахується маржа) — перевірити']; warn=['опис шаблонний — стан не описано', 'батарея невідома — заміну враховано', 'доставка по США не врахована']
-2026-12-30T04:27:26+00:00 localhost python3[905291]: 2026-12-30 04:27:26,527 INFO message 5323: margin / for-parts reject(s) hidden
 2026-12-30T04:30:25+00:00 localhost python3[905291]: 2026-12-30 04:30:25,246 INFO item 147749421661: no in 0.4s; reject=["вм'ятина / погнутий корпус: «wear and tear, contains small dings and dents.   Compatible Netwo»", 'маржа -0% / $0 < 25% і $150 (із заміною батареї, бо батарея невідома; без заміни $83)']; warn=['є сліди використання (стан 4)', 'батарея невідома — заміну враховано']
 2026-12-30T04:30:25+00:00 localhost python3[905291]: 2026-12-30 04:30:25,248 INFO message 5324: margin / for-parts reject(s) hidden
 2026-12-30T04:32:24+00:00 localhost python3[905291]: 2026-12-30 04:32:24,723 INFO item 147749424580: no in 0.4s; reject=['неоригінальна / замінена деталь: «-inch Super Retina XDR display. \n ***An Unknown Part message will appear if the display/ba»', 'маржа 5% / $46 < 20% і $150 (із заміною батареї, бо батарея невідома; без заміни $132)']; warn=['батарея невідома — заміну враховано']
@@ -2684,3 +2677,9 @@
 2027-01-01T04:05:48+00:00 localhost python3[959136]: 2027-01-01 04:05:48,288 INFO message 6329: margin / for-parts reject(s) hidden
 2027-01-01T04:12:46+00:00 localhost python3[959136]: 2027-01-01 04:12:46,721 INFO item 920314420076: no in 0.4s; reject=['маржа: дешевше за SC лише на -0% ($-1) для 4/5, потрібно ≥ 15%']; warn=['доставка по США не врахована']
 2027-01-01T04:12:46+00:00 localhost python3[959136]: 2027-01-01 04:12:46,722 INFO message 6330: margin / for-parts reject(s) hidden
+2027-01-01T04:15:46+00:00 localhost python3[959136]: 2027-01-01 04:15:46,724 INFO item 801105072357: no in 0.6s; reject=['тріщина / розбито: «uter protective lens glass is cracked and partially missing. Despit»', 'сколи / відсутня фарба на корпусі — потрібна заміна корпусу: «n and back glass, scuffs, and chipped finish around the frame and corners. One rear camera»', 'маржа: дешевше за SC лише на 4% ($10) для 4/5, потрібно ≥ 15%']; warn=['є сліди використання (стан 4)', 'доставка по США не врахована']
+2027-01-01T04:15:46+00:00 localhost python3[959136]: 2027-01-01 04:15:46,726 INFO message 6331: margin / for-parts reject(s) hidden
+2027-01-01T04:24:47+00:00 localhost python3[959136]: 2027-01-01 04:24:47,756 INFO USD rate 45.73 (minfin)
+2027-01-01T04:24:52+00:00 localhost python3[959136]: 2027-01-01 04:24:52,738 INFO item 840266546986: AI defect in 4.5s (16 img): Потрібна заміна корпусу; високий ризик через тарганів, зарядки в комплекті немає.
+2027-01-01T04:24:52+00:00 localhost python3[959136]: 2027-01-01 04:24:52,738 INFO item 840266546986: no in 5.0s; reject=['маржа 20% / $207 < 25% і $150']; warn=['продається AS-IS', 'є сліди використання (стан 4)', 'доставка по США не врахована']
+2027-01-01T04:24:52+00:00 localhost python3[959136]: 2027-01-01 04:24:52,738 INFO message 6332: margin / for-parts reject(s) hidden
