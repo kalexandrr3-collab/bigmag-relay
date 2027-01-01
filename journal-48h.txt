@@ -1,19 +1,3 @@
-2026-12-30T15:53:28+00:00 localhost python3[920100]: 2026-12-30 15:53:28,193 INFO item 900210173228: AI defect in 12.2s (16 img): Є дрібні сколи на рамці й камері; більшість білих цяток схожі на краплі чи наліт.
-2026-12-30T15:53:28+00:00 localhost python3[920100]: 2026-12-30 15:53:28,195 INFO item 900210173228: no in 12.6s; reject=['маржа: дешевше за SC лише на -5% ($-24) для 4/5, потрібно ≥ 10%']; warn=['є сліди використання (стан 4)']
-2026-12-30T15:53:28+00:00 localhost python3[920100]: 2026-12-30 15:53:28,195 INFO message 5456: margin / for-parts reject(s) hidden
-2026-12-30T15:53:28+00:00 localhost python3[920100]: 2026-12-30 15:53:28,877 INFO item 267886318382: no in 0.4s; reject=['маржа: дешевше за SC лише на -8% ($-67) для 4/5, потрібно ≥ 5%']; warn=['є сліди використання (стан 4)', 'доставка по США не врахована']
-2026-12-30T15:53:28+00:00 localhost python3[920100]: 2026-12-30 15:53:28,877 INFO message 5457: margin / for-parts reject(s) hidden
-2026-12-30T15:53:29+00:00 localhost python3[920100]: 2026-12-30 15:53:29,269 INFO item 147750059925: no in 0.4s; reject=['дефект екрана: «battery 🔋 health. There is a dead pixel (black spot) on the screen (shown in the picture),»']; warn=[]
-2026-12-30T15:53:29+00:00 localhost python3[920100]: 2026-12-30 15:53:29,269 INFO message 5458: margin / for-parts reject(s) hidden
-2026-12-30T15:54:15+00:00 localhost python3[920100]: 2026-12-30 15:54:15,275 INFO item 366913180297: AI ok in 3.6s (8 img): Чітких дефектів на фото не видно; продавець згадує лише дрібні потертості, батарея 88%.
-2026-12-30T15:54:15+00:00 localhost python3[920100]: 2026-12-30 15:54:15,277 INFO item 366913180297: no in 4.1s; reject=['маржа: дешевше за SC лише на 3% ($17) для 4/5, потрібно ≥ 8%']; warn=['є сліди використання (стан 4)']
-2026-12-30T15:54:15+00:00 localhost python3[920100]: 2026-12-30 15:54:15,277 INFO message 5459: margin / for-parts reject(s) hidden
-2026-12-30T15:57:11+00:00 localhost python3[920100]: 2026-12-30 15:57:11,865 INFO item 366913185877: no in 0.4s; reject=['маржа: дешевше за SC лише на -10% ($-45) для 4/5, потрібно ≥ 10%']; warn=['є сліди використання (стан 4)']
-2026-12-30T15:57:11+00:00 localhost python3[920100]: 2026-12-30 15:57:11,866 INFO message 5460: margin / for-parts reject(s) hidden
-2026-12-30T16:02:15+00:00 localhost python3[920100]: 2026-12-30 16:02:15,714 INFO item 327533967556: no in 0.6s; reject=['маржа: дешевше за SC лише на -6% ($-38) для 4/5, потрібно ≥ 8%']; warn=['є сліди використання (стан 4)']
-2026-12-30T16:02:15+00:00 localhost python3[920100]: 2026-12-30 16:02:15,715 INFO message 5461: margin / for-parts reject(s) hidden
-2026-12-30T16:02:17+00:00 localhost python3[920100]: 2026-12-30 16:02:17,481 INFO item 237287232799: no in 0.4s; reject=['тріщина / розбито: «Please note: there is a tiny crack on the bottom of the screen b»', 'маржа 8% / $56 < 25% і $150']; warn=['доставка по США не врахована']
-2026-12-30T16:02:17+00:00 localhost python3[920100]: 2026-12-30 16:02:17,482 INFO message 5462: margin / for-parts reject(s) hidden
 2026-12-30T16:05:14+00:00 localhost python3[920100]: 2026-12-30 16:05:14,375 INFO USD rate 45.60 (minfin)
 2026-12-30T16:05:14+00:00 localhost python3[920100]: 2026-12-30 16:05:14,852 INFO item 900210212726: no in 0.5s; reject=['неоригінальна / замінена деталь: «amera is still fully functional. It was replaced with an aftermarket camera.\n Functional C»', 'маржа: дешевше за SC лише на 12% ($37) для 4/5, потрібно ≥ 15%']; warn=[]
 2026-12-30T16:05:14+00:00 localhost python3[920100]: 2026-12-30 16:05:14,852 INFO message 5463: margin / for-parts reject(s) hidden
