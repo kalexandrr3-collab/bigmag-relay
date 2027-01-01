@@ -2710,3 +2710,7 @@
 2027-01-01T03:32:45+00:00 localhost python3[959136]: 2027-01-01 03:32:45,489 INFO item 138044252681: no in 0.4s; reject=['неоригінальна / замінена деталь: «Battery health is currently at 78% so a battery replacement will be needed in the near fut»', 'маржа: дешевше за SC лише на 8% ($30) для 4/5, потрібно ≥ 10%']; warn=['є сліди використання (стан 4)', 'доставка по США не врахована']
 2027-01-01T03:32:45+00:00 localhost python3[959136]: 2027-01-01 03:32:45,490 INFO message 6325: margin / for-parts reject(s) hidden
 2027-01-01T03:42:46+00:00 localhost python3[959136]: 2027-01-01 03:42:46,542 INFO item 820550214215: same seller / title / price as a lot within 24h, skipped
+2027-01-01T03:48:47+00:00 localhost python3[959136]: 2027-01-01 03:48:47,262 INFO item 117589262190: no in 0.4s; reject=['маржа: дешевше за SC лише на -4% ($-43) для 5/5, потрібно ≥ 5%']; warn=[]
+2027-01-01T03:48:47+00:00 localhost python3[959136]: 2027-01-01 03:48:47,262 INFO message 6327: margin / for-parts reject(s) hidden
+2027-01-01T03:50:46+00:00 localhost python3[959136]: 2027-01-01 03:50:46,581 INFO item 198905157973: no in 0.4s; reject=['не Buy It Now']; warn=['є сліди використання (стан 4)', 'доставка по США не врахована']
+2027-01-01T03:50:46+00:00 localhost python3[959136]: 2027-01-01 03:50:46,581 INFO message 6328: margin / for-parts reject(s) hidden
