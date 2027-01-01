@@ -1,6 +1,3 @@
-2026-12-30T07:34:28+00:00 localhost python3[905291]: 2026-12-30 07:34:28,897 WARNING item 227684475140: AI failed: AI: HTTP 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.
-2026-12-30T07:34:28+00:00 localhost python3[905291]: 2026-12-30 07:34:28,898 INFO item 227684475140: no in 0.8s; reject=['батарея невідома, а заміна для цієї моделі не робиться']; warn=['AI недоступний — фото не перевірено']
-2026-12-30T07:34:28+00:00 localhost python3[905291]: 2026-12-30 07:34:28,898 INFO message 5357: margin / for-parts reject(s) hidden
 2026-12-30T07:51:28+00:00 localhost python3[905291]: 2026-12-30 07:51:28,507 INFO item 940204567971: same seller / title / price as a lot within 24h, skipped
 2026-12-30T08:15:28+00:00 localhost python3[905291]: 2026-12-30 08:15:28,542 INFO USD rate 45.45 (minfin)
 2026-12-30T08:15:28+00:00 localhost python3[905291]: 2026-12-30 08:15:28,986 INFO item 801098695560: no in 0.4s; reject=['маржа 1% / $2 < 25% і $150']; warn=['є сліди використання (стан 4)']
@@ -2662,3 +2659,17 @@
 2027-01-01T07:04:53+00:00 localhost python3[959136]: 2027-01-01 07:04:53,098 INFO relayed message 6351 via sendPhoto
 2027-01-01T07:13:46+00:00 localhost python3[959136]: 2027-01-01 07:13:46,873 INFO item 960374063840: no in 0.4s; reject=['тріщина / розбито: «tery capacity. Minor hairline crack as seen on photos The product»', 'маржа: дешевше за SC лише на -3% ($-13) для 4/5, потрібно ≥ 10%']; warn=['доставка по США не врахована']
 2027-01-01T07:13:46+00:00 localhost python3[959136]: 2027-01-01 07:13:46,873 INFO message 6352: margin / for-parts reject(s) hidden
+2027-01-01T07:33:52+00:00 localhost python3[959136]: 2027-01-01 07:33:52,520 INFO item 801105446657: AI ok in 3.6s (7 img): Mint зі слів продавця — косметику на фото не оцінено. Стокові та загальні фото, батарея невідома; оп
+2027-01-01T07:33:52+00:00 localhost python3[959136]: 2027-01-01 07:33:52,520 INFO item 801105446657: buy in 5.1s; reject=[]; warn=[]
+2027-01-01T07:33:52+00:00 localhost python3[959136]: 2027-01-01 07:33:52,816 INFO relayed message 6353 via sendPhoto
+2027-01-01T07:35:47+00:00 localhost python3[959136]: 2027-01-01 07:35:47,658 INFO item 801105467449: no in 0.4s; reject=['маржа: дешевше за SC лише на 4% ($22) для 5/5, потрібно ≥ 8%']; warn=['опис шаблонний — стан не описано']
+2027-01-01T07:35:47+00:00 localhost python3[959136]: 2027-01-01 07:35:47,658 INFO message 6354: margin / for-parts reject(s) hidden
+2027-01-01T07:38:48+00:00 localhost python3[959136]: 2027-01-01 07:38:48,560 INFO item 198905478537: no in 0.3s; reject=['маржа: дешевше за SC лише на 2% ($16) для 4/5, потрібно ≥ 8%']; warn=[]
+2027-01-01T07:38:48+00:00 localhost python3[959136]: 2027-01-01 07:38:48,562 INFO message 6355: margin / for-parts reject(s) hidden
+2027-01-01T07:40:50+00:00 localhost python3[959136]: 2027-01-01 07:40:50,780 INFO item 940209369565: AI ok in 3.9s (6 img): Корпус і екран без видимих дефектів, батарея зношена (76%), прив'язки до оператора немає.
+2027-01-01T07:40:55+00:00 localhost python3[959136]: 2027-01-01 07:40:55,079 INFO item 940209369565: buy in 8.6s; reject=[]; warn=[]
+2027-01-01T07:40:55+00:00 localhost python3[959136]: 2027-01-01 07:40:55,389 INFO relayed message 6356 via sendPhoto
+2027-01-01T07:43:48+00:00 localhost python3[959136]: 2027-01-01 07:43:48,952 INFO USD rate 45.75 (minfin)
+2027-01-01T07:43:54+00:00 localhost python3[959136]: 2027-01-01 07:43:54,435 INFO item 940209373676: AI ok in 5.0s (4 img): Видимих дефектів немає, SIM-обмежень немає; здоров'я батареї не показане.
+2027-01-01T07:43:54+00:00 localhost python3[959136]: 2027-01-01 07:43:54,440 INFO item 940209373676: buy in 5.5s; reject=[]; warn=[]
+2027-01-01T07:43:54+00:00 localhost python3[959136]: 2027-01-01 07:43:54,726 INFO relayed message 6357 via sendPhoto
