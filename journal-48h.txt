@@ -1,9 +1,3 @@
-2026-12-30T14:04:12+00:00 localhost python3[920100]: 2026-12-30 14:04:12,802 INFO USD rate 45.55 (minfin)
-2026-12-30T14:04:13+00:00 localhost python3[920100]: 2026-12-30 14:04:13,206 INFO item 237287049332: no in 0.4s; reject=["вм'ятина / погнутий корпус: «020). Good condition, minimal dents on exterior. Comes with origi»", 'маржа 6% / $35 < 25% і $150']; warn=[]
-2026-12-30T14:04:13+00:00 localhost python3[920100]: 2026-12-30 14:04:13,206 INFO message 5409: margin / for-parts reject(s) hidden
-2026-12-30T14:13:21+00:00 localhost python3[920100]: 2026-12-30 14:13:21,596 INFO item 227684974992: AI defect in 7.4s (7 img): Рамка має сліди ударів і потертості, тож заява продавця про стан нового не підтверджується.
-2026-12-30T14:13:21+00:00 localhost python3[920100]: 2026-12-30 14:13:21,597 INFO item 227684974992: no in 10.9s; reject=['AI: Вибоїни на куті нижнього торця біля динаміків; Подряпини та потертості на нижньому торці рамки']; warn=[]
-2026-12-30T14:13:21+00:00 localhost python3[920100]: 2026-12-30 14:13:21,597 INFO message 5410: margin / for-parts reject(s) hidden
 2026-12-30T14:22:11+00:00 localhost python3[920100]: 2026-12-30 14:22:11,311 INFO item 257924905181: no in 0.4s; reject=['маржа: дешевше за SC лише на 5% ($16) для 5/5, потрібно ≥ 10%']; warn=[]
 2026-12-30T14:22:11+00:00 localhost python3[920100]: 2026-12-30 14:22:11,313 INFO message 5411: margin / for-parts reject(s) hidden
 2026-12-30T14:22:13+00:00 localhost python3[920100]: 2026-12-30 14:22:13,007 INFO item 407466227832: no in 0.5s; reject=['тріщина / розбито: «nd the display and a hairline crack on the back glass. 100% batte»', 'маржа: дешевше за SC лише на -10% ($-45) для 4/5, потрібно ≥ 10%']; warn=['є сліди використання (стан 4)', 'доставка по США не врахована']
