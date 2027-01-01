@@ -1,4 +1,3 @@
-2026-12-30T04:59:24+00:00 localhost python3[905291]: 2026-12-30 04:59:24,563 INFO item 920306987561: same seller / title / price as a lot within 24h, skipped
 2026-12-30T05:01:25+00:00 localhost python3[905291]: 2026-12-30 05:01:25,628 INFO item 801098128219: no in 0.5s; reject=['маржа 11% / $94 < 20% і $150']; warn=[]
 2026-12-30T05:01:25+00:00 localhost python3[905291]: 2026-12-30 05:01:25,628 INFO message 5333: margin / for-parts reject(s) hidden
 2026-12-30T05:05:24+00:00 localhost python3[905291]: 2026-12-30 05:05:24,920 WARNING item 168957078079: AI failed: AI: HTTP 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.
@@ -2668,3 +2667,9 @@
 2027-01-01T04:35:46+00:00 localhost python3[959136]: 2027-01-01 04:35:46,456 INFO message 6333: margin / for-parts reject(s) hidden
 2027-01-01T04:40:47+00:00 localhost python3[959136]: 2027-01-01 04:40:47,133 INFO item 801105135471: no in 0.5s; reject=['тріщина / розбито: «e glass lenses was previously cracked and partially missing. The da»', 'дефект екрана: «ed and partially missing. The damaged protective glass has since been replaced. Both»', 'сколи / відсутня фарба на корпусі — потрібна заміна корпусу: «n and back glass, scuffs, and chipped finish around the metal frame and corners. Rear Came»', 'маржа: дешевше за SC лише на 2% ($5) для 4/5, потрібно ≥ 15%']; warn=['є сліди використання (стан 4)', 'доставка по США не врахована']
 2027-01-01T04:40:47+00:00 localhost python3[959136]: 2027-01-01 04:40:47,133 INFO message 6334: margin / for-parts reject(s) hidden
+2027-01-01T04:52:52+00:00 localhost python3[959136]: 2027-01-01 04:52:52,513 INFO item 801105142090: AI ok in 5.4s (6 img): Фото групові та рекламні, конкретний телефон, торці й екран оцінити неможливо; явних дефектів немає.
+2027-01-01T04:52:52+00:00 localhost python3[959136]: 2027-01-01 04:52:52,514 INFO item 801105142090: no in 6.8s; reject=['маржа: дешевше за SC лише на 13% ($29) для 4/5, потрібно ≥ 15%']; warn=[]
+2027-01-01T04:52:52+00:00 localhost python3[959136]: 2027-01-01 04:52:52,515 INFO message 6335: margin / for-parts reject(s) hidden
+2027-01-01T04:55:51+00:00 localhost python3[959136]: 2027-01-01 04:55:51,541 INFO item 920314499766: AI unclear in 2.7s (1 img): Лише стокове рекламне зображення, реальний стан пристрою оцінити неможливо.
+2027-01-01T04:55:51+00:00 localhost python3[959136]: 2027-01-01 04:55:51,542 INFO item 920314499766: check in 4.6s; reject=[]; warn=['опис шаблонний — стан не описано', 'доставка по США не врахована', 'AI: Лише стокове рекламне зображення, реальний стан пристрою оцінити неможливо.']
+2027-01-01T04:55:51+00:00 localhost python3[959136]: 2027-01-01 04:55:51,837 INFO relayed message 6336 via sendPhoto
