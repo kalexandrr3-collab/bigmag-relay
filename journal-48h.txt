@@ -1,32 +1,3 @@
-2026-12-30T19:06:21+00:00 localhost python3[920100]: 2026-12-30 19:06:21,399 INFO item 801100477970: AI defect in 6.4s (10 img): Це iPhone 13 Pro, а не Pro Max, як заявлено; екран подряпаний.
-2026-12-30T19:06:21+00:00 localhost python3[920100]: 2026-12-30 19:06:21,400 INFO item 801100477970: no in 6.9s; reject=['маржа: дешевше за SC лише на 10% ($35) для 4/5, потрібно ≥ 10%']; warn=['є сліди використання (стан 4)']
-2026-12-30T19:06:21+00:00 localhost python3[920100]: 2026-12-30 19:06:21,400 INFO message 5615: margin / for-parts reject(s) hidden
-2026-12-30T19:07:15+00:00 localhost python3[920100]: 2026-12-30 19:07:15,622 INFO item 377778433034: no in 0.7s; reject=['маржа: дешевше за SC лише на -11% ($-97) для 4/5, потрібно ≥ 5%']; warn=['є сліди використання (стан 4)']
-2026-12-30T19:07:15+00:00 localhost python3[920100]: 2026-12-30 19:07:15,624 INFO message 5616: margin / for-parts reject(s) hidden
-2026-12-30T19:09:20+00:00 localhost python3[920100]: 2026-12-30 19:09:20,565 INFO item 860278412932: AI defect in 4.8s (9 img): Верхня рамка помітно подерта зі сколами; екран і задня кришка виглядають добре.
-2026-12-30T19:09:20+00:00 localhost python3[920100]: 2026-12-30 19:09:20,566 INFO item 860278412932: no in 5.3s; reject=['маржа: дешевше за SC лише на 1% ($3) для 4/5, потрібно ≥ 15%']; warn=['є сліди використання (стан 4)']
-2026-12-30T19:09:20+00:00 localhost python3[920100]: 2026-12-30 19:09:20,566 INFO message 5617: margin / for-parts reject(s) hidden
-2026-12-30T19:09:21+00:00 localhost python3[920100]: 2026-12-30 19:09:21,277 INFO item 377778432372: no in 0.5s; reject=['маржа: дешевше за SC лише на -0% ($-1) для 4/5, потрібно ≥ 15%']; warn=['є сліди використання (стан 4)']
-2026-12-30T19:09:21+00:00 localhost python3[920100]: 2026-12-30 19:09:21,277 INFO message 5618: margin / for-parts reject(s) hidden
-2026-12-30T19:10:15+00:00 localhost python3[920100]: 2026-12-30 19:10:15,908 INFO USD rate 45.60 (minfin)
-2026-12-30T19:10:19+00:00 localhost python3[920100]: 2026-12-30 19:10:19,518 INFO item 147750227571: AI defect in 3.0s (4 img): Рамка з численними сколами фарби, потрібна заміна корпусу; батарея зношена, 75%.
-2026-12-30T19:10:19+00:00 localhost python3[920100]: 2026-12-30 19:10:19,518 INFO item 147750227571: no in 3.6s; reject=['AI: Численні сколи фарби на бокових гранях рамки; Сколи покриття біля верхніх кутів рамки, видно метал']; warn=[]
-2026-12-30T19:10:19+00:00 localhost python3[920100]: 2026-12-30 19:10:19,518 INFO message 5619: margin / for-parts reject(s) hidden
-2026-12-30T19:12:15+00:00 localhost python3[920100]: 2026-12-30 19:12:15,016 INFO item 920309448876: same seller / title / price as a lot within 24h, skipped
-2026-12-30T19:12:17+00:00 localhost python3[920100]: 2026-12-30 19:12:17,266 INFO item 287825380522: no in 0.4s; reject=['маржа: дешевше за SC лише на -2% ($-6) для 4/5, потрібно ≥ 10%']; warn=['опис шаблонний — стан не описано']
-2026-12-30T19:12:17+00:00 localhost python3[920100]: 2026-12-30 19:12:17,267 INFO message 5621: margin / for-parts reject(s) hidden
-2026-12-30T19:14:15+00:00 localhost python3[920100]: 2026-12-30 19:14:15,467 INFO item 840262827836: no in 0.6s; reject=['маржа: дешевше за SC лише на 1% ($7) для 4/5, потрібно ≥ 8%']; warn=[]
-2026-12-30T19:14:15+00:00 localhost python3[920100]: 2026-12-30 19:14:15,467 INFO message 5622: margin / for-parts reject(s) hidden
-2026-12-30T19:15:15+00:00 localhost python3[920100]: 2026-12-30 19:15:15,868 INFO item 257925196134: no in 0.4s; reject=['блокування / MDM / iCloud: «ts , and has a Good financial/blacklist status with iCloud Lock Off,»', 'блокування / оператор: «and has a Good financial/blacklist status with iCloud Lock»', 'маржа: дешевше за SC лише на -7% ($-15) для 4/5, потрібно ≥ 15%']; warn=[]
-2026-12-30T19:15:15+00:00 localhost python3[920100]: 2026-12-30 19:15:15,869 INFO message 5623: margin / for-parts reject(s) hidden
-2026-12-30T19:18:15+00:00 localhost python3[920100]: 2026-12-30 19:18:15,184 INFO item 880249031288: no in 0.5s; reject=['маржа: дешевше за SC лише на -5% ($-22) для 4/5, потрібно ≥ 10%']; warn=['доставка по США не врахована']
-2026-12-30T19:18:15+00:00 localhost python3[920100]: 2026-12-30 19:18:15,184 INFO message 5624: margin / for-parts reject(s) hidden
-2026-12-30T19:19:17+00:00 localhost python3[920100]: 2026-12-30 19:19:17,610 INFO item 257925199289: no in 0.5s; reject=['маржа 22% / $261 < 25% і $150']; warn=['продавець просить читати опис']
-2026-12-30T19:19:17+00:00 localhost python3[920100]: 2026-12-30 19:19:17,611 INFO message 5625: margin / for-parts reject(s) hidden
-2026-12-30T19:19:19+00:00 localhost python3[920100]: 2026-12-30 19:19:19,321 INFO item 117587863850: no in 0.3s; reject=['сколи / відсутня фарба на корпусі — потрібна заміна корпусу: «) (Space Gray) 8GB 256GB SSD (Chipped Bezel) MacBook is in great working»', 'маржа 20% / $129 < 25% і $150']; warn=['є сліди використання (стан 4)', 'доставка по США не врахована']
-2026-12-30T19:19:19+00:00 localhost python3[920100]: 2026-12-30 19:19:19,321 INFO message 5626: margin / for-parts reject(s) hidden
-2026-12-30T19:19:20+00:00 localhost python3[920100]: 2026-12-30 19:19:20,935 INFO item 307361102184: no in 0.4s; reject=['маржа: дешевше за SC лише на -6% ($-38) для 4/5, потрібно ≥ 8%']; warn=['є сліди використання (стан 4)']
-2026-12-30T19:19:20+00:00 localhost python3[920100]: 2026-12-30 19:19:20,935 INFO message 5627: margin / for-parts reject(s) hidden
 2026-12-30T19:21:21+00:00 localhost python3[920100]: 2026-12-30 19:21:21,720 INFO item 147750235628: AI defect in 6.6s (5 img): Екран сильно подряпаний, на рамці дрібні сколи, батарея зношена до 75%.
 2026-12-30T19:21:21+00:00 localhost python3[920100]: 2026-12-30 19:21:21,721 INFO item 147750235628: no in 7.1s; reject=['AI: Багато подряпин на склі екрана; Дрібні сколи фарби на боковій рамці біля кнопок гучності']; warn=['є сліди використання (стан 4)']
 2026-12-30T19:21:21+00:00 localhost python3[920100]: 2026-12-30 19:21:21,721 INFO message 5628: margin / for-parts reject(s) hidden
