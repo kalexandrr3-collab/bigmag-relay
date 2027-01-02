@@ -1,14 +1,3 @@
-2026-12-31T03:40:26+00:00 localhost python3[930913]: 2026-12-31 03:40:26,384 INFO item 920310774979: no in 0.4s; reject=['неоригінальна / замінена деталь: «Battery Replaced - Apple iPhone 16 Pro 256GB Black Facto»', 'маржа: дешевше за SC лише на 7% ($37) для 4/5, потрібно ≥ 8%']; warn=['продавець просить читати опис']
-2026-12-31T03:40:26+00:00 localhost python3[930913]: 2026-12-31 03:40:26,384 INFO message 5928: margin / for-parts reject(s) hidden
-2026-12-31T03:45:26+00:00 localhost python3[930913]: 2026-12-31 03:45:26,000 INFO item 900211429663: no in 0.4s; reject=['маржа: дешевше за SC лише на -7% ($-16) для 4/5, потрібно ≥ 15%']; warn=['доставка по США не врахована']
-2026-12-31T03:45:26+00:00 localhost python3[930913]: 2026-12-31 03:45:26,000 INFO message 5929: margin / for-parts reject(s) hidden
-2026-12-31T03:48:25+00:00 localhost python3[930913]: 2026-12-31 03:48:25,524 INFO item 920310783771: no in 0.4s; reject=['маржа: дешевше за SC лише на -15% ($-83) для 4/5, потрібно ≥ 8%']; warn=[]
-2026-12-31T03:48:25+00:00 localhost python3[930913]: 2026-12-31 03:48:25,525 INFO message 5930: margin / for-parts reject(s) hidden
-2026-12-31T03:49:35+00:00 localhost python3[930913]: 2026-12-31 03:49:35,255 INFO item 138042188569: AI ok in 9.1s (11 img): Явних дефектів не видно, на кромках рамки сліди використання, батарея зношена (78%).
-2026-12-31T03:49:35+00:00 localhost python3[930913]: 2026-12-31 03:49:35,256 INFO item 138042188569: no in 9.5s; reject=['маржа: дешевше за SC лише на 2% ($5) для 4/5, потрібно ≥ 15%']; warn=[]
-2026-12-31T03:49:35+00:00 localhost python3[930913]: 2026-12-31 03:49:35,256 INFO message 5931: margin / for-parts reject(s) hidden
-2026-12-31T03:53:25+00:00 localhost python3[930913]: 2026-12-31 03:53:25,694 INFO item 128278431222: no in 0.4s; reject=['маржа: дешевше за SC лише на 4% ($14) для 5/5, потрібно ≥ 10%']; warn=['доставка по США не врахована']
-2026-12-31T03:53:25+00:00 localhost python3[930913]: 2026-12-31 03:53:25,696 INFO message 5932: margin / for-parts reject(s) hidden
 2026-12-31T03:56:28+00:00 localhost python3[930913]: 2026-12-31 03:56:28,550 INFO item 860279495754: no in 1.6s; reject=['продавець (відгуки як продавця): 1 відгук(ів) як продавець, 100.0% позитивних; менше 5 відгуків як продавець']; warn=['доставка по США не врахована']
 2026-12-31T03:56:28+00:00 localhost python3[930913]: 2026-12-31 03:56:28,551 INFO message 5933: margin / for-parts reject(s) hidden
 2026-12-31T03:57:26+00:00 localhost python3[930913]: 2026-12-31 03:57:26,603 INFO item 138042192722: no in 0.5s; reject=['тріщина / розбито: «. The 5x Camera Lens glass is cracked. The camera still takes great»']; warn=['є сліди використання (стан 4)']
