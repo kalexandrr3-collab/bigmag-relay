@@ -1,13 +1,3 @@
-2026-12-31T15:14:58+00:00 localhost python3[942606]: 2026-12-31 15:14:58,711 INFO item 840265190311: AI ok in 7.9s (8 img): На одному фото світла пляма на кришці, на інших її немає; уточніть у продавця. RAM 8 ГБ.
-2026-12-31T15:14:58+00:00 localhost python3[942606]: 2026-12-31 15:14:58,712 INFO item 840265190311: no in 14.3s; reject=['AI: специфікація не збігається з пошуком']; warn=['моделі немає в прайсі — маржу не пораховано']
-2026-12-31T15:14:58+00:00 localhost python3[942606]: 2026-12-31 15:14:58,712 INFO message 6039: margin / for-parts reject(s) hidden
-2026-12-31T15:15:48+00:00 localhost python3[942606]: 2026-12-31 15:15:48,346 INFO item 960371757883: AI ok in 5.0s (3 img): Явних дефектів не видно, без прив'язки до оператора; фото торців немає.
-2026-12-31T15:15:48+00:00 localhost python3[942606]: 2026-12-31 15:15:48,346 INFO item 960371757883: buy in 10.9s; reject=[]; warn=[]
-2026-12-31T15:15:48+00:00 localhost python3[942606]: 2026-12-31 15:15:48,717 INFO relayed message 6040 via sendPhoto
-2026-12-31T15:19:36+00:00 localhost python3[942606]: 2026-12-31 15:19:36,899 INFO item 198904073379: no in 0.4s; reject=['маржа: дешевше за SC лише на -16% ($-75) для 4/5, потрібно ≥ 10%']; warn=['є сліди використання (стан 4)']
-2026-12-31T15:19:36+00:00 localhost python3[942606]: 2026-12-31 15:19:36,901 INFO message 6041: margin / for-parts reject(s) hidden
-2026-12-31T15:19:38+00:00 localhost python3[942606]: 2026-12-31 15:19:38,424 INFO item 257926504132: no in 0.4s; reject=['блокування / MDM / iCloud: «ts , and has a Good financial/blacklist status with iCloud Lock Off,»', 'блокування / оператор: «and has a Good financial/blacklist status with iCloud Lock»', 'маржа: дешевше за SC лише на -12% ($-26) для 4/5, потрібно ≥ 15%']; warn=['є сліди використання (стан 4)']
-2026-12-31T15:19:38+00:00 localhost python3[942606]: 2026-12-31 15:19:38,425 INFO message 6042: margin / for-parts reject(s) hidden
 2026-12-31T15:31:37+00:00 localhost python3[942606]: 2026-12-31 15:31:37,549 INFO item 257926511635: no in 0.4s; reject=['блокування / MDM / iCloud: «ents, and has aGood financial/blacklist status withiCloud Lock Off, M»', 'блокування / оператор: «and has aGood financial/blacklist status withiCloud Lock O»', 'маржа: дешевше за SC лише на -3% ($-7) для 4/5, потрібно ≥ 15%']; warn=['є сліди використання (стан 4)']
 2026-12-31T15:31:37+00:00 localhost python3[942606]: 2026-12-31 15:31:37,550 INFO message 6043: margin / for-parts reject(s) hidden
 2026-12-31T15:34:37+00:00 localhost python3[942606]: 2026-12-31 15:34:37,949 INFO USD rate 45.75 (minfin)
