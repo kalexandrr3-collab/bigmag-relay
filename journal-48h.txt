@@ -1,5 +1,3 @@
-2026-12-31T04:36:28+00:00 localhost python3[930913]: 2026-12-31 04:36:28,517 INFO item 117588227726: no in 0.4s; reject=['вже недоступний']; warn=['доставка по США не врахована']
-2026-12-31T04:36:28+00:00 localhost python3[930913]: 2026-12-31 04:36:28,519 INFO message 5942: margin / for-parts reject(s) hidden
 2026-12-31T04:42:26+00:00 localhost python3[930913]: 2026-12-31 04:42:26,691 INFO item 880249936050: no in 0.5s; reject=['тріщина / розбито: «THE SCREEN PROTECTOR THAT IS CRACKED*  *DO NOT ASK FOR THE IMEI I»', 'маржа: дешевше за SC лише на -0% ($-1) для 5/5, потрібно ≥ 8%']; warn=['доставка по США не врахована']
 2026-12-31T04:42:26+00:00 localhost python3[930913]: 2026-12-31 04:42:26,691 INFO message 5943: margin / for-parts reject(s) hidden
 2026-12-31T04:49:36+00:00 localhost python3[930913]: 2026-12-31 04:49:36,666 INFO item 960370047102: AI defect in 7.0s (16 img): Рамка має сколи до світлого металу, екран помітно подряпаний; батарея 90%, оператор не прив'язаний.
