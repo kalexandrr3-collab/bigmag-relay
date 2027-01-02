@@ -1,22 +1,3 @@
-2026-12-31T14:43:43+00:00 localhost python3[942606]: 2026-12-31 14:43:43,995 INFO item 820547965675: AI defect in 6.5s (4 img): Рамка помітно зношена зі сколами; батарея не показана, торці окремо не сфотографовані.
-2026-12-31T14:43:43+00:00 localhost python3[942606]: 2026-12-31 14:43:43,996 INFO item 820547965675: no in 6.8s; reject=['маржа: дешевше за SC лише на 1% ($4) для 4/5, потрібно ≥ 15%']; warn=['опис шаблонний — стан не описано', 'доставка по США не врахована']
-2026-12-31T14:43:43+00:00 localhost python3[942606]: 2026-12-31 14:43:43,996 INFO message 6023: margin / for-parts reject(s) hidden
-2026-12-31T14:45:40+00:00 localhost python3[942606]: 2026-12-31 14:45:40,013 INFO item 307362487213: AI ok in 3.2s (3 img): Корпус і екран без видимих дефектів, є зарядка; стан батареї не показано.
-2026-12-31T14:45:40+00:00 localhost python3[942606]: 2026-12-31 14:45:40,013 INFO item 307362487213: no in 3.6s; reject=['маржа 3% / $17 < 25% і $150']; warn=[]
-2026-12-31T14:45:40+00:00 localhost python3[942606]: 2026-12-31 14:45:40,013 INFO message 6024: margin / for-parts reject(s) hidden
-2026-12-31T14:46:36+00:00 localhost python3[942606]: 2026-12-31 14:46:36,714 INFO item 147751253052: no in 0.4s; reject=['маржа: дешевше за SC лише на 0% ($0) для 4/5, потрібно ≥ 15%']; warn=['доставка по США не врахована']
-2026-12-31T14:46:36+00:00 localhost python3[942606]: 2026-12-31 14:46:36,715 INFO message 6025: margin / for-parts reject(s) hidden
-2026-12-31T14:50:39+00:00 localhost python3[942606]: 2026-12-31 14:50:39,342 INFO SC prices: 56 iPhone positions, list date 28-Dec-2026
-2026-12-31T14:50:39+00:00 localhost python3[942606]: 2026-12-31 14:50:39,718 INFO item 198904042220: same seller / title / price as a lot within 24h, skipped
-2026-12-31T14:50:40+00:00 localhost python3[942606]: 2026-12-31 14:50:40,336 INFO item 307362492379: no in 0.4s; reject=['неоригінальна / замінена деталь: «d Service History, the Camera displays "Unknown Part". All three rear cameras and the fron»']; warn=['продавець просить читати опис', 'є сліди використання (стан 4)', 'доставка по США не врахована']
-2026-12-31T14:50:40+00:00 localhost python3[942606]: 2026-12-31 14:50:40,336 INFO message 6027: margin / for-parts reject(s) hidden
-2026-12-31T14:51:37+00:00 localhost python3[942606]: 2026-12-31 14:51:37,284 INFO item 198904042497: no in 0.4s; reject=['маржа: дешевше за SC лише на -4% ($-9) для 4/5, потрібно ≥ 15%']; warn=['є сліди використання (стан 4)']
-2026-12-31T14:51:37+00:00 localhost python3[942606]: 2026-12-31 14:51:37,284 INFO message 6028: margin / for-parts reject(s) hidden
-2026-12-31T14:54:42+00:00 localhost python3[942606]: 2026-12-31 14:54:42,235 INFO item 168960245447: AI ok in 5.1s (6 img): Явних сколів чи тріщин не видно; продавець згадує дрібні подряпини, батарея 90%.
-2026-12-31T14:54:42+00:00 localhost python3[942606]: 2026-12-31 14:54:42,235 INFO item 168960245447: no in 5.7s; reject=['маржа: дешевше за SC лише на 2% ($16) для 4/5, потрібно ≥ 8%']; warn=['є сліди використання (стан 4)', 'доставка по США не врахована']
-2026-12-31T14:54:42+00:00 localhost python3[942606]: 2026-12-31 14:54:42,236 INFO message 6029: margin / for-parts reject(s) hidden
-2026-12-31T14:55:40+00:00 localhost python3[942606]: 2026-12-31 14:55:40,410 INFO item 198904045313: no in 0.5s; reject=['маржа: дешевше за SC лише на -17% ($-37) для 4/5, потрібно ≥ 15%']; warn=['є сліди використання (стан 4)']
-2026-12-31T14:55:40+00:00 localhost python3[942606]: 2026-12-31 14:55:40,411 INFO message 6030: margin / for-parts reject(s) hidden
 2026-12-31T14:59:36+00:00 localhost python3[942606]: 2026-12-31 14:59:36,697 INFO item 147751259590: no in 0.4s; reject=["вм'ятина / погнутий корпус: «n, showing scuffs, scratches, dings, and general wear. The front»", 'маржа: дешевше за SC лише на -8% ($-63) для 4/5, потрібно ≥ 5%']; warn=['є сліди використання (стан 4)']
 2026-12-31T14:59:36+00:00 localhost python3[942606]: 2026-12-31 14:59:36,698 INFO message 6031: margin / for-parts reject(s) hidden
 2026-12-31T14:59:38+00:00 localhost python3[942606]: 2026-12-31 14:59:38,260 INFO item 227686542979: no in 0.6s; reject=['блокування / оператор: «ize\n 6.9" \n Lock Status\n Network Locked \n Carrier Service\n Facto»', 'маржа: дешевше за SC лише на 0% ($2) для 4/5, потрібно ≥ 8%']; warn=['є сліди використання (стан 4)']
