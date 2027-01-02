@@ -1,17 +1,3 @@
-2026-12-31T03:56:28+00:00 localhost python3[930913]: 2026-12-31 03:56:28,550 INFO item 860279495754: no in 1.6s; reject=['продавець (відгуки як продавця): 1 відгук(ів) як продавець, 100.0% позитивних; менше 5 відгуків як продавець']; warn=['доставка по США не врахована']
-2026-12-31T03:56:28+00:00 localhost python3[930913]: 2026-12-31 03:56:28,551 INFO message 5933: margin / for-parts reject(s) hidden
-2026-12-31T03:57:26+00:00 localhost python3[930913]: 2026-12-31 03:57:26,603 INFO item 138042192722: no in 0.5s; reject=['тріщина / розбито: «. The 5x Camera Lens glass is cracked. The camera still takes great»']; warn=['є сліди використання (стан 4)']
-2026-12-31T03:57:26+00:00 localhost python3[930913]: 2026-12-31 03:57:26,603 INFO message 5934: margin / for-parts reject(s) hidden
-2026-12-31T04:02:31+00:00 localhost python3[930913]: 2026-12-31 04:02:31,509 INFO item 801101715444: AI ok in 4.2s (3 img): Видимих дефектів немає, батарея 100%, 0 циклів, корпус виглядає як новий.
-2026-12-31T04:02:31+00:00 localhost python3[930913]: 2026-12-31 04:02:31,510 INFO item 801101715444: buy in 5.8s; reject=[]; warn=['доставка по США не врахована']
-2026-12-31T04:02:31+00:00 localhost python3[930913]: 2026-12-31 04:02:31,794 INFO relayed message 5935 via sendPhoto
-2026-12-31T04:04:35+00:00 localhost python3[930913]: 2026-12-31 04:04:35,597 INFO item 147750740128: AI defect in 5.6s (15 img): Екран сильно подряпаний, батарея зношена (74%), корпус із помірними слідами використання, без тріщин
-2026-12-31T04:04:35+00:00 localhost python3[930913]: 2026-12-31 04:04:35,597 INFO item 147750740128: no in 9.7s; reject=['AI: Багато глибоких, добре помітних подряпин на склі екрана']; warn=['1214 циклів', 'доставка по США не врахована']
-2026-12-31T04:04:35+00:00 localhost python3[930913]: 2026-12-31 04:04:35,597 INFO message 5936: margin / for-parts reject(s) hidden
-2026-12-31T04:06:28+00:00 localhost python3[930913]: 2026-12-31 04:06:28,241 INFO item 307361645459: same seller / title / price as a lot within 24h, skipped
-2026-12-31T04:08:32+00:00 localhost python3[930913]: 2026-12-31 04:08:32,966 INFO item 147750745769: AI defect in 7.3s (16 img): Рамка зі сколами й подряпинами, на екрані дрібні подряпини, батарея зношена (77%).
-2026-12-31T04:08:32+00:00 localhost python3[930913]: 2026-12-31 04:08:32,967 INFO item 147750745769: no in 7.7s; reject=['маржа: дешевше за SC лише на 4% ($14) для 4/5, потрібно ≥ 15%']; warn=['доставка по США не врахована']
-2026-12-31T04:08:32+00:00 localhost python3[930913]: 2026-12-31 04:08:32,967 INFO message 5938: margin / for-parts reject(s) hidden
 2026-12-31T04:09:25+00:00 localhost python3[930913]: 2026-12-31 04:09:25,589 INFO item 138042209586: no in 0.5s; reject=['маржа: дешевше за SC лише на 12% ($32) для 4/5, потрібно ≥ 17%']; warn=[]
 2026-12-31T04:09:25+00:00 localhost python3[930913]: 2026-12-31 04:09:25,589 INFO message 5939: margin / for-parts reject(s) hidden
 2026-12-31T04:18:27+00:00 localhost python3[930913]: 2026-12-31 04:18:27,772 INFO USD rate 45.60 (minfin)
