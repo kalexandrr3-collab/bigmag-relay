@@ -1,10 +1,3 @@
-2026-12-31T06:43:29+00:00 localhost python3[930913]: 2026-12-31 06:43:29,580 INFO item 147750883272: no in 0.5s; reject=['маржа: дешевше за SC лише на -15% ($-50) для 4/5, потрібно ≥ 15%']; warn=['опис шаблонний — стан не описано', 'доставка по США не врахована']
-2026-12-31T06:43:29+00:00 localhost python3[930913]: 2026-12-31 06:43:29,584 INFO message 5968: margin / for-parts reject(s) hidden
-2026-12-31T06:47:31+00:00 localhost python3[930913]: 2026-12-31 06:47:31,298 INFO item 198903361719: no in 0.5s; reject=['неоригінальна / замінена деталь: «sing exhibits light pitting \n Note: The camera was replaced (with a used part). All functi»', 'маржа: дешевше за SC лише на -24% ($-79) для 4/5, потрібно ≥ 15%']; warn=[]
-2026-12-31T06:47:31+00:00 localhost python3[930913]: 2026-12-31 06:47:31,300 INFO message 5969: margin / for-parts reject(s) hidden
-2026-12-31T06:50:33+00:00 localhost python3[930913]: 2026-12-31 06:50:33,771 INFO item 801102113388: AI unclear in 3.6s (7 img): Лише стокові фото; стан Fair (6+/10), реальний вигляд конкретного телефона невідомий.
-2026-12-31T06:50:33+00:00 localhost python3[930913]: 2026-12-31 06:50:33,771 INFO item 801102113388: no in 5.2s; reject=['маржа: дешевше за SC лише на 14% ($30) для 4/5, потрібно ≥ 15%']; warn=['є сліди використання (стан 4)']
-2026-12-31T06:50:33+00:00 localhost python3[930913]: 2026-12-31 06:50:33,771 INFO message 5970: margin / for-parts reject(s) hidden
 2026-12-31T06:55:29+00:00 localhost python3[930913]: 2026-12-31 06:55:29,689 INFO item 147750893050: no in 0.5s; reject=['неоригінальна / замінена деталь: «rk. Battery health is 78%, so plan on a battery replacement for full battery life.\nDetails»', 'маржа: дешевше за SC лише на 3% ($10) для 4/5, потрібно ≥ 15%']; warn=['є сліди використання (стан 4)', 'доставка по США не врахована']
 2026-12-31T06:55:29+00:00 localhost python3[930913]: 2026-12-31 06:55:29,691 INFO message 5971: margin / for-parts reject(s) hidden
 2026-12-31T07:00:31+00:00 localhost python3[930913]: 2026-12-31 07:00:31,490 INFO daily stats for 2026-12-30 sent
